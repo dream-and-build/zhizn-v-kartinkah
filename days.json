@@ -1,5 +1,230 @@
 [
   {
+    "key": "2026-11-29-1",
+    "date": "2026-11-29",
+    "image": "img/2026-11-29-1.jpg",
+    "aspect": 1.7778,
+    "people": 8328885250,
+    "spots": [
+      {
+        "id": "europe-budget-ukraine",
+        "x": 0.287,
+        "y": 0.279,
+        "r": 0.221
+      },
+      {
+        "id": "economic-confidence",
+        "x": 0.237,
+        "y": 0.836,
+        "r": 0.221
+      },
+      {
+        "id": "us-ai-cybersecurity-ai-bubble",
+        "x": 0.241,
+        "y": 0.444,
+        "r": 0.283
+      },
+      {
+        "id": "us-ukraine-aid-arms",
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "ukraine-libya-ship-strike",
+        "x": 0.812,
+        "y": 0.214,
+        "r": 0.202
+      },
+      {
+        "id": "israel-coalition-unity-talks",
+        "x": 0.771,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "spain-far-right-election",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "south-africa-local-power-shift",
+        "x": 0.562,
+        "y": 0.929,
+        "r": 0.202
+      },
+      {
+        "id": "us-bank-failure",
+        "x": 0.271,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "iran-us-escalation",
+        "x": 0.771,
+        "y": 0.369,
+        "r": 0.156
+      },
+      {
+        "id": "shipping-oil-hormuz-tension",
+        "x": 0.5,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "afghanistan-school-blast",
+        "x": 0.375,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "taiwan-elections-and-china-pressure",
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.202
+      },
+      {
+        "id": "gaza-ground-operation",
+        "x": 0.771,
+        "y": 0.774,
+        "r": 0.156
+      },
+      {
+        "id": "uk-us-bank-cyberattack",
+        "x": 0.5,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "myanmar-airstrikes-civilians",
+        "x": 0.562,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "mars-oxygen-device-efficiency",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "human-space-program-europe",
+        "x": 0.75,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "fiber-optic-space-robots",
+        "x": 0.163,
+        "y": 0.079,
+        "r": 0.221
+      },
+      {
+        "id": "thanksgiving-parade-did-a-do-over",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "blue-hippo-balloon-for-fiona",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "small-business-saturday-market-stalls",
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-tree-lights-and-markets",
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "martha-stewart-typo-goes-viral",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "mouse-and-clown-parade-bloopers",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "puppy-alerted-owner-to-gas-leak",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "door-dasher-finds-love-at-79",
+        "x": 0.062,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "zoo-holiday-baby-animal-fever",
+        "x": 0.812,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "free-original-window-sticker",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "epa-finds-no-contamination-after-detonation",
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "earthquake-rattles-los-angeles-area",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "trespassing-turkey-booked",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "beach-boys-mike-love-dies",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "cab-bearcats-and-byu-game-day",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "gordon-ramsay-grandfather-news",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-11-29-1.mp4"
+  },
+  {
     "key": "2026-11-28-1",
     "date": "2026-11-28",
     "image": "img/2026-11-28-1.jpg",
@@ -809,8 +1034,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-11-26-1.mp4"
+    }
   },
   {
     "key": "2026-11-25-1",

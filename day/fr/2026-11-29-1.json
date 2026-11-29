@@ -1,0 +1,2504 @@
+{
+  "key": "2026-11-29-1",
+  "date": "2026-11-29",
+  "image": "img/2026-11-29-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "europe-budget-ukraine": {
+      "kind": "major",
+      "title": "La migration pèse de nouveau sur l’Europe à travers les élections, les tribunaux et les litiges frontaliers",
+      "region": "Europe",
+      "summary": "La sélection réunit des articles sur des sujets différents, mais ceux qui se rapprochent le plus du thème annoncé portent sur la migration et les élections en Europe et dans les pays voisins. Les informations évoquent les élections en Espagne, les débats sur la migration en Europe, ainsi que des sujets distincts sur le Soudan du Sud, le Myanmar et d’autres événements. Il n’y a pas de données directes sur le budget de l’UE ou sur l’Ukraine dans ces articles. Les médias écrivent surtout sur la pression politique, les litiges autour des frontières et les scrutins, mais pas sur un seul épisode commun.",
+      "picture": "L’image montre une clôture frontalière qui ploie sous la poussée d’un flot de maisons et de valises. Cette image traduit la pression migratoire sur les régimes frontaliers et sur la politique européenne.",
+      "mentions": 100,
+      "significance": 67,
+      "velocity": 78,
+      "domain_count": 129,
+      "articles": [
+        {
+          "title": "Садовничий заявил о планах сделать Долину МГУ мощнейшей в мире",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28366317",
+          "published": "2026-11-29T10:53:40+00:00"
+        },
+        {
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+          "domain": "phys.org",
+          "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+          "published": "2026-11-29T10:50:59+00:00"
+        },
+        {
+          "title": "South Sudan registers voters for its first-ever election",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election",
+          "published": "2026-11-29T10:44:29+00:00"
+        },
+        {
+          "title": "Australia v England: fourth men’s Twenty20 cricket international – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live",
+          "published": "2026-11-29T10:44:27+00:00"
+        },
+        {
+          "title": "Noah Fifita accounts for 4 TDs in home finale, No. 16 Arizona blows out rival Arizona State 42-21 - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzZDWnJLY1Boc2ppZEVNaEczM3JIT1doX204M1duUXNPRjYwUXo0OEFHY3dsVGw1RmFqQm1rblNQVi00aFBrNUh0dC1LY1Z1MEZnTG0wcm9jRTFoVWtyOHhWNkNULXIwd01Kc0swMFV5UUNBc096bFd0blJfNl83Wkp6VzhsVUs5QTQ1SExmX2syUUFpTlpENi1aUTI2VG9nSWRONTdFV0pZWTB1X05LcVBNWHQ1UmpRX1FqemMwdmdFU1c5OC1NUHhXNzhwUQ?oc=5",
+          "published": "2026-11-29T10:42:21+00:00"
+        },
+        {
+          "title": "Winners named in four competitions at 2026 Doha Film Festival - سانا",
+          "domain": "sana.sy",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CZndqRDdlYnZiZFc5cUk3cFJhYnpLY1EtWUEyUHUyRU1mNElQTTJqcHZnMWlxN3duZmE4RGVTVU8xdjRfMUNTclVaaGZCWWZSdEVR?oc=5",
+          "published": "2026-11-29T10:35:53+00:00"
+        },
+        {
+          "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+          "published": "2026-11-29T10:35:29+00:00"
+        },
+        {
+          "title": "Rush hour sounds Crossword Clue - USA Today",
+          "domain": "usatoday.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ182X3BkX3dfSlg5OEZWTHZSS05zN0REamV5a2F6YnF5TERZbk9NaW1hU1A4bmFjbUx1NG5YUGJsTGY5Z1MzSWRfQTZkTERjZF9ycWpnTlRXWENJbU5oTXA4LWZUY01jTUF0VVRtTzZqVm5KSUkxcFRoa0xJdTV5ZkVwRllvNEV4bF9aYmNsbHh4emJORkVncWZTd29tdTNXMG9ENGRSbzBWVjg5dnh5M2hJVDgxRV93ZXQ4?oc=5",
+          "published": "2026-11-29T10:34:00+00:00"
+        },
+        {
+          "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
+          "published": "2026-11-29T10:30:58+00:00"
+        },
+        {
+          "title": "Multiple roads in Karachi's Saddar closed due to nationalist party's planned rally",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2047872/multiple-roads-in-karachis-saddar-closed-due-to-nationalist-partys-planned-rally",
+          "published": "2026-11-29T10:24:24+00:00"
+        },
+        {
+          "title": "NC Mom Thought Carpets Made Them Sick. What a ‘90s Case Reveals About Chemical Court Battles Today - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUIyUkRISTNscnhYdU9hdGg3dkRVSlVtNDNfMFdENml1ZnVfUTZYVld2czViS1B6N3Y1aGpaVUZDRXB4RDVyVFRSUnVRaTNhbk8zb0tZRi04NEJEdHYzVlp5U1REX2FBWWxSX2Q3X3FvMWdwVEYyTXd2UUE1c0gyNm9hTC1pMFoxRnloTm1hLTJkUUQ0M1BFWlNoRmFMdGM?oc=5",
+          "published": "2026-11-29T10:07:43+00:00"
+        },
+        {
+          "title": "Dozens of very vivid, rare snakes released into wild in California, with many more to come - Jefferson City News Tribune",
+          "domain": "newstribune.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWJIdTM1MF9ZNWtzR21MUFl6dG1OeHpvOUlQWXhpSVNPSkFqZUhySHdSTWRyNlJEdlZERnBlM0k0VmVLOWlIV1NUeTUxMy1oOXREMk5qVVhxOXQ3Q3BDSTltWndKMVp4NmE3SVZzclROVnd3cUdQS3BvSjU5ZHlWVTZwNjNtMXJKdllSaGpIUWVPcmdzbGhR?oc=5",
+          "published": "2026-11-29T10:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.287,
+        "y": 0.279,
+        "r": 0.221
+      }
+    },
+    "economic-confidence": {
+      "kind": "major",
+      "title": "Les marchés sont soutenus par une nouvelle foi dans l’IA, mais les doutes sur une surchauffe s’intensifient",
+      "region": "Économie",
+      "summary": "Les articles convergent sur l’idée que les marchés continuent d’être portés par une nouvelle foi dans l’IA, tandis que les soupçons de surchauffe se multiplient. Le WSJ écrit que le « AI trade » touche désormais des actifs très divers, de l’or aux obligations en passant par les biens de consommation courante, et Motley Fool relie les attentes du marché à la date du 1er décembre et à Nvidia. D’autres publications signalent aussi des questions autour des cryptomonnaies, des prix de l’énergie et des décisions de l’OPEP+. Dans l’ensemble, c’est l’histoire d’une IA qui reste le principal moteur du sentiment des investisseurs, mais dont la solidité de la hausse est de plus en plus mise à l’épreuve.",
+      "picture": "Un escalier fait de puces et de pièces s’élève au-dessus d’un ruban de marché agité. C’est le symbole d’une hausse alimentée par l’IA et, en même temps, de la fragilité d’un tel rallye.",
+      "mentions": 72,
+      "significance": 73,
+      "velocity": 42,
+      "domain_count": 80,
+      "articles": [
+        {
+          "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia) - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXc0THJyYU5Yclk3clZtZk9YN3VKV0stdm5RUWxscHJTWUdGaE1QdUZGVlNpNFFpckJEOWczRDBwZ1Q2VEd2clNHczl4NXJoMnM5eWNEN182M05GUnJTaHJrdGtZbW5BYk1ZUDNndmNWMjk4dXRuZ0lJV0d1eTVKTzhqVjh2UXVnbWhTUlBqMVZKNUY2X3BFSEN3SFdzaEROWktnU3M3NWRLcEs3WVNzaWRXNkdmUkp2Q0g3aXVkcmNNRU9GTHZGTHNR?oc=5",
+          "published": "2026-11-29T10:45:02+00:00"
+        },
+        {
+          "title": "Australia v England: fourth men’s Twenty20 cricket international – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live",
+          "published": "2026-11-29T10:44:27+00:00"
+        },
+        {
+          "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+          "published": "2026-11-29T10:35:29+00:00"
+        },
+        {
+          "title": "FT: владельцем доли в криптокомпании Tether оказался российский инвестор Виталий Безродных — бывший топ-менеджер «Лаборатории Касперского»",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/29/ft-vladeltsem-doli-v-kriptokompanii-tether-okazalsya-vitaliy-bezrodnyh-byvshiy-top-menedzher-laboratorii-kasperskogo",
+          "published": "2026-11-29T10:34:43+00:00"
+        },
+        {
+          "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHEtSGZkemd4WXN5VkJ1dzNmTFVDWFoxU2tCSll5T0JlWTdkbFBXNTNuYl9vaUp0MlhpODdaakJ3aXFjdS02cXJpQjFSbmp6dzJEaDdkWTJMOTRNQmJ3djYwbzIyVnlLTjh0VEhlUjJqY25FSzRHbkxqdm9vYVRFckZORzRfMHd5QmYzT0RGcTlQX3RRVTRKN29n?oc=5",
+          "published": "2026-11-29T10:30:00+00:00"
+        },
+        {
+          "title": "ТАСС: крупнейшие страны Европы ставят рекорды отбора газа",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28366377",
+          "published": "2026-11-29T10:05:15+00:00"
+        },
+        {
+          "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+          "published": "2026-11-29T10:00:49+00:00"
+        },
+        {
+          "title": "SoundHound AI, Inc. (SOUN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "domain": "ca.finance.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoM2hMeTVwekhibkZGZDRNWWllUnlVQi1Tc084b0xudUhWVzY0M1JpOW51OWNWTWx5ZGxiR2wzcTlqMHhRM0pRZXFkSjB2ZzZPRHc?oc=5",
+          "published": "2026-11-29T09:56:00+00:00"
+        },
+        {
+          "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+          "published": "2026-11-29T09:43:48+00:00"
+        },
+        {
+          "title": "General snap election in Spain - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjNNQno0SHpOSlpNNnRwdkhwamIxVVpKck4wR0FzdDdwR0tsazFsZWpvdEZiN2pYRVB6S3RIUkFfXzZJV19tTnJ4VnF0OXFISV9VNjZ6WHRDamNjdHV4NmpBTXVNVkdPOGtUZUlvQlVuYVRzVXJPQVZqQzNWbTJYU3J4X2pMZEc5UWpBZVE2RUFXTmFQRTlmend4VVhCRlhzUTRVOHQ2Z25iRkh2cXNETmJpbnVycGJwOFNrTHJ5di1OaWVBWTlV?oc=5",
+          "published": "2026-11-29T09:08:15+00:00"
+        },
+        {
+          "title": "Samsung gears up to debut its first humanoid robot, dexterity a top priority - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUJjbnJLQWxhZjlTZWxrb0plSWwwNDZWNTFuelpCYkFZNDdJOHIxQm8tVFlvLTZjNGh0ajRoN2dPbVNxTTc5akRqSjU3MGt2S1JDOF9tOVZGYVVhRjZKenJSeXBmTHJ3OVU1aXBMMXFhc3kzb1FBZTFCMWRNS3ZJMUN3OEpiRnVyLW9LT3J1cXRtWFBicVUzb2NJSk9rX0Zxc2Zkb1VpMXAzckhWNm5kSDFxQVBpU1RfbGpPbE1LV0EtRXFo?oc=5",
+          "published": "2026-11-29T09:05:49+00:00"
+        },
+        {
+          "title": "Oprah’s Favorite Things Are Hiding in Amazon’s Cyber Monday Sale! Her Bags, Shoes, and More Are Under $50 - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUJMYUY0c1Vfd09wT1NIaXNmRERtUU5LbENuZ3RtZDl5UVhIclctSWJoallUaVdCYUVxSXo4Uzg1NkthYUVYWk1mbmtMZ0ZSYW1EYnl5Zld0aWhiQ0dRcnRZNUZuZktpWThaUDNkeF9aVzZJdWg3ZGlYWU1vdEN6dnpNVWJLbW5pTm5SbA?oc=5",
+          "published": "2026-11-29T09:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.237,
+        "y": 0.836,
+        "r": 0.221
+      }
+    },
+    "us-ai-cybersecurity-ai-bubble": {
+      "kind": "major",
+      "title": "L’euphorie autour de l’IA et les cyberattaques projettent les marchés et les technologies dans une zone d’inquiétude",
+      "region": "Monde / crypto",
+      "summary": "Les publications sont liées par le thème du boom de l’IA, qui gagne de plus en plus de segments du marché, et par les inquiétudes quant à sa durabilité. Le WSJ décrit comment le « AI trade » s’est étendu à l’or, aux obligations et même aux biens de consommation, tandis que Motley Fool écrit à propos d’un problème que la Fed aurait mis au jour pour le boom de l’IA. Dans ce contexte, les risques cybernétiques et la surveillance des entreprises technologiques, notamment Samsung et Nvidia, sont également mentionnés. Le tableau dressé par les fils d’actualité ressemble à un mélange d’euphorie technologique et de vulnérabilité croissante du système.",
+      "picture": "Une tour de puces et de pièces vacille au-dessus d’un réseau embrouillé de cadenas brisés et de câbles. L’image montre que le marché de l’IA grandit, mais repose sur une infrastructure fragile et exposée aux pannes.",
+      "mentions": 54,
+      "significance": 95,
+      "velocity": 65,
+      "domain_count": 53,
+      "articles": [
+        {
+          "title": "Everton v Liverpool: Premier League – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+          "published": "2026-11-29T10:35:14+00:00"
+        },
+        {
+          "title": "FT: владельцем доли в криптокомпании Tether оказался российский инвестор Виталий Безродных — бывший топ-менеджер «Лаборатории Касперского»",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/29/ft-vladeltsem-doli-v-kriptokompanii-tether-okazalsya-vitaliy-bezrodnyh-byvshiy-top-menedzher-laboratorii-kasperskogo",
+          "published": "2026-11-29T10:34:43+00:00"
+        },
+        {
+          "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHEtSGZkemd4WXN5VkJ1dzNmTFVDWFoxU2tCSll5T0JlWTdkbFBXNTNuYl9vaUp0MlhpODdaakJ3aXFjdS02cXJpQjFSbmp6dzJEaDdkWTJMOTRNQmJ3djYwbzIyVnlLTjh0VEhlUjJqY25FSzRHbkxqdm9vYVRFckZORzRfMHd5QmYzT0RGcTlQX3RRVTRKN29n?oc=5",
+          "published": "2026-11-29T10:30:00+00:00"
+        },
+        {
+          "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXVXdWNFNnlKQV9SaXphWlZhak9NZVlZaGxsb05GOFlHRm5JZG5TOFlvYUFnT2gxVDcxTUJqVDJHR2gyX1VBbUV1bTVMMEhySW5fY19ydEZ3NThRVWVaalRfQmZUNDRLWC1IdG5DOFo5WEROMF91VmZCNm9oTEpiY2FXZ1VQdkIybnJZZzdUdWFJeVdwMG9GdGI1MU5UOWZyUDA5d1hkRE8zcFBiWi1uVHp0Sm1Va25rSUlONEVNV2tubklRbVFSZHpEam4xOEZtcmRId2pFRFIyTnBqQzlTajJHR1lzdTdseWtJ?oc=5",
+          "published": "2026-11-29T10:23:02+00:00"
+        },
+        {
+          "title": "Samsung gears up to debut its first humanoid robot, dexterity a top priority - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUJjbnJLQWxhZjlTZWxrb0plSWwwNDZWNTFuelpCYkFZNDdJOHIxQm8tVFlvLTZjNGh0ajRoN2dPbVNxTTc5akRqSjU3MGt2S1JDOF9tOVZGYVVhRjZKenJSeXBmTHJ3OVU1aXBMMXFhc3kzb1FBZTFCMWRNS3ZJMUN3OEpiRnVyLW9LT3J1cXRtWFBicVUzb2NJSk9rX0Zxc2Zkb1VpMXAzckhWNm5kSDFxQVBpU1RfbGpPbE1LV0EtRXFo?oc=5",
+          "published": "2026-11-29T09:05:49+00:00"
+        },
+        {
+          "title": "Von Dellingshausen wins DP World Tour opener",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T08:49:36+00:00"
+        },
+        {
+          "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUjAwWVE5amozNjM5Z25tbHkzLV9qem9yM1p3aVFZV1hoRG9pVW1FeE1mWXFXQnB4cWh2Z2w1YmppZ3ZYWnRRdDd6ZlZaLXJCRnlHXzdJUDdDcFlXSXJyMVdmSEFRamZ3QWNpQklXMWxEeXNCZnZlRDh2UHB4NXJRdGdTU2lUSHRZd2xpbEw5eUFvQ0RUNkNlWXNFblduYXRDdGh2dUxsclZDU0dXU2dvZlVraXpjaC1CQktwZkFkejk5cFdMUmcyd2JPVUlsZw?oc=5",
+          "published": "2026-11-29T08:11:02+00:00"
+        },
+        {
+          "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "domain": "ca.finance.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zdVh2bVo0bDFzNGdLOUJkYVBxMW1Fa0pkcnZyTHktRnFaZ0hIWWFCdXR6cHlGZm9mOERJeG1vbU9HZmVqVE9hbmVXREZtQTUwOXc?oc=5",
+          "published": "2026-11-29T08:10:50+00:00"
+        },
+        {
+          "title": "META_TITLE_QUOTE - Yahoo Finance",
+          "domain": "finance.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zZ0hhcG80dFk5TXBkeEJkWTJQV2paNlczdDBNVm5VblFIQU5wZXREYnlvLXBNSTU0UTF4dnRlRWo0NzZjeVkwbndNMzg?oc=5",
+          "published": "2026-11-29T08:08:49+00:00"
+        },
+        {
+          "title": "Saints share TikTok tribute to Fiona the hippo during Cincinnati visit - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0xqWDRfNWt2Ul9tM0VZRGk3clJ1TEhzelVkQTFoQ1RQTldub3hGTTVSVkpMQ1BVSHR2emRXeXJVZUtlS2dTd1R5SWN4R1A2MGpzVFlKNGxXS2psOXY2SVBCT243OXV6U2txLWtMNzc2RHdlRzM2ZUNGTGR6dXV0NGs1V2h4QkRER3hZUGNKUGY4dWd4ZDAzenBWeFAzSEFucFdSYVZTRjF3Z1JaN1BJbjVCakhYbEQ4R3lJY1ZrY3hMYV9nSmV1dVl4S3JsQjVT?oc=5",
+          "published": "2026-11-29T07:39:00+00:00"
+        },
+        {
+          "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2047880/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+          "published": "2026-11-29T07:27:26+00:00"
+        },
+        {
+          "title": "Shopify's Harley Finkelstein: agentic shopping moves from discovery to checkout this Black Friday - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlQ1blRZMDhmNmZLbV9nVm5TbzVXLVRPaG9SWll3X3lHMm5MVU9oYlA1WHlsNXNxYk5kWnREOHdsTS1JZWFiSmFhTTRmdmR2WjZCZzVTaWFJTFdxVEg1bEw1SE5IYVkyc0RTSTRqaDZBYmlCal9yZ2hjak1xTkZYaHhNaUlSaG94a0Y0cGVoWklNM3E2OHdzTDh3UVh6X3Y4NExDVm0xSGJscm0tNU03ZVhtOGpaOURLMUtSX2JqbVZFd094TkZyY2hR?oc=5",
+          "published": "2026-11-29T07:14:36+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.241,
+        "y": 0.444,
+        "r": 0.283
+      }
+    },
+    "us-ukraine-aid-arms": {
+      "kind": "major",
+      "title": "Les alliés se disputent l’aide à l’Ukraine, les armements et les limitations militaires",
+      "region": "Europe",
+      "summary": "La sélection concerne surtout non pas l’Ukraine, mais l’agenda international plus large — des élections en Espagne à l’énergie et à la politique d’armement. Parmi les sujets proches, on trouve des articles sur les restrictions militaires et les questions d’armement en Europe, notamment le vote suisse sur les exportations d’armes et les débats sur le budget de l’UE. Les nouvelles évoquent aussi des désaccords entre alliés sur la défense et l’aide, mais aucun message ne fait état ici d’un nouveau grand paquet d’aide à l’Ukraine. Le fil conducteur est donc davantage celui de divergences sur les armements et la sécurité que celui d’un dispositif concret pour Kiev.",
+      "picture": "Sur une table divisée par une carte de zones militaires repose un petit bouclier lié à un faisceau de flèches. Cela symbolise la querelle des alliés sur l’aide et les armes, chacun tentant de préserver ses positions.",
+      "mentions": 40,
+      "significance": 83,
+      "velocity": 71,
+      "domain_count": 35,
+      "articles": [
+        {
+          "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia) - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXc0THJyYU5Yclk3clZtZk9YN3VKV0stdm5RUWxscHJTWUdGaE1QdUZGVlNpNFFpckJEOWczRDBwZ1Q2VEd2clNHczl4NXJoMnM5eWNEN182M05GUnJTaHJrdGtZbW5BYk1ZUDNndmNWMjk4dXRuZ0lJV0d1eTVKTzhqVjh2UXVnbWhTUlBqMVZKNUY2X3BFSEN3SFdzaEROWktnU3M3NWRLcEs3WVNzaWRXNkdmUkp2Q0g3aXVkcmNNRU9GTHZGTHNR?oc=5",
+          "published": "2026-11-29T10:45:02+00:00"
+        },
+        {
+          "title": "Arsenal face off with Manchester City on big day in the Premier League – matchday live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
+          "published": "2026-11-29T10:40:26+00:00"
+        },
+        {
+          "title": "Fears energy prices could climb ‘even higher’ if Europe sees harsh winter - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3ZyR0g0c0JjRFN3QmhmYldjbnpaSVR4UExBT3J2YzBGei1NRTZZSFBhRzFNdjAyS2N2T19xa1lyTnppaDlLaS16czNaWGNBSTAybXlndlNlRWVFNVhwODctU2lFbHRxbS1uLWlTbkh2N0REVi1DZzc5aGExbm1PT3VkamNERjZ6RE9QWmVsZ2RqUmN1amhpenkyMnBlLVQzcGYtVUxR?oc=5",
+          "published": "2026-11-29T10:25:00+00:00"
+        },
+        {
+          "title": "Canadian wife challenges husband's mother and friends over C$936,000 claim to home sale money; plea rejected",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-wife-sought-to-protect-the-money-from-her-former-family-homes-c1-million-sale-but-her-husbands-mother-and-other-lenders-claimed-priority-a-bc-judge-ordered-almost-c936000-paid-to-creditors/articleshow/136243538.cms",
+          "published": "2026-11-29T09:31:00+00:00"
+        },
+        {
+          "title": "General snap election in Spain - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjNNQno0SHpOSlpNNnRwdkhwamIxVVpKck4wR0FzdDdwR0tsazFsZWpvdEZiN2pYRVB6S3RIUkFfXzZJV19tTnJ4VnF0OXFISV9VNjZ6WHRDamNjdHV4NmpBTXVNVkdPOGtUZUlvQlVuYVRzVXJPQVZqQzNWbTJYU3J4X2pMZEc5UWpBZVE2RUFXTmFQRTlmend4VVhCRlhzUTRVOHQ2Z25iRkh2cXNETmJpbnVycGJwOFNrTHJ5di1OaWVBWTlV?oc=5",
+          "published": "2026-11-29T09:08:15+00:00"
+        },
+        {
+          "title": "Spain's election could bring the far-right to power for 1st time in decades",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+          "published": "2026-11-29T08:52:19+00:00"
+        },
+        {
+          "title": "Chelsea may look at swap deal to secure La Liga star - Yahoo Sports",
+          "domain": "sports.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnNFUGxwX3FjaFFDUHpUS1R3OG51NW9wQm90NVM3bkRqLVNjSDRWZEZuSTV1S0ZEaXlsT29pOTkwYm9jT2dWRVRHYTVmRE1jWWFSeEt2Tm0xOHNsZkQxb0hNbFNhYjdMSU80cXZwY19pOWk3bVJ0NFE4dHhIVDNQVXBXQl9pQ0xiQ1E?oc=5",
+          "published": "2026-11-29T07:50:00+00:00"
+        },
+        {
+          "title": "Bellingham sent off as Real Madrid suffers costly loss in Spain, Man United jeered off in England - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ1Q3aUEtQVR6S2Jna0t2czRMcGxEUHB3MkRPZlV2TzZHRWtibDMxRjlLczNkaE83Tlp1MGFEaWhuQTBycFE1NVNBNHZ6WFg0aWd1bF9SdlF6T016NFE0dXQ4T0JRaDhONHdnMkRqbzBQcTZrYXYwWE9zVGI1SmRtemNQYUlUN3lPNVprY2hRRjV0UWJsZzRYVTJTMkg2ay0zMzFibElXZERfRzVRT2tmNVlmQWhwbUdFcmF5dDIyc0ZVRUROdTFoRnk3ZWQxUFNCTml6X1pR?oc=5",
+          "published": "2026-11-29T06:48:11+00:00"
+        },
+        {
+          "title": "Swiss vote on easing weapons exports in test of neutrality - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmdmalRpdXpxLXlVaW5EY1RZZlc1Z0tZY1BhczhiZHMzOE8zM3MtT0ZEN0Z3bFNmWDJqRkRLZjlSZlgxVmowdnBGVk5CYWZFZE5aWkN5WVI0VExjNFlydVp1R0lRNDZVeWZhRTJfazY5RDY2M3hPd1Bnb1EwOHlJbVdhZW16X3FlVVFqLU1RaGZlekc1dmUxQ090YXJ1elU3Z0tLeW5CRjJpVjlZdC02WVJn?oc=5",
+          "published": "2026-11-29T06:01:00+00:00"
+        },
+        {
+          "title": "Gerrymandering: Meaning, history, and usage in politics",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/gerrymandering-meaning-explained-parliament-delimitation-politics-definition-usage-america-political-definition/article70872921.ece",
+          "published": "2026-11-29T05:26:29+00:00"
+        },
+        {
+          "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+          "published": "2026-11-29T05:00:18+00:00"
+        },
+        {
+          "title": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlETkhxTlRVS0NrbGhZN2NlZGo2em51OEdidEJPX3h0cmk1anA0QXVxbl9VQnBwNjZkZ2hTZlVCcmRNOGtQcjI0eFcwcWgwOV9kVC05emNnODA0OFRZMENERFlxZlQtQ1oxeGpOS2NPNUl3T2xVRVBXLUpZNVRkb3B2YVNyR0hpa21Ud01PXzN4S3J2VmNLSU1TSl96V2ZrbVBnOWNWV1YtN3RXaFJHbTAxYTl6UmJtejdNbXh4d1BaczJIVC13YXkxYnJtX3BLWTY4Y9IB2gFBVV95cUxOMTdlb0tYeW9RZ2dleVlSdF9fMTFvY25qTkJIZVZfcTR4T2JrZVJvZEV2bGZMcVpfbFNaLXRROHliNkoyZkZSM1JoMkN2QS1TcGJ4MWlyRmtWam9YNHJqMHdpR1NMTENEdFZkNUVtRm01aWg5NlVSOWRmOWgtbFU5UFZ2VGtWWDFESXdvZGFmbVdVbG9ySTNpMGRscURJSG13S2NqMTN3Y1pTSGRSUGdVVXlJZW9laDk5VXFEZkxjbndwaldoSTdyLWdqLXlYU1dPWDdlOFJucTE0QQ?oc=5",
+          "published": "2026-11-29T04:13:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.125
+      }
+    },
+    "ukraine-libya-ship-strike": {
+      "kind": "major",
+      "title": "La Russie intensifie ses frappes contre l’Ukraine, tandis que Kiev et ses alliés répliquent par des drones et des armes",
+      "region": "Ukraine",
+      "summary": "Cette sélection est principalement consacrée à la guerre menée par la Russie contre l’Ukraine. Al Jazeera et d’autres médias font état de nouvelles frappes russes qui ont fait au moins trois morts, tandis que les autorités ukrainiennes parlent d’une utilisation massive de drones, de bombes aériennes et de missiles au cours de la semaine. Le président Zelensky a proposé de cesser de nouveau les hostilités le long de la ligne de front actuelle afin d’ouvrir des négociations ; Le Monde rapporte ses propos sur un « très grand compromis ». D’autres sources écrivent aussi que la Russie affirme avoir abattu plus d’un millier de drones ukrainiens. L’accent principal est mis sur l’escalade des frappes et des attaques réciproques.",
+      "picture": "L’image montre un bouclier fissuré sous des essaims de drones, à côté d’une ligne électrique arrachée et d’une maison penchée sous une attaque hivernale. C’est une image de destruction et de pression qui se poursuit des deux côtés du front.",
+      "mentions": 35,
+      "significance": 98,
+      "velocity": 41,
+      "domain_count": 29,
+      "articles": [
+        {
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+          "published": "2026-11-29T10:50:38+00:00"
+        },
+        {
+          "title": "РФ за тиждень запустила понад 1960 дронів, 1600 авіабомб та 8 ракет – Зеленський",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/29/8065189/",
+          "published": "2026-11-29T09:45:00+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html",
+          "published": "2026-11-29T09:32:57+00:00"
+        },
+        {
+          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEhleHpoY2hWa1ZtY0tCOC1vc0dlU0YxdVhQN2hmOUJhOFVvbkl6MFVWSmxzSzVvNWhBMjhjR2RlcmtSZlAtV004T1MzR2tTZzNMdEI1TDhTMnpNNG5LT20yRU90cnFnNENKaTdhTkFBSEJyRXFGUGFnVmNPVTljbFM5V0NNMXlFYnJhTWZyc0lPS2tLOHhmNnF5Q1l3dHJDbVFxZlc5akllNnNXblpLMV9aNUdXdGVKeDlJbUlkamNfNEV6Y2c?oc=5",
+          "published": "2026-11-29T09:11:09+00:00"
+        },
+        {
+          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnExbnhpYXZkLWM3Tnppa256WTBERElmem1RM0ZHMnFUM0tzbzBkaFdQcXAwZ1R2cU1GWW9YanlaZDhzc2FXX0M3UjJyMEtwZ1RpanNQQ0NlSGo5a1Rlc1hvMWt2R3FRTVdUcVVoZVpFbGNqUF9aYjI0cFFEeWtWUkNHemFaN2VqUGZyd0dzSDU0VVhtX2hoOUtkSTVOaGdraTl4SU5WNEZTTTdac1d3Y0R6Zm5kWUZaU1RpR2lhX0VnVmtfcVN4NXVnZ2pSS05HTUZSRzV2V1hBdUXSAeABQVVfeXFMUDZPQ3VoTXJ1b0VNTnZiWndmYzFhRnpDRldjMnd3bE5wQkFZTXViRGt6VzRLRlpMQkh2ZmtXVk9lNTIxQXVLNlV1ekZwS2pMUzlNenplOG1YLUVqM1hHU0Z4b1NvYXp4SThxZU5uY09PV3pjTmZLalFUQnVaMnBiRUkyV29JZ1VKNTdCaWNTbGxCVEwxbUNadDVodXNnaENSVlJzUUtTb0VNeUZQZEJPdFhCTzlhM3VnQzYyemRSMnZ6LVVCbnc1MC1FY3lSbGhYQWU4bVY2R0RRc05yMzYyRWw?oc=5",
+          "published": "2026-11-29T09:05:00+00:00"
+        },
+        {
+          "title": "Украина атаковала завод «Тольяттикаучук», утверждают телеграм-каналы. Над российскими регионами сбили более тысячи беспилотников",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/29/ukraina-atakovali-zavod-tolyattikauchuk-utverzhdayut-telegram-kanaly-nad-rossiyskimi-regionami-sbili-bolee-tysyachi-bespilotnikov",
+          "published": "2026-11-29T06:22:07+00:00"
+        },
+        {
+          "title": "Russia says downed more than 1,000 Ukrainian drones - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEZ0TU0yUWhSQWR1WTVOeDR5bEtkbDR0V0F0V0t3ZmtENWstWjB5ZHBhcC10TV92dzNwMXZKZkl5dXZPVU9sZ3BnaTVCYWFISjl1SnBfMTFFVjVhQzFzSmQ1TVRadlpxaHQzd0JDa2c4SnNEcTQ3RXlneUpSOFdwc3ZRRTB2dFFqR3dib3d3WEZyeHM?oc=5",
+          "published": "2026-11-29T06:05:11+00:00"
+        },
+        {
+          "title": "Ukraine restricts media coverage of Russian strikes on critical infra ahead of winter",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/europe/ukraine-restricts-media-coverage-of-russian-strikes-on-critical-infrastructure-ahead-of-winter/articleshow/136259941.cms",
+          "published": "2026-11-29T05:10:13+00:00"
+        },
+        {
+          "title": "The US Army Orchestra Holiday Festival - HillRag",
+          "domain": "hillrag.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdVZPbFlEX3o2SElpcE52SWprZmFfWHZoUFphT25GZThPNVRPWjAzVEZEOXFzMEVhalhtdmc5R1A1RVZMYU41T29KRnEtXzltWnNlc05zOUNVd0pzUzFEQ3BjTk1UVXhoa2gxV1dmVmtkbjFvS3FQS19XVDdpT1E?oc=5",
+          "published": "2026-11-29T05:00:00+00:00"
+        },
+        {
+          "title": "No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMG52N2MwUnBncWs4eDIzeXhEaGo2bXowQURVY1dUQzJjM2JERjlmUlRmQ2hpSm1EcUY3RUpaT3Y2Z0xUbm54c3YydEpQQUI2a0lKbTRtcXJLalBjYjRrZ0ViWmxEckZnMTQ1aVZQQ24yVTVVMTNXUUhFSExHNVRPaXVKXzRRVVphenFlRVAyUnVhaG8wMHprV21RdnVUc3ljUnFSME1Mczk2bDktMDZJWTBxdTJ2WXJ6clJzX3ZEcHZKMk1vLVJzTFpMVGJMeE1XWTdHSDQ5MA?oc=5",
+          "published": "2026-11-29T04:32:00+00:00"
+        },
+        {
+          "title": "Somali American Uber driver attacked near Minneapolis has died - Los Angeles Times",
+          "domain": "latimes.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblJKRXFtQmR1TkNoMEVaT0pPNEJNaVctVkRhWFc0akhvYVZwRHRUTDl4Wk1fcGNaVXlNckV6MXdoQVVXTmRQcFJsb0ZNdjI1bWw1NEk3MkRoRURxRUV4X3Zsd01xaUZkcWtDb1NQQkFrb1Zsc1QwZ1dXdi1JalpEMENUMHN0OFlLOWNBZHU0QTNpSkxXQmU1TzNGRmlWQUdaampnVlJlckdfZzB5a3RQMUE3NjQxeE0?oc=5",
+          "published": "2026-11-29T02:55:00+00:00"
+        },
+        {
+          "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+          "published": "2026-11-29T02:07:51+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.214,
+        "r": 0.202
+      }
+    },
+    "israel-coalition-unity-talks": {
+      "kind": "major",
+      "title": "Netanyahou propose une rotation au pouvoir pour sortir de l’impasse politique",
+      "region": "Israël",
+      "summary": "Netanyahou et Gadi Eisenkot ont entamé des discussions sur un éventuel gouvernement d’unité nationale, rapportent plusieurs médias. The Washington Post et d’autres écrivent qu’il s’agit de négociations de coalition et d’une recherche de sortie de l’impasse politique. Le Monde précise que Netanyahou a proposé à Eisenkot une rotation au poste de premier ministre, afin qu’ils se relayent. Bloomberg ajoute qu’en parallèle le parquet demande une pause dans le procès visant Netanyahou et n’exclut pas des négociations sur l’affaire. Autrement dit, dans un contexte de crise politique, on discute à la fois de coalition et de l’avenir du dossier de corruption.",
+      "picture": "Deux fauteuils rivaux se partagent une couronne brisée au-dessus d’une longue table et d’un sceau fissuré. Cette image rend compte de la lutte pour le pouvoir et de la tentative de recoller un système politique fracturé.",
+      "mentions": 35,
+      "significance": 79,
+      "velocity": 86,
+      "domain_count": 29,
+      "articles": [
+        {
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjB1dXVqWTJBZzlMaFY1aUk3N1JsQTR1NnZVbmp3bl9pUjVKZ0pyWVpaazZLQm5hMUtZTlFqS0dhOEVlckVPSlNhUFNEZTZNdnBmQ1ZGZ0x5S29tM3kzN1NjbmYzZU5VR3lqSk1qaUhwMlAyYUdrem1ETUwyWXdPOThXVnJwcnFiazVVdlRCSEY3QmgzSHZpajA3bHZJY1lLNjkxOE5DSmYtanFOa0pWMGhWazNBRmpBd0R1UmVDeVE1MFhGd2xvdzhHSQ?oc=5",
+          "published": "2026-11-29T10:44:01+00:00"
+        },
+        {
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGdFZ2V5b0ZVNnFmekp6MmVnY0dWU1dGT2JkaXlZOUY2dmpHbERZblZSTWdhYkU0THdFU1BiMFBWRnk2czlkeXpReGlQSnVhR1NQXy1YWko4WlRwUTVfVUpLX21jQ3ZpNFR0U2pxZ21DN0tiU0Ftd2NEaGpKc2NIUmFkanpWRXJhNHBaNV9fTlIwTE5ZX2ZBQ2tod2x5aFl0Z1V6c1BhLTNBMG8?oc=5",
+          "published": "2026-11-29T10:35:15+00:00"
+        },
+        {
+          "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+          "published": "2026-11-29T10:24:45+00:00"
+        },
+        {
+          "title": "Israel leadership rivals meet for coalition talks - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmZHa19LWmU3ZDRyOU8ycHVnX3BmRlFuV2txRVNCODNpczhENHluVnlaZEdPNXpiR2FXcGNYUnEzMGswX0psSkdCQVgweFdyQVJ2RjIwa1Y5VTlYWklUdFlTeHBCREpUSFA0cnRFckp2STlEOUNTaTlqcE5KZEtqallJOHFuaUZpMHVPN0tvTXNDTFFDV1JVelp3?oc=5",
+          "published": "2026-11-29T09:38:07+00:00"
+        },
+        {
+          "title": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html",
+          "published": "2026-11-29T09:08:51+00:00"
+        },
+        {
+          "title": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanNyM3ljZnhCci1ZbHpJN0dqRnRpX2xaRzNWd3htYTBFZTVoZTRZVV9fWUg4VHpWdDYtNEFfcGFmQlM4cEVpSm5Jdl9FeHM1WV9ka1dhcWd1aE9aRjBFejJZVmt3VmphaDVuTmcwdU1NbWliSGdfU0xQQ3U4YlN3MmtCa3JnajE1bDg5cUVLYnE5RlBtdUhZT0lYOV90QUllVXVwT1NKMVFCNFcxX05nZ0lsX08zbkNsbHBEdlhWV0tYeHhGMXl0MUdfRdIB0AFBVV95cUxOS2t5dTBXX0s2alR3Qk5SZ2tsNlRQeEFDbG45LU9aUGlKVGxqOVdTbTVndFEwR1V1TXE5RGMwSTZpYnVQUFN4eUQ3S253dGRuLXpUUE1sdm1mUXhlS0NHVVBzcUpIcE1sTmVVR0Z5SnZqZ0FsWU1Vc3VpQjZPTXAyX2lSa18wdWMwcUc0X1JXUzZKbVF0Tng1THBhNDI3cHlNSThtRW5EWmV0UUVGdVFRUng1TEtjc1JJZHdFQUk3cDJwUXhNeXRnTEVQbUlUNjR3?oc=5",
+          "published": "2026-11-29T08:52:19+00:00"
+        },
+        {
+          "title": "Israel leadership rivals to meet for coalition talks - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aLS04SzlSRkNtZzlTdi12MDVkRUNGRkZnMi1pTElTc0RGeENvV1ZjMy1jWnM2alZpT1ZTbzJCN0lhNGxVWjZvSlotYw?oc=5",
+          "published": "2026-11-29T08:39:19+00:00"
+        },
+        {
+          "title": "Israeli President Herzog offers to mediate talks to end Netanyahu's corruption trial",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/israeli-president-herzog-offers-to-mediate-talks-to-end-netanyahus-corruption-trial/articleshow/136262567.cms",
+          "published": "2026-11-29T08:29:24+00:00"
+        },
+        {
+          "title": "Herzog invites Netanyahu, prosecution for talks on potential deal to end trial",
+          "domain": "timesofisrael.com",
+          "url": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
+          "published": "2026-11-29T08:15:28+00:00"
+        },
+        {
+          "title": "Нетаниягу предложил своему главному сопернику Гади Айзенкоту (которому поручено сформировать правительство) занимать пост премьера по очереди",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/29/netaniyagu-predlozhil-svoemu-glavnomu-soperniku-gadi-ayzenkotu-kotoromu-porucheno-sformirovat-pravitelstvo-zanimat-post-premiera-po-ocheredi",
+          "published": "2026-11-29T07:40:34+00:00"
+        },
+        {
+          "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal - Fox News",
+          "domain": "foxnews.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZk5CV3hRT3Vlbm5TN2duSks0cVBzQ1hCc0FJbnFYU1BuM1E2aFVGTkgtNGsxNnRrN05DWFZSVE5qTXJ0V0o4YzFWYzJSSnFJMXFXUUVNdldaRzF6VlkwOGlQNzZzcDByVmdqZ05BYXNXbDZvejNiM3IzekFSTHRMN2E3bm1YaVRKVU1YWUI2a9IBlAFBVV95cUxQX3NZaVVPN2RrSWZ4ZUVndXM5YloyX0RhZXNxRjBqdWttZzNEbVlicUZjS2ZXZGJnaE05RzNsUUlNUVJILWZBT0JYZjFLXzc1ODdHNDdac1cyeXRHc1REdnZxTVVqNnJqSmhXbk14ZDJfR1A1bHlqQ0lka08yTGZQRGRmTTBHZ1kwcEF4Q1pQLWpnZ2h4?oc=5",
+          "published": "2026-11-29T07:19:21+00:00"
+        },
+        {
+          "title": "Israel’s Netanyahu offers rival rotating premiership to break election deadlock - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS255OURlZ2E5MmJKdGlpamdIRHFSX3RjakhVMjhtMFZEXzdmX3pnbVh5eEcwczd4RkVkcVpDY2xjOW1QNmFYc213RzRTS09OSEhZbHhhY3E2ZFhfZ0xuMzRGRFZBYzQyWWotbWdUZy1QWmpMSUhGY3g3OTUzRU5RX2xQS0hsYUVzWWE5R3NUSzI2aUh6SFFfdkNCZVFhSm9QNzdqbTN4TGhqUkdBOXg4YTBWZm1SQVg0WUx2THlyRkMtV1JHdGc?oc=5",
+          "published": "2026-11-29T07:12:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.771,
+        "y": 0.631,
+        "r": 0.156
+      }
+    },
+    "spain-far-right-election": {
+      "kind": "major",
+      "title": "L’Espagne vote sur fond de possibilité pour la droite et l’extrême droite d’accéder au pouvoir",
+      "region": "Europe",
+      "summary": "Des élections générales anticipées se tiennent en Espagne, et plusieurs médias écrivent qu’elles pourraient porter la droite au pouvoir, voire faire entrer Vox, l’extrême droite, au gouvernement pour la première fois depuis Franco. The Guardian, AP, la BBC et d’autres décrivent le scrutin comme un test décisif pour le premier ministre Pedro Sánchez et ses socialistes. The New York Times et Le Monde soulignent que le bloc conservateur et Vox pourraient avoir une chance de former une coalition, tandis que la question du logement s’est imposée comme l’un des grands thèmes de la campagne. TASS écrit que l’opposition considère ce scrutin comme important pour l’avenir du pays au cours de la prochaine décennie. La conclusion générale est similaire partout : le résultat du vote déterminera l’orientation politique de l’Espagne pour les années à venir.",
+      "picture": "L’urne penche vers une couronne à pointe, à côté d’une maison fendue et de bottes en marche. C’est le symbole d’un choix entre différentes orientations politiques et d’un possible glissement vers la droite.",
+      "mentions": 33,
+      "significance": 91,
+      "velocity": 86,
+      "domain_count": 26,
+      "articles": [
+        {
+          "title": "В оппозиции Испании отметили важность досрочных всеобщих выборов",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28366403",
+          "published": "2026-11-29T10:36:52+00:00"
+        },
+        {
+          "title": "Spain voting in election that could put far right in power for first time since Franco",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+          "published": "2026-11-29T10:34:59+00:00"
+        },
+        {
+          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "published": "2026-11-29T10:30:36+00:00"
+        },
+        {
+          "title": "EN DIRECT, élections en Espagne : l’ère Pedro Sanchez, au pouvoir depuis huit ans, touche-t-elle à sa fin ? Suivez les législatives anticipées",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-l-ere-pedro-sanchez-au-pouvoir-depuis-huit-ans-touche-t-elle-a-sa-fin-suivez-les-legislatives-anticipees_6816331_3210.html",
+          "published": "2026-11-29T10:30:08+00:00"
+        },
+        {
+          "title": "Spain vote in an election dominated by housing issues and potential far-right gains",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
+          "published": "2026-11-29T10:13:23+00:00"
+        },
+        {
+          "title": "Sanchez prays for election miracle as voting starts in Spain - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMF9nX1h1SER4RXpVdXZjQXhYTDI5MEhYWlZYM1RkeWV1QzVRWmZ4WkgzOWg4d2V3a0FZa2pmT0U4NWJaNXNjTVBwOUpxbmNZSHRKWXRBeWExMnlUMEMteFVBb0hselZoSW5EVnU5dlI4T0RCX0ZCb3RpNU5UZw?oc=5",
+          "published": "2026-11-29T09:41:47+00:00"
+        },
+        {
+          "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+          "published": "2026-11-29T09:40:55+00:00"
+        },
+        {
+          "title": "Spain votes in election gripped by housing concerns, potential rise of far right",
+          "domain": "timesofisrael.com",
+          "url": "https://www.timesofisrael.com/spain-votes-in-election-gripped-by-housing-concerns-potential-rise-of-far-right/",
+          "published": "2026-11-29T08:58:45+00:00"
+        },
+        {
+          "title": "Spain's election could bring the far-right to power for 1st time in decades",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+          "published": "2026-11-29T08:52:19+00:00"
+        },
+        {
+          "title": "Why Spain's election is so important",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T08:41:47+00:00"
+        },
+        {
+          "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+          "published": "2026-11-29T08:35:00+00:00"
+        },
+        {
+          "title": "В Іспанії проходять парламентські вибори, які можуть привести до влади ультраправу партію Vox",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/29/8065183/",
+          "published": "2026-11-29T07:57:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      }
+    },
+    "south-africa-local-power-shift": {
+      "kind": "major",
+      "title": "En Afrique, les élections et les changements de pouvoir se succèdent de l’Afrique du Sud au Soudan du Sud et à l’Algérie",
+      "region": "Afrique",
+      "summary": "Dans l’agenda africain, l’événement principal ici est le premier scrutin au Soudan du Sud : Euronews écrit que le pays a prolongé d’une troisième semaine l’enregistrement des électeurs avant ses premières élections de l’histoire. Les autres articles de la sélection concernent déjà d’autres pays et thèmes — des élections en Moldavie et des manifestations en Albanie jusqu’aux informations sur les scrutins en Australie et les réformes au Laos. Le fil conducteur est donc celui des processus politiques et des changements de pouvoir dans différents pays d’Afrique et au-delà. Il n’existe pas de ligne commune directe entre tous ces articles.",
+      "picture": "L’image montre plusieurs urnes alignées sous un arbre aux drapeaux changeants. C’est l’image d’une succession d’élections et de transitions politiques dans différents pays.",
+      "mentions": 31,
+      "significance": 60,
+      "velocity": 57,
+      "domain_count": 24,
+      "articles": [
+        {
+          "title": "South Sudan registers voters for its first-ever election",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election",
+          "published": "2026-11-29T10:44:29+00:00"
+        },
+        {
+          "title": "Tiny 'hotels' offer bees a place to live in South Africa",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/11/29/tiny-hotels-offer-bees-a-place-to-live-in-south-africa/",
+          "published": "2026-11-29T10:33:38+00:00"
+        },
+        {
+          "title": "ЦИК: сниженная активность на выборах в Гагаузии сохраняется и в полдень",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28366393",
+          "published": "2026-11-29T10:18:58+00:00"
+        },
+        {
+          "title": "В Албанії внаслідок сутичок на протестах у День незалежності постраждали 47 людей",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/29/8065188/",
+          "published": "2026-11-29T09:28:00+00:00"
+        },
+        {
+          "title": "Mazatlán, de destino turístico a centro de enfrentamientos",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/estados/mazatlan-de-destino-turistico-a-centro-de-enfrentamientos/",
+          "published": "2026-11-29T09:06:02+00:00"
+        },
+        {
+          "title": "Harley-Davidson Euro Festival 2027: Dates and Overview - Harleysite",
+          "domain": "harleysite.de",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xSl9KaDU2XzhMSU03WGtfZnAzaGZJNDNjSi1KU29Semh6Y1NsemZKYlZqZEN1ZDFWSnhsSUh3bTc3Y3JucUt6U3hfNHduNU5laEN6YjVybFROQ3ZtTWNTNkhiWQ?oc=5",
+          "published": "2026-11-29T08:34:36+00:00"
+        },
+        {
+          "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakFZdlFnUk8yMWg5ckZpd2M5X3NFem5rV015WmFEWEdGT3pnN2EtVWV2aC1SNHpQNllicm9pVlNpaVNjd1dqbkFGb0QxbHRoWXFSak0tckdRdnNCcEtZcTctdWxqTU12TXVxa0ZybUhJWXB4VFQxYTBRaDhEc1NEOHlYSXN3Um02dTV0OWZxNA?oc=5",
+          "published": "2026-11-29T08:02:54+00:00"
+        },
+        {
+          "title": "Stefan Borson reveals Newcastle United's chances of agreeing £2bn takeover - Yahoo Sports",
+          "domain": "sports.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcyWHJ2bENZb19IR0xEcGtMRl9LeDBLZTBVRVJCTEo5bEpHYXMxWkMzMVJwQ0JyYW1nQlVxRklUQzd6N1diWWcxcUxEd2k2UG1uUl9hRDhEbi1wSnRLYXdvZFpmU0dUaWViOWlmNm85dmVFTHFWcFBzS08xQmQ2Z0Q2TUNxSnhsVDk5a0R1Tnc5dw?oc=5",
+          "published": "2026-11-29T08:00:00+00:00"
+        },
+        {
+          "title": "Pepperpot Festival founder eyes national expansion as fourth edition concludes - Guyana Chronicle",
+          "domain": "guyanachronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmcyak9BVTVTcXdUOGhkSVdHOW5XdUN0NVBxbGlLWl9NUDg2aE5kR0xwSE1Zb2NidjBoUDlaOUxiN1RtR1h2czN5eVg2T1BvODJ0TmZhc25MMVBxSlRzUFdXUVNPTWJoemhrelB5dkxNRUZxdTZXcjc2WXFlNjhCbTU2WFJoM0FtNm1mTTV1OWxkbDk0SGoxOWtZbF9MeFE5ZzJkUjZQTXBzclBRN01KOHRXRFFMWWo4cUE?oc=5",
+          "published": "2026-11-29T07:55:34+00:00"
+        },
+        {
+          "title": "Albanese under pressure after Labor wiped out in Australian state election",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
+          "published": "2026-11-29T06:23:41+00:00"
+        },
+        {
+          "title": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video",
+          "published": "2026-11-29T05:03:34+00:00"
+        },
+        {
+          "title": "Laos faces calls to spur reforms after exit from least developed country list",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376092/laos-faces-calls-spur-reforms-after-exit-least-developed-country-list",
+          "published": "2026-11-29T05:00:20+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.929,
+        "r": 0.202
+      }
+    },
+    "us-bank-failure": {
+      "kind": "major",
+      "title": "Une grande banque américaine ferme ses portes, tandis que les régulateurs renforcent l’inquiétude dans le secteur financier",
+      "region": "États-Unis",
+      "summary": "Les régulateurs fédéraux américains ont fermé United Fidelity Bank, ce qui constitue la plus grande fermeture bancaire du pays depuis 2024. NPR, CNBC et d’autres médias écrivent que First-Citizens Bank & Trust Company, basé à Raleigh, a repris une part importante des dépôts et des actifs. Les articles présentent cet événement comme un signal d’alarme pour le secteur financier et pour les régulateurs. Les autres textes de cette sélection sont à peine liés au sujet.",
+      "picture": "Un coffre bancaire fissuré se remplit d’eau tandis qu’un tampon des autorités tombe à côté. Cela signifie l’effondrement soudain d’une banque et l’intervention des pouvoirs publics.",
+      "mentions": 28,
+      "significance": 71,
+      "velocity": 60,
+      "domain_count": 25,
+      "articles": [
+        {
+          "title": "US musician and Beach Boys co-founder Mike Love dies aged 85 - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2N0eGFiU0dIVXIzNjVYeVd4VEUteENMaGNkZGlEbWkzR0xlUW5KbTlYYkNsSDk1cTVPR0JTMkc5ZzMzNGNmVFl1Rkh3WnlpY0JvSk01VDFCNXBLWk52aEhSMVZEbnZ3NEE0OVo2dVA1eTE5RTh3R0RjbEtocUtBU1FoNnIzcDBtNF93?oc=5",
+          "published": "2026-11-29T08:02:55+00:00"
+        },
+        {
+          "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+          "domain": "sciencedaily.com",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+          "published": "2026-11-29T03:18:11+00:00"
+        },
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024 - NPR",
+          "domain": "npr.org",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
+          "published": "2026-11-29T02:03:19+00:00"
+        },
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024 - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXAwaHRTUy0tQXpmSGxSa2RRSkRmbENQd2pCQnNyRTRRRUVSVDFMSVFGN1daR1QwZXNycDhYQzNKX1BUUi1pSFZmQjlIS2NCMUpuT2h6VTB6VVZxX3g0Y0JvcFJaLWo3STVFRHBqZDZpZGxEVWhramVCb0M4RlNNUExqWktpRXpuMHFLQTJyU0ZhcmVxMENhODFLdHAxeXpCdkRwSG5feG1VZjZ2MnR2RzUzVVhPSktD?oc=5",
+          "published": "2026-11-29T02:03:00+00:00"
+        },
+        {
+          "title": "Air Force computing platform breach didn’t impact any mission critical or classified systems - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVnNVOHFaVFl6YndnRTBvR09pZ0ZpdG9FZnFxWEhCVDlOMzVsMGEwd3pEemR4ek9MSE9RVHRaSk9ENmJFRDBEWTFwZFgyNkRaVndweC1weG5CbzZZbWI3ZWVxS2g0Nl9nZTN1RDFWdXhyUllkNmFSaC1hVllRRy1NWWlKSmJXNm9BYWNrVVJqdFNEdUZTYlhjZkgtdThLRkJzandfcU5lUENWQU9zS2tDcldJQUdiTXVwcnZuUS1hMkluTGV0RDU2UExSS2J3eFZpczMycXNR0gHWAUFVX3lxTFBWc1U4cVpUWXpid2dFMG9HT2lnRml0b0VmcXFYSEJUOU4zNWwwYTB3ekR6ZHh6T0xIT1FUdFpKT0Q2YkVEMERZMXBkWDI2RFpWd3B4LXB4bkJvNlltYjdlZXFLaDQ2X2dlM3VEMVZ1eHJSWWQ2YVJoLWFWWVFHLU1ZaUpKYlc2b0FhY2tVUmp0U0R1RlNiWGNmSC11OEtGQnNqd19xTmVQQ1ZBT3NLa0NyV0lBR2JNdXBydm5RLWEySW5MZXRENTZQTFJLYnd4VmlzMzJxc1E?oc=5",
+          "published": "2026-11-29T01:29:07+00:00"
+        },
+        {
+          "title": "Breezy and cooler conditions settle into Omaha Sunday - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVHRFYU9vZnNWU3JjY1ZBaDZESjBxLWdoTHZBdmlLZGp6RXhoYTQ2Q1kzYVpyeVU4WS1KcHFrTU1UelNGbW41ZnhLcmFvNU1PV1FieUpHcHpWY0VocjFzaUJZVW9KbFpNczZCdjJpVnpEWWtKc1VUWm9mS1NRS1BfU1ptcTBGMmxhTnc?oc=5",
+          "published": "2026-11-29T00:21:00+00:00"
+        },
+        {
+          "title": "Alle-Kiski Senior Citizen News: Nov. 28, 2026 - TribLIVE.com",
+          "domain": "triblive.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVpfQXNwM1ZTWnVNdjh6UVlfUkJPZEsxYW1vWEctOEhxQV9SaXRleEFoZ1A1QUY4QlBvR09SeS16UFR6a0ZPOXJReVJYQXJlRmlyUDl0MzNsdXB5bGRMamZkVkF5cUt0QXRGZmJZZ3lla1BpZFp2YXg5ZHBKX2RXNF84T2l0UWJwUFQzblRCZ2F2YkpNWEE?oc=5",
+          "published": "2026-11-28T23:47:57+00:00"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024 - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5",
+          "published": "2026-11-28T22:28:03+00:00"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmhsR0E4YmtEUmdjQnhCMkxoQW1uRlE3NHhpRXA1YXdjNXJ0M0VVcEZYQjF2d0drdzc0NmxjVzk5ZEpNLU1mOTRObWVmZ19DdFpVamxEZl9HQV9XWHJCMjBHSDJla3Znd3F4SDdoajRqRW0ySEU2NmJCWUFVS25RZ0w1ZEg2NTJpeFdQMmhQNkZMT0c3STJkT213U3ROQS1US3cxRkxaNFZ4NHFO0gHAAUFVX3lxTE1YWF8xRm5KeEdqZWNaWnRZbGxMd3lNYkFEbkJiVFRGaE41UFBTRUFxVmE5R3BVOXoxOVVTSUx6NnlQd09TNnlCOHVLUGduQWhkanRZNXVRb2c2S1pfQm1ndGF2bnJFZWlmV1RXQy1nSl9qaVp3akZPY3dyWFQ4NklMcWJvQjJYMTkycHF2aHJMQk1pUTJBcjBVUEJ5R1BXSUY1LWRLUEJibnJWVUtCeGJZanpGeHpVUzk1SUQ4cE5jcQ?oc=5",
+          "published": "2026-11-28T20:12:00+00:00"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYV85b3BaUmx1Z29CeEsyejY4aEYyZW51TVR3SDdZT3pjODRjVkw5V200OWQtUG5IckVOaEp1ZDVzTkJiWmpCZ0t5aDlvUXdiQTFqWmR4YTJMSUpVMllFdWRqeHJRcnVMcmR5MHc4YTVYbzBaZ0RqU0VMb3RIbkJ2MVpKZE9fNTJXNjVFNEQ0WjkyTVI3WURZX0lGM1fSAbABQVVfeXFMTmkwcmVnUFVJTTZyaFBwcWhzME9tRzBNaDJCN0gxdXVaNG1HQ3BuQ1N1UFVLcndUa09feDVvV1BESW14R0VaNVNJSmRsd3R4YXNGZDdTSjFvZ2lZVldrOFdrZkRQUTFlX05xOXNXWFJXa0VRU05GQnFZRnZyTk5OSkR2eWgxVHRHc2xvYlVmSWxfT2hwSFJVWXM2NmJyRVJHY3BzNzZFVXRQUDA4ZFFVaHM?oc=5",
+          "published": "2026-11-28T20:12:00+00:00"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lTNjFUazdwOGFQU0tLRTBsdjlEUDVSdlM4NlZkX2N5ZngxdTJSUnFPMGs4WEE0SWlyLWloX2h3bDFyeFdjeUw1QUhGRjkzbVNYM0xmQ2J5V0hkNlJWdnA3dElMLWhkTmNQTk42UVoxTmQ0X2NpSzNwZGhRUm1yOXJ4cUEyQjBlUHZKaF8xUlF5QzVlS1FuRE41TXRXU1R0czJhSGRYQl9UMmVzYlFOTTk5UnlMUdIBtgFBVV95cUxQM3lTNjFUazdwOGFQU0tLRTBsdjlEUDVSdlM4NlZkX2N5ZngxdTJSUnFPMGs4WEE0SWlyLWloX2h3bDFyeFdjeUw1QUhGRjkzbVNYM0xmQ2J5V0hkNlJWdnA3dElMLWhkTmNQTk42UVoxTmQ0X2NpSzNwZGhRUm1yOXJ4cUEyQjBlUHZKaF8xUlF5QzVlS1FuRE41TXRXU1R0czJhSGRYQl9UMmVzYlFOTTk5UnlMUQ?oc=5",
+          "published": "2026-11-28T20:12:00+00:00"
+        },
+        {
+          "title": "Federal regulators shut down United Fidelity Bank in largest failure since 2024 - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHlqdjlDOEtKaWgxSEkyaGdFU2RTSXl4b2p6UjJyWUhlYnhaZ3Exb2tZWG5tZUk1ZENRMDRqdkVQSTVNMmx6anRrZzZrZlA1NS1RUmN4eE5PVnFQYXdSdWlYWnhzNDJyb01oMlVfRmd4VEU4LTZxTTBmYnIzMzM3b3ZKOGNETGtMQjY2WmNDeWFvUFdZZmppT0xDSDExUEwtY3MzemRQdk5aZw?oc=5",
+          "published": "2026-11-28T19:33:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.271,
+        "y": 0.631,
+        "r": 0.156
+      }
+    },
+    "iran-us-escalation": {
+      "kind": "major",
+      "title": "L’Arabie saoudite et ses alliés renforcent leur défense face aux frappes des Houthis et à la pression iranienne",
+      "region": "Moyen-Orient",
+      "summary": "Les publications parlent de la montée des tensions autour de l’Arabie saoudite, du Yémen et de l’Iran. Le Pakistan envoie des troupes en Arabie saoudite pour renforcer la défense après les attaques des Houthis, rapportent Al Jazeera, Reuters, Dawn, TASS et d’autres. Arab News cite un représentant de la coalition qui affirme que la guerre au Yémen pourrait se terminer « demain » si les Houthis acceptaient de s’asseoir à la table des négociations. D’autres textes relient la situation aux risques dans le détroit d’Ormuz et à la pression exercée par l’Iran sur l’Irak au sujet du commerce frontalier. L’ensemble dessine un sujet de sécurité régionale et de protection des routes maritimes et terrestres.",
+      "picture": "Une lampe à huile protégée dans une fortification se tient entre une lance et un bouclier, tandis que des missiles volent au-dessus. Cette image montre une défense qui se met en place sous les frappes et la menace régionale.",
+      "mentions": 25,
+      "significance": 84,
+      "velocity": 63,
+      "domain_count": 18,
+      "articles": [
+        {
+          "title": "Yemen war can end ‘tomorrow’ if Houthis sit at negotiation table – Coalition spokesperson - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTgzRGVOdHlJeHZrOHVoaTRBcmViTk5iS1Y5c2ZWay1Pc0dhVm9fNmpmUEhKUGJSYWNkNkozQTlnRml4ZDIzeEJacEZLYURVdDNKSlpSN2hPck9tVnFIUDFKWC0wcnJvdU55WWhsNUlHNWNwNTlHT3F5dFB3UzhyS2V1d2NKTVhPT1JMdGUxY1QwcmNKRmlRRUVVZHptaHhIZzIyeGEwN0cyOC0tNHpQTkM2Z2NPbVpKOUFOeEU3Q3BOLVIwemJ5RkhIVQ?oc=5",
+          "published": "2026-11-29T10:55:53+00:00"
+        },
+        {
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+          "published": "2026-11-29T10:19:27+00:00"
+        },
+        {
+          "title": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
+          "published": "2026-11-29T09:08:34+00:00"
+        },
+        {
+          "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+          "published": "2026-11-29T09:06:19+00:00"
+        },
+        {
+          "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+          "published": "2026-11-29T08:59:43+00:00"
+        },
+        {
+          "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+          "published": "2026-11-29T08:50:25+00:00"
+        },
+        {
+          "title": "Пакистан направил военных в Саудовскую Аравию для укрепления обороны королевства",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28366211",
+          "published": "2026-11-29T08:41:23+00:00"
+        },
+        {
+          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+          "published": "2026-11-29T08:29:19+00:00"
+        },
+        {
+          "title": "Stefan Borson reveals Newcastle United's chances of agreeing £2bn takeover - Yahoo Sports",
+          "domain": "sports.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcyWHJ2bENZb19IR0xEcGtMRl9LeDBLZTBVRVJCTEo5bEpHYXMxWkMzMVJwQ0JyYW1nQlVxRklUQzd6N1diWWcxcUxEd2k2UG1uUl9hRDhEbi1wSnRLYXdvZFpmU0dUaWViOWlmNm85dmVFTHFWcFBzS08xQmQ2Z0Q2TUNxSnhsVDk5a0R1Tnc5dw?oc=5",
+          "published": "2026-11-29T08:00:00+00:00"
+        },
+        {
+          "title": "The US Army Orchestra Holiday Festival - HillRag",
+          "domain": "hillrag.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdVZPbFlEX3o2SElpcE52SWprZmFfWHZoUFphT25GZThPNVRPWjAzVEZEOXFzMEVhalhtdmc5R1A1RVZMYU41T29KRnEtXzltWnNlc05zOUNVd0pzUzFEQ3BjTk1UVXhoa2gxV1dmVmtkbjFvS3FQS19XVDdpT1E?oc=5",
+          "published": "2026-11-29T05:00:00+00:00"
+        },
+        {
+          "title": "US forces respond to suspected Iranian drone activity at UK air base - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2IyTTFsSzBnNTM1YUlyODB3UVVCWVVFakFNUGNTUjBGZFVBVVVGV0R2cTVwbmZIbFdiSF9SZHV6N1E1aGljWFRCSEVrbHpLVkNneFlyNkJlVFRlMkx2RzRXbThkU0ItakpvZ0w3b3V1Q2x5eHFkaUZ0dlNJVlFKbkNOTWxJQTRDdFZTUU9XaUtYdjRjanIzTkx0ZE1uNUVUbko5MzljQVo3MkU?oc=5",
+          "published": "2026-11-29T03:46:00+00:00"
+        },
+        {
+          "title": "Jonathan Jansen | Baboons, bullets... and Cape Town’s two very different worlds - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmlNOXJYQU1jV0lhTUdLVmxvUEhNRFlycTIxbFhueDJnaTJUUlpEM1R4UGR1SUloQ3VWeE8zVzJ6T245TDNNWkw3STJ0SzdMTHNjWExaN2JBRVB5NWJ5U1JZMVVEWlFvUVBJcGlYbGpZQmUyUnNGYVI0bDNKdTU4NkF2SmZiUUhRa0xldGRCVjFPcnFPMkFzaUFoTVB4aU5uYnR0Q1l0ZEtPVk9XVTF5QkM5eUhHazFpaWtYOUtwZWZjenBDOHVTWQ?oc=5",
+          "published": "2026-11-29T03:18:07+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.771,
+        "y": 0.369,
+        "r": 0.156
+      }
+    },
+    "shipping-oil-hormuz-tension": {
+      "kind": "major",
+      "title": "Les routes maritimes et le pétrole restent sous la menace de l’Iran, des Houthis et des interceptions de navires",
+      "region": "Moyen-Orient",
+      "summary": "Le sujet est consacré au fait que les routes maritimes et le transport du pétrole demeurent vulnérables à cause des tensions autour de l’Iran et des Houthis. Les médias font état du déploiement de troupes pakistanaises en Arabie saoudite, ainsi que des risques d’attaques en « double tap » dans la zone du détroit d’Ormuz. Il est également mentionné que l’Iran appelle l’Irak à résister à la pression américaine sur la question du commerce frontalier. Le tableau dressé par les publications est celui d’une menace militaire, de la protection des alliés et d’un danger pour la navigation.",
+      "picture": "Un pétrolier est pris en étau entre un trident et les portes fermées d’un détroit. L’image montre que les routes commerciales et les livraisons de pétrole sont sous pression et risquent d’être bloquées.",
+      "mentions": 24,
+      "significance": 87,
+      "velocity": 86,
+      "domain_count": 17,
+      "articles": [
+        {
+          "title": "Yemen war can end ‘tomorrow’ if Houthis sit at negotiation table – Coalition spokesperson - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTgzRGVOdHlJeHZrOHVoaTRBcmViTk5iS1Y5c2ZWay1Pc0dhVm9fNmpmUEhKUGJSYWNkNkozQTlnRml4ZDIzeEJacEZLYURVdDNKSlpSN2hPck9tVnFIUDFKWC0wcnJvdU55WWhsNUlHNWNwNTlHT3F5dFB3UzhyS2V1d2NKTVhPT1JMdGUxY1QwcmNKRmlRRUVVZHptaHhIZzIyeGEwN0cyOC0tNHpQTkM2Z2NPbVpKOUFOeEU3Q3BOLVIwemJ5RkhIVQ?oc=5",
+          "published": "2026-11-29T10:55:53+00:00"
+        },
+        {
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+          "published": "2026-11-29T10:19:27+00:00"
+        },
+        {
+          "title": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
+          "published": "2026-11-29T09:08:34+00:00"
+        },
+        {
+          "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+          "published": "2026-11-29T09:06:19+00:00"
+        },
+        {
+          "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+          "published": "2026-11-29T08:59:43+00:00"
+        },
+        {
+          "title": "Пакистан направил военных в Саудовскую Аравию для укрепления обороны королевства",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28366211",
+          "published": "2026-11-29T08:41:23+00:00"
+        },
+        {
+          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+          "published": "2026-11-29T08:29:19+00:00"
+        },
+        {
+          "title": "Stefan Borson reveals Newcastle United's chances of agreeing £2bn takeover - Yahoo Sports",
+          "domain": "sports.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcyWHJ2bENZb19IR0xEcGtMRl9LeDBLZTBVRVJCTEo5bEpHYXMxWkMzMVJwQ0JyYW1nQlVxRklUQzd6N1diWWcxcUxEd2k2UG1uUl9hRDhEbi1wSnRLYXdvZFpmU0dUaWViOWlmNm85dmVFTHFWcFBzS08xQmQ2Z0Q2TUNxSnhsVDk5a0R1Tnc5dw?oc=5",
+          "published": "2026-11-29T08:00:00+00:00"
+        },
+        {
+          "title": "US forces respond to suspected Iranian drone activity at UK air base - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2IyTTFsSzBnNTM1YUlyODB3UVVCWVVFakFNUGNTUjBGZFVBVVVGV0R2cTVwbmZIbFdiSF9SZHV6N1E1aGljWFRCSEVrbHpLVkNneFlyNkJlVFRlMkx2RzRXbThkU0ItakpvZ0w3b3V1Q2x5eHFkaUZ0dlNJVlFKbkNOTWxJQTRDdFZTUU9XaUtYdjRjanIzTkx0ZE1uNUVUbko5MzljQVo3MkU?oc=5",
+          "published": "2026-11-29T03:46:00+00:00"
+        },
+        {
+          "title": "Jonathan Jansen | Baboons, bullets... and Cape Town’s two very different worlds - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmlNOXJYQU1jV0lhTUdLVmxvUEhNRFlycTIxbFhueDJnaTJUUlpEM1R4UGR1SUloQ3VWeE8zVzJ6T245TDNNWkw3STJ0SzdMTHNjWExaN2JBRVB5NWJ5U1JZMVVEWlFvUVBJcGlYbGpZQmUyUnNGYVI0bDNKdTU4NkF2SmZiUUhRa0xldGRCVjFPcnFPMkFzaUFoTVB4aU5uYnR0Q1l0ZEtPVk9XVTF5QkM5eUhHazFpaWtYOUtwZWZjenBDOHVTWQ?oc=5",
+          "published": "2026-11-29T03:18:07+00:00"
+        },
+        {
+          "title": "Furman wins 90-86 in OT against Austin Peay - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0ZEOVFUc09DVzFBUU9HamgtdzlXTldLcV9oTjllb2ZBOG5jRm5TRkxZM1VLV042SlgtU0R6UlYzNXY3dTZiOVAyNTRmVkZBclhtNVZVRGd6NlJDUFZJaFRXUUt3SkhWTHF0Zk1JUmhzTEI0aDhuTVBlaFZlSzZwNkJBTnFmSmVkNFdtY2k4Z2J5VDhZandienBvSjhEWWFEdGRhcWhldHRqUzlDUWxGMEpZVXV5dXhCV0N6V3ZJVi1FZ3cyeDVxcklB?oc=5",
+          "published": "2026-11-29T03:15:00+00:00"
+        },
+        {
+          "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+          "published": "2026-11-29T02:45:42+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.571,
+        "r": 0.151
+      }
+    },
+    "afghanistan-school-blast": {
+      "kind": "major",
+      "title": "En Afghanistan, une explosion près d’une école tue des enfants et fait des dizaines de blessés",
+      "region": "Asie",
+      "summary": "Dans l’est de l’Afghanistan, une explosion s’est produite près d’une école, faisant au moins 10 morts et plus de 100 blessés. The Guardian, The Hindu, Fox News et d’autres écrivent que la plupart des victimes sont des enfants. Selon les autorités locales, la cause pourrait être une négligence près d’un dépôt d’explosifs appartenant à des sociétés minières, et non une attaque ciblée. Selon les sources, le nombre de blessés varie de 100 à 110. L’événement est d’autant plus tragique qu’il a frappé des écoliers.",
+      "picture": "Une cloche d’école brisée est suspendue au-dessus de livres éparpillés et d’un sac à dos déchiré. Cette image montre la destruction de l’espace des enfants et la tragédie survenue près de l’école.",
+      "mentions": 23,
+      "significance": 82,
+      "velocity": 56,
+      "domain_count": 16,
+      "articles": [
+        {
+          "title": "В Афганістані через вибух біля школи 10 загиблих, серед 100 поранених – більшість дітей",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/29/8065173/",
+          "published": "2026-11-29T03:54:00+00:00"
+        },
+        {
+          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "published": "2026-11-28T20:40:49+00:00"
+        },
+        {
+          "title": "Afghanistan school blast kills 10 students, injures more than 110 - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2R2Vm1HQllnTWcxUThSaEMtTEs5T0R4M1FQTkh0dllLZzdmQXRJM3Zkd1pCMFNNdmFndXB4NnBYMTREckNSaHZJYU1CcmROZlB4RTF3Z05VNHVLVVZUVW45SzdwUjZGSE5NMDlKSF80UUFwMWVuY0VxN3lPRXNNaE5XT2RaRk41Y19pVTY2N1hWNnRvUml6RDQwR0xMRml1amJIcHpueWVYWnBOUzU3X01FcFZTamVJ?oc=5",
+          "published": "2026-11-28T19:41:31+00:00"
+        },
+        {
+          "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+          "published": "2026-11-28T19:31:34+00:00"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0hHeGx4WVBlZFp3M3pvc2JmLTgyeUQzMHJkZnJDWnN5cXZ4eno5djROczFtNm84Uy1IYlNRLVdMc1Y2cmNVYThZZEFKRmxkdGtpeVA3SFd2YnYySGk5UGk1OWdSUTNCYTJFZkxpckdUS0VnSjVrZmY1ZG83WkpySVhMM1g0M3dWVmJ0b1hqdHJFeTg2RDBwb1FLeUIzMlBlb2J3MFptOTRSVWQzVVM0dmZGakx6UkpyV3I2X2hkNE8zcmtJbDZoeFdtMVnSAdIBQVVfeXFMTm9aWXRRR3ZqMGtUamhWNXNGQVI5M1dPb3E0Vkh2Q1hrUE42SHZNNUg3WE0tRHhnWUp0MXE3aXRDY0FXVWRqYXpwS2JaU0NQSGRUS2FUdUVZX1otQ2taUTNuWnZiWXJtV21BbUNrVUk2Nl9TSUdjTDlCS1E4cHdQaFFWaE9jNm8yUHJjbnF0Ti1MOHpsVndOWkQ5Mk9EaXk3bXFibXVYWk5qYzlpMzRaZFRxSlRIQjNXa3FRU2hxSnQwN0ZvOUlrMmZNYktmNk1NRUdn?oc=5",
+          "published": "2026-11-28T19:09:05+00:00"
+        },
+        {
+          "title": "Argentina's bid to halt oil drilling off Falkland Islands rejected",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/",
+          "published": "2026-11-28T16:26:17+00:00"
+        },
+        {
+          "title": "Varios estudiantes muertos y casi un centenar de heridos tras una explosión accidental cerca de un instituto en Afganistán",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
+          "published": "2026-11-28T16:12:49+00:00"
+        },
+        {
+          "title": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital - Fox News",
+          "domain": "foxnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3dqMmg5WGg1WjhEOExkNlF1WW5hQnFWR0JrNlYtQWRzZGdLOVpDNEIzM01fdkxkc3JkaWNXNVAxbXRWaVNIT1VfSjRlNURIdXJPLWhDdlBNQk5EV180OG53d0tSR0c5c2Y5Wmxobkc5bWtnMUlMVjBJcWpqdG5YUWJsSkJtNmp5a2dLc2dyZEROcFJoTUQtMnVrZnFTNUlMZzNncEpYMVpOVkwza0tn0gG0AUFVX3lxTE9SZkdNdlRTYXdjcEZWOVJLWENLbVI5SHRxZ2dUbURRbmRIYV9hZW82WEVycG1wYld6VHJJNFVZMkx6ZEJNSUVWU0ZPdElIMDJPQV9aQ0swMmx6b3pxS21LM1RRLXFmOXpCTHdYaVRST3l3OXcyQ0E0dy1vcGlBN0FobG9PTU5pNm1NaDBCdXpGS0pXSzlKVVlYT3UzVlQzbXVTc1hod0k0Nk9hUE1lazdpb2FlOA?oc=5",
+          "published": "2026-11-28T15:25:06+00:00"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFFTWl9SYUhDeFRmNWM4QlZnQW9rdERlM0tDekdnWUQ4aE5uWHExNDNOMlF4emVEbWJkTW5SWlFxbC1lSkx0T1hUa3RULUUzaERKbmpnNmhELTgzUXZET3pETzFDQ1VfVkd2X0luZk9Ib2JLbUtVbWVJWVN2UHpzRjdNY19zLUN1RW9xQVNTVEJSLThmYmRITFFZMkVnLVp1dHVZZlpXM3dJZw?oc=5",
+          "published": "2026-11-28T15:00:05+00:00"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJYjVtTHlRN2g3RVBiRWM5eDJNck8wWUdaNEx4OHRDTGRaenhPQlJHeWprb3Q0NzdoZlZFN3NXVGdMYnp2VDVPc3NKUHo2bkEyLVotR0RKeERxbnRTaFpPWno4ZG1zVnN3Q3Vqd1haZXIzdVdo?oc=5",
+          "published": "2026-11-28T13:35:00+00:00"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yQlRFdm52N29Sc21yOXZ0aFkyYS1tdDEyeTJBY0dFZmVxR1QzUi0taDF5UmlKLUxxUFVPU18yY0Z0SW56ZE9qbU1yeWs5cjJMVjVueFM2dno4WHU0OUxWM2hGV0NWX2VoZUtlMGlTNWR5OUtL?oc=5",
+          "published": "2026-11-28T13:35:00+00:00"
+        },
+        {
+          "title": "Explosion near school kills 10 and wounds more than 100 in Afghanistan - Sky News",
+          "domain": "news.sky.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUJRQXRNS2g0U29FbkxTN2xGUWtHZlg5VWN4RVhmSFpqVHYzN1N5LTNNLV9GaTJMbkRiTXdYLW9Na3F5TzdORjl3WjFOX241Z0tMcnc5V1NJa20zTUFuYWZxOWx4bTJzeno1UnYyWXVoaTVzdmRGeDFXYXk5U0dLeHk3YlM1el9MMGZuaDdzS3FHTWlXMzdPbVZJc0JjemtMVld0dTBZT3ludw?oc=5",
+          "published": "2026-11-28T13:31:24+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.375,
+        "y": 0.75,
+        "r": 0.125
+      }
+    },
+    "taiwan-elections-and-china-pressure": {
+      "kind": "major",
+      "title": "Taïwan renforce sa propre ligne, tandis que la Chine exige le rapprochement et le contrôle",
+      "region": "Asie",
+      "summary": "À Taïwan, les évolutions politiques se poursuivent, et la Chine répond par des appels à la « réunification ». Reuters, Al Jazeera et d’autres médias rapportent qu’après les succès du parti au pouvoir, le DPP, Pékin a de nouveau durci sa rhétorique sur la reunification. Parallèlement, l’île a organisé des votes sur la politique énergétique : selon le Washington Post, The Hindu et le Times of India, les Taïwanais ont soutenu l’abandon de la politique de « patrie sans nucléaire » et le retour à l’énergie atomique. D’autres articles évoquent aussi la victoire de l ოპოზposition à Taipei, même si le parti au pouvoir a obtenu de bons résultats dans d’autres circonscriptions. Au total, c’est l’histoire du choix politique intérieur de Taïwan et de la pression extérieure exercée par la Chine.",
+      "picture": "Une petite île-boussole est entourée d’un anneau de grues en papier, tandis qu’un grand mégaphone s’exerce sur elle depuis le continent. C’est l’image de la trajectoire de Taïwan sous la pression de la politique extérieure chinoise.",
+      "mentions": 22,
+      "significance": 88,
+      "velocity": 18,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "Taiwan referendum backs return to nuclear power, overturns decades-old energy policy",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms",
+          "published": "2026-11-29T06:54:24+00:00"
+        },
+        {
+          "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVVTZzNIdDBRR1YxTWJhVWZ3RGIyd1Fzc05qVTh1MmRITVhjZzdJYU84ZXBjVVgzaF8zRUpZQWE1cnNDRlVfdnpabkE4SjNHYUw2VE9mVFd3M1dqd0VnNVVPWDJFX2h4SHUzZ2htanFaUmcyY0laV19USVc4Q0t5VkYxOC1zZmRUUTlNM3Y5aGU4LV9OTS1WWWVtWW9DUlFQa2JZVjMyZDN1YzFkaHA0MTgydzJoRnVhbTRjejRlckhneGxiNENFbS0zM2lSZHlDSzZGS0lBWjAwRXZEOW9J?oc=5",
+          "published": "2026-11-29T05:50:34+00:00"
+        },
+        {
+          "title": "Taiwan votes to end 'nuclear-free homeland' policy; reopen door to nuclear power use",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece",
+          "published": "2026-11-29T05:47:31+00:00"
+        },
+        {
+          "title": "Laos faces calls to spur reforms after exit from least developed country list",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376092/laos-faces-calls-spur-reforms-after-exit-least-developed-country-list",
+          "published": "2026-11-29T05:00:20+00:00"
+        },
+        {
+          "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains - Al Jazeera",
+          "domain": "aljazeera.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5",
+          "published": "2026-11-29T04:19:26+00:00"
+        },
+        {
+          "title": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDU1UHhKOEwwYlpZakt4R0dST2dFRWFuM3NKaE1KTG92YVBwMHJLVUJINkRBU1BrMURzZVVjdm9zY3J2M1NUNmRfN3Qtd2VaWFp0aW5hWnhkWGpCQ25UY21KcDFMaXBUcEFHaEVyem5DaEZBSkxZSEZjeVozb0U1VWlaU21YN2FwN3EyUVp5djE1dGs2U3pKa1g0S3hkOGtWbGp4dVJ3M3pNMkYybG43RzUwaWZ3M2VlUTdHZExhWS1sdUJPeGdnNXFUQjMyLU50YV8teVNwd9IB3AFBVV95cUxQR0hOOUZ5Y1ZlNzhpQVZuLUs4OXkwSHF2MkVuTTBFaHc0RF9TaTYyZDJCeUstSXU3WG5Fem9jRlNRU0xVNkJXYTZsaFdYcndfcktpYTN3aThnMDBvN3ZXaEhJVy1HSXQ1MXdQR3luemoxSlRZS056Mk0wR3hvOGlDUGx3WVdjTU81Qmx2Zl84OWtPV09xX0NYa2RxX0hJRTlWSHBaQm9JYVg5QVp5R2JkRC1yS05FSmpkbEw1emM3LVhXckdEYjZPY2FBaUxjcGw4NFF1YTN3emJiekV3?oc=5",
+          "published": "2026-11-29T04:13:52+00:00"
+        },
+        {
+          "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUtMYTRHNFZ6ZjEzMTF4MVlocjhsOVF0WTRHd19IUHlGakk2UEZWSDIzRXdvMlhtOEljVnRodGxtZ1BNY0dHTTlIWHNvb282UDB3TTNIUEhCc2JzaVkxNWR3WEN2SFd5QW4tdkFXaW5udWlSOHRmZkh5RXd6czhxb09PMnE2X0VlQXBLekZWWG5TN282Q0k4aGVZS2NZZnZkbHdrOE1JRUotMGxMZDQ40gGvAUFVX3lxTFBFS0xhNEc0VnpmMTMxMXgxWWhyOGw5UXRZNEd3X0hQeUZqSTZQRlZIMjNFd28yWG04SWNWdGh0bG1nUE1jR0dNOUhYc29vbzZQMHdNM0hQSEJzYnNpWTE1ZHdYQ3ZIV3lBbi12QVdpbm51aVI4dGZmSHlFd3pzOHFvT08ycTZfRWVBcEt6RlZYblM3bzZDSThoZVlLY1lmdmRsd2s4TUlFSi0wbExkNDg?oc=5",
+          "published": "2026-11-29T04:13:00+00:00"
+        },
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T02:17:31+00:00"
+        },
+        {
+          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "published": "2026-11-29T01:41:18+00:00"
+        },
+        {
+          "title": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+          "published": "2026-11-29T01:15:00+00:00"
+        },
+        {
+          "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - Los Angeles Times",
+          "domain": "latimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTlJCNlloekZmUENNM0Zkd1RVUXlXdjVkVHc1U3Y3U2lnRkhrSHVLWFR1Y3BrRWFUcVdmVlVLOEhLRTliVDg3Qkp1cGREQzVjbEZTdndqbXE0M3g5NUFfNTFFQmxuQS1XWXBBRnNVV3dPRFlDc2FqVHRJYVA5WEo0ZnJOU3c5Y3hjLW5MY3BURkFQNEhreU8yR1NlY2h4ZTVYVnhlcEQ5elhlNDdocy1JNWc2LWw0MXpZaHM5SFRWanFNbEtmTFh0WWw2VmdGMTRpa3ZEbk5TZw?oc=5",
+          "published": "2026-11-28T21:50:26+00:00"
+        },
+        {
+          "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - TribLIVE.com",
+          "domain": "triblive.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb1dnNi1ka1ZwLTdvek5DclB6ZGlrU0V3ckFNVE9LVHJGR2xqSUhkcEJTTjlFSC1kalhTVXMweVlma05CWEMzZHBodE50TXZQN2FjdHp6OEI2X0dEb05PQU1SU2VqenE4WWpDbWp0cmdxa0taYTFFSlhraDJIYlpnV1FWY3d6SkR6NnhQdE5Ec1cxZXZKX1N3c0RINmIyMy1hQkF6aWlkQ2w4cGZVZjNLbnF5VEQwdjdFN0xV?oc=5",
+          "published": "2026-11-28T16:41:55+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.202
+      }
+    },
+    "gaza-ground-operation": {
+      "kind": "major",
+      "title": "À Gaza, des soignants meurent et l’action humanitaire se heurte de nouveau à la violence",
+      "region": "Palestine",
+      "summary": "À Gaza et en Cisjordanie, des personnes continuent de mourir, et l’action humanitaire se heurte de nouveau à la violence. Reuters, AP, The Washington Post et d’autres rapportent que deux employés de Médecins sans frontières ont été tués dans une frappe israélienne à Gaza ; Israël affirme qu’il s’agissait de combattants opérant sous couvert de protection. Le secrétaire général de l’ONU a condamné la mort du personnel et a déclaré sa solidarité avec l’organisation, tandis que la partie israélienne maintient sa version. Dans un autre message, l’AP rapporte la mort d’un Palestinien en Cisjordanie occupée. Le thème central est donc celui d’une atteinte à l’action humanitaire dans un conflit toujours en cours.",
+      "picture": "Un berceau brisé se tient devant des portes scellées, avec deux sacs médicaux et un rameau d’olivier à côté. C’est le symbole de la fragilité de l’aide humanitaire et de l’accès qui lui est fermé.",
+      "mentions": 21,
+      "significance": 86,
+      "velocity": 42,
+      "domain_count": 14,
+      "articles": [
+        {
+          "title": "Eastern Pittsburgh suburban real estate transactions for the week of Nov. 29, 2026 - TribLIVE.com",
+          "domain": "triblive.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVlHZmpUaW9LNjNCZ2V6ckFaUGs5Y1ZBSllGZy1nOUlZSDR6UnFXS2VVWTh1OFZXTWh1TkZ5RWJYRW1Ed29NeE1CY0NXN25Tc3B3dXJsQTFxMWdBWXRUMi1VMmUxaHRSQjlncVIxMi1Ua2hKazhkVi1sNjFmc01kODUwdEtoVElGaVUtdmJmQW9DS3FRclhMNXJWSUkwM3h1ODN4V1YxR0dXS2FXbTVENzhiUmkzTnpCaDVN?oc=5",
+          "published": "2026-11-29T10:04:31+00:00"
+        },
+        {
+          "title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRXVHNIQ1pIMlJzak1ld3Y1QmR6TTZsR0RBN0RFeC1pZ3gwQUVxYmV4eU5Ham9XNGREb1pvZXl3bEd3NzE4N29GLU9HaXFZQm04dzhZVWx2ZEkxVU9lSG52dkxZMEhFeXhNdzd0QkxZemNiZFdlcTlMSGtHQ0ZfTGlsTFRuaXFrd3FqNzRKRUVHWTBqMWphTUdIT19nTG8?oc=5",
+          "published": "2026-11-29T09:48:00+00:00"
+        },
+        {
+          "title": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders",
+          "domain": "timesofisrael.com",
+          "url": "https://www.timesofisrael.com/un-chief-pans-idf-killing-of-2-alleged-terrorists-who-worked-for-doctors-without-borders/",
+          "published": "2026-11-29T06:52:31+00:00"
+        },
+        {
+          "title": "UN chief condemns Israeli killing of two Doctors Without Borders staff - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEgzRWk3eEo4Y1F3ZWJ1bFNsUDJCS0VDVkprLWtOY0hOc2gtVHh1S21SbXZaTmJCbXRFdGo5YTdmWndmZkthM1dwSzRzTVlJSi1ZMlAzTW1PV0xDbFpvRXQxQVdjdW1ERXFjRFB3TzE4R3ZYaUdYT3BETWtCbXgtSmsyNngxR1oyd0lreklCTHNyaFd4V1cxSFZhNkhnQ1pXck94b3hIV2hSaXMwbFJpSWhMbzdxZw?oc=5",
+          "published": "2026-11-29T04:25:11+00:00"
+        },
+        {
+          "title": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDZoTFA0TEZyRUhzODNLZ3lIeUdSMXRCMXhJRjNRb2pVVER1dENTVDJ1bnlIdjRWa05VV2R2bFFtU0NmNzdhY0wtTEdwbDk0OVdUMkEwaldmWkJsLWd2VjlrelExTjYwMFlGMUZRMTRRLUJWeHVlZ2lveDVrZkQydEo5TXFQa1pmYjZXdkVKajhzNHNnOXlIU3ZRMnU0MmRRNjlUeW55ejJwRHVyNzN0TlRMUm5aVWJmRy1n?oc=5",
+          "published": "2026-11-29T00:55:16+00:00"
+        },
+        {
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa21JdGMxeVp4TXVkVFQ3bmpObHVLNTVCNmxMQlhGenYyRkppUW9qUHRCcEpJTlZDRXNvVGVNOTdZUGYxM1VZNS1DN2tfWkZaTzZLZG54WkNkczNVaXRnaU9ZTFZjSWYzbWhSZkhERm1SSVhiVTJRakhoM3Z0SV9SWUEzZkN0TWVuckpwLW51Ry1taVlVSXFvbXFjUUNwRjZqQmJqbWkxZTc2Z3Z5X0N0RFJTLUhPRmgtaFlLV200VU5ybEs5dEpKbEQwTG5abVZKaDkwNdIB2gFBVV95cUxPSDZ3akR2M1NhSlNlU3JWLVYzS21IcER4SXE4VTZuSGZWY3RqX0V4UEdyWFlaVGNwS19fcHZSZ1IwZkJqcUxfVWVJanZLVEs0dElGc3RLVG80dDlKRmcweW82QTV2YkV0MHJwVkctTjhmRVpQLTZfRWNTaVBhRmIzT3JickoxdlY2OGdpbnhEdER5a1M2eHlaSWtsYVVzVWcyVHJRZnpIcC11SXJLWUhXSDF3X0d4Zm0zNFpfVU8wb19qRXFLMW1mNVlyVkNwbmxpZUJTa0JLYWpSUQ?oc=5",
+          "published": "2026-11-28T21:14:50+00:00"
+        },
+        {
+          "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+          "published": "2026-11-28T20:57:30+00:00"
+        },
+        {
+          "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXBzS1ljV2s0WW9MUEJuWmh2UWc1ZkZ5d2FPM0ZUeTJQV0txdExHX2gzcTd3U0hOYWZtS3R4RTJhOFdvQ2ZxNkUtMUlsTDZOekd1TzA1cHhnSHhTZE5URlFHOGotNFJGeEVLTjd0R1IzUmRPS3lYRXhwb2xlNFdUbEdTTnJTNTcxSXdlREo0UnIyVHVKZnhXcklIU04tLWlEQ0ZweGtUUkwycjJzU05ZdUF5SW1iRTNBLTdN?oc=5",
+          "published": "2026-11-28T19:41:31+00:00"
+        },
+        {
+          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "published": "2026-11-28T17:58:43+00:00"
+        },
+        {
+          "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+          "published": "2026-11-28T17:02:37+00:00"
+        },
+        {
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staffers - Los Angeles Times",
+          "domain": "latimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWmduaC13V1AwSDZTZXY3TEJGZnl5ZV9sVGNoTjR6aGU3U3YwYnh3QnJvcURkNEhzUDAxMnhPVjBIRlBvZjVUSDhQLUVRWlNUQTlRTG04NUJjWDNkcWFHb3hmdzZzWUtiWHprSWhiM0w1SncyaFpNQUxQWjUzVTVMSEF6dGQ4bGV3UDY3NGFZbjRFcG9kMXZ2TjZaQUktOHNEU25tdlluQ2dHUjQ2cWt3aVNuTFBCT1hjaWE5VmNYSFBRT2d2b2RaTA?oc=5",
+          "published": "2026-11-28T16:49:00+00:00"
+        },
+        {
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1lBeFlLVnVQazVBdmphWkN3TDE3UFRlcEIxaDhHTF83WDFuWnZ3WEtBekR5SzVYSDg1X0F4ekx5bW4tQTh1cTI3SzY4V21TaU83NUh4QjFnSEd5NzJYaVZWWFBBaVhVcVE5VGs3aGFlMl9WbEc3bFFCNE9JdVkzSkFEWHYzNnFveVBub3AtYVBLU05yb3UwMlFyZno1X0ZYQk5ibzdRcG1yLVpmcEJScnF5VU5uZktfLWVGdDVWaWNLX3RPaHR6cVItMFV6WU1HUmFOQWlvQUNIejJHaHA0UG5n0gHnAUFVX3lxTE44YlRJelhySlNhdzNvVnlVdVN5Vlc0OFJHNFdwYmUxMjRTaGMwSlR4ZXNVTVhpd3dpaEIySU5GZzVXWnFLSUlEbTB2U1RZek5rYklBaTFmX3JYeTBjMk80aE0wSEJrYW1XaUhlT0RxaHRYYi1iS3VSMHM1OUFJMkxTSy1kR1RscjNxOXd0ZUQ4b1U0Z3I5SFE1YWlwRnlzdE9GLTREZFNBV1pILUdCclkwZkNqaC0wMkdpZE9HNHZnVlQ3RFVsZFNpZE5aM0lZamthclNvM0RpWHZUdjktWk13VENsSTNBbw?oc=5",
+          "published": "2026-11-28T16:34:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.771,
+        "y": 0.774,
+        "r": 0.156
+      }
+    },
+    "uk-us-bank-cyberattack": {
+      "kind": "major",
+      "title": "Les cyberattaques frappent les services publics et les banques, tandis que les services restent partiellement paralysés",
+      "region": "États-Unis",
+      "summary": "Deux sujets sont réunis ici : une cyberattaque contre un ministère britannique et la fermeture d’une grande banque aux États-Unis. The Guardian, AP et Reuters écrivent que le Department for Work and Pensions au Royaume-Uni a confirmé une cyberattaque, à la suite de laquelle une partie des services et des paiements a été touchée, même si les retraites, selon Reuters, n’ont pas été affectées. Aux États-Unis, les régulateurs fédéraux ont fermé United Fidelity Bank — un événement décrit comme la plus grande faillite bancaire depuis 2024. La sélection inclut aussi des informations sur le piratage d’une plateforme cloud de l’US Air Force, qui, selon les sources, n’a pas touché les systèmes critiques ou classifiés. Le fil directeur est la vulnérabilité croissante des services publics et financiers essentiels.",
+      "picture": "L’image montre un coffre fermé et un câble coupé qui alimente une rangée de portes verrouillées. Elle signifie que les systèmes numériques et financiers peuvent être stoppés d’un seul coup.",
+      "mentions": 23,
+      "significance": 74,
+      "velocity": 56,
+      "domain_count": 38,
+      "articles": [
+        {
+          "title": "Beach Boys co-founder Mike Love dies at 85 - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNk9JemFoMjdZazByc1M3VFBHSUNoWnRKaWR6YlBrWm1ENC15WmZmR2M3ZTQ1aXRKRTJWUjU3ZzlRVXY0SktreEhJMEx3YVcyaUx2VDVSZ1dxYnBKYVRtVTNxb0x0VUJLNzZHbDZWcGJST25pNkFpUEs2b01nellldGJLVFJIUGJzeGZSU2VmWU9DMzh6WTNDQTVYQzJrd9IBsgFBVV95cUxNblFvaVhKUU5DU0pOaFkyeUx2cC0xVEEyS0EwRXRxX01jcHRwa0pNY29ON2xpWHo4a1BhV1VMb1RBdUZRZldFRFdKMU5zRWFiZk9yRFo5LUJNT1ZOZXFXbGZRenJ3c3lSOWRtODdrdXdhRTVFd3VxOWdBZEtqME1HOGN3Y1IwRHBMaTkxRGpXZUFKSHhqMy0xdkhFM1ZKSHM4ZTBFNUg2dXI1d0V1X20wdU9B?oc=5",
+          "published": "2026-11-29T04:42:00+00:00"
+        },
+        {
+          "title": "Air Force computing platform breach didn’t impact any mission critical or classified systems - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVnNVOHFaVFl6YndnRTBvR09pZ0ZpdG9FZnFxWEhCVDlOMzVsMGEwd3pEemR4ek9MSE9RVHRaSk9ENmJFRDBEWTFwZFgyNkRaVndweC1weG5CbzZZbWI3ZWVxS2g0Nl9nZTN1RDFWdXhyUllkNmFSaC1hVllRRy1NWWlKSmJXNm9BYWNrVVJqdFNEdUZTYlhjZkgtdThLRkJzandfcU5lUENWQU9zS2tDcldJQUdiTXVwcnZuUS1hMkluTGV0RDU2UExSS2J3eFZpczMycXNR0gHWAUFVX3lxTFBWc1U4cVpUWXpid2dFMG9HT2lnRml0b0VmcXFYSEJUOU4zNWwwYTB3ekR6ZHh6T0xIT1FUdFpKT0Q2YkVEMERZMXBkWDI2RFpWd3B4LXB4bkJvNlltYjdlZXFLaDQ2X2dlM3VEMVZ1eHJSWWQ2YVJoLWFWWVFHLU1ZaUpKYlc2b0FhY2tVUmp0U0R1RlNiWGNmSC11OEtGQnNqd19xTmVQQ1ZBT3NLa0NyV0lBR2JNdXBydm5RLWEySW5MZXRENTZQTFJLYnd4VmlzMzJxc1E?oc=5",
+          "published": "2026-11-29T01:29:07+00:00"
+        },
+        {
+          "title": "1 family displaced following Seven Points house fire - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaG16TE5SaVg2WHlOMlp1VGJMQ19QVjctd0hqeGlOZU96T25oQy16UDFQS2ZSU3NsbHZqLXQxOFBTSFNTRDlQOVEyRXF6RHI2TGtjdFJ6bmNVUXdCb1YtbmhhSzZiTk5zaGkxV3RLOVBiMnBOdFFEMGFDVmpEMkM2N3hHQmtCYWgtNEhxM09B?oc=5",
+          "published": "2026-11-28T21:45:00+00:00"
+        },
+        {
+          "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlVY3RuYXhLXzJFN05lVEEtSkJHcXRuZ1l0Q3NZUVZMMklHcm1rb3VJWkt1TDFDdE9KZ2xkT2pMZGxqMEZTdV8ycWlOYlBfVTNPYVhFaFBSU001ZmdKRENhbndDdGlXNUxQZkFrWEwzRk8xOThVOEkxRUJ5aEpyY3d4S2xoczhPdEN4bm5lWkRyWjVHcUJYS2pYSU9sQjFBd09TeXRNRnR2b3BwOFRURWxEemw2bll4UE9XS2RR0gHDAUFVX3lxTE9POW1FbmVEQ21aWWhibWJpcUV3MlQ4TGI1eDk5ZmxMU001SEQ4cWhac0tnN0Z4ZWREQ0tlTlk4WVMtb0xQclJEVERlZTdwTzJFOG1ZOE1aajlBekx5V2UtemY4NXJKMjlTQ1gxSGZBRHlrRDZmRHc2SWhGTXF0MVQzTF9BWGFwQnhNcGI4akk2MnVia0JianRmdG90UGkzRDZBWU9wWGpTV0tSMXNRUzFtN01JZzBPV3g3Z0x0ZmFNcE9Vcw?oc=5",
+          "published": "2026-11-28T20:47:42+00:00"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYV85b3BaUmx1Z29CeEsyejY4aEYyZW51TVR3SDdZT3pjODRjVkw5V200OWQtUG5IckVOaEp1ZDVzTkJiWmpCZ0t5aDlvUXdiQTFqWmR4YTJMSUpVMllFdWRqeHJRcnVMcmR5MHc4YTVYbzBaZ0RqU0VMb3RIbkJ2MVpKZE9fNTJXNjVFNEQ0WjkyTVI3WURZX0lGM1fSAbABQVVfeXFMTmkwcmVnUFVJTTZyaFBwcWhzME9tRzBNaDJCN0gxdXVaNG1HQ3BuQ1N1UFVLcndUa09feDVvV1BESW14R0VaNVNJSmRsd3R4YXNGZDdTSjFvZ2lZVldrOFdrZkRQUTFlX05xOXNXWFJXa0VRU05GQnFZRnZyTk5OSkR2eWgxVHRHc2xvYlVmSWxfT2hwSFJVWXM2NmJyRVJHY3BzNzZFVXRQUDA4ZFFVaHM?oc=5",
+          "published": "2026-11-28T20:12:00+00:00"
+        },
+        {
+          "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+          "published": "2026-11-28T20:00:47+00:00"
+        },
+        {
+          "title": "Influencer Kevin Coltrain, Known as Kev Train, Dies at 41 - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13WlUzQ1hxX0NJenRoby1iemVYdmxSMk4tMXJLZE50UW56Zmk5SldpRGRQS0NGczZnZ3l1RTFscGJXQVFUWnBDYVltRHRSbDRyMno2TmJEQTFZNWZ5NTBJUFhaN1FpVFBSWElhTlM2N3hSQQ?oc=5",
+          "published": "2026-11-28T19:10:36+00:00"
+        },
+        {
+          "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5",
+          "published": "2026-11-28T18:47:00+00:00"
+        },
+        {
+          "title": "Au Nigeria, une fausse élection organisée pour tester le dispositif électoral avant la présidentielle de janvier",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/afrique/article/2026/11/28/au-nigeria-une-fausse-election-organisee-pour-tester-le-dispositif-electoral-avant-la-presidentielle-de-janvier_6816134_3212.html",
+          "published": "2026-11-28T17:37:07+00:00"
+        },
+        {
+          "title": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+          "published": "2026-11-28T17:22:34+00:00"
+        },
+        {
+          "title": "OCC shutters United Fidelity Bank, marking biggest US bank failure in 2 years - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDk1N3BfYk1MekswTWdMbk1FZU1OWk5kdVVSWm1NVUhEeFducUpmZFk0S0NHLUVLcnFMRXVzLURMREhoY28tcms0ZG93NjhHTGtjQkNwZ3EtWWw2LUJ6azFZMXNCdEt4b2lWdWhEVHZaNEw3Qmd1MDhPOUZQQllOQlgyN2vSAYoBQVVfeXFMT2pJVWU5ck1fUWlpLWZ1MUVhbG9BRDloQUhLOWlNZE56N1dXaEcyMEF2TkxKa0diMWhtR3RockYxankxT2M4Y3NkNTVLOVp4VVdZby15UzFTVDlPV3R2U0FnTHMyZVNkVHJ2eTZ1b2ZhS3A5a2Jya09FakFGdWRLREFOTHhKd0gwVzVB?oc=5",
+          "published": "2026-11-28T16:39:00+00:00"
+        },
+        {
+          "title": "How good is that Amazon Cyber Monday deal? Use our tool to find out - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8weE5VZ0pucjd4ZTI5bmk2MlVIT3NuTHp1VkVtR3B6Z2VDTWttV0Q2TlNpb19MZW9xZWRLQVdqaHkwSzJ5dHlQeklIQ21XdlRYWGdhSHpoejBxNEpxM0xSMHFBSGxWcHZjZ2hLSVExSGNoNGQtaTVDb1pn?oc=5",
+          "published": "2026-11-28T15:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.679,
+        "r": 0.125
+      }
+    },
+    "myanmar-airstrikes-civilians": {
+      "kind": "major",
+      "title": "Les frappes militaires au Myanmar tuent des dizaines de civils, dont des enfants",
+      "region": "Asie",
+      "summary": "Au Myanmar, des frappes aériennes militaires contre des sites civils ont fait de nombreuses victimes. Reuters, la BBC, The Guardian et l’AFP évoquent des bombardements visant une salle de mariage et d’autres lieux, dont une école de village et un marché, où, selon différentes sources, au moins 30 personnes ont été tuées. De nombreux articles soulignent que des enfants figuraient parmi les morts. Les médias rappellent aussi que le pays est en proie à une guerre civile depuis le coup d’État de 2021, avec un bilan humain déjà immense. Il s’agit de l’un des épisodes les plus lourds de ces derniers jours.",
+      "picture": "Le toit d’un village est déchiré par trois flèches noires qui tombent, tandis qu’au sol gît une guirlande de mariage arrachée. L’image souligne l’atteinte à la vie paisible et aux personnes réunies pour un événement civil.",
+      "mentions": 18,
+      "significance": 86,
+      "velocity": 72,
+      "domain_count": 11,
+      "articles": [
+        {
+          "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+          "published": "2026-11-29T10:35:29+00:00"
+        },
+        {
+          "title": "Tiny 'hotels' offer bees a place to live in South Africa",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/11/29/tiny-hotels-offer-bees-a-place-to-live-in-south-africa/",
+          "published": "2026-11-29T10:33:38+00:00"
+        },
+        {
+          "title": "Trump-backed World Liberty crypto token falls around 50% overnight - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkVhYkdnbUQ1Q2J5WEJrRFhaeGNuQi02ZHFELVRJaFpmZndnSlV6eGZVZGItUDJQWEJ6eEhHdklRS0Uwb3JvdjhWZEE4ZTFBR0tpMjRnRE4xWmYzMm9lanY4TU1UaDlPa2ZlZkZZU3lDSEQxbWt3bHQ5eGM5NnNYRWlfQ3B0UTQ5MDAwWDdZYklWd2dZMzg3dFFMUVM0dTFzNi14ZG11TGVuWWgtWGYxYTFUcC1fMlE?oc=5",
+          "published": "2026-11-29T06:59:44+00:00"
+        },
+        {
+          "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+          "published": "2026-11-29T00:05:00+00:00"
+        },
+        {
+          "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+          "published": "2026-11-28T21:40:35+00:00"
+        },
+        {
+          "title": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXo4VndVVHh6ejNDZnBQcVZOQUJWSVFPSFJYRzA4akRpV3NxQ1VfYnJNUlFVVlJTRVh4RGtXc1U2d0FaOVFxUks4eGYta1lIaGVOd2hMdTZWVlFMYVBSNUt2TEhCX09PRWhvRi1memhJbXZ2cXZfekNtdDlLSHNhaXMxaTh0ZzI2?oc=5",
+          "published": "2026-11-28T20:02:20+00:00"
+        },
+        {
+          "title": "Airstrike on Myanmar wedding venue kills around 20, say witnesses",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
+          "published": "2026-11-28T16:54:11+00:00"
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T16:53:20+00:00"
+        },
+        {
+          "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+          "published": "2026-11-28T15:25:22+00:00"
+        },
+        {
+          "title": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUtsNWVQYkNhV3B0M2VSSTQxdDB2UEJLVklXUWJXTWx4dWVkWjlxUFZWc1NYdDF2LWR1bmFBbWlOcHB2NUJGbGtXUTJGN28yYUFRemV4UkR1djhzc1V4a1NuWXNDeXB2ZmhZSXd2YmxZc2xPQ1FwVmtjNTJBV3NISjZ0OW1XdmY1ejFfWU0zRWNhNExrMXBVenBQbms2cGZFSUNQU1hjMS1idw?oc=5",
+          "published": "2026-11-28T14:19:31+00:00"
+        },
+        {
+          "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5",
+          "published": "2026-11-28T12:31:09+00:00"
+        },
+        {
+          "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+          "published": "2026-11-29T10:35:29+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.786,
+        "r": 0.125
+      }
+    },
+    "mars-oxygen-device-efficiency": {
+      "kind": "progress",
+      "title": "Un dispositif chinois améliore pour la première fois de façon spectaculaire l’efficacité de la production d’oxygène sur Mars",
+      "region": "Espace",
+      "summary": "Des scientifiques chinois ont annoncé une percée dans la production d’oxygène pour Mars. Le South China Morning Post rapporte qu’un prototype d’appareil est parvenu, lors d’essais en laboratoire, à décomposer plus de la moitié du dioxyde de carbone et a affiché un bond notable d’efficacité par rapport aux solutions précédentes. Cette avancée est présentée comme importante pour les futures bases martiennes, car elle pourrait fournir à la fois de l’oxygène respirable et une matière première pour le carburant. Il ne s’agit encore que d’un prototype, mais il est décrit comme une avancée stratégiquement importante.",
+      "picture": "Une machine extrait des bulles d’oxygène d’une roche rouge. C’est l’image d’une technologie qui transforme l’environnement martien hostile en source de vie et de carburant.",
+      "mentions": 100,
+      "significance": 80,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "‘Strategic significance’: Chinese device breaks efficiency limit for making oxygen on Mars",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/china/science/article/3376003/strategic-significance-chinese-device-breaks-efficiency-limit-making-oxygen-mars",
+          "published": "2026-11-29T07:00:16+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      }
+    },
+    "human-space-program-europe": {
+      "kind": "progress",
+      "title": "L’Europe s’est rapprochée de la création de son premier programme spatial habité",
+      "region": "Espace",
+      "summary": "L’Europe s’approche d’une décision sur son premier programme spatial habité. The Guardian indique que les ministres doivent voter en faveur d’un programme de 10 milliards d’euros, qui pourrait mettre fin à la dépendance vis-à-vis des États-Unis pour l’envoi d’astronautes dans l’espace. L’article présente cela comme un moment historique pour l’astronautique européenne. Il ne s’agit pas d’un lancement de mission immédiat, mais d’une décision politique qui ouvrira la voie au programme.",
+      "picture": "Une silhouette humaine entre dans un vaisseau en forme d’anneau. C’est le symbole du pas que l’Europe franchit vers son propre programme spatial habité.",
+      "mentions": 100,
+      "significance": 79,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+          "published": "2026-11-29T07:00:03+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.071,
+        "r": 0.151
+      }
+    },
+    "fiber-optic-space-robots": {
+      "kind": "progress",
+      "title": "Des scientifiques proposent de construire des bases lunaires à partir de poussière et de carton recyclé",
+      "region": "Espace",
+      "summary": "Space.com décrit comment une base lunaire pourrait être construite à partir de poussière lunaire et de carton recyclé. L’idée est présentée comme un moyen de réduire les coûts et de simplifier les futures structures sur la Lune, en utilisant des matériaux locaux et des matériaux recyclés. Il s’agit pour l’instant d’un concept, et non d’un projet prêt à être réalisé. Le sujet s’inscrit dans les développements liés à l’espace et à la construction durable.",
+      "picture": "Une base lunaire est représentée comme une structure faite de carton et de poussière lunaire. L’image évoque des matériaux bon marché et pratiques pour les futures constructions hors de la Terre.",
+      "mentions": 100,
+      "significance": 66,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "How moon dust and recycled cardboard could help NASA build its lunar base - Space",
+          "domain": "space.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW94anIwc0VzSEFrSXV6dHhNdUVpanVPbHlIeEVub1BSczJBdGE0UW5pMUFCUkZueVJMMzFKZGQwMzZZbGJCZ0RkQV9jUnV4ZUE5bEplcjFpaTlObHhXMEowS2V5WWdpd1p2T2lyY1JKRmZoemdqRk13YjVBVUM4UzV3UUVETWhmSkFKSDZWTW1vRDBKNFBIdV9MOXlhRjJUbnM2TVIxZEFaSXlmVjZB?oc=5",
+          "published": "2026-11-28T15:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.163,
+        "y": 0.079,
+        "r": 0.221
+      }
+    },
+    "thanksgiving-parade-did-a-do-over": {
+      "kind": "micro",
+      "title": "Le défilé Macy’s de New York a finalement eu lieu après son report",
+      "region": "États-Unis",
+      "summary": "Le défilé Macy’s, reporté à New York en raison de la météo, a finalement eu lieu. AP, la BBC, The Independent et d’autres médias indiquent que la 100e édition s’est déroulée avec d’immenses ballons, des fanfares et des prestations festives. Les articles soulignent que l’événement est revenu comme une sorte de “do-over” après deux jours de retard. Il s’agit davantage d’une nouvelle festive locale que d’un grand sujet politique.",
+      "picture": "D’immenses ballons flottent au-dessus de la rue tandis que des chars colorés avec des clowns avancent. C’est l’image du retour du cortège festif après son report.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 21,
+      "articles": [
+        {
+          "title": "Highlights of the postponed Macy's Thanksgiving Day Parade - vertical - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjNjQ1pPVldXSGMwaTAtRkx6bXgyUDgxNEtIMkF6U05DbXhSa29VeXFmS19MUklYcExDUW1fUXR0Tk9uMERDcDhWUDF3Yy1rTmlqdTh2OGhvS3NhQjYwWC1lN25WOWRiSTZ4Q2djek1tVVdJZFZ4M1VBNnNQeU9zQkYydHMwQ25FMGtiZmxLR3R2cWhrZS1NcnFQbHZfMTZl?oc=5",
+          "published": "2026-11-29T06:35:00+00:00"
+        },
+        {
+          "title": "Christmas tree lighting in downtown Cleveland - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUGJYMWZDOWliWEh2S3Rjenp6clVic2NpVUxuU0N2WnNWSnlVUGFtemE0MlpSYV9JdXBCVDhRUUdUWWxWLUVIM3Q2UW5uSnhneHB4LV9ZSjVmbzRVNGFDTU8tV0xiYmdwTGhiaHBxSW0xX2VoUFJlMXZxaGxQQzdodW1fNEQ0eE1KOFRzQm42c2lqWGtYODFDZ0ozVTJlSGg0bjB4NHBycmNBZE83alNVbjdnalV3QkRiWTI3TzY0bmFTWUJaaU85NFVSNWp6dEZQX3RjSzVn?oc=5",
+          "published": "2026-11-29T02:26:00+00:00"
+        },
+        {
+          "title": "Postponed Macy’s Thanksgiving Day parade gets do-over with 100 balloons, 1,000 clowns - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRU12T3dpOHZjaWhoXzBYNWtkR1JrU2JkZER1d3AyMnMzX1AyQUtBU2tzNlhQbVZwXzc5YzF2bnprNGwxM0dnY1RlZGhrRnVHVEx4LWp3T3oxb3haRXFSUmtwdmlYZ2g2cFIxMVhnbXRVUi01TEFjVEQxV0dJR1BSMzFBRzFMODEwSXRFS3EwcU5wcUs1OVVaLUJOcTktMEFwVVRVbHRoM09UNG4zazZ4OFB5SVRjWU9hRkkwSmE0YlBGbEpHZFdpRGkwYVBLSURKd0HSAdIBQVVfeXFMUEVNdk93aTh2Y2loaF8wWDVrZEdSa1NiZGREdXdwMjJzM19QMkFLQVNrczZYUG1WcF83OWMxdm56azRsMTNHZ2NUZWRoa0Z1R1RMeC1qd096MW94WkVxUlJrcHZpWGdoNnBSMTFYZ210VVItNUxBY1REMVdHSUdQUjMxQUcxTDgxMEl0RUtxMHFOcHFLNTlVWi1CTnE5LTBBcFVUVWx0aDNPVDRuM2s2eDhQeUlUY1lPYUZJMEphNGJQRmxKR2RXaURpMGFQS0lESndB?oc=5",
+          "published": "2026-11-29T01:29:04+00:00"
+        },
+        {
+          "title": "Super Starry Nights Ahead at Santa Barbara International Film Festival - The Santa Barbara Independent",
+          "domain": "independent.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW4yMWp2Qmg5X0dXOXY2U2dHYjdxQ3gzTnIxM2F5RUh6SlB5cW8wQlZxbTZvcjl0LUpxdjJHQ21NZ1ExOU9ERDlPQWZka3BRSmtDdTg1N3lkaVc5MjNXQTFhdnotTDVBLTB6cGpOWUtDakk5VHpoeTlLLWxuR0ZHdFZmYVQ5QWVOaGY4NXhZTHZrMDZKYzNLVzJlejk1NzJvSWJPQkthRGphX3dza3FB?oc=5",
+          "published": "2026-11-29T01:08:03+00:00"
+        },
+        {
+          "title": "Philadelphia Tattoo Arts Festival will bring 1,600 artists to Convention Center - PhillyVoice",
+          "domain": "phillyvoice.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGZuejNfY2M2X2xUekxRUy1kaUJ5VzNEMTlKeFlIZ3BvS3JCXzNLVVdDcjVoOUR5d0VoZVl4aTZqdzBWYjZRNU1kUGdWdVVYUi1jS1c0VjB6SWZiRFJ4WHBQLVJjUVV0azJfVC1IRWFxOHZsX0NLVFg4cFhjWUIwSmhkZXZzSEFkNHJRTDNB?oc=5",
+          "published": "2026-11-28T21:06:20+00:00"
+        },
+        {
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-28T19:54:16+00:00"
+        },
+        {
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWHhIRzBPZWJ6dFF4TDR3TGk4V2d0am1FZ2h2dmFFdlk1QzhYU3RWY0VKdWNGZTJFZkVkSnl4dGV2ejBDMUYwVGlJeUQ0QjJHUXpXZF9lcVpRcXNlNC1VaU1YVGFnby03UXNMYnFyb2kyUURvY3UtVlo0R05HUVVQVGtRNDQ1N2w1TFdMSWtFLXJ3TTVyWkk0RHdJYjh1N0lsWXlydU9qbE1lV0puYzc0cXpjN2tueHVzZzVBZW1VOHg1c1BlSVRkaU1hLWktbjN5WDgxNUNxVTNvZjA?oc=5",
+          "published": "2026-11-28T19:22:00+00:00"
+        },
+        {
+          "title": "Macy’s Thanksgiving Parade kicks off after 2-day delay - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1h4ZnM4MkQ3R1hrdUh3WVpMaG1qdGNCUDhSQjlTRnpya0l1UnJtMzd5dWRVUWVzWlRwdF9KNlNiNWxzQndhb0ZFWmdEYi1RcWdJNTJzOW9uNGozdlBIQ05maTRlX3FCdG1ranVMaEIwY2o4RXdod3NGOTJLRUhQMS1LazNLd3NzRk1xeVlVdWhPV1o5bVMxUWpEQkllY2M?oc=5",
+          "published": "2026-11-28T18:46:00+00:00"
+        },
+        {
+          "title": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObl9lb19hYVBZaHBFMWZOZHcwUk8xTHVDRWNJZmZEaENGcWdLR0JycWYzNFlpRXpXaEFFMjlpTHdsLXE5VkJCc1NLY0EyTmp0SmQ2b25jOXJxNkFjLU5KUHk2a01UazdjR2hHVkhfWEQtaUJubU90cm9xTF9wU3A4UHRCSlZlb0JlcVEtX0lSMWI5SW5nYVB4SzROQnB6OU4xX19iQ05hMU5ld2xNeGRnYko1LUY2TWc5Y09BdjVlUUxMQnFnWWc0Tm82WHXSAdIBQVVfeXFMTklOUkpELS0tM3llZzJkSnV0bDVVSk1YVnRvVERnd1pFd0l5SmdkVFVSNEZHWTFwZ2RkSmhYaGJBdE9WTUI1UmZZZ2FQQjV4QVh2NzMzeUVOMTh1S1N3dVhsRGdrbnIxMVRURnEteXdXY1VEZkd1eGFUWHBoY2tSMDNFdE1oNy1BeTBjaUNmeURLS2ROLWs4UlZITmh0YmM0blYwaEhBY2NOVGNBVlJKQm9tWnh3VVNyRk53UGh2c1hURDRhU3RWaXR0UkJsaUZVaXhR?oc=5",
+          "published": "2026-11-28T18:40:47+00:00"
+        },
+        {
+          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUG5tLUNaWWg1V09Vb2NTS3gtVTJhQWt3UVp5eWstZUthakxmX3ZlODNtTDM5WHhCYTZLaENJcks2bXFxSVhDek9mY2wxWUE1TF9feDJ3bGxzcGdsdGxsSzB2cTNyVTY1TVN1T0hqOWItaXJCZ3Z1Z29zTkRUNFVRTmxwUG1EWWE1SkNERXFUMDA2NFFUTFl0bUZn?oc=5",
+          "published": "2026-11-28T18:40:00+00:00"
+        },
+        {
+          "title": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa0lueS1sNm5xMkNkM1ZoeGxCLTJmUmxsSE1pWmdzd0dEWkF5MlhEcENkUUNxRW9GN201ZUZYN3dZNWkxTnkwM3hOX05NbUR4b1hiQ21HeUNXanJqVUhIWXFCcWswT3VreFNhc1paYjBKbng3RzU3OHRZWFc2dTNUM0JPbkttZ2g3YWQzbTloeS1EazlxS3N4TldZcTBLelQtZld5TlNlN2duUWRMQVdFY1JtT3piaV9XSVZITmxHUnNQTUhUVkNDenptSF9BV3N1?oc=5",
+          "published": "2026-11-28T18:11:12+00:00"
+        },
+        {
+          "title": "Macy’s Blue Hippo balloon pays tribute to Fiona the hippo during Thanksgiving Day Parade - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmcwcUhseUUxMVhqNzdFS0R4Nm9OOUVXeEpyVG1QUTlRTFNac0ZONUZVMEpBd000TEh5bDRLTEFsTGxCMTlxNnQ2YWtuSVZ0MFk3SUtxUDJfRUdDcm5lWXNqVHRaeFMtclhkOEMxTndpTVdpTGo2VndYdlFKbzRYZ0IzdGFxdmJWa2hFMFBIZmNWMGVUNnFvTDkwQVNPak5LUS1iaXZTMllMVHA2UnV5QjFlT1k3X2dWZ3d5ZklQMHRyUlRScUxqOVYxeDZwMk0?oc=5",
+          "published": "2026-11-28T18:03:19+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      }
+    },
+    "blue-hippo-balloon-for-fiona": {
+      "kind": "micro",
+      "title": "Un hippopotame bleu est apparu au défilé Macy’s en l’honneur de Fiona",
+      "region": "États-Unis",
+      "summary": "Un hippopotame bleu gonflable est apparu au défilé Macy’s en l’honneur de Fiona. Des médias locaux de Cincinnati précisent qu’il ne s’agissait pas de Fiona elle-même, mais d’un ballon qui lui était dédié, et rappellent comment elle avait été célébrée lors de la fête et au TQL Stadium. L’histoire est chaleureuse et locale, liée à une mascotte très appréciée de la ville. C’est une petite nouvelle festive à l’écho médiatique positif.",
+      "picture": "On voit un hippopotame bleu gonflable au visage souriant. C’est l’image d’un hommage festif à Fiona et d’un symbole urbain bienveillant.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 13,
+      "articles": [
+        {
+          "title": "FC Cincinnati honors Fiona at TQL Stadium - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDTkU5SUJNeEV6LVRFaWNVX1ZRNER6NE9nbWpRQjY1S1VnRzJoLUQ1ajFPWUhhLWstQ2dKUDlmMWktRDAwakZQVGVValZMeUJFa2psMHA4aVVrVmgwT2RXLWNkS2dabTFYandFYXRVcFp2VVI4enZzOUN2UWU?oc=5",
+          "published": "2026-11-29T02:31:00+00:00"
+        },
+        {
+          "title": "Macy's hippo balloon wasn't Fiona. How she was honored during parade - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2s2TkpWWWhmQVRrTk54UGN6bFdid01wb09ibnprVG8wZEFmMzBaOUVxTFBpeHpYdXZXUk9NNjI5NF9XU0JUdEU0R25ZVjhaMlY0TjFFTDl6d3RHYmJQTjJNSmFsZlhUSU55N18zZy1ITzBvTllrTFFFYmtqMVVtUVR5Q3NoZi1LUDB4QWdkMWRUbUU1cnY3TmIyMlJGcWZrZUtMcVpOWkJLTWFJTzBMM3NJYkdPZkhCbVdJNERFOTE?oc=5",
+          "published": "2026-11-28T20:18:00+00:00"
+        },
+        {
+          "title": "Watch: Fiona the hippo honored during Thanksgiving Day Parade - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzFKbE1RUjd6UnNPWEwyeldGN2FJR3gwcC1WMGNoTjNRUUs0MWI2RDJvWUR1a2tCN2dKSzBRQndHem1NeTh2U3JTaUZhMVMzdWEtZGZncXdFRF9FT25scEk5Qzhqd3psNUFJMnN4RFRndkJSMGRZSm5HSWhHNk94TG1aeUlWOGpKUlRHMENvXzdlbUVMX2RyOEplYnpRSGc?oc=5",
+          "published": "2026-11-28T20:13:00+00:00"
+        },
+        {
+          "title": "Jeers for Man United after second 4-0 rout for Pochettino in Premier League - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaE9kdEJFSFRBb2NlTDl5Vmltc2FkYjlFUzdGeDI3Q2N5WmY4NnBzSDBZLTN3VWVteXdoTXR0QWxwNjFNdGlfWTQwcWhzWS1keDRlOWpES2llbjV3OS1zR0hrQnZTZ3o5NnNHckVOS1l5M1NmQzhabVZoVFJ1bVpzMGFoOHFSZVJMQVVsMHNRM2pkVzY3b1dQWWtoMVF1dGtyR3FKaEZPTXJORTVPMjcxaGo0U3hOdjNU0gG-AUFVX3lxTE5GSHoxS0ptZFBYeG9BSzF3S2J0RVlCbUk3TjNvVHlKbzNyUGQ0R21pWkJIZDVlb3hLcGZLMkxIazdFR1ZMR2VhYXVZcFMwWWNwRUhnNTcwUXZWU3h6am52WlFZZE03UGNmcmR0R3ZPWnZWVENKNkRaR1ZET1hiSzZqTVlSS2NhX1djbUhNZDNTQ3U0TW5qSm9iMjdyTHdOWExmVm9pZWQwY3E2NkxFVVBsSThtTjhTRTZxOHMzU2c?oc=5",
+          "published": "2026-11-28T19:42:32+00:00"
+        },
+        {
+          "title": "Macy’s Blue Hippo balloon pays tribute to Fiona the hippo during Thanksgiving Day Parade - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmcwcUhseUUxMVhqNzdFS0R4Nm9OOUVXeEpyVG1QUTlRTFNac0ZONUZVMEpBd000TEh5bDRLTEFsTGxCMTlxNnQ2YWtuSVZ0MFk3SUtxUDJfRUdDcm5lWXNqVHRaeFMtclhkOEMxTndpTVdpTGo2VndYdlFKbzRYZ0IzdGFxdmJWa2hFMFBIZmNWMGVUNnFvTDkwQVNPak5LUS1iaXZTMllMVHA2UnV5QjFlT1k3X2dWZ3d5ZklQMHRyUlRScUxqOVYxeDZwMk0?oc=5",
+          "published": "2026-11-28T18:03:19+00:00"
+        },
+        {
+          "title": "Macy’s Thanksgiving Day Parade pays tribute to Fiona the hippo with Blue Hippo balloon - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGhCS0ZKSm56eXFuekhKMFg5dVZPdGRMYVN3Ym5NaGx6VG1JMFdrOGlCd25iZm1KNW44ek9hSDFoSDFLVzRqWnNNaHowUUJQQThnYWhibUJhcUtDLVljdUZHRUhXQk02ZW1BYnpJeXNJVGlrc3hXaEVheF9JUFlzTy1wUzBwR0ZhTXhmckxmNl9qVTZMWlFpWWxRYkZwMEd3Z01VTE0zXzhzMDQzemFVS9IBxAFBVV95cUxNc1ZBcEppaWlwVGlXR2VkSXAyejFCNVBMUUk1VVZJX0NrY1NzdG1XY1lXS2VJUDQyaHJYTEVrZnNwYm95TjJoRU9aX3F6SjdoTG9VSndnYTN3N1RXSkNiMnVMRURRX1lYNHNmU1FHTUo1ZVVleG5xSHVGME1NQll3RHBMWTdsM1pVdk5yZHBwQV93NUkya3hzdUtYLXFFOVF5WGpEdTlRbFdpWkRXd3hjXzVvOHZCRGd5U3dhUGhYN2JPRWRl?oc=5",
+          "published": "2026-11-28T18:00:00+00:00"
+        },
+        {
+          "title": "Macy’s Blue Hippo balloon pays tribute to Fiona the hippo during Thanksgiving Day Parade - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZlJuMEtTVnkydVBjeW1Jd0ZzenY2RnpsOXVUWEpxamxSYUdFUFFudjZsdXljZEdxOVp5Sk1DeUY4b0xmY2hVMTBDNExiUnV3d3JfTWFjWmJLYUIxWGVIbkt0R1luSHhwTExXUWVRUnE2SllrYl9kd0tMZXVLNjdET1RGQktHOUpsX2lzR3kzVHVNblotU3ROWWtJeFBibkVTWC1NTUxDTjIyU2JobWZCSUc3M1N3N0lRYVRrY2FDRDg3QQ?oc=5",
+          "published": "2026-11-28T17:47:00+00:00"
+        },
+        {
+          "title": "Macy’s Thanksgiving Day Parade pays tribute to Fiona the hippo with Blue Hippo balloon - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlE1c2tpMm9qMmE4QkJrTUZla2R0Zk0yNWNFQ0JJc3ZjckdjUXRWaktocjFjX1FsejJBamk0azVhckVWclZGVWxyMUUwYUhDODFOLWFVT0V2aUtNSGt2cnpPaDItbUUzZHlQZE9KQ08yeEFkdkN0RnJxbzhHOG5PM0NhdUFnZHI2Vnk3ZUhCQjA3RUZBT1FueWFCQURHYW9NR28zX1JlZ3hUcklDc3NWbEVR0gHGAUFVX3lxTE9IMXVPV1ZmQTlBbmMtYnUtazBsN1VsOFBGTURXd3Q5RFdsU0JsZ21yODRTZ3l5Z28tUDZvbTUxUVVFVm1pZk11emo3aUxoRjVsZFNFRWJwZHRqakYtZ1BvYWpjSHd1enI5anVBZ2hBbWpVNjV2bkFRWHJHbm1tUHJ5NkliUThtaV9pS19HbVVZVGhUWUFxaTdXdWd0Qk02Y3Y4bUszS2tqdkdVeFhwam1FcXd1LWZScDVyRk1COG1lMEhJY0dBdw?oc=5",
+          "published": "2026-11-28T18:00:00+00:00"
+        },
+        {
+          "title": "Macy’s Blue Hippo balloon pays tribute to Fiona the hippo during Thanksgiving Day Parade - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRTRXaElXT21fNXdMMGVlekEtdEVSd3Z1aExqeFlBTTRCQ2ROVlVfZjM4QXZZQy05TWpFa2pFRFVOVi1UMThNR3RvckRuTnEwek43T0RaZTE5UFk0VjJfUzFzcmZjcmhJQlU1QkdqdklhaGVvUXpMSFFEODhKVXVOcWg1N3loR20wamlsQS0tc0VYZ2hHSXN5NkZQUl9nbHBZQVluX0pxWDNDVVVtMy1GYzV4RHo0OFB1aTVqbA?oc=5",
+          "published": "2026-11-28T17:47:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "small-business-saturday-market-stalls": {
+      "kind": "micro",
+      "title": "Le Small Business Saturday a animé les marchés locaux et les petites boutiques",
+      "region": "États-Unis",
+      "summary": "Le Small Business Saturday a dynamisé les marchés locaux et les petites enseignes dans plusieurs villes américaines. Les médias font état de foires, de block parties et de clients venus soutenir les commerçants locaux dans le Pearl District, à Hanahan, dans l’ouest de la Pennsylvanie et ailleurs. Le sujet est surtout positif et ancré dans le quotidien : les gens font leurs achats auprès des commerçants de proximité. C’est une journée où les petites entreprises bénéficient d’une attention et d’un afflux de clientèle accrus.",
+      "picture": "Le dessin montre plusieurs petites rangées de stands proposant des produits artisanaux. C’est le symbole du commerce local et des achats festifs chez les vendeurs de proximité.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "Kilgore’s Sanders records INT in Notre Dame win - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVAwVUEzOEp1aF9WUW9UUHg2ZnE0UEZNS2ZZcGpPYzN1eS1KdldudUZFMnpZSjFOT2hTVU5fUDczeEtrMXhDQmZ5SjFUemJvb3BJcVVZeFdxZVotekY2WkJnUWR2cFNrbUNoLU40Z2U5TGQ3RGhHdkdZSzJneFBoVzlxTmtKTWpPdWIzRkNnYUZMd2diSVHSAZYBQVVfeXFMTXlQMFVBMzhKdWhfVlFvVFB4NmZxNFBGTUtmWXBqT2MzdXktSnZXbnVGRTJ6WUoxTk9oU1VOX1A3M3hLazF4Q0JmeUoxVHpib29wSXFVWXhXcWVaLXpGNlpCZ1FkdnBTa21DaC1ONGdlOUxkN0RoR3ZHWUsyZ3hQaFc5cU5rSk1qT3ViM0ZDZ2FGTHdnYklR?oc=5",
+          "published": "2026-11-29T05:56:27+00:00"
+        },
+        {
+          "title": "Small Business Saturday celebrates local businesses in Pearl District - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRlYtNnl2Wjd4NkIzSEZKWHNHTU92V2FNeGs3b1NZVTgwSWtwTVN5ZTc0SXFVeWpvTGFfMUZOV09BTF9Kb2tJRmRlNThOVldoNl9udEhtN2NLb3N2NlBHSXdER204Y0UxT0JVbURmQTcwdUxhSG5xZlVfdkc3RnNYbXdTSjNFRGhNdXpOMnp5LTJyLVdMbE5LQ0VTRHRaQmtIYXd1M3VGdUpKNWNLd1B6c1JQYjhvOFdTZWJaVlF6N2ZZaEdmMF96MTVuUnVDemtTVWN5VzI5MlY3RjRfVnRCS2tuNGlSUndxU05lVzZOSkc3c19GTjBXa2JR?oc=5",
+          "published": "2026-11-29T04:51:00+00:00"
+        },
+        {
+          "title": "Breezy and cooler conditions settle into Omaha Sunday - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVHRFYU9vZnNWU3JjY1ZBaDZESjBxLWdoTHZBdmlLZGp6RXhoYTQ2Q1kzYVpyeVU4WS1KcHFrTU1UelNGbW41ZnhLcmFvNU1PV1FieUpHcHpWY0VocjFzaUJZVW9KbFpNczZCdjJpVnpEWWtKc1VUWm9mS1NRS1BfU1ptcTBGMmxhTnc?oc=5",
+          "published": "2026-11-29T00:21:00+00:00"
+        },
+        {
+          "title": "New Saturday Market in Hanahan features local vendors on Small Business Saturday - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWlQY2NjYkN4TFpfV3gxRThRLUJmMGZxRzBsbVB0bndnSWJZMXNlcFVFVFJUZjlWNDlUdlVzM3EwUkJ1UFRKLW1TS3BINHVVMDBUZTJlZGx0RElNenNRdHVQSmI4VFpFRzVLaV9FUEtsaFZZYjlaV3AwcUU2ZEt0eVN2SjZrd254UDhmd2pQdEtBSThoWExoT2lvMTJRSW9TbmV3ZVJBR3dVRmp2T3BJM1ln0gHGAUFVX3lxTFBoWlpJUDhtZWJrSUloVEc5aHc0WlZPd1NVMF9wNUZIczJSdzZtME40Q2N6Mnc0Nkx0cEpXUlA4ZUNyRkdCdW82UnRwTFM2MGZERmItM2RGRmZYN0R1MExjV0pxQTBmYWF2aC1zUXZaRWo3akxCMVI0Vnk5RkJNZ2pNYUNzdER6V1dGa2tmbGdJSU5UZHczOGE5QlhLNGdqc1NSRWczSEE1YlFCQmtYOGhveFpJamFFQ3gxc2Z3RlIwdlJ5ck9Ndw?oc=5",
+          "published": "2026-11-28T23:16:00+00:00"
+        },
+        {
+          "title": "Shoppers across western Pennsylvania celebrate Small Business Saturday - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDI3M1FRcGx4TFA2T2htTS1OUVB0WU1naEstaThod0RMcFBrc2lpYTFINFVzNm9fZVRRWEdFTTF4aVp2dElER00xVDNUbUNFZHVrMUxXdTZDcVZhZlNwR2dvQ29nQ3VxNFV0cy1Fa2VVV2ZNaFMwRDlaZHpsSW9SeUQ0ZXFEUFpYMTBDWTJBRUplTm5sYWlQOVduX0wtWFA3NW5tQnRIWkJWbGVY?oc=5",
+          "published": "2026-11-28T22:10:00+00:00"
+        },
+        {
+          "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+          "published": "2026-11-28T21:47:15+00:00"
+        },
+        {
+          "title": "Findlay Market hosts Shop Small Saturday block party - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNIRVl0cnIxYWNINXVOakdRcWV6cmNna2dSR3pKY1RISlNReFYxbTQ4Vkh5LXJzYTZhMkpDSnlBREhiMzFibDA5aUpYekZrU3JOVUlpZldXeHNUQ2pNSkNSc3FidHNXLTVYdUo5LThtcDZYVGJHeVYtV1V3UTFwd1d3eFRyaHBodHJCMGVzWFVrckpzMmRLMmluQnM3VkMyVlRGVUlZNWNydjQ?oc=5",
+          "published": "2026-11-28T16:41:18+00:00"
+        },
+        {
+          "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeUNDYmV0YUE4eXhUSHVSUXBtRzVEQTVsR2xLczJCN0liaWZVVEcyQ21kNWh4NVZhUDRRcjhsM01YcXJ4ZG5DZVZWRFhRZGU4LXl3T0w1dG5OaEN6QWEzYnJDaUVDYlVKYWRPM05LWm1MNFBxVVVMdllhSE16aVZWT0FUbDJlVVFSVHVVamtfSXdQeUI1Q0ZfZ0NEbUNTTFdmajVYWDZFWkNGSTBNZTlMVkZzZ0Njc0Q2MU9XTkVXWEc5SFda0gHKAUFVX3lxTFBJTEFTSGlPTzRZMjEzUjdaWTBsbWt1czU2ektaOHhmVU5XU05tNFVISy1YS3M5QVh5bWJVZVI5ZFJWM2RvUk5zaUJ1ZTJwU0Q4ZUxtell6ZzJZb0NFNUNVYS10UVhBc0JUbDZpbkFMUExyNVU4QUdqbkw2Z2FNaVNkbERpNHdweEFmVzRsYUQ2c1ByOTNvRzNjUGdvU1JZVG9ic3k4SDBvNi0wamkwSEVhZnFoQnp0REJxQVlma1J0WXA2c3BNcjlpREE?oc=5",
+          "published": "2026-11-28T16:04:55+00:00"
+        },
+        {
+          "title": "Small Business Saturday sends holiday shoppers to local vendors - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk10RGJsN2x4Q3FQRU5sOC1sTDItWU1ydVZQd0ppelJnTVRHX2daLUh0OUFNOG51TlFMdFVKLWRMdkVUSlE3UXZmd3RTdTNrSllDRlV4amgteWMyV1NLb2IyUmt5NFF3ek9JT2lKQnNKNWNWVU5GRkF6c04wQjJFV3dyT2dNVDJsRW41aTBiNnVzcmtMXzVDN3FLcEhDbzTSAbMBQVVfeXFMTWVPSG9SZnNHMHdzTFRtYWMza28yNHlFR2NDSEFuRzdiTWhCUU51Y0tZWElDYU8tMUoxbVBQeG1ZVDVmdk9KYWZaR0NabTg4ZTZHRXllTFNzbVpJSmVTQXZoZG9KX3hiNUNRM2tzQjJzNnFaeE1BY29vWVFWeVVkd29wSDdoUmttd25Bc0s3S3hNTUpWLVJ1MWJpQUlCS2xKcHhyTEZ2WFVJSktnLXNuZm9yY0k?oc=5",
+          "published": "2026-11-28T22:04:00+00:00"
+        },
+        {
+          "title": "Charleston shop features work of 40 local artists on Small Business Saturday - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1MxcFE1N3RMV0ZqSE1HTE1mc0hOT0dONTE5Z2EydHExNE9SdDBremRsTVZJQ3ppMWpuaTRXUm96S2E3VGZubEwtcE5SRzBHZTU3M0NfSmpoeTRHeUJSS3JfYUFWcVNxTzA1Y2duTVBrSS15bWxwc1RjcnJydGdNMVJPc0dnaXIwX1lrdE5vZV9XbzlUb3FoSHcwdzRLYVZSS3VfMjRIQnBSWWhs?oc=5",
+          "published": "2026-11-28T17:57:00+00:00"
+        },
+        {
+          "title": "VIDEO: Small Business Saturday encourages Charleston shoppers to spend locally - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHF0T3VLajJDWHEwdS16ZXVwcmxVblpSMGVmZVBpT2JsRFpkMmZuaGliVlNCcVBISHUtRGVKelpTeG9WYVBHbnY5UFN2UFJheERESkhkcXlocExPX3NhdTNoakxDclBwVUlVRGJJOEJtaU5UUUllalJBenZvaktzQVVZTk5RQ2xnaVBhbGxhbFJ4NWdsWGZqcW9FbWx3cC1VbzJKS1gxS25SNzFVQUFpTGNHd2pBaEJtdVE?oc=5",
+          "published": "2026-11-28T12:37:02+00:00"
+        },
+        {
+          "title": "Glenwood Behavioral Health shows how they support adolescents - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHV3WDZWSWJ2MzBOa2htRjBVdEhlVU9JU3pZcmdSWGFqV3lIT2ZqNHhvNHk1N3l4TVhWcU9DVkVPNXF1V2lIQW5ISHlDUnJ6VDhrQUhEc0pKaGxXc0ZHQklfYWlIbW9kUlI5ZzBpd2R2OWdETnZ5eEZlQ3VuVXlxWUpNSU9UajNfcEpiTWhJRkp6U29LSmtEWVFUWjNCUEtZTGI5NTZwSEsyREQwMmRiaXNVX3NYMHc?oc=5",
+          "published": "2026-11-28T12:30:04+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      }
+    },
+    "holiday-tree-lights-and-markets": {
+      "kind": "micro",
+      "title": "Les villes ont illuminé leurs sapins et ouvert les marchés d’hiver",
+      "region": "États-Unis",
+      "summary": "Des villes des États-Unis illuminent leurs sapins et ouvrent leurs marchés d’hiver. KETV, WLOX, WKYC et d’autres médias racontent des cérémonies d’illumination, des marchés de Noël et le lancement des fêtes d’hiver à Omaha, Pass Christian, Cleveland et ailleurs. Même la pluie et des problèmes techniques, comme à Omaha, n’ont pas gâché la cérémonie. C’est un ensemble de sujets sur le début de la saison festive et les traditions hivernales urbaines.",
+      "picture": "Un sapin illuminé se dresse à côté de rangées de stands. L’image traduit le début de la saison hivernale, lorsque les villes se parent de décorations et rassemblent les gens pour les fêtes.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 13,
+      "articles": [
+        {
+          "title": "Rain and technical issues don’t stop downtown Omaha’s annual tree lighting - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGllVzBwTGo3d0NWckhUdnU1dUpkcV9zZmRVaVRDQ2QzeUIzNUgzQmI0TnkyLWF2ejJOa3RXWlBuM2E2YjVhZG1kX0hYYkJvamF6NXVNai1qQUZhSVQtOEwxRVNuaFFuNDZrc21Bak0zeFU2Qmg3cUdCLTQ4WmRUc0hPaGdaVDFv?oc=5",
+          "published": "2026-11-29T04:48:00+00:00"
+        },
+        {
+          "title": "Small businesses draw shoppers to Pass Christian Christmas Market - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHpzejllVlBnWlVJNUZnblJZNUdTS2JHX2tkR1NXanY2RlBnWndaVVZYTlB2ZVVldzllNUFIZUoyT0ZZNGVSRUhVeDBlWXRyeU9xaXhzWm9LbWkxVUh5amR4YVBmOFRXZkJ4M29CNVVyRkVnWkQ2cWxrdDh4aTRMODZub1RoQ3NNTzZFX05NYlVleUh1Wk5waGM2VdIBrwFBVV95cUxPNk9wVGZKaGpMSG9pWEtnajYtOUlaZ3hKRVZVNjQ1T0lGWlhCYVE4aEYzUnU2TnRERXYtQ0oyRVZXM0JfVlRWaUJ4UGpndmduU1RQeWthNFJ0S3I2TXEtMGJvOFBfdnBsYkhibnBsTmVNcnRmTVVfTzJsTmxvVHg0b3J3ajluVUxHVXNmcTA5cElXNG1XQzBKUHhlblZTWEhEUF9ZT1BuQlVKMk5VOEJz?oc=5",
+          "published": "2026-11-29T04:21:00+00:00"
+        },
+        {
+          "title": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66 - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2wwZ0JVVW5PWEsyY1dSZXM3VkRBQldlU0NlMGNWeFNEaW5BaU1hNFZwejlOR09lT1I0N0JsRTFoR0pFU19fR1c3NFpCSC04QkQ1STFLMGdRdFU1cnpROUgyWmxNRkN6d3EwLU92V3ctRE03XzlDVEJlSjNIS0VOcWQ1dDZwMEJ5T1VZOXhxS1ptcWluaHdvcTEwcEttUEozcDNCSUlhLTVRcG1nR19jTmZ3?oc=5",
+          "published": "2026-11-28T22:31:00+00:00"
+        },
+        {
+          "title": "Magical Lantern Nights Festival - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83NVdvejlkcVZNVjEzZU0waS0zM0YwSWZoaDlHaWE3MjFjM2Q1VVlPTWM2MDhjblFXbDJIM05iUC12a1BKdlN1b01lMmVQR0hHU3F3?oc=5",
+          "published": "2026-11-28T19:34:31+00:00"
+        },
+        {
+          "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUxRMWpQakhaN1RLcUk2X3hCcld6ZW95V2oxOFRrbEJZTm50Y3g3R0syRXRHTEg5aHpGT2ItWUhXYl9LQ2pDeGI4OXE0WGN3WmtuY1FQMC1DNVh2cXI3QWx0QndMakFOWjRWWWw0TUlpTXBGLWtzR1IzbEc3bUVFTG12QTk2LUtac0JpejAtYldmSDRfZHZURklXaE9lZVBrOXlNb0RQZGthT3EyTTlfUk1xWEZibl9xNWtNZGpscDZoNmdpU1daaHVR0gHPAUFVX3lxTE5QLU93dGVac29pdjdFUmt2X0NOc2hneWpRWkNmdFIyZkR4aUJWbGtzdDJtRTFkTDlsdE1zRi1oQTItWFJqMGRoZV9RQW5TbFNlYk5zQTU0N1Rra1ZzaXkxMU9oTFJkZU93a2xVZXNlaXdRSU90ZlNucDNqOEN3SnRzck1oMnE5d1pKWjVDMDdEM0lvZ1RpaVpXSkV2YnBjb1lWSzBaTGhsa0xZNFRxNExVQk9qQVpmSFAtX3FETkM1bWF0RzNCbnc5dVVkNUdnbw?oc=5",
+          "published": "2026-11-28T18:47:51+00:00"
+        },
+        {
+          "title": "Charleston shop features work of 40 local artists on Small Business Saturday - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1MxcFE1N3RMV0ZqSE1HTE1mc0hOT0dONTE5Z2EydHExNE9SdDBremRsTVZJQ3ppMWpuaTRXUm96S2E3VGZubEwtcE5SRzBHZTU3M0NfSmpoeTRHeUJSS3JfYUFWcVNxTzA1Y2duTVBrSS15bWxwc1RjcnJydGdNMVJPc0dnaXIwX1lrdE5vZV9XbzlUb3FoSHcwdzRLYVZSS3VfMjRIQnBSWWhs?oc=5",
+          "published": "2026-11-28T17:57:00+00:00"
+        },
+        {
+          "title": "Cleveland's WinterLand Kickoff 2026: Celebrate the holiday season at Public Square - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcFVNSkpqM1VuQ0VxZFlyV24wZDBjbDluYVdTZXJjV0pQY1B1b3Qwd0tnaGVnWXkyT0VjaEtySXdDY2N0eU1NR2NQNlpuVFBvZWFITGZ0OVBURW1YSjU0OEpoa0RQd3RFVlNRUEpIYW03cF9FSjllczU3QklENVV2bmZGLXc0WjNoODFLS0h4SHE4akoyMUgzd0ZUamZQTWVEaUZpTVQyQkJpQnRsY2s0eEJLTFNtOE8wYUw3aGdvN080WXh1cnlJcXVuQTlMNEZrbWJjeUdoOERrYzZodDJyTFQwQmUwc1JVRGY0TzNSZG5TY0FSa2EwQ0U4TC1TSEV5TEpzc1VOTUo3Zw?oc=5",
+          "published": "2026-11-28T16:38:00+00:00"
+        },
+        {
+          "title": "Community called to support Small Business Saturday - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVoweGtGckkxb1RRTE5RZnQ0Qk1aaDlSYTEyakhlbTh4eUFaVWJaZGJWejU3S0lBU0VKNHh0WmxOVDNud0pxOTVVV25DeHNZRm9SV1dTS3dMbHZtZjFDem5zeEVsa09HZmhaWUxxR3FPcHM4T2Q0Z0RXa25YRklxd0FLdkpFUXI2QWRRRnhUX1A2QQ?oc=5",
+          "published": "2026-11-29T00:14:00+00:00"
+        },
+        {
+          "title": "Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlgxTFcyR3ZrbHg3WHZ1WUNnbXZna3gzYVM5VTY0ZnZEZjlMZkFCXzJZSjZFcEY2TV9VZzhTaEFBY2wyTEJ5dmxnVk8ta0hWRkRuemhRYndqVnVSb3VKQk9ISEZhVWNjMjNwOGRPZlgwUlNKdDlrcXhjVndxdVp5MElQM0lRb214TGh2cHFQSWxURXhTNjctMnNZaHAteFBySE5xdUUxdXoxX0ktVE1aNUtn?oc=5",
+          "published": "2026-11-28T22:21:00+00:00"
+        },
+        {
+          "title": "Parade balloons line up for the Macy's Thanksgiving parade - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa3Fhc2pzR2lwQi11Y21YSW5Hbkh3XzVTQUwyd3VHMHhtSWhGbGFwcC1JWU4tNXNhc2d1Z2pUT3FhSGhUaGlTNjVIMlducGI4OUYteURHVktaaGZNd3NhbnhjVTIwNXdqNWwxUkMtSFRCa181U2FuYUdoWkRZdkZ0Zzl3ZWtUWWRnV1h2N283Sm1ORzdqcGdtWUY1Q1BuLWJWdTZ2aWhNc2R4dFN0?oc=5",
+          "published": "2026-11-28T16:38:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      }
+    },
+    "gordon-ramsay-grandfather-news": {
+      "kind": "micro",
+      "title": "Gordon Ramsay est devenu grand-père",
+      "region": "Monde",
+      "summary": "Gordon Ramsay est devenu grand-père. Des médias locaux citent l’annonce selon laquelle un enfant est né dans la famille du chef, et les titres jouent sur son nouveau rôle familial. C’est une courte nouvelle people, sans dimension politique ou sociétale complexe.",
+      "picture": "Un chef tient une minuscule couverture pour bébé. C’est une image simple de joie familiale et de nouvelle génération dans la famille Ramsay.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "'Papa G': Celebrity chef Gordon Ramsay becomes a grandfather - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUjhMSWp0V0JMVGREa3JIT2U3VFBVQU1HQ0Rxd0F2azZ4TW9YcHBuaTdaZW1kMFhCNlVhMTNqVEllcE5EMGo0VmZ1ZnNxNDNBM1c0MlktZU13WEtBbWJQZ3VFUFRYUVZ5dkxwbXFyNkZkTG81bVA3VUptRQ?oc=5",
+          "published": "2026-11-29T02:56:00+00:00"
+        },
+        {
+          "title": "'Papa G': Celebrity chef Gordon Ramsay becomes a grandfather - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wZ2FYczJkOUF2RUdrVzJGRnZ0dE5JTE1NWWZZczJtZDdiMjljTWxCeHVBN0FoSXVKbmxlYnVaREI0RFNUUkhvVTkxOVVsbzNhR1M5MGxod2E1ZHVFekZWODIwWXlzLTVMcElBTkwxUWZtTDA0cHBmWXFrVQ?oc=5",
+          "published": "2026-11-29T02:56:00+00:00"
+        },
+        {
+          "title": "'Papa G': Celebrity chef Gordon Ramsay becomes a grandfather - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fTlZVdnExelJsRjlObjVDcDB6ZEFuVlAzRmVtdzlhU1hQdV9aOGhtYk92b0d5d25mV0h1MDBUT1NNb0d0bGt2QzNZcFVSeC0tRHpwaG9uUi0yZER4RzdmQ2dfU2VkcjlhTGFCeGk0ZF8zV2UzdTRtc1o0OA?oc=5",
+          "published": "2026-11-29T02:56:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "martha-stewart-typo-goes-viral": {
+      "kind": "micro",
+      "title": "Une faute de frappe de Martha Stewart dans un message de fête a amusé Internet",
+      "region": "États-Unis",
+      "summary": "Une faute de frappe dans un message festif de Martha Stewart est devenue virale. Page Six, The Independent et d’autres médias expliquent qu’une erreur drôle ou gênante s’est glissée dans un message de Thanksgiving, poussant les internautes à plaisanter et à commenter la publication en ligne. C’est une anecdote médiatique légère sur la manière dont une simple faute de frappe a rapidement circulé sur Internet. Les médias la présentent comme un épisode amusant des fêtes.",
+      "picture": "Une faute de frappe est mise en évidence et entourée sur une carte de vœux. C’est le symbole d’une petite erreur devenue un épisode viral sur Internet.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Martha Stewart suffers NSFW Thanksgiving typo weeks after Halloween backlash - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTTlibktNZDZ1YUFvajhqQ3pJeVFhMl9JMFF0aGQ2NktSSUo5aFhpc2NhNHVzZW5vLTlZUWVRV0FwaDBjc2hiV2plWEtWR3VWdDg3Vi1CVmFtMWNjYUs3cGxOeFVQUVdKVHdWR2lPb0dudHdjbmZLaXF6MFI2MnhwY01DQVJZdWtFWUdnUThLSjRMSDloVVAyTkhTQ0ItMGRhdTdWTWtaMVdsVk15cE9MRVVTOE10NDZhOWd2UFVOd0ZveHRoSjFNZDFqM2tkTFMzR0xObXB5NXo5aEhOaXdDTHl6RS1qS3hKSkJrTmdOZHUwc3hwcWFyd2lYZFZPd1dldlVXWEpEOA?oc=5",
+          "published": "2026-11-28T21:58:23+00:00"
+        },
+        {
+          "title": "Martha Stewart makes hilarious typo in Thanksgiving message to fans - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX01xU0FVNWNBZHhGaWFma3BRUWJYUkRqWjIxUjZRUERNWlViZm51OERiNEZXZ3VVVTVibENuaTk0T2MtWW1peEZuNi1ZSmVoa2o2U25EeXVaR21HNWEzSnlLWV9GUTd3bHEwd0hsU1Q5UUFNWFJWbEwwQUNJNzRsNUNYYVhnMmt4ZHExTFkwVlliblEwZFRwbnVrUzN2NTBObm14ZGd2d3BaNElIY0tQTWtCVWdqQQ?oc=5",
+          "published": "2026-11-28T15:51:00+00:00"
+        },
+        {
+          "title": "Martha Stewart fans joke that she’s drunk as Thanksgiving post with hilarious typo goes viral - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0IzcWIyRFRmUUExWEsxOGJCV2F0akMxZnc1YjJIMm9YMEppWmVoR1pJUU1zRUJrQzI0cWlmQXktSURIUlRKekE1UnlYTWRRaEJRQXlrNlU5WDgzTk0ta1FsM1hVUWNwWWN4cVRXakhkaUtHYWp1bzdZQTh6QmRmRi11WFdxNE9QSEJaM0RRTzktMVUxT1YwUEd3?oc=5",
+          "published": "2026-11-28T14:56:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "mouse-and-clown-parade-bloopers": {
+      "kind": "micro",
+      "title": "Le défilé festif a été marqué par des moments gênants et amusants",
+      "region": "États-Unis",
+      "summary": "Le défilé festif a été marqué par des moments gênants et controversés. Page Six parle de la réaction suscitée par un numéro trop explicite tiré de “Rocky Horror Show”, tandis que d’autres articles mentionnent l’annulation de la prestation d’une fanfare scolaire et des numéros de scène inhabituels lors du Macy’s Thanksgiving Day Parade. Ce n’est pas le sujet principal du défilé, mais un ensemble d’épisodes remarqués qui ont suscité des discussions. Le ton général mêle surprise, critique et spectacle.",
+      "picture": "Le dessin montre un costume de scène et un ballon de parade. C’est le symbole d’un spectacle festif capable à la fois de divertir et de provoquer des controverses.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "‘Rocky Horror Show’ performer fires back at backlash over racy Thanksgiving Day Parade - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUdxLVBpSjJfcjJyUGp3MVRsUDlocTF6ZkpqRmJCWFFMUXFrbXR3V2JxR2szX0lGN1VzMzBhRkZtX0ZtakhXTVVibEY0XzhxRy1rTWNSZzY4Qk4zclJVdWViVndXVFJpendlcnhaODdsZmdfa1VhMmR6NW9ETTJtS0lqNEtVMHFpeXRjS3Q5SFNJTDRFN1ozS1ZCTFNwWHNEdXlHbzkxakRQeUpOaUJKOWQyMGJFdXo3OXIyMHVyWEhRbk56czY3clVjWQ?oc=5",
+          "published": "2026-11-28T21:47:00+00:00"
+        },
+        {
+          "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTV1SklpWUdNb1V6Qm9sSUJXV1lGVDNHbWZ2S1JneUNZUG1ramxyWXlVY1gzYXI5bjdkaG96SnMzcWF6c1c4S1hhS3E1MVB1bWNQSGZpbWl3QlVjMkxUWkdNZGNjNXYyUzNjTFo2elBjWHJUdm5Ha1VNQ0ptY0lkakg4N0ZlaFRBcEZoMmNsR0JWZWZ6Z2haYm1EY194QW5oTWVwQzZhNk1VQlJ5d1JXaXBSRFFvUDJTZnNKa0VtU2JEVVZZ?oc=5",
+          "published": "2026-11-28T16:09:00+00:00"
+        },
+        {
+          "title": "Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODJXQ2RFMVh5bTFLRzJMTWl1bDJZOEFsZEtsSzNNc0xlLVdnWDdrclFhN1JWNXZPdGdfUXUzaEdEb0RXVmtpaVp0bl9Cd3NxdVJvY1ZURXlDcWNTQ3VGRThRMnhRRUk3UU41Q3VPSlpEQ2FTTlA1UHMtYlhrakhWTG5Mejl5eFpOclE?oc=5",
+          "published": "2026-11-28T15:07:00+00:00"
+        },
+        {
+          "title": "NBC under fire for airing 'inappropriate' ‘Rocky Horror Show’ performance during Macy’s Thanksgiving Day Parade - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamQ3RXlvSEZfOFFiZXllSXlsOVk0X05kWi01MjI1VGdIZVA0WHB5WXc4TGtJVFBSTjF4ZWwzcDlNUndjelpoTFN4RVBfV2ZVcWRrWWtRS010NDE5T0VyRXNCRUtDZ01HclFVX0d2TEE5a0c0YWliNkcyaHJaYmhtcVlEZTNrLUxLSldsOEFNRzhJLXgyaTNueXlZQWZnQms1NlZxaEFiUGRDdWszOVlpRjVvOXYxU2xPZC14OWFGYXBqRTNVWmw3bWg4NTliRkxwcll5LUFGY3QtSkk?oc=5",
+          "published": "2026-11-28T19:32:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      }
+    },
+    "puppy-alerted-owner-to-gas-leak": {
+      "kind": "micro",
+      "title": "Un chiot a senti à temps une fuite de gaz et a sauvé ses maîtres",
+      "region": "États-Unis",
+      "summary": "Un chiot de 10 semaines a senti à temps une fuite de gaz et a alerté ses maîtres. Des médias locaux racontent que cela s’est produit lors d’une soirée de fête et que les propriétaires disent être très reconnaissants envers leur animal. L’histoire est présentée comme un heureux fait divers qui aurait pu très mal tourner. C’est une courte nouvelle chaleureuse sur un animal ayant aidé à éviter un danger.",
+      "picture": "Un chiot renifle l’espace près d’une vanne de gaz. C’est l’image de l’attention et du sauvetage face à un accident potentiel.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "‘I’m so grateful’: 10-week-old puppy alerts owner to gas leak on Thanksgiving evening - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2cwV1VSVU52Tm4tOURrVjM5ZGtjRnpjeXZLdy1tcXpsZkVqcTNRMk5jYlJmaWllWHhSTDlGek5sZDQ4T2pPU0t3TGFmdF9La09yaDNnVHRyRmt4NThHQTZvNGZGdVVqR2J5SmNPdHA2NnJfdGpJRWVQTWhUbmZOOXM4RTYwemxBQnVOM1c0ZUpsNFJCZ3MweWk2d2h3S1hIQWd6NVJLZWJNWDEzcWhMa3Q3dkk3N3NhSVh0TTJ6X2rSAcABQVVfeXFMTmdnMFdVUlVOdk5uLTlEa1YzOWRrY0Z6Y3l2S3ctbXF6bGZFanEzUTJOY2JSZmlpZVh4Ukw5RnpObGQ0OE9qT1NLd0xhZnRfS2tPcmgzZ1R0ckZreDU4R0E2bzRmRnVVakdieUpjT3RwNjZyX3RqSUVlUE1oVG5mTjlzOEU2MHpsQUJ1TjNXNGVKbDRSQmdzMHlpNndod0tYSEFnejVSS2ViTVgxM3FoTGt0N3ZJNzdzYUlYdE0yel9q?oc=5",
+          "published": "2026-11-28T22:54:17+00:00"
+        },
+        {
+          "title": "‘I’m so grateful’: 10-week-old puppy alerts owner to gas leak on Thanksgiving evening - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObS00N1ZXakRZbFJqNmMydXU4RFRSQjc1eWlUX1Y4dUp4YWhuSzVPSkRGWmVUaV9uSk5ldTR4RVp2ZVlOVlEzT0c3WDhZZnpHdE5HXzM1T0czaU0yNk1mc3NBeDAzdjc1MUV3dFNFdGE1WHkybjMtaVk1RXVudzVucVZkRFRTY3EtLWtoY0ppR3ZiZFN6ZDBrY05JcU9Ec21UU0VkaVRTTUxhWUVSdldmVVdMOWF1eTFQdEhsM2FXNGxrQWpkTklEeElkT3RDVXg1OWfSAdIBQVVfeXFMTm0tNDdWV2pEWWxSajZjMnV1OERUUkI3NXlpVF9WOHVKeGFobks1T0pERlplVGlfbkpOZXU0eEVadmVZTlZRM09HN1g4WWZ6R3ROR18zNU9HM2lNMjZNZnNzQXgwM3Y3NTFFd3RTRXRhNVh5Mm4zLWlZNUV1bnc1bnFWZERUU2NxLS1raGNKaUd2YmRTemQwa2NOSXFPRHNtVFNFZGlUU01MYVlFUnZXZlVXTDlhdXkxUHRIbDNhVzRsa0FqZE5JRHhJZE90Q1V4NTln?oc=5",
+          "published": "2026-11-28T22:41:00+00:00"
+        },
+        {
+          "title": "‘I’m so grateful’: 10-week-old puppy alerts owner to gas leak on Thanksgiving evening - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSDIyc2RYSHNfN0NHOHVWUlJXZlk1NlFybjlHV3dGbDV4Ml9qSWx1ZnMwcHNxcGdLWnRXX0Jmd0dnSExpTlVkZmVTa0Q1bTd6Ymg4bkg3TU5KYmVyTEdQWVRBQlgxbFA3QVIwUkpVYkNLakRuWWJoanV2b1lqQVoySXViQ0lScHZzOGtQTl9xa2wwQ1NvZ3lzdUltaTVlZEs3YXE2LVVyaWJ2Qy1iVUZyQmJRYXBtdkRtMzhWNXBGdks2T3I3UDdv0gHHAUFVX3lxTE9IMjJzZFhIc183Q0c4dVZSUldmWTU2UXJuOUdXd0ZsNXgyX2pJbHVmczBwc3FwZ0tadFdfQmZ3R2dITGlOVWRmZVNrRDVtN3piaDhuSDdNTkpiZXJMR1BZVEFCWDFsUDdBUjBSSlViQ0tqRG5ZYmhqdXZvWWpBWjJJdWJDSVJwdnM4a1BOX3FrbDBDU29neXN1SW1pNWVkSzdhcTYtVXJpYnZDLWJVRnJCYlFhcG12RG0zOFY1cEZ2SzZPcjdQN28?oc=5",
+          "published": "2026-11-28T22:41:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      }
+    },
+    "door-dasher-finds-love-at-79": {
+      "kind": "micro",
+      "title": "Un livreur de 79 ans a touché le public par son histoire",
+      "region": "États-Unis",
+      "summary": "L’histoire d’un livreur DoorDash de 79 ans a touché les lecteurs après une livraison. Des médias locaux expliquent qu’à la suite de cet épisode, il a reçu beaucoup d’attention et de soutien, et le titre cite des mots de gratitude. Le sujet est présenté comme une histoire humaine sur le travail, l’âge et une popularité inattendue. C’est une très petite nouvelle construite sur la sympathie du public pour son protagoniste.",
+      "picture": "Un livreur âgé marche avec un sac de commandes. L’image souligne la dignité du travail quotidien et l’attention portée à une personne âgée.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "'She's changed my life': Why a 79-year-old Texas DoorDash driver is getting so much love after one delivery - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMEt3Y1pBWFhXR2pTOXBhRlc1cW9MbjByZm44WXVCVkFlVGhtZTFhQWlvREcySGVwamhoamJfbmxWeTg3RFhUZUNwMk42UkkxLVM3aVNCTXZiUVdUcnNnSGJLMk90enRfX01xcS1UM1NucmNBYUJjTjVjZENnMkJhV3YyRmMwYnZQTTN0bFA2WW9uRHZ1SG1ncGJGQmlhR0hUdDRONHpONnZqdGtFV1NuRERuWjZDOFlHeXBaMGViLWZqdFdNNTBSUXFfdw?oc=5",
+          "published": "2026-11-29T00:04:00+00:00"
+        },
+        {
+          "title": "'She's changed my life': Why a 79-year-old Texas DoorDash driver is getting so much love after one delivery - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPczZWS2ZDc3ZZV19GQjQ3N1hGUFQyT2lZWHhickctOGFIcFlkbnRvWlVpYVg4dk1qN2J2LUdGZnJWeFJ5eXVOcGo5d3F5YUo3TVZTMGFITU9NU2k2S0lfY0o2Y1d3QmJaNlpNbWM5RWQzcmZEb0czeDlLUkRVdEdVVXZrZFJvcDE5WUlyUDVnb3VjZUlMemtUQTVWalJtVHpNTm9wRkNXdzVhMTIxcVZSMEdtdmpsazdJWkFUM0xZbXRFdEtUbWJFQUp4NFI?oc=5",
+          "published": "2026-11-29T00:04:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "zoo-holiday-baby-animal-fever": {
+      "kind": "micro",
+      "title": "Les zoos exhibent leurs bébés animaux et des espèces rares pour les fêtes",
+      "region": "États-Unis",
+      "summary": "Les zoos et les sites qui leur sont liés mettent en avant des bébés animaux et des espèces rares pour les fêtes. On y trouve des informations sur un girafon nouveau-né au OKC Zoo, l’arrivée de la panda géante Ran Ran en Belgique et des nouvelles de l’éléphante Sundzu à San Diego. D’autres brèves locales liées à la saison hivernale et aux animaux complètent l’ensemble. C’est une sélection festive axée sur des nouvelles attendrissantes et rares sur les animaux.",
+      "picture": "À côté d’un renne de Noël se tient un girafon. C’est l’image d’un zoo festif qui présente de nouveaux animaux et des espèces rares.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 6,
+      "articles": [
+        {
+          "title": "OKC Zoo welcomes baby giraffe - The Lawton Constitution",
+          "domain": "swoknews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmxBNFR0NDNFdEpLdzg3NHpQeHdGUE9mSHJWRjlZelFYVF9qbnh2Tml5dGpmblJTMVp4dzBicWRiUVZwR2xyWVhqS2h3VDBwb1ItUVh3ZWo4UzMydDFpeU9oSlRtU2JMVDhRTFZKS24yY1l3MDFlM3RVd2N4dWFkMHl0YU9wMlZkUTVHWW1KOGdNcF95eEFuUVVZUmhZOFN3dkdHa1A1T2lzWnJpMHc?oc=5",
+          "published": "2026-11-29T07:00:00+00:00"
+        },
+        {
+          "title": "Omaha-area ice skating rinks open for 2026 season - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53U0p0TGZTUFkxaTJzc2IzYTM1M3paTWJJbWFnZnFhQmo5UEhyWVR3TGtFbEdKM2NpRTd5aDRKcDlnOEJRRUlJYUVKeXpyOHgyUDIwQ19tY0lXY0lLdnlEYy1peUxvUTc4bldiY05OZkN3VFlLTkphTDh3?oc=5",
+          "published": "2026-11-29T01:36:00+00:00"
+        },
+        {
+          "title": "Giant panda Ran Ran arrives at Pairi Daiza zoo in Belgium - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNEX0lCenFmXy1rX21adkdWTlAxa3RvalZJa2hrWlRUbGM1dm9NWk5wdHN2OGV2UUtpeEtIa0tJLWlRX1N2QUd5SjNpckhmaWxpNjl0RjVqSDVjckIxSm80RE5CX010OGJIa2g2MldBekZpaHlPblMtMFFibG9NZFJnSXQ?oc=5",
+          "published": "2026-11-28T23:45:26+00:00"
+        },
+        {
+          "title": "Giant panda Ran Ran arrives at Pairi Daiza zoo in Belgium - Xinhua",
+          "domain": "english.news.cn",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HUG9ZNm5mcGtJZnozemNlcDZCSkQ1eW9QbWo2dHhVVjR1b1hENl9VTkxSLUM1NjIzMHpXcUtlbVBFbUdZUjNpT09aaEo3ZlVKTVZ6U0xOUlF1WFo3V0lJbFhUWEhtdGYwRWVFSXdKTU81ZHJUR1pVZkU0Nkk?oc=5",
+          "published": "2026-11-28T23:36:25+00:00"
+        },
+        {
+          "title": "San Diego Zoo Elephant ‘Sundzu’ expected to make full recovery after serious illness - FOX 5 San Diego & KUSI News",
+          "domain": "fox5sandiego.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1d5MG9GMzZHY3MzOXVBN050aF9FTFdxcGtRSFBWemdzeUhOWDVlNGlqdWtuaFZudzJNcmlNRzAwTnZueTBIaTZNVDQzS1E2UldZZlhRVnNWdmxuSTFFZldubDRlYWZ5bl9KLU5lRXBLVTZnbVZZSDNhNVMyQUwybXJWRGdRbndfeml6NWR30gGTAUFVX3lxTE9qSzlib3dpeWJjT3JZNG52MlRRTUZzX3IwZ2RLVWJsVl9VSDg2MjhiSXpwZG14cXV1T2NINFlWVTVILUhFcDVXckpIYU9ONGV3YXkwOEo0UnVUbmhlV3A4YjNrdW1QZkJweFpTZkp1OWg2aE9XbTAyei11S0VubkxKTHpWMFM5M1hLN05aY2R6MUJfTQ?oc=5",
+          "published": "2026-11-28T15:55:13+00:00"
+        },
+        {
+          "title": "Trespassing turkey booked in jail - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FSkpSUjRjU2dQMGpCNDdvVFU1TkdUdFc2TDc0WFFQb0dzbUVsTzFEWUVwdFZXYUxYUlg3dWh4eThWTWtPSHBuajhkdEVLbndPam9jZzNDYUFYemM2ZzhHNGVYLThxcnJ0VXpzWlJfeGZjVVY0UHg0NQ?oc=5",
+          "published": "2026-11-28T14:39:00+00:00"
+        },
+        {
+          "title": "Husker volleyball star Harper Murray to return for fifth season at Nebraska - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0EyU2NwY0pCTmJvZkFOdVhrSVhpeUZKWHExM0JFWXZIVGY0a1dyLXV0eFFwNnlieDZaeWtHbU1OQTU1eFVQQUNjQmYwRzhqakhDUm84V1U1Y1hnQllBS0VwV1Y5V1kxci1WZjU2a2laWUNtQXctYkhqRWtpWWp6RFZmU3VZSTZp?oc=5",
+          "published": "2026-11-28T21:10:36+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "free-original-window-sticker": {
+      "kind": "micro",
+      "title": "Les automobilistes peuvent obtenir gratuitement un autocollant de pare-brise d’origine",
+      "region": "États-Unis",
+      "summary": "Les automobilistes peuvent obtenir gratuitement un autocollant de pare-brise d’origine. KOIN et KTLA expliquent comment demander cet autocollant pour une voiture. Il s’agit d’une brève pratique et utile pour les propriétaires de véhicules. Il n’est question ici d’aucun grand conflit ni d’aucun événement majeur.",
+      "picture": "L’illustration montre un autocollant de pare-brise de voiture et un petit porte-clés. L’image met en avant un service simple et utile pour les conducteurs.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "How to get a free original window sticker for your car - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZl9JaUgxUk9lMmNBVEpBN2VnN0ZWbEVnUXkyUkQ3ckFRTW5XY0Q4YmtTR0NtbTRYVXk0d2hUWXl6X0xrYjhkRm9FQXY5Q1laRUtpN2l1US1KdFZjNE1pWDZtSDlWbmxvTmp0elRjanMwME9EakFOVGpYQUlnVmhlM2E3UUc3UzFpeWNzTU95ZkfSAZYBQVVfeXFMUDNUWUZnVVBsc2UzWjlneVhvek1kaWZ0TFBuV3BMT2gya2g0Z1lzN2FMMmVrQ1ZmRThIYVd4aFZQcnR3R0w0ZXAzRTBCcEV5VU4tNzV1aWxBdndYZjlncnY4dGNFYlhDQXpjY0Z0NExfbzlwVi1yTGJnczVrYVc1VExlTFdJR21DTUJ4VGI4dGVKWWlyUjNn?oc=5",
+          "published": "2026-11-28T16:02:13+00:00"
+        },
+        {
+          "title": "How to get a free original window sticker for your car - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS2RhTW11ZGtzU0dybmRLLUZmSlVkdGpTUTMxQXF3bEdtNGFtQzYtdVN4Ukt3ckk4dmVPZ1l5M0d6U3lxOTZWYS1WbGMyaTJWamUtSUNPdmNMM3JHcDNtM05qc1VRUVJFU2RrdFl1NFBRblduWkI4eUQ5T09UWG8ybTM3ZUFDaEpkMHEw0gGQAUFVX3lxTE9qa0JhbERvUWJtZVBxYzN3UHNNVUw1NklhdndVRU1lSEQ1MlFrZEIwWk9ldDVfZ01vY2V5V2x3Q2ZaSHd4eFlOMUNra2RlNlk2LWlOanJWYXdoaVBkaWxvSnFxVWtSV3FqWUpGM29GWnZKNzF5WHlTSDdWVWJXbmQ0c1plZ05pUmJ0MTE2NmdseQ?oc=5",
+          "published": "2026-11-28T16:00:40+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "epa-finds-no-contamination-after-detonation": {
+      "kind": "micro",
+      "title": "L’EPA ne constate pas d’augmentation de la pollution après la détonation d’anciens stocks",
+      "region": "États-Unis",
+      "summary": "L’EPA a indiqué qu’après la détonation par l’armée américaine d’un stock d’azoture de plomb dans l’Iowa, aucun signe d’augmentation de la pollution n’a été constaté. AP, Reuters et d’autres médias rapportent que les tests de l’eau n’ont pas révélé de dépassement des niveaux de plomb dans les sources d’eau potable. L’événement est présenté comme un contrôle de sécurité environnementale après une explosion maîtrisée d’un matériau dangereux. C’est une brève réglementaire courte mais importante.",
+      "picture": "À côté d’un verre d’eau repose un panneau d’avertissement. C’est l’image d’un contrôle de sécurité et de l’absence de contamination après l’explosion.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 8,
+      "articles": [
+        {
+          "title": "В Эдмонтоне были готовы провести МЧМ и в случае допуска российских хоккеистов",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/sport/28366303",
+          "published": "2026-11-29T09:37:16+00:00"
+        },
+        {
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5",
+          "published": "2026-11-29T01:41:00+00:00"
+        },
+        {
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1NTTDUwWFZRak95SU9BNTI4MTFQRFdnV2dZQllvcHIteHFPUFBqSkRkVjRjU21UQkpwbWpsUzViNHo2SVg1MFVBd0RmWTZUQmpKb25aZEZQZzVzeS1mc1dJelo4ZDc3c1loT0xXWjlpeEdfZ1o2WmViV2l0UkVwUEl1WGNoeHJhcmlDYzdrd0ltRjBaQjhDT3FwMHhrcTdaVTNjX0xScGFIMm9yWnA3eg?oc=5",
+          "published": "2026-11-28T23:19:00+00:00"
+        },
+        {
+          "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
+          "published": "2026-11-28T19:49:32+00:00"
+        },
+        {
+          "title": "No elevated lead levels in drinking water near Iowa detonation, EPA says - FOX 32 Chicago",
+          "domain": "fox32chicago.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXZmc0Q4aTR5UFJWRk1jRzVoVzgyTHlWYUxWUHZQSldtV1ZhbG9HY3VVMkxveXFrRlBJM3NpcGFXUlE0NGRMZXBSZjRsNVgycDB1MExNN2pXZV9QZlB0RVBXalpmZ0EtZnFhN2d6MFk2R0dYVk9XTTVIb2xLV0EwTV9fdTZHOHhh?oc=5",
+          "published": "2026-11-28T19:44:05+00:00"
+        },
+        {
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX2lXVWFzd1UybW1Dd1NNbXVTLWhGcEEzVUN0WU5GNUptYmFHM2k5NDdHMnVkel81WEVsb1E1enpfYW5tRTNNQkpwN3dfRHVpRGp0ekpCeUxyUi12UnVqZDdNN1RXRWZNRE1VTS1ndXA0YVNZYURkcEN0cHQ5RWxvUUJ1QndJWTRtWEhFcEZNN2lGN05QZXlnZ1U2emI2V0IwOGJMa3AyUGNyNWViUG04WE16Vk1wbUpvZkNUQTVFTdIBxAFBVV95cUxNWTJDbzlQZ0Z6X041QmpjOE8wSUZZS0kyZG5ENlkxOHo0T1F2YXdkdWZJVllxSlJwaVhWMDZjejV6UkpEOEZCSHhBZHBWbW41cFpzQUR6ZXllRko1ZlZDX3FMY1VpNVZKemh6LUVkMXhFZDJqTlVENE1abmRRTDdwa1RwMy1YV0E4WDM4bHJrRmZLQVBrY3E0RXhDNG9oalU2T2NkRXRHb2pwbFVIZU96aHJMZWF3WmducTdyM0ozS1QzY3FZ?oc=5",
+          "published": "2026-11-28T17:33:55+00:00"
+        },
+        {
+          "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+          "published": "2026-11-28T16:42:51+00:00"
+        },
+        {
+          "title": "No drinking water contamination detected after Iowa lead detonation: EPA - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDdMaE9MU2dRdm5SRmUwMkQySHpwc3Bvc0hOelhyenhlM0Y5WmJBQXVJVXY3d1RPeVVmdE9pTVRTc1M0Z084TnNTTC1GYnJ6SWJkUnRKSUVpem5QSHNOeEtqZU91RWlSb1JyRVJpeFNNOVhiaUYyWVAxYXhYeE9hZUgtUzd1bEtKMUZnQWRxSXB6VnZEeGJmWHV3dVowVVMtUXRvemU1a056TGvSAbABQVVfeXFMUFZOMTNuTGRfTUM1Q3B6VjFxcTVUUU9tUy1sX01fSU9hQ0dNRDlTZDNSbmRfS29WSmNEWlZrSnFTbFFEMXdXc3FIS2Q2cURnTEl3UUt4M05tT3NKVEhpSjdNZ1ptLXlWTnVKWUU4QUZoVFN5NjcycUs0bUpoblctLXRvZHhPckNGcWNxV3BIV2M2QVhhTlcwcE1Qam45NE1OWVE5WmpMMC1CeVZOTXQyTnc?oc=5",
+          "published": "2026-11-28T15:37:30+00:00"
+        },
+        {
+          "title": "At least 9 reported killed across Ukraine as Russia downs near-record number of drones - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaHFSSVlQQUxEcWlZNVotc2lyUHhaOWhRdEhtQnR2R3hFemhWaWNTWmZJV2pBeU5zbTljZ0ZIamVOeFhaaFlPOUdRUmgtVmVaemdpb0NJQ3ZxNzJjZ3pVckpfVFpUYVpaSUNIMzhOR3J6dXc4TjhQeWNTQXpoaXF6WUlpOVhzTVlpZE9OVnR4VGZaY21KOFd4aUo2Q3c0Y0hEY0VDY24wam9GSVRCQ3gxbl9XdVZ3d2NLcE1MTWtfUkl2ZDJWN3lQWG1IZ3hfZ9IB0wFBVV95cUxNSjAxZDhhXzRpazdOLUlDTGktVVJwZWRLLXNqNlJuM2NvSmZISzNvS3hUWERBSEtWbk5PRTNESWZ5dHZHQkZZWW5DOVlZQ2hYVkFBQWwyRVFXNjEta0t0S3pGdHFKMnN0R1JUZHFHSW1uYzByVUx4a0owRjBfb1pCcVB5Q29RVW9GZVFZVW9CbnVnS0x6ODdmalZIZ3lzSElFX2VONWcwaFdZVVhJTEdjMGZVcGhsc1RFdWZYSVM5SElaWVZrQkRhZ0xRcEJyQ1B0SFlr?oc=5",
+          "published": "2026-11-28T16:52:43+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      }
+    },
+    "earthquake-rattles-los-angeles-area": {
+      "kind": "micro",
+      "title": "Un séisme et des répliques secouent de nouveau la région de Los Angeles",
+      "region": "États-Unis",
+      "summary": "Un séisme de magnitude 5,0 a frappé le sud de la Californie dans la matinée, suivi de dizaines de répliques. AP, CNBC, le Los Angeles Times et d’autres indiquent qu’aucun dégât important ni blessé n’a été signalé immédiatement. Dans un article, il est question de plus de 40 répliques dans la région de Los Angeles, dans un autre de plus de 90. L’événement a suscité une réaction marquée, notamment l’interruption d’un atterrissage à LAX.",
+      "picture": "Une fissure traverse le trottoir, tandis qu’une tasse de café tremble à côté. L’image montre le choc soudain et ses conséquences quotidiennes pour la ville.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 18,
+      "articles": [
+        {
+          "title": "Live updates: 5.0 magnitude quake near Manhattan Beach. Over 90 aftershocks rattle SoCal, USGS says - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5",
+          "published": "2026-11-29T07:36:00+00:00"
+        },
+        {
+          "title": "Top Stories: WKYT News at 6:00 PM (11/28/2026) - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUxrZVl3cnJVcGFzWV9HOVNfOHREZGEzaS1TM0lpelR5RWIyam1CaV9oMm00YnJKdzlYdFV2eG5Zd0o5RUNSQjBSa3dtN1NwYThZVnlrZXJBYlFlc0hzak4tVm9sMl9OamZYT0Z2SVM5d2tSTWVFcDRzckx0R0VQX2Vn?oc=5",
+          "published": "2026-11-29T02:17:00+00:00"
+        },
+        {
+          "title": "California rocked by 5 magnitude earthquake, USGS says; no injuries reported - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSGF3UUxhUEFWQjZkbkNUYXduWnc2THh5Z3RCOHpxOHlQZDdJV0JjakZiQjZ2Nkhhei1yWDNZeDl4UnNVSzUxY0RwM2ZhMEwtTDB2ZU5rS0drUUxKVHM2MzBFME42R3hTNklVY1o4a3MyNmxITTRFcjl1NmZWVEZ5YmE4bjZWeG1BT0JqYjFwSmw1UURNejhWZlVtbHMzTlpDRTRRMTR0Z1VMRkgtQXUxM19kRG5nTDI1NXZmc2pHaHVoWDdoTUJ5U0xERHJpRS1XdmFvWXIxUEwxRWFxRGVUUFNDYzc1eDFpZkpz?oc=5",
+          "published": "2026-11-29T01:12:00+00:00"
+        },
+        {
+          "title": "Watch: Flight aborts landing at LAX due to earthquake",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T00:15:37+00:00"
+        },
+        {
+          "title": "Lincoln authorities conduct death investigation after man found dead on UNL campus - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkFzOU5rdm91WTVsWmdSQTQxc1c4YTFULTRnbWlDYU41R09kbzRrcy1hUHRJYjJZZDNESWVjRV8tZzF4NHk1ZlptV2tKZjExdDN6QUIyVHdWZ3NYaGdLdmhKVFQ2REtVeDFOVHVLdkZmd3M0czRrUGR2Nmp6YVdnVjJqdElYSUNiM0lnY2FB?oc=5",
+          "published": "2026-11-29T00:13:00+00:00"
+        },
+        {
+          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "published": "2026-11-29T00:12:00+00:00"
+        },
+        {
+          "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN043anB0V2VFMldfaXFReUhVdFNiTnhzbDBGM3MtQXlyMXVhdkVmTUZrd0c2QVdsMWpxV1pHZlNjaE1HYkhkX3Fpd2tERmhkanI5QXF0amw5aHV2cEFlSTZ0X1pMMTBBMDJHRTlBS2xEd3FvaDk2Y1Z1Zi01S2Y2ZmtYLUhsSVJEMDJZMWQwaEZtbEE?oc=5",
+          "published": "2026-11-29T00:08:00+00:00"
+        },
+        {
+          "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock - Los Angeles Times",
+          "domain": "latimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Z3pOaFg3cENvUVEzQVRtdzNZemVBWnIwOEhnOWlidVJTQ3lweWN1UXBKMElZUUs0SDR0bjZtRUZ0djM5bEIxcEV3ZVhhZ3Eybm91VHRuYUJHR3h6Vjk2aHExVmRydlFpemFESGMwZC1zb1R0bGJTbkxB?oc=5",
+          "published": "2026-11-28T23:38:00+00:00"
+        },
+        {
+          "title": "Earthquake, multiple aftershocks rattle Los Angeles - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0ZnA3cU1sajBSZUZGd2xPV0xTZFBrMm5xM2JBOHh0Z1hoYTVrVmtrZWRLcnpMM1RibTQwWTRrVnRZSGEzYnluRG1SbFpzRjBtY2hvY0tTdDB2Y3hEMnRrU19DdUl4V05iNWw5U3dUNU1hbXRRdjRXTWxQVnVyZw?oc=5",
+          "published": "2026-11-28T22:22:58+00:00"
+        },
+        {
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1WTNIeXN6M2xIbjQyOUU1LVZDR2x5dnhJTFJWWEpiTEQ4MVRDdVR1QXdLdjhVSXpzdF9abjYxSGFaVGI5Y3l5aFhBTFloeF90MkZBcS1wRG1fYnNTQUlabnhDV3VReEY1R0lpQkxKd0lEZUN0WngwMlR30gF_QVVfeXFMUEhTZzU0a0pfdXpXaEpEakxsR0pwbUQ4XzNFcXprcy1IZlV1VUhVYnVic0pCTUhlZDlVRFdHa0V0NDgwZmVqeUE0ZEVOOHJ4bG9uRVJsenVPVG0xaXpOblhQcHNneUtFVmJRUzNHX0wxMUVPRGNJeTRjckpLaU5SQQ?oc=5",
+          "published": "2026-11-28T22:06:55+00:00"
+        },
+        {
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
+          "published": "2026-11-28T21:35:00+00:00"
+        },
+        {
+          "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush - Fox News",
+          "domain": "foxnews.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3RkRTlqbTZuR0pWZng4UkRuR1hrdW54b0dKU19iVkdWYmV1Z3JQdHRhSDc5SXhIMklUZ3BMaTJhazNlV2NMZ2ZmbDZkc1Rrc0phQVk2QnREYkhsU3NrT3dOdXd0a0YyZkV2MkxER19qVk5DWGY4WWl1dUlIb2tIQVIwQXE0aHZhX0s0V1RRekIzSWx2ek91Y0tuYk9GRlZpVE9LOUFfR251M3hsZ0FOM25WTDZYdjJnQXhUNUxiS0VjR2JR0gHKAUFVX3lxTFAwcFNjTFV2TjRQSXpkdW4yR05pMnhNMHBhN3JoUTNGcWR1MDhYTjQtS3hPbnRqSlZfejJmeTQ1SkxUelBZUVpnWEJZNDZBZ2ZXX2w1THNmX2FzMHl6MXNqTElFOGdKaXFpNkFyOWlkcG9hQi1tRi1aY3k2djEwbzdWTFA3S25PSm9jRnNsck83RUxGWU9MTjhxeWZTOGNpTkQzb0ZtcHhmb1kwSktJWU5rRTE3c0FuTU5DR3E2cHhGYVRxVmhaYl9KY1E?oc=5",
+          "published": "2026-11-28T21:23:30+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "trespassing-turkey-booked": {
+      "kind": "micro",
+      "title": "La police «arrête» avec humour une dinde égarée sur une fête",
+      "region": "États-Unis",
+      "summary": "Une dinde égarée sur une fête a été “arrêtée” et “placée” en garde à vue sur le ton de la plaisanterie. WLOX et d’autres médias locaux présentent l’affaire comme un épisode festif amusant lié à la parade et à d’autres événements de Thanksgiving. Il s’agit d’une brève légère et humoristique, sans contenu sérieux.",
+      "picture": "Une dinde se tient derrière de petites barreaux de prison. C’est une image facétieuse d’une “arrestation” festive et d’une blague de ville.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Parade balloons line up for the Macy's Thanksgiving parade - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWl9tU0RwclJMVVlLQlB3NVhkTDU0eWZieW5EY05Sck5KVzF1SEN0TDZ2YngzQjhpN3lUbXVTOVZRdkJrZnpXRzZ6LTh1cEhzY0Y3Z1JTekRqeTJIanBQYjlzSVY2TDJMc21mNE9QenlIaTNsS0FBeHVQRUlMNTFrc3NmNjM1X01YMTJQN3dYMHNOU09RS1BRbnFjajFhNHk0dHJlRmMxOA?oc=5",
+          "published": "2026-11-28T16:38:00+00:00"
+        },
+        {
+          "title": "Macy’s Thanksgiving Day Parade 2026: See all the stars at the 100th annual celebration - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVY5WGhrbnJrYVEyaFFtd25Gck5BM2lpUnhjNnRTVENoS1BObWV2YnBTNjlidU5pMjB4a084ZkFfRVVlWDBxYWF1eW8xTkZoNXJITURxV2dxcThYRVdRdW5vVVItUFJaYldjSXI0cjlZODE4VmNNSDhGdmtJR0RSRy1CZGlNbnQtWHd1ZnZ2WURzOHRpMTN5QXFJZkwtaWNjSWpIUjJRX2dxdm1JSnNMUlllR0VkMHlydmJ5eFhWX2o?oc=5",
+          "published": "2026-11-28T15:17:00+00:00"
+        },
+        {
+          "title": "Trespassing turkey booked in jail - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FSkpSUjRjU2dQMGpCNDdvVFU1TkdUdFc2TDc0WFFQb0dzbUVsTzFEWUVwdFZXYUxYUlg3dWh4eThWTWtPSHBuajhkdEVLbndPam9jZzNDYUFYemM2ZzhHNGVYLThxcnJ0VXpzWlJfeGZjVVY0UHg0NQ?oc=5",
+          "published": "2026-11-28T14:39:00+00:00"
+        },
+        {
+          "title": "Here’s Why Some Singers Lip-Sync at the Macy’s Thanksgiving Day Parade - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KelNLQm9aZW1nNGtyRktZc0Y2WXV5Q3VxWFpKRHoxdm1YV2xYeF9xQXpXbmRaekxaUVI1emlfUzBoWWRONk5SN1hRWWxQbjAtNnlyNGJ5bE5LUnFDcUNGTGlSZHNhWjJRazhOY1VEczNWNVJsQUxSaHZYWllpV00?oc=5",
+          "published": "2026-11-28T13:45:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "beach-boys-mike-love-dies": {
+      "kind": "micro",
+      "title": "Mike Love, cofondateur des Beach Boys, est mort",
+      "region": "États-Unis",
+      "summary": "Mike Love, cofondateur et chanteur des Beach Boys, est mort à l’âge de 85 ans. AP, Reuters, NPR, ABC News et d’autres rappellent qu’il a contribué à créer le groupe et a interprété ou coécrit des succès comme Surfin’ USA, California Girls et Kokomo. Selon les médias, il est présenté tantôt comme cofondateur, tantôt comme la voix principale du groupe. C’est une nouvelle importante sur la mort d’un musicien qui a marqué la pop music.",
+      "picture": "L’image montre un vieux micro et une guitare de plage. C’est le symbole de la voix des Beach Boys et du son estival associé à Mike Love.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 18,
+      "articles": [
+        {
+          "title": "US musician and Beach Boys co-founder Mike Love dies aged 85 - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTWxZQloxZ3VMVzI0ZnBkenVaYzMxOWNQaUVjMXh5YXlaUVZkWko4ZHIzSDZkblZBTGhSa3JOZGg3XzNIWGh4X09DTEZYVDctdTBLcHBfSUkzRmxSZlVyUnZtaVZxS21PaGQ4SldXOFRCQUY5RElYVEtBdzV1dEQ0SDlXV1Z0Sm9YWHFPUGkxcXFmTnhNSnBQTmpKNzRLdDA1?oc=5",
+          "published": "2026-11-29T09:56:47+00:00"
+        },
+        {
+          "title": "Mike Love, whose voice helped define the sound of summer, dies at 85",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
+          "published": "2026-11-29T09:29:48+00:00"
+        },
+        {
+          "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+          "published": "2026-11-29T08:10:55+00:00"
+        },
+        {
+          "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+          "published": "2026-11-29T07:07:32+00:00"
+        },
+        {
+          "title": "Умер Майк Лав — один из основателей группы The Beach Boys",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/29/umer-mayk-lav-odin-iz-osnovateley-gruppy-the-beach-boys",
+          "published": "2026-11-29T06:47:44+00:00"
+        },
+        {
+          "title": "Beach Boys co-founder Mike Love dies aged 85 - NPR",
+          "domain": "npr.org",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2ZLaWlIUl9Rd0ZKZ1V6T0p1WjlHZXZEMGdHNHZrTXRxc2VaRUNlV0tPbUl3ak9yWW5UWDBDVTRLNUw1T1hwem1JM3BYaUdzWnFhMkxnbDJMclpRaTV0enlvYV9DVklOUjFTREJ4NzlkOVgtb0s4QXlhb3VFQ0ZfOHpCZGdkWGpmbGc5RzhrMA?oc=5",
+          "published": "2026-11-29T06:29:30+00:00"
+        },
+        {
+          "title": "Mike Love, voice of the Beach Boys and co-founder, dies at 85 - USA Today",
+          "domain": "usatoday.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEp6dUtmczlaS1ZoMnVKRUZHUUZyUWlhNExhQmYzY0Zab0FDYXhqcGx6SjZhdEpra18xMlk2VUFtaFFvMzl5RTFNQkVXQzJVejROakpCZUVxTjZQdElQSkViY0tSVk1DVmJSSmxtMHVXMzlGWTMzSE5ienVhLUV0bFBzME5NcU92bHBtaGhHek1mSTNIMjRPNURtakRUZnd4M2IzNUNCZXh3Q3N5UFYyZnJmbWlKMk0?oc=5",
+          "published": "2026-11-29T06:23:00+00:00"
+        },
+        {
+          "title": "Mike Love, founding member of The Beach Boys, dies at 85 - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXg0RnBFbmVQZDNHaktTSDgyZHVTaE5rVGQ4SlBDT0dINU9QcnFuRzdfX0Q5blZlS1RsLUgzUFM5Vk5aX0hISDQ3NnBhZy0tdUZWZVJnSTA3ZzZVTkoxcnNOcm1ZaGFVeTBfWlg0RHItZDUwZ3VyN3NWN051elN0Y3hvcnlJUHRMSFRaLVFNQnRDY0xsOG1oX3FuUdIBoAFBVV95cUxNWXhkZU00elBfWks1bFVjM25FcVRjQzg3d2tmMi04U3JiRkR2MkF2MEdGbFJmR28zM1NxblRfQWROVzBKb3VqVDdkNG1wenZKSEZzakdHVjBUSGlRQkVzYlZZQk9QQ0J0YTFvWTZiSzhtRDFSVzF0RFZHZl81emNGME5NaW5RSmlha2JLbWNOS0VOR3hwdVFGTHM2cURRd3dJ?oc=5",
+          "published": "2026-11-29T05:59:08+00:00"
+        },
+        {
+          "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ?oc=5",
+          "published": "2026-11-29T05:37:00+00:00"
+        },
+        {
+          "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVNNSk9FNkMwMFZlTmMwTkhIcXpZSWNtUUVIN2ctWEx1U2JHRXlsNDByLTB3U3VYNERaVmhyT0IwWExaODUwTHV0VGQwa1oxSWM0a2RWTWpfU3VvMFdvam0tRUdDSDVfUnV6REZMTjZJN0NnOEJab3Z2ckVFblA4VW1oOHBkd09lTlFsUGJxVFdpa0dpaWg1TXdCUDZ2NFVGNTVNZUVGU1ctMkF1d3dYTllaTVBSOVFENjBsQW43ejN0NWotR0J0b29uYmI?oc=5",
+          "published": "2026-11-29T05:25:55+00:00"
+        },
+        {
+          "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5",
+          "published": "2026-11-29T05:13:00+00:00"
+        },
+        {
+          "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFJsc1lJTnpkS3JIY3Vjc0x3MTZkRHZFR0U3WTJOcExubFV2WkRyWGJyR0lUZG9KWlZWWHBZRXE4Sk5mOXc4VjNJM2xvNzg3Y3dUWVNLQWRrcjJFUkdDVnFlZWZ0ZUE4Z3B3d1kyVzZ6VlZDdXBkM2Z4MTRnd0VBR0V2am5PUjBXOWlsc2x3ZWlqR2VwUURtejhLME5ncVhpZjg4ejdMdmhnOFROeXpsV2dSSWl1a1BwRURWTVFjY3RiMFdZUVk5NNIBzgFBVV95cUxOb0JqUkVVWkZWT2pyck8yVHRhNFgxLVQwMFQxU29GMU9SRFBwZy1XNjF4ZDVGNWFUMm5vbUlwUEJkOWU3Wlp3RDRvbGNvYlhkNVJlOEZJX083SGFxWkRhUTZoMndwV3NNSjFLUm5ZblVHanhQRUlmQnVwTVF3VjdXaktZcUtVMG5FRFJqMEp5QjJYQ1dIMzZZaG1BeHJHNmtKeU1zS0xLaVhlWExVcDJiS280TFV1VzlKSVpLZTJ6dWRxVTZyeWp2bmFRMEVCdw?oc=5",
+          "published": "2026-11-29T04:54:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "cab-bearcats-and-byu-game-day": {
+      "kind": "micro",
+      "title": "Les supporters suivent des dénouements spectaculaires du football universitaire",
+      "region": "États-Unis",
+      "summary": "Cette sélection porte sur des résultats tendus et spectaculaires du football universitaire. On y trouve la victoire d’Auburn sur Alabama, celles d’Indiana et de Utah State, ainsi que la défaite de Cincinnati face à BYU et d’autres résultats de la Rivalry Week. Les journalistes décrivent ces fins de match comme des combats, des remontées et de grandes victoires qui influencent le classement du tournoi. C’est un bloc sportif centré sur une journée de match importante.",
+      "picture": "Un casque de football est entouré de confettis. L’image évoque une journée bruyante de football universitaire, avec victoires, défaites et finale festive.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 17,
+      "articles": [
+        {
+          "title": "Auburn beats No. 6 Alabama 30-23 and potentially knocks the Crimson Tide out of the CFP - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakFCM09IOG9vRkc3bFBOMWpKWERZbmZ1emJlUnVhbjl5c1pxV2dMZzJXOGxzLUxXZlNMdlRiOUZqUTRjZFUtbWdlaXc0bHB2VzhCcTVKeUlCc1E0VmlBQUpsUFRPXy1HQ0ZpOXpsOXFxNXRjbnJ1Y2s3dTlyTml4WTYwblRTdVZpZDQyZl91T1ZPZVhJVzM1NF9oTlBwUjJOdXh4TW9mZEVSdlppdVZ0THB3QXJXQU1ZOWY1UVRJYw?oc=5",
+          "published": "2026-11-29T10:27:05+00:00"
+        },
+        {
+          "title": "Utah State holds off Texas State 37-31 in season finale - CBS Sports",
+          "domain": "cbssports.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXh3aTFyRml3U3Fla2lPY1FGUzVrX1cxa3RObDNweWl2dkx4cko1cmZBYjVWQnBqNzcwNHRtOTdKbTFhV3NkWDZlYjVhOWRUdGxGUy1mVGxsMk45enE0RDdTVHhfQ3lRX2VFZ1NubXlNRnZoQm1BVnkzLWl5aG5YTFNfR2s5MjBEUG5Eall5YzFUTUhweWFyOTNVZnZSWUxYSHNESkhGVQ?oc=5",
+          "published": "2026-11-29T06:43:00+00:00"
+        },
+        {
+          "title": "No. 12 Indiana gets the breaks it needs to survive the waiting game and return to Big Ten title game - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmpNZXBhLUpQdzBfbVZaZkd5Y0RIaFJEYjNEd1JhdjUtMk9OcXFINlJJeGhRd21qM0V4bXZGb3pGYklmV2FPUW1Yd2tSRl9CZlVvSzFBQ0FWMXNnNlJoQ0FBem1DUEJ2bVNUbG10ZGRSRExZUmNiWDhhNU1Cb2VRaWJXQUotYWExQjRtM2xXdURpZzRNckNRdlRhX0hLMFNxcG5vSGJGeTc0Q1o3SllLenljcldEbkhCOWRUS3N3d3RFOTE4WENhQzF5SjNrTi0zYUZV0gHYAUFVX3lxTE42S3pQNWRnMy1LWGxQdEZWVUVrMFR5NVlRNTV0aS1lRkFvR1dJWTVnajk5Q2xVRlNXVkdqNzBBS241UzJZZGJkM0YtaFJvblpya1J3V2l5QlYzd1drWnZjaTVmVFFmbE12RzlMdGZOMEZ4U0xkdHgtZlo3U2dybTVBY3Q3X2kwdFE1OXUyUjdRT2MxT3Rac0c3V2EtaWRBQVZFcWlNWE9jcTNiWHktWktZMzlfMzhHZWozZjRpWGVoQU4zRndzVm1pQjVvZ3F0Ujh2dXR0dnUzLQ?oc=5",
+          "published": "2026-11-29T05:37:44+00:00"
+        },
+        {
+          "title": "No. 12 Indiana gets the breaks it needs to survive the waiting game and return to Big Ten title game - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0I2TzBJTGZhNzRPTWpOemZ0MmhEZk1Vc2tfUnlkNFhWZTgzelNaVExlN0wtTk9XQ1lRSTdtSldUcWZRSHp2VnJ4Zk1pcUV0akhyN1dtUlZzcEpFN0V1M3pUcGF4SXJfby1jVkY2MmtLM2YtbjRSY1pfOE03RkdtZ3A5aVpXX2k3MmtTTGlRQ3VKMXVhUEYyUFVSaDNOMUxWdS0xcEw3Z01mdlRQWGt1ZXJ3UXh0S09RUlFrUC1kRzd1XzI1X092ekVQWkhPX0NkRm9pcmJacUvSAd4BQVVfeXFMTzRZUWVMR3JWN3I0dzFzSUc1aktnemtJVUNHeWZyTWozeWx6dGJIUjBqUkZhWlV0Q0NaQnBRNGFJU29WYTUwOEg2M3JjdnVBTXpzSWoza2Zmd1lKOE9iRVp2ZVhMZHQzUlhZNE41RDJPbW1kdmxMLUlNVUxmZDBCSVVVYjMwbXJ5YnVSRGZ4dzNjQ3c2eWh3NXRLQ3diWEE4TUdhTGVPazUxYjBTRHNkQXBMVlNvczItbl82YjA2MVdGOGxucU80ZmlJQ0Y4S0V6TkZzbS1EMUFSQmZzd0VR?oc=5",
+          "published": "2026-11-29T05:37:44+00:00"
+        },
+        {
+          "title": "REACTION: Indiana ROUTES Purdue Again! | Hoosiers Can STILL Make the CFP?! - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQOEt3QVZGRUFoX1phWnFYdWU2WVdYZ1JxY2JmeENfUjd0VkZpQXZOM1NhWTRjUll5d2FhR1c2R3YyZ0RJWEhtMVVBVFdjcENxeUNIamJITzZXZjQ2aUxSWkQ2N0QtMWRBVjNuQkVSMHB3Q2NDRkFqR3hpLV95M2VuWV9ndE8wVHY5WDVRTlNONUNnQ1NXY0h6ZlRuNWVXSE1EUzlYV0RfSWUyN25wSXBUNmFvbEJ3QzVaWnk2Zk00T2g1dXNsZ2M4NDRpZ3dkWVFLaFN6Wml6SmF2aGt3R2d6aG1feEFqZ0MwZXhFaXJ2ZzdQd053MzEzdEU1WVRBN050eTJzMlYzVDZLdw?oc=5",
+          "published": "2026-11-29T05:30:00+00:00"
+        },
+        {
+          "title": "13th annual Lighthouse Classic kicks off in Corinth - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHFWbjdUM0lqZkQ3dVBvMVBCbkJaNXl3MGtIXzJvSzRNd3dGa1g5LVY5aGMxd1BPNHVvYmpCRXk2c19GMWRVZXpLVnI0bzVDVTg2Z0VMbFhIVGJycXJ1aUo2QVVXc3k4SlVKb18xdVNsbThPVDJRZkN1bE1lbk1rNjZ2OWQyN1N6NHI5N21samU?oc=5",
+          "published": "2026-11-29T05:17:00+00:00"
+        },
+        {
+          "title": "Brawls and blowouts: Rivalry Week 2026 was filled with exciting matchups - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnktMzhqU280dXBZcTMzcHB5ZzFfZ2Q0YV92RmE3N1JjNVNlQmoxaDUyUDJPZVhEb2V2d3lpYnRxazV2WW8zMDZFLWthSmZiWVJtYjl5Yjc5XzZRTHZ6R2lzNlk5UHQtTW5GbGZFZVpEeDFaNS0wRlNLX0p2MGctNkdFTmpKY0JZa1Z6bmNZUTg?oc=5",
+          "published": "2026-11-29T05:03:00+00:00"
+        },
+        {
+          "title": "‘The Rookie’ Star Eric Winter Calls Out Fans Who ‘Blur the Lines’ Between Show and Real Life - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV09xZVpoOFBESnFvMTJWd1B1b1pKelA5QlF4NGlVLWFsZHNCODR6LTk3OGFkWHFZWTZkRkdhMTA1aUNLdjctNHUwdy1JSzUtV1lMSWxnUGl2YVVxcC1YVXJ0eTRxNFhfMy1ucWl2RE5rR29VcE9Jc2ZHSTJuNDdjQXBveFBuZXdzdDE1UmNWUC1taXRKZTQtUHdUeGFuRlVLMjlUZ3JrWkplZzJBeTB1dWhMTWFUeE9qamROTW1NSVpSVWNpUnc?oc=5",
+          "published": "2026-11-29T02:38:41+00:00"
+        },
+        {
+          "title": "Cincinnati beats Nashville to sweep Supporter's Shield winners in first-round series - WCPO 9 Cincinnati",
+          "domain": "wcpo.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFVQRmlOVjhBeU5SVUJqTDRvUFJKbDdORDlfWXhzbFdUenBYMWJwSnVoUDVPTmJkcUl1WUhmMFo0cjhIR2V2Z2dfQTN3OWdVei1CbmxsbkJzMDdPZXROaDV4NmNUZnVfc1pIWEt0ckxfRk5hTkx4LWpjVDU4Ykpya2FCeC13UmJ6REV6MG1mblFtdFpBeDZteUxZczhoR05SaTFlcmR5cVhpZXA0c1Z0c0FkWmpqdGRhUE1fNQ?oc=5",
+          "published": "2026-11-29T02:26:54+00:00"
+        },
+        {
+          "title": "Instant grades from Cincinnati Bearcats loss at No. 11 BYU - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0c1cFJUMmF4QnRUZ3dJcTQ1NTA1QWJSQUxfMmcwNUhoaG05azNGRWx4ZDJPai0tWk5iOUVkamh6ZXFVM1pnb1R2SnNlQjE5eTJWX1FaMGNKWHNZVm1JNUdvNWdzVGlEZThwMmF3NXZ1aFFoYkc0OE1TOHFaUUZ6YjNzZVM0eW9aZjh1akR1SzVzelFCOUQwc2tlWE15bXA1dzFiNEVRWVllYkZrS0UyZFJEQ1lXTUhuNHc5MkxpUUcwVkk4MXl1RWZTV01ZNjdYanRUTndmeE4?oc=5",
+          "published": "2026-11-29T02:24:00+00:00"
+        },
+        {
+          "title": "5.0 magnitude earthquake in Los Angeles is a warning for Portland area - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWkwZXliQnFLVW9WTndUUTVCbWVEVXRUR2FFT25pWjFnVUM4REtHMlNXdXBBRjNEWmtrOTlmSWR0WWd5S2pHaUdMTjNYMlFDR3Z0MTZmRjh1T2ZwbXhMQnR5TnpJZU5PWTk1UDQ4Q3I0aGJxb3NEbmtEeEdBaUNFT3NBTkV1Z1dIdTRuOXh3dXRKSzJhQTR5RnpGSjhWYjRjM3EyOUpIb1hHZXc?oc=5",
+          "published": "2026-11-29T02:06:53+00:00"
+        },
+        {
+          "title": "Pearman’s 1-yard TD pass to Wesco with 2 seconds left lifts Clemson to 21-17 win over South Carolina - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVk9DdXMwcjZHRnNRUTFsOTRSdTdmS3M4TkxyZ3FjcU9veGFfRDdqaml0amEwaGE5SE01RWFrQU0tQ0VfRmYyZEY4Mk9MLURieWF0SVRTakdBdFlUNHJ2ZjhqMTA3NEs0MTBhYlpodnNYQTFzMXh4SjBoelFJYlVXRUNyRmtFTlNwVVpIWlBqZ01ka1c3STNfa2EwSk15djNNREhuTjk2eVZJTTJtbUxUQkR1SU1yMGJuTWY1bV83dUxPTXZGMHhOQjlzdndRNnFuRFNUU3k4TFVTZDFkLS1F0gHfAUFVX3lxTE9WT0N1czByNkdGc1FRMWw5NFJ1N2ZLczhOTHJncWNxT294YV9EN2pqaXRqYTBoYTlITTVFYWtBTS1DRV9GZjJkRjgyT0wtRGJ5YXRJVFNqR0F0WVQ0cnZmOGoxMDc0SzQxMGFiWmh2c1hBMXMxeHhKMGh6UUliVVdFQ3JGa0VOU3BVWkhaUGpnTWRrVzdJM19rYTBKTXl2M01ESG5OOTZ5VklNMm1tTFRCRHVJTXIwYm5NZjVtXzd1TE9NdkYweE5COXN2d1E2cW5EU1RTeThMVVNkMWQtLUU?oc=5",
+          "published": "2026-11-29T00:37:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    }
+  }
+}
