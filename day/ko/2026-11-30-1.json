@@ -1,0 +1,1790 @@
+{
+  "key": "2026-11-30-1",
+  "date": "2026-11-30",
+  "image": "img/2026-11-30-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "south-africa-local-power-shift": {
+      "kind": "major",
+      "title": "아프리카에서는 남아공에서 수단까지 선거와 시위, 그리고 정권 교체가 이어지고 있다",
+      "region": "아프리카",
+      "summary": "이곳의 사건 주제는 기사들로 확인되지 않는다. 이 묶음에는 남아공과 수단의 선거, 시위, 정권 교체에 관한 자료가 없다. 제공된 보도들 가운데 관련이 있는 것은 건축, 복권, 포커, 건설 현장, 가젯, 파키스탄 총리의 러시아 방문, 부에노스아이레스의 개 축제 등 전혀 다른 주제뿐이다. 따라서 이 자료들만으로는 제시된 사건을 복원할 수 없다.",
+      "picture": "그림에는 하나의 나무 아래 줄지어 선 투표함과 바뀌는 여러 국기가 함께 보인다. 이 이미지는 정권 교체와 여러 나라에서 이어지는 정치적 흐름을 암시한다.",
+      "mentions": 100,
+      "significance": 78,
+      "velocity": 87,
+      "domain_count": 141,
+      "articles": [
+        {
+          "title": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
+          "domain": "dezeen.com",
+          "url": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous/",
+          "published": "2026-11-30T11:00:00+00:00"
+        },
+        {
+          "title": "CONTEST: GLOW Holiday Festival Ticket Giveaway - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUxGd2N6OVBpdkN4SWhwOEVSdlFuUE5lYVVaZzZfalJyXzhGVlNuOURXWGkwaERrRGVoQzd1TTRlaFRUQ1ZOWnhob0UxV2N2Uk5kLTBFOE13QUR3NmJXS1Aya29FUzNMM0JZVXpGOVNBYTl2eHNETUdtVDJFcm5ZbzJZUXhJLTBTemh0TEM4Y2NfQktDeF94dE9ESWk4MDRWYkhRLUp6UHJXVzZ4emZkRld2eFVVektDZ1VoMER3YTlOV0ZYeThMdkdJZnFkS01PcGc?oc=5",
+          "published": "2026-11-30T10:59:02+00:00"
+        },
+        {
+          "title": "On the Brink of Defeat, Minutes Later He Triumphed: Liimatta Wins The Festival Main Event in Tallinn for €51,001 - Spadepoker",
+          "domain": "spadepoker.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNGMwQ2k4Uk5idEl6bEtkc1duVHprNExLaTNuSjcyYi16N1JqdXhJcWREdmN6Z0t0OVZqRkpRdkIzb0YzMVNFLUtGQ0pwY1gtVlFQLURsOVcxSHJOcl83OVRNWHlPcS1XeVdjbFN3YktMczFqRUQtSVY0MjRYN1g1a0NKVW8xYlBhYXg3UDBOWUZrWlYtSHNQVTJBWnBvXzVBckhrRFlxT01yOWRZNHZvTmFYeEg1cVJIanI0SHhvUk8zVkJGcDdGbVNxbzluZDJCRnZGVGpRemJ4UGdX?oc=5",
+          "published": "2026-11-30T10:58:01+00:00"
+        },
+        {
+          "title": "Почти 60 камер видеонаблюдения установили на стройках \"СберСити\" для контроля безопасности",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28368831",
+          "published": "2026-11-30T10:55:51+00:00"
+        },
+        {
+          "title": "Cangchao Zhihui raises tens of millions of yuan in angel++ round for unmanned survey vessels - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVozNGtLZVI1STd3QWJWVnB0UExEb1JMYWNMbDhkZzgyaEZDNG1uc3B3SzU4d3Q4emI4cUJ4WE9tcWE5LUI4QjMwT2t4ZWZfakVzaHpkOUlubk9LOHFSZWFDQy03NktjZmpjNGlPTzcteHIzS0tPWk1CYTdUWFQtbElYM1dMWmctTUxFa3l4eHBNeXJHYXl5a2pJOTBMUV9ubFR0b3Zybld1dlBvdGF4VmRSSWNfZjhQc094d1FHNUtxdw?oc=5",
+          "published": "2026-11-30T10:52:59+00:00"
+        },
+        {
+          "title": "New D.C. indoor playground Dash Den has something for kids of all ages - Axios",
+          "domain": "axios.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0hFczQ3eWtBTldlY0IzUXhMQVNtbUQtbXNybnZGaDUyZnp1c1pUOVZZem52UHNIY3lwOU8zdVpXZ2hYWXJpZ3JKLVctVUtmc2laZ1UtMlhkTkdZUUZVdy1tVGQ4bzEzdlI0WW9sUTVKSzVLQ3RHUU9ERTR1TVVxSFNHc0E1T0llOUlwZHpCWUVWSExCaXRTM1BBRHJNTC1tTUhkcA?oc=5",
+          "published": "2026-11-30T10:52:38+00:00"
+        },
+        {
+          "title": "Sales for Biden Memoir Fall Far Short of Books by Obama, Clinton - The Hollywood Reporter",
+          "domain": "hollywoodreporter.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0lJTHFTY1Z2YW96by1pd0NFNjZ6aUU4clB6SkdPRk04Nm5kd3FBT200SEJlTmZOQzdvUUlreU5mYmRpaFQ5eU1rZnQzSE53SDJpUzBoaDBXUzB6eHVWSDBxWnhDRXpwVzE4MFpsLUdnTTAyYl95azFNMjR0dVVPUkxoOW5QbEpZRWlFSmtOQjcwbmZfVkN5LVh4RFA5QQ?oc=5",
+          "published": "2026-11-30T10:51:38+00:00"
+        },
+        {
+          "title": "'Low-stakes mystery': Lakewood residents uncover stories behind street names - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFZCR0YxUi1TMlpGWk5FT081S2k0azhRTndNTnVlaEFqcHloRExWa3RQejdwUkF4YlllUzRZcUFnS19reGVBa0FvY2l0U2hVWlRVd3g0UVJiV3RKNmpvVU1YYWJQNUVMejdVdjE5NnpnamstYl8tUzRFU1gzSXRCRURCWU5nd3h5TG8yMTFaWmplMVFBUC1GR25LNk5iUnIxdjdzZndoQWxvd2V3T0k4TXdOTnF5d1M1UG4tRjhwSXZud2FVdnBRdGNPeDY?oc=5",
+          "published": "2026-11-30T10:50:00+00:00"
+        },
+        {
+          "title": "What to know about Cincinnati Bearcats search for new football coach - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQzcxNVBjT0R1eE1qT3l0c2pQLTMzUEF0T1ZCMTNScGVlOFlCcENpS05mS1Rxa1huWFBrZnVlRkYzbUZxbFRQa0V5X2VDU0ZVVmExRXAzLVFudnlTZ2VOZGJjQm9QbXB1Qnc0V0RHZjg3dlpvdUtpWFExVVptZ2wxSGt5SDhHdVp4LUdrTmpPUmxodldGSWxDbjgzMzZRTjBSdmM5bmpFdG1qNkRYaExnWjA0OUMtRi1HZnpHcDNRWGp2azNiT014NG5peGl3aE5UaHdNYXpBMC1sT2ZCM1E?oc=5",
+          "published": "2026-11-30T10:49:00+00:00"
+        },
+        {
+          "title": "Motorola’s Signature 27 may be out now, but GrapheneOS support is coming next year. - The Verge",
+          "domain": "theverge.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZlBWN2x2UUxaQ0dudDNCZmdFa3FSRDZ1RklxWTFRUjVuODBUenJwYTJzVklZTkh5Y2VmQktpcFFQSlhfSENEc3IwZkhDRGhwWDJYMnl0cEU4ODMxRzBZWFRGbElKTTZ2VlFETVJ0X3VGX3JJM3IyYXhuVG5FaEZhZDVjNE5ZMzRBclVLUkltQkhQWFFiSV9ZcEN1aVhMb2hxUEhUU2dGam90amVFWHRQYzVja3k5MDJkQVE?oc=5",
+          "published": "2026-11-30T10:48:36+00:00"
+        },
+        {
+          "title": "PM Shehbaz departs on 4-day official visit to Russia, scheduled to meet Putin",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+          "published": "2026-11-30T10:48:10+00:00"
+        },
+        {
+          "title": "Video. Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight - Euronews.com",
+          "domain": "euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXpJSTBzeExxNXVkSDB1UjlZMkpKcWx1NGFGTEhzU1ZGc1hVMFk5b2p6MkliOVRwSUswbG4zVm41VEVyakVZc1NtMjVITEluVDJVOXJJeWg1WVRhWXg4eWxlemo0bHR1WV9JTUgzczE0dWVzQWNjM1dSRFYzUGQxalp4cEFGNTlZYXJ4OGszcmxNNG1WcU15MVloVWtaN3JFa2ZsYzhpRWprUXE0X0E?oc=5",
+          "published": "2026-11-30T10:47:50+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.75,
+        "r": 0.239
+      }
+    },
+    "us-bank-failure": {
+      "kind": "major",
+      "title": "대형 은행이 무너지고 규제 당국은 금융권의 불안을 키우고 있다",
+      "region": "미국",
+      "summary": "제목만 보면 은행 위기가 예상되지만, 이 묶음에는 대형 은행의 파산이나 규제 당국의 대응에 관한 소식이 없다. 주제와 가장 가까운 기사로는 한국의 Internet Post Office에서 최대 73만 명 고객의 개인정보가 유출됐다는 보도뿐이며, 나머지 기사들은 다른 분야에 관한 것이다. 따라서 여기에는 확인된 은행 파산 소식이 없다.",
+      "picture": "금이 간 은행 금고에서 불안한 장부와 떨어지는 도장이 쏟아져 나오는 장면이다. 이 이미지는 금융 시스템의 이상, 손실, 그리고 규제 압박을 전달한다.",
+      "mentions": 76,
+      "significance": 86,
+      "velocity": 82,
+      "domain_count": 95,
+      "articles": [
+        {
+          "title": "2027 Kia Sorento Hybrid Ex for Sale $42,020 | 577120 - Cincinnati Enquirer",
+          "domain": "vehiclesforsalenearcincinnati.cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVFBRWhZODJWMlB0U3VfMlh5ODQtZi1UNnQ2S1JlOWx3TUlIN3ZkTm1NM2V2MTVjdnNxd21ZaXRvS0FGLUtvWDZJWU0yMWpuMWZNbV9XTjVHakpkcnBBT2RPaHdxdVJYcHNNVEJhNmU3WWkwY2hQRkl4U19wSUF5SXFhcFlOSDF0dFJFQk5PNnRtSm9aZ09Sa3NnR3pqcjMwVUZmX2x2anlZSDRRVWFMVVFn?oc=5",
+          "published": "2026-11-30T10:58:34+00:00"
+        },
+        {
+          "title": "UK media outlets criticized for interviews with ex-BBC news anchor convicted over child abuse images - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc2tSS3F2RUtpT0Jxc2lnSVBFRi1Rd1lBYkVuVU1JY0l1OEw2NzNrSnpnckxDNFJ6U2lwWHBscUtzWUhpeHJMQ0RGdFl3MXgwYzJhUW1fZDNxQ0lnN1RHdVBzX18yNy1vaml5UllZd01US0tLYWtVQjhhVXAxSnlOaEUyRVJxU2JxcFBwWE1hTWlIbEZjWTJCNUVkMkhjVW9TUTJJN1dubDhuWWZoemtvRGMtUVJaODdRZURHX0R3MnJuWnlUYVhmQTU5TVNCVzk1cGc?oc=5",
+          "published": "2026-11-30T10:53:19+00:00"
+        },
+        {
+          "title": "India - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE85MS1sdjhZa2Njb3ZFanVhbG05MUpibExoX0w4UVRrNlpmb3JjMjBHd01QOE1UcEtTVVBvLWN0Nm00QQ?oc=5",
+          "published": "2026-11-30T10:50:27+00:00"
+        },
+        {
+          "title": "Patrick and Brittany Mahomes Throw Son Bronze a Football-Themed 4th Birthday Bash - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYlFhcnBUSDBPLUdxRDk4M1FqejhxcnMwQklSRVVPblVUVDdiZEI1T0dkV1ZpXzFtS3U3SFd3OU9MVVp1QzVEcGprV29lcFpsYXdsSUd3V0poQnpkcU4yZWlrMV9PWDBJYUQ2dFBuR2stMl9sRDFSV05DNTJYWUQ1OXVseTZPak9oVWZDZ1lzSGtkRFVqR1VKbmtRZlpBQWtTcDkzLWVXUzVwTXdmZzBYeW9UOA?oc=5",
+          "published": "2026-11-30T10:49:50+00:00"
+        },
+        {
+          "title": "Personal data of up to 730,000 customers of Internet Post Office leaked",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261130012300320",
+          "published": "2026-11-30T10:48:25+00:00"
+        },
+        {
+          "title": "Reforma a Ley Federal de Monumentos es rechazada y criticada",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/cultura/reforma-a-ley-federal-de-monumentos-es-rechazada-y-criticada/",
+          "published": "2026-11-30T10:48:12+00:00"
+        },
+        {
+          "title": "10 iPhone deals to shop this Cyber Monday, from the iPhone 18 to the Pro Max - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3VOVEFCTzh2Z2pyeTRRTVRyTl9LenJLNm5NSWZFYlhYTHVYT0VrdE9rMThkcXVHUzE5Vkh3Z0UxcHZCTjJrLTlGWmZQdEczSzRBTTVLMHI3MUhnRHRtOS0tU3dWYzRHMmIxdnpXM0VBemxmUzR1dTBWQkRuUTZHOEY3MzNYV2pzelN0ZFdzczhUOTFSNzdvcU9mN2Q1MDkxSWI2bXJsVUs3UHBY?oc=5",
+          "published": "2026-11-30T10:38:41+00:00"
+        },
+        {
+          "title": "Why 2027 Is a Make-or-Break Year for These 3 Companies (Hint: Elon Musk Heads 2 of Them) - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWlRVDNQNDJvSEhSeGZkQ2xhWGRNdlViLW1kVk5ZQ2oydF9obWxSYjRSRWVrdmY1Q000clQzRUtSUHg2bXJWdVZGMjYwcWdGQ2lucTEwaUFtaWNYVGhpdkNzX1dhSjU2S25pQWIwS19WU3NQa21ya1RrMFNWZWtOMktQQzVnRVlaV2xSWEt4Qy1QZVdSUlNDTnhCY1JRTlRjV19wUXZfN25IWllyUDNEalhucHl2NEpkTmdjZFRONEV6WmtvZUkw?oc=5",
+          "published": "2026-11-30T10:38:02+00:00"
+        },
+        {
+          "title": "Dems' coming border war - Axios",
+          "domain": "axios.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4UFpweVpKeUZJRXZLbHZlVElCZGQtTFJOUmtvYmtlb0hOMzBhREFQeXRYczhSc2FKR000QjdIM2FaUEF0ODU0dGFrbGo1V3VjNy1zdlYySkk0YjNkUkhsSjNwU0NlMHZtX2g4SkxPZkxlR1UtcjBz?oc=5",
+          "published": "2026-11-30T10:37:04+00:00"
+        },
+        {
+          "title": "US county court is now paper-only following cybersecurity incident - The Verge",
+          "domain": "theverge.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWxkSzVSRTJzVWUtbDluOTJwdkw2RXhjekhoMFBvOV9sZkpBV0NKTHZtQzlLLWNzcmVDZjJhT2NQT08wOUcwdnEyVk8tUkhlN0pzRldZVmZwbGxsU3BucGs5MGZEeFNYQWVwVUdZR0U2TjhPajlyc3phQzZEVHhrcW1vOXY1dzZ3T0hiMUdzRQ?oc=5",
+          "published": "2026-11-30T10:35:46+00:00"
+        },
+        {
+          "title": "Guatemalan roofer dies in 2022 fall; family wins $264 million verdict",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-29-year-old-guatemalan-worker-died-after-falling-from-a-pennsylvania-roof-in-2022-while-working-alongside-his-brother-four-years-later-a-philadelphia-jury-has-awarded-his-estate-264-million/articleshow/136289667.cms",
+          "published": "2026-11-30T10:34:32+00:00"
+        },
+        {
+          "title": "Cate Blanchett, Olivia Colman and Kate Winslet Among Actors Urging U.K. Government to Tackle ‘Malicious’ AI Deepfakes",
+          "domain": "variety.com",
+          "url": "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721/",
+          "published": "2026-11-30T10:33:17+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.536,
+        "r": 0.202
+      }
+    },
+    "europe-budget-ukraine": {
+      "kind": "major",
+      "title": "에스토니아가 러시아와의 국경을 닫으며 이주와 안보 논쟁을 키우고 있다",
+      "region": "유럽",
+      "summary": "기사들 가운데 폴란드가 EU와 우크라이나 간 화물 운송 자유화 협정의 자동 연장에 반대했고, 체코와 슬로바키아가 이를 지지했다는 보도가 있다. 그러나 에스토니아가 러시아와의 국경을 닫았다는 전체 사건은 이 묶음에서 확인되지 않는다. 따라서 말할 수 있는 것은 EU와 우크라이나 사이의 운송을 둘러싼 논쟁뿐이다.",
+      "picture": "그림에서는 국경 울타리가 집과 여행가방의 압력에 휘어지고 있다. 이는 국경을 둘러싼 정치적 장벽이 되는 이주와 이동의 압박을 상징한다.",
+      "mentions": 70,
+      "significance": 69,
+      "velocity": 37,
+      "domain_count": 85,
+      "articles": [
+        {
+          "title": "2027 Kia Sorento Hybrid Ex for Sale $42,020 | 577120 - Cincinnati Enquirer",
+          "domain": "vehiclesforsalenearcincinnati.cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVFBRWhZODJWMlB0U3VfMlh5ODQtZi1UNnQ2S1JlOWx3TUlIN3ZkTm1NM2V2MTVjdnNxd21ZaXRvS0FGLUtvWDZJWU0yMWpuMWZNbV9XTjVHakpkcnBBT2RPaHdxdVJYcHNNVEJhNmU3WWkwY2hQRkl4U19wSUF5SXFhcFlOSDF0dFJFQk5PNnRtSm9aZ09Sa3NnR3pqcjMwVUZmX2x2anlZSDRRVWFMVVFn?oc=5",
+          "published": "2026-11-30T10:58:34+00:00"
+        },
+        {
+          "title": "UK media outlets criticized for interviews with ex-BBC news anchor convicted over child abuse images - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc2tSS3F2RUtpT0Jxc2lnSVBFRi1Rd1lBYkVuVU1JY0l1OEw2NzNrSnpnckxDNFJ6U2lwWHBscUtzWUhpeHJMQ0RGdFl3MXgwYzJhUW1fZDNxQ0lnN1RHdVBzX18yNy1vaml5UllZd01US0tLYWtVQjhhVXAxSnlOaEUyRVJxU2JxcFBwWE1hTWlIbEZjWTJCNUVkMkhjVW9TUTJJN1dubDhuWWZoemtvRGMtUVJaODdRZURHX0R3MnJuWnlUYVhmQTU5TVNCVzk1cGc?oc=5",
+          "published": "2026-11-30T10:53:19+00:00"
+        },
+        {
+          "title": "Dad jokes with 3News’ Matt Wintz and Dave Chudowsky on WKYC: 'I bought a book about surgical procedures' - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQNmhRNkJMTFZVa2U5MGtScmlqSzl0NkNObzV1OVNEcEpDenZGOWpCalJWNjZLd0JRYkpydTR5LXRWNGNtUDJMUC1zTGo3S2dpejV5S2lTOUM4VW5KNGt6aGJhalgxUGdPeDJDdkZWbUZYekYzcnlPTzM1UXlBclo4Z2pPZEN6cjlRMW5oVHFfTl9hX1FLSThCZkhqbVU0UFlQSUo4b1M4TzV2dklNbUlWNTRiblRnLVI4OW1EQy1hOVZMNm1fanlmclB2NHotUGNmNlJfZy1odFBOc3BLS19kMWpKSlJURXFkbUhIZHhpRnc4QWJSX0hJZ3NFcEduNGRpdkFCZjNoTlFISy1WaDVUX0RyOUhMMDRqVmpMblYxblJxS2IzVW1KTkZPNUFYYnI2ck1zMXpxS1lwTHBuNi1pYg?oc=5",
+          "published": "2026-11-30T10:52:00+00:00"
+        },
+        {
+          "title": "'Low-stakes mystery': Lakewood residents uncover stories behind street names - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFZCR0YxUi1TMlpGWk5FT081S2k0azhRTndNTnVlaEFqcHloRExWa3RQejdwUkF4YlllUzRZcUFnS19reGVBa0FvY2l0U2hVWlRVd3g0UVJiV3RKNmpvVU1YYWJQNUVMejdVdjE5NnpnamstYl8tUzRFU1gzSXRCRURCWU5nd3h5TG8yMTFaWmplMVFBUC1GR25LNk5iUnIxdjdzZndoQWxvd2V3T0k4TXdOTnF5d1M1UG4tRjhwSXZud2FVdnBRdGNPeDY?oc=5",
+          "published": "2026-11-30T10:50:00+00:00"
+        },
+        {
+          "title": "Patrick and Brittany Mahomes Throw Son Bronze a Football-Themed 4th Birthday Bash - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYlFhcnBUSDBPLUdxRDk4M1FqejhxcnMwQklSRVVPblVUVDdiZEI1T0dkV1ZpXzFtS3U3SFd3OU9MVVp1QzVEcGprV29lcFpsYXdsSUd3V0poQnpkcU4yZWlrMV9PWDBJYUQ2dFBuR2stMl9sRDFSV05DNTJYWUQ1OXVseTZPak9oVWZDZ1lzSGtkRFVqR1VKbmtRZlpBQWtTcDkzLWVXUzVwTXdmZzBYeW9UOA?oc=5",
+          "published": "2026-11-30T10:49:50+00:00"
+        },
+        {
+          "title": "Video. Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight - Euronews.com",
+          "domain": "euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXpJSTBzeExxNXVkSDB1UjlZMkpKcWx1NGFGTEhzU1ZGc1hVMFk5b2p6MkliOVRwSUswbG4zVm41VEVyakVZc1NtMjVITEluVDJVOXJJeWg1WVRhWXg4eWxlemo0bHR1WV9JTUgzczE0dWVzQWNjM1dSRFYzUGQxalp4cEFGNTlZYXJ4OGszcmxNNG1WcU15MVloVWtaN3JFa2ZsYzhpRWprUXE0X0E?oc=5",
+          "published": "2026-11-30T10:47:50+00:00"
+        },
+        {
+          "title": "Польща виступила проти продовження \"транспортного безвізу\" між ЄС та Україною",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/30/8065320/",
+          "published": "2026-11-30T10:44:00+00:00"
+        },
+        {
+          "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQktTWmFUN0tJRkh2aUx3a044UWlETHJQMkNSbjQ4Ql9DN0lnX2RWX0J3QzBGcVhXQjRyWWNWQ0d6YnctQ3p6dWIyeW5xSFd5ZXRIWlo0MnlzMDgwNFJ3ZnVLNFJvRW1kelpROXNrLURKZTBWMlN5SG1hX0RCb0xzRm1HVDBudmN4TzZfVHVPWXdwSHN0SGd1QzdR?oc=5",
+          "published": "2026-11-30T10:41:35+00:00"
+        },
+        {
+          "title": "India’s economy expands 7.9% in the second quarter, beating estimates - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EMElOMUoteTJaNnppWEpsN3lEdEpjNXVfczQySWFvM0FxNDJINFliNVYtVDM1blM3djh5VzJIaTNFX3pjSUJyeExJbVZRZFVGMV83LXRvY1JYdFpfM0U5bnZiNDl6bmtwVWFGWGxrNVFxQdIBd0FVX3lxTE5YN2dvODdUdndYZm5hVVpERXdJajBUdkF1WldqZmNNMFlXdnNXVk1QVkdzZ25JaENEcE5VU1BOTG5VdWctYktsczBmRmg1UzhqRjVNazUtajhTbTVseWVaMW16X1JPLUR6bFV3QWMtOHBFUmZabWg0?oc=5",
+          "published": "2026-11-30T10:37:34+00:00"
+        },
+        {
+          "title": "When is Berthoud’s holiday festival? - Longmont Times-Call",
+          "domain": "timescall.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXpyd3BCRjVhSFpkLW9rV2lTTFpIeEF5bjhlUnZhblQ4eE5XYUNCSHFYS0l2UGdXSHhYVmFjVW5fT2RnR0VuWnFTVmhVX1dNdUNyUHE4S24xVFFxVG9jTHFSQXlJRGw0Mkt4dFFudjA1R21XczBsblN0YmdJeUNhek41d2lrZm8?oc=5",
+          "published": "2026-11-30T10:32:35+00:00"
+        },
+        {
+          "title": "Pakistan PM Shehbaz Sharif to visit Russia, hold talks with Putin - what is on agenda",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-pm-shehbaz-sharif-to-visit-russia-hold-talks-with-putin-what-is-on-agenda/articleshow/136291104.cms",
+          "published": "2026-11-30T10:30:31+00:00"
+        },
+        {
+          "title": "'Champions of Nowhere,' Refugee Camp Soccer Film Doc, First Teaser - The Hollywood Reporter",
+          "domain": "hollywoodreporter.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNW8yTUdBQkpWcHdGa2N4c3FSQXhvUkFCMmI0dXM0TVJOVXJHb2h5alRrR2J1MW1ZWFBEc2hoWW40V0lNZE1HaU83RjdXLUdja2JVTmZoNTVlR3VJQlplQVQxdV9WMnRvckNzTzdub3lIcTdsRmNNUzNna1k5emY4R2Nja0RHd2hDWTJKeVctNlJvQ1BGbGpROTZHRkE2QVo3eGhTRVFpOFVKTktuRUpxS1dHVlZwZ09PNUVXbWtwSQ?oc=5",
+          "published": "2026-11-30T10:30:20+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.312,
+        "y": 0.238,
+        "r": 0.255
+      }
+    },
+    "economic-confidence": {
+      "kind": "major",
+      "title": "시장의 AI 랠리는 계속되지만 과열과 조정에 대한 우려도 커지고 있다",
+      "region": "세계 / 암호화폐",
+      "summary": "이 묶음에는 경제와 기술에 관한 여러 보도가 있다. CNBC는 인도의 2분기 경제가 7.9% 성장해 예상치를 웃돌았다고 전했고, Bloomberg는 Tata Sons 이사회가 상장 계획을 승인했다고 보도했다. 또한 SCMP는 AI 시장의 핵심 과제가 2027년 수익화가 될 것이라고 지적했고, Axios는 경영진을 위한 AI 위험 대비 계획을 내놨다. 기사들을 종합하면 AI에 대한 관심은 계속되는 반면, 수익성과 위험에 대한 우려도 함께 커지고 있다.",
+      "picture": "칩과 동전, 케이블로 쌓은 탑이 불안한 시장의 흐름 위로 솟아 있다. 이는 현재의 AI 랠리를 떠받치는 과열된 기술 성장을 상징한다.",
+      "mentions": 68,
+      "significance": 88,
+      "velocity": 61,
+      "domain_count": 82,
+      "articles": [
+        {
+          "title": "The Future of Work Is Flat, According to ServiceNow’s CEO - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcG9oWTBjVlNhNDJybTl2aDBuNTBELS1vTXNpc1dLN25XdGtGdTdGQUJpRTdXYUwtY1FabTYyWnJ3enQ4ejhKZ0kweXd2dkF0MXhOLXhUZjlscXVnLWZ4UUZyXy1LOUF6aU01M3RrLTlUZ002RVZjdGx1R3lnOU00VS1EVGFydmxqV3Bpd1VpWmk4MW5MV1E5LQ?oc=5",
+          "published": "2026-11-30T10:55:00+00:00"
+        },
+        {
+          "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+          "published": "2026-11-30T10:46:06+00:00"
+        },
+        {
+          "title": "Польша выступила против продления соглашения с Украиной о \"транспортном безвизе\"",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28368785",
+          "published": "2026-11-30T10:41:20+00:00"
+        },
+        {
+          "title": "Why AI king Jensen Huang’s trip to Congress is so important - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGViZlZoaWJ3MV9Nb1g0ZlFCandTanVxeTBlMThqYUpuYWwwSW15ckFKd2RYMy1BRzVVa2I5WUk5eHF3S3hFZHdfeEY0MW5LamRpNDdPWkQ5dExLUGlMUzJJenozMXFCYWhHSGEwdkMwRklXbXlaZHY0VXRvdXg1Nll3bzkwdEo5OHA0?oc=5",
+          "published": "2026-11-30T10:40:26+00:00"
+        },
+        {
+          "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+          "published": "2026-11-30T10:39:45+00:00"
+        },
+        {
+          "title": "Why 2027 Is a Make-or-Break Year for These 3 Companies (Hint: Elon Musk Heads 2 of Them) - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWlRVDNQNDJvSEhSeGZkQ2xhWGRNdlViLW1kVk5ZQ2oydF9obWxSYjRSRWVrdmY1Q000clQzRUtSUHg2bXJWdVZGMjYwcWdGQ2lucTEwaUFtaWNYVGhpdkNzX1dhSjU2S25pQWIwS19WU3NQa21ya1RrMFNWZWtOMktQQzVnRVlaV2xSWEt4Qy1QZVdSUlNDTnhCY1JRTlRjV19wUXZfN25IWllyUDNEalhucHl2NEpkTmdjZFRONEV6WmtvZUkw?oc=5",
+          "published": "2026-11-30T10:38:02+00:00"
+        },
+        {
+          "title": "India’s economy expands 7.9% in the second quarter, beating estimates - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EMElOMUoteTJaNnppWEpsN3lEdEpjNXVfczQySWFvM0FxNDJINFliNVYtVDM1blM3djh5VzJIaTNFX3pjSUJyeExJbVZRZFVGMV83LXRvY1JYdFpfM0U5bnZiNDl6bmtwVWFGWGxrNVFxQdIBd0FVX3lxTE5YN2dvODdUdndYZm5hVVpERXdJajBUdkF1WldqZmNNMFlXdnNXVk1QVkdzZ25JaENEcE5VU1BOTG5VdWctYktsczBmRmg1UzhqRjVNazUtajhTbTVseWVaMW16X1JPLUR6bFV3QWMtOHBFUmZabWg0?oc=5",
+          "published": "2026-11-30T10:37:34+00:00"
+        },
+        {
+          "title": "Why monetisation remains the missing piece in AI growth story",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+          "published": "2026-11-30T10:30:19+00:00"
+        },
+        {
+          "title": "BBC Buys First Microdrama With Cooking Thriller ‘Chef’s Kiss’ - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2lpLWc4TGI0YzNuc19EdHVFVEd5ak9ncW9sNVU3QVdLNjlqcHQwUjltUEMzVzZPbTBHX0tsM1N0V0s0MHI3TVduV3FNZU9RbjNmM2RCTUJhLU45LTJfQ0p3Y3IzazU2NGlMN3VUV1N4eGREWHJzSzZNZkhyajhDZHNDVHctTXlHQ3hnZlhLUUVZc1dqTTNxTQ?oc=5",
+          "published": "2026-11-30T10:30:00+00:00"
+        },
+        {
+          "title": "We found Oprah’s Favorite Things on sale for Cyber Monday, from top tech to ‘pain-free’ boots - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXJTUWhhM1ljVWU5dWFqR1E0YzRzRUEzNGE4dDc4emZWODBwa1NnQjdicFdwSEROckxYTWtYMEoyWS1CamZPcHFnalRYenRMb25nU1dOMUlDNTNXd2RJOWlHOUZ1bUk1Q3RVLVd1WHZpamZ4dUF0Zjg5cmFHSkVIeUc4azRISE82Q0R4Z25iWjJfTEs3dEFSbjhGUF92eUdoRXZjems2SkNlSkZQ?oc=5",
+          "published": "2026-11-30T10:30:00+00:00"
+        },
+        {
+          "title": "A 6-point plan for CEOs to prep for coming AI threats - Axios",
+          "domain": "axios.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVhsLUVydGg1TXNfd0Nnd1lJbm9DU1dHYWR1bUE3bEY2WVFNYnlmREt2NG9vajVabUhmbHNPUUxXX3VDMzBLbVJqRThhWmU5T1czcHdWZ2h0MTdpSjFjLVItTk5uZVhxUlBTLUxySjNxTmRfVWFoLTNTdkRxVEdkTEpWeDRvY2JE?oc=5",
+          "published": "2026-11-30T10:26:29+00:00"
+        },
+        {
+          "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+          "published": "2026-11-30T10:24:51+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.75,
+        "r": 0.202
+      }
+    },
+    "iran-us-escalation": {
+      "kind": "major",
+      "title": "이란, 후티 반군과 동맹 세력이 해상과 육상에서 지역 긴장을 더 끌어올리고 있다",
+      "region": "중동",
+      "summary": "자료들은 이란과 그와 연관된 사안을 둘러싼 긴장 고조를 보여준다. CBS는 이란 관리가 미국의 새로운 공습에 대한 대응을 경고했다고 전했고, NYT는 가자지구 휴전이 교착 상태에 빠진 가운데 트럼프가 평화위원회를 소집했다고 보도했다. Reuters 등은 이란이 Starlink를 사용할 가능성과 후티 반군에 맞서기 위한 파키스탄군의 사우디아라비아 파견 가능성도 전했다. 또 TASS는 이란의 화학무기 개발 주장에 대한 이스라엘의 발언을 두고 트럼프가 회의적이었다고 전했다. 세부는 매체마다 다르지만, 전반적으로는 지역적 긴장이 계속 높아지고 있다는 흐름이다.",
+      "picture": "그림에는 창과 방패 사이에 강화된 석유 램프가 놓여 있고, 그 위로 미사일이 날아간다. 이 이미지는 에너지의 취약성과 군사적 압박의 위협을 함께 보여준다.",
+      "mentions": 62,
+      "significance": 83,
+      "velocity": 77,
+      "domain_count": 72,
+      "articles": [
+        {
+          "title": "'Low-stakes mystery': Lakewood residents uncover stories behind street names - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFZCR0YxUi1TMlpGWk5FT081S2k0azhRTndNTnVlaEFqcHloRExWa3RQejdwUkF4YlllUzRZcUFnS19reGVBa0FvY2l0U2hVWlRVd3g0UVJiV3RKNmpvVU1YYWJQNUVMejdVdjE5NnpnamstYl8tUzRFU1gzSXRCRURCWU5nd3h5TG8yMTFaWmplMVFBUC1GR25LNk5iUnIxdjdzZndoQWxvd2V3T0k4TXdOTnF5d1M1UG4tRjhwSXZud2FVdnBRdGNPeDY?oc=5",
+          "published": "2026-11-30T10:50:00+00:00"
+        },
+        {
+          "title": "Axios: Трамп скептически относится к словам Израиля о разработке Ираном химоружия",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28368819",
+          "published": "2026-11-30T10:48:42+00:00"
+        },
+        {
+          "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+          "published": "2026-11-30T10:39:45+00:00"
+        },
+        {
+          "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+          "published": "2026-11-30T10:24:51+00:00"
+        },
+        {
+          "title": "Musk denies reports that Iran used Starlink to carry out attacks on US bases; President Trump says 'it's possible' - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfYXlBTzBoZnRIVTlrc3hIWXFadm5TcFRGb2pzVWdHZnFKXzU5bWZiNzFzNUp5eG84QzZvLVBIS2hwSnR4THVMbFBrNTBSU2sySW4tb2t1U1hlWlN1Z0FXcktjVUJrNU1CZ2xiTHFyOTdOVzRiN1ktLXhYX05XUnVZLTg2UHhlTlJJV2tlNjdqRmIwTVA2aWxMTDlJT2JiY2VXX0ZVT1JfNDhxSklnMUluOVJhQVdVbndrTUlSbGpBRi1pb1p3X2JJOFNwSjh3b2NyU1RYSU1yY3M1SUtiQ1dKQzJ2aXhzMXFPbWVOMFRxbmM?oc=5",
+          "published": "2026-11-30T10:22:00+00:00"
+        },
+        {
+          "title": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXBKay1sZmNicTI0WjdMb05qM29LN1A1dHloY2VxMUhYSmtRbzctX0dQZ3RKVGk5SDZKVEhsNTAydlpKQ0RHMDNJQ2tNSnZaQi1DcGxjWHV4d2J5dlBoMTBidWIwSU5pYmRMbnEwTWpZa2l5dS1PZXNjRFlGRzRTTkxXd1R0UW0zYi1jODIwREpib05vMFg5REpTRU9ZLXpSX3VGYVVMdm5DMXdXbVFEVTNxZGJ1WDU3Qk8yVkRhcDA?oc=5",
+          "published": "2026-11-30T10:11:45+00:00"
+        },
+        {
+          "title": "Russia pledges to import more fuel as shortages worsen - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5",
+          "published": "2026-11-30T09:59:43+00:00"
+        },
+        {
+          "title": "Founding Beach Boys member Mike Love dies at 85 - vertical - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVR4R2tGUlFDcmtTMWgybTJieHJ4NG9qR0Q2UmhGRlF0YmkyXy1yeDRPaW5TbXBrdUtKWC15Nk1tTVRER1ZUVE1lOElEYS1XQUhYNW8zLVV1ZzhfSkQ0dDl1NjV2WkhmbzdEYjZ6TzdNQ0ZXNTd1X2hPY1ZZbVliZWlCX2JPSVh3N3FyRWYtS21samFjajdB?oc=5",
+          "published": "2026-11-30T09:57:00+00:00"
+        },
+        {
+          "title": "Mount Pleasant considers expanding 24-hour AED access at recreation facilities - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWxDMnpaUWJwcFVEOGxYeHFzcXVMVV9aZzJrYzdjQ3V3UVJ3VzE4blMxb1YzUjZhREpQNUZVeHNPaDFQb3Baa0E5azZTVzdza0JqZjlMcFN3T1BZVGswaENhY3dlOHNEaFJDS0FyeE9jZDZCandidXBfVWxKYk1PZ045SnlnT2ZtUjJMVTZUeTVVQW54VU1wRnIydTBaOTZsOWJhdEUzN0xkMC0zc3lxa1VRcw?oc=5",
+          "published": "2026-11-30T09:55:00+00:00"
+        },
+        {
+          "title": "Ecoplus company information, funding & investors - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAydE9PUlRkcnBMRzJZVDJSM292LTdBTXo1dmpLRE1qQkdmQk5hLUd4UDZ2SVdvN2VoOGhIWDd3WVdYQWNGbW1tUFd0WE93SFlDMl93?oc=5",
+          "published": "2026-11-30T09:44:38+00:00"
+        },
+        {
+          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzZobDF6NE5pUVNKN24tMFdRbjBMT25PVDJxOFp5S1NGZk5vbS1NbEViM1dwWXlCNFQtSHMzYUFxYUh0eGU1aVBqZ3VVOGE1WkhxWU1Mb1E0d0ppcVhUbEd3bVZnM0ZabHBaTThxM1hQVG1xWnNRb2ZEeWVCWUl0bGMwWDBkcm1zaG5COFFyOG82dy00OXlkWW80Ymo3ZWdxUGh1UVZSWUN2dUdYclE?oc=5",
+          "published": "2026-11-30T09:44:00+00:00"
+        },
+        {
+          "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+          "published": "2026-11-30T09:43:01+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.542,
+        "y": 0.381,
+        "r": 0.21
+      }
+    },
+    "earthquake-alaska-and-aftershocks": {
+      "kind": "major",
+      "title": "알래스카 인근 지진이 쓰나미 경보와 추가 여진을 불러왔다",
+      "region": "미국",
+      "summary": "이 묶음은 알래스카 인근 지진이라는 핵심 주제를 직접 다루지는 않지만, BBC는 로스앤젤레스 인근 지진 이후 100건이 넘는 여진이 있었다고 보도했다. 나머지 자료들은 날씨, 우크라이나 전쟁, 다른 주제들에 관한 것이지 알래스카 사건 자체는 아니다. 따라서 확인되는 것은 최근 지진 뒤 이어진 잇따른 여진뿐이다.",
+      "picture": "불안해진 해안선이 경보 종과 솟아오르는 파도 시계에 의해 붙잡혀 있다. 이는 쓰나미의 위협과 계속되는 지진 불안정을 상징한다.",
+      "mentions": 61,
+      "significance": 73,
+      "velocity": 68,
+      "domain_count": 69,
+      "articles": [
+        {
+          "title": "Body Found Washed Ashore at Calif. Beach on Thanksgiving Identified as Missing 47-Year-Old Woman - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW1rMW9CTXFyUTFqNE5UcVVISl9qSlItWjZ4MHlrakNpWGFYNEV4TDdud19BMXByOE80YTVRSUxwS0ZBSDltNWlQd3l5QkpIdjNJMVpxclE0dkNlMXVRaGhESzhZaUpMckFVblV6OTdGY1A1UkcxeVNqd1RjS2t3SnBvSk01ZWpWV1Zoelg0b0RyMDBmU3RMMTgtM3BRQk0yQUs0ZEhlNkhyajJiLTBhYw?oc=5",
+          "published": "2026-11-30T10:43:21+00:00"
+        },
+        {
+          "title": "Meteorologist warns about 'storm of the week' as storm forecast for Southern California could extend as far as east as Mississippi - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVc4TWgyS1pod0dNdVNVQkV6RWllQ3lnOGlVRzFRNTVKX2hteFlFMWRMekp5RDRHSEoyWWVhVTdyVXpqVEV6Q2c3bFFzSGF6QWF4ZkZPWWcyQm5XVmJCQ3BOWm4tR3I5SnRreTJ3N0h0eGg0Qzc3VFpVQnpKdERxdGRCakM4TVpycjlWSXg3VTVqMUNNam9OZGJzR05oMndEWlBhVTJnUDRCUEtqUURYWW9jYzhlM1J5UXd3a0Y4M0Q5aG5wZmZQeFBwSTV4TTR5?oc=5",
+          "published": "2026-11-30T10:41:03+00:00"
+        },
+        {
+          "title": "Why AI king Jensen Huang’s trip to Congress is so important - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGViZlZoaWJ3MV9Nb1g0ZlFCandTanVxeTBlMThqYUpuYWwwSW15ckFKd2RYMy1BRzVVa2I5WUk5eHF3S3hFZHdfeEY0MW5LamRpNDdPWkQ5dExLUGlMUzJJenozMXFCYWhHSGEwdkMwRklXbXlaZHY0VXRvdXg1Nll3bzkwdEo5OHA0?oc=5",
+          "published": "2026-11-30T10:40:26+00:00"
+        },
+        {
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-30T10:37:42+00:00"
+        },
+        {
+          "title": "Wrexham documentary linked to rise in local jobs, GDP and mental health improvements",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/uk/in-2021-ryan-reynolds-and-rob-mcelhenney-bought-wrexham-afc-a-2026-university-study-found-the-clubs-documentary-was-associated-with-higher-local-employment-gdp-per-person-and-improved-mental-health/articleshow/135471992.cms",
+          "published": "2026-11-30T10:34:19+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
+          "published": "2026-11-30T10:28:14+00:00"
+        },
+        {
+          "title": "Fatal crash inquest hears taxi driver had methamphetamine in system",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-11-30/riverland-taxi-driver-methamphetamine-in-system-2023-fatal-crash/107435716",
+          "published": "2026-11-30T10:27:23+00:00"
+        },
+        {
+          "title": "A STEM recruiting marketplace up against LinkedIn and Indeed - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTFfU09fejQ5OHRWWWNMNktzbDBnZUUydk5NeXBRZlBqTF9OQm9qNHhtX2RaSWNoUzhlb05TWHdsUVhlUE0tX3FSS3FYTW1FZWh1UndxeW1yUldLTjlWY3phQ043MFExejlzV0wtLVhQQ2dZb3hIRER5cy16UkE3d21yYjVRMFo5SkJKMEVvdXNKclU4TXNDUEVB?oc=5",
+          "published": "2026-11-30T10:20:54+00:00"
+        },
+        {
+          "title": "November chill back to start the week in Cincinnati - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWJFc3BBSGNSdUY1S1VLelVYaF9xM2ZpTTV1aVRWSVE1a0VlV0JMUnZaNFRVSUZpMjBTTmVGUXV2alh5TXk4VnhoaTIwWE0xWHhaQ0xrcEdNSU9ZNm1IQXpfeFMxU2ZmcWRtTHRwZjRSOGpPMWlpT0NfLUNWWTdCd0trcHdRLTNOTDNLUzhnVFZ2TjQ?oc=5",
+          "published": "2026-11-30T10:15:46+00:00"
+        },
+        {
+          "title": "HAG (Sohome Horror Film Festival 2026) – Promising Directorial Debut - FILMHOUNDS Magazine",
+          "domain": "filmhounds.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnppeG51OVZGQ2JtTTRRS0dnS2d0aGxsR0UwUmRiaUNRdEwzOWVISlRINUhPdzZONGJMYzR2aGgzNkVxLTQ3czRnWWVDQ1VtQUhOU3lNTm5JcHdEeDh6VXdFdlktal9SNFpJdHRTaXpsb2RfSkRBcWxNa2JCSmtVVVBmZWRCa2s?oc=5",
+          "published": "2026-11-30T10:00:20+00:00"
+        },
+        {
+          "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXktWFpqcDE1VjNzbUxlQzN2c0UtS1V0MUZBeTZUTXZSSnlRbElkR25fQ1BQUXR1NF92QW9GVllsa3BjVl9qVXBLT2ZGOFNQdTg4eUotdG5EYmxCY0RkRWhiVlhCYkZ0NkV2UFZDeWNqSFZrMEUyTE5YZ2tZYlhHaklyWEI1TW15SWdiZ08xYzBDSkJ3NXNnVFlKc0NjM3pSOVV2VW9Cb2R5TjVhRnN6WXpER01uRU9xd0E?oc=5",
+          "published": "2026-11-30T09:39:00+00:00"
+        },
+        {
+          "title": "Ohashi Shin eyes another swim record in head-to-head with Léon Marchand at short course worlds - Olympics",
+          "domain": "olympics.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT00wdEJhVzJfTUdqWENyOFpIYmJrb3B4LWdqckdZQjFxV3NTQXV5UlBOZmNoRXpLbWRNTWhHVlJaZWVKRzJlQUVLb2luWF92T25aMndjUGo2ZlFHZWxfa01lUktkU2IxRGU0TUowSlNMblY2Ui1LWmdoME94X2o0SEdfcHFTZmlock10eW80OFktdnRRQkE?oc=5",
+          "published": "2026-11-30T09:38:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.571,
+        "r": 0.151
+      }
+    },
+    "gaza-ground-operation": {
+      "kind": "major",
+      "title": "가자는 평화유지군, 인질, 통제 문제를 둘러싼 논쟁의 중심으로 다시 떠올랐다",
+      "region": "팔레스타인",
+      "summary": "NYT는 가자지구 휴전이 교착 상태에 빠졌으며 트럼프 행정부가 평화위원회를 소집하는 동시에 이스라엘이 휴전 계획의 다음 단계로 나아가도록 압박하고 있다고 전했다. Al Jazeera는 레바논에서 UNIFIL 이후의 평화유지군 가능성을 둘러싼 논쟁과 남부 지역의 권력 공백 우려를 보도했다. 이 묶음에는 필리핀 전 대통령 두테르테의 ICC 재판 개시에 관한 보도도 있지만, 가자와는 관련이 없다. 기사들의 핵심은 통제, 안전, 평화유지 문제의 미해결 상태다.",
+      "picture": "그림에는 잠긴 문, 부러진 올리브 가지, 그리고 금이 간 요람 옆의 두 개의 의료 가방이 보인다. 이는 위태로운 평화와 인도주의적 취약성, 닫힌 접근을 나타낸다.",
+      "mentions": 52,
+      "significance": 95,
+      "velocity": 76,
+      "domain_count": 55,
+      "articles": [
+        {
+          "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+          "published": "2026-11-30T10:39:45+00:00"
+        },
+        {
+          "title": "We found Oprah’s Favorite Things on sale for Cyber Monday, from top tech to ‘pain-free’ boots - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXJTUWhhM1ljVWU5dWFqR1E0YzRzRUEzNGE4dDc4emZWODBwa1NnQjdicFdwSEROckxYTWtYMEoyWS1CamZPcHFnalRYenRMb25nU1dOMUlDNTNXd2RJOWlHOUZ1bUk1Q3RVLVd1WHZpamZ4dUF0Zjg5cmFHSkVIeUc4azRISE82Q0R4Z25iWjJfTEs3dEFSbjhGUF92eUdoRXZjems2SkNlSkZQ?oc=5",
+          "published": "2026-11-30T10:30:00+00:00"
+        },
+        {
+          "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+          "published": "2026-11-30T10:15:12+00:00"
+        },
+        {
+          "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0oxSHRqTkhBMjZGLU1SNEVDZ2pPam90dGNwV3l2d1ZHUTd1X0Yzd2ZFZGxUWmNERGZNUzYxaEpQZXdiX2V2dC1ia1ZVYUdaMGluemZSMGViblI1MVpPRUJRX0pWdmlMVnhiTHRSTEdaQlM1QldoNGZjZUhoM29xZ0xzZC04ZjZoYzBBUFhsUEYzTXlJb2QyNGIxMkg4Y2Q1QzFHQmpaeU9vQkotSUxGZ20ya2liMTZaa3NfN2RPNm9JaWhnQVlYYXZESGwwZF9Dek5IMkVRNmE?oc=5",
+          "published": "2026-11-30T10:11:20+00:00"
+        },
+        {
+          "title": "Pregnant woman who escaped during a prison transport captured by New Mexico authorities - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3BBdVF5bmVoOE0yZ3Q3YnFpSGY4UDJZSFljenVlcFRnRXFCWF9ZNUJhcmw1dWdrU1Z0ZWtxNkZOTzlLUGRFTGR6dERxTERzaXd5MGtDSlU0dGc5LVp0MTNlc25rQ0NUX3dGaTlvS2plNEo1a2daN3hVWDJ4NU9kWFp6bFpVb0tYSGd6VEFCLWNsRnFaQzAyWU5SMmhEQk9aRHRvMg?oc=5",
+          "published": "2026-11-30T10:05:27+00:00"
+        },
+        {
+          "title": "Cyber Monday Isn’t Over Yet: Amazon’s Outlet Is Overflowing with Deals Under $25 — These Are the 25 Best - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HTjBMNktiTDJkYjhVbk9FMjRwZGFoOUY2S0tlVFFTeHZ6X1FrS3dJbDZiZzU4UW5RdElCRmtQR2hDVUY3NU8tU1lpTlBMQWFzTmZ6cUplVHFwMDhiUERUV3ZhdUxTWUprMlViV1RsdGtob2RmTW94SWxDNU4?oc=5",
+          "published": "2026-11-30T10:00:00+00:00"
+        },
+        {
+          "title": "Founding Beach Boys member Mike Love dies at 85 - vertical - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlBLYXo4dnk0M2xwM3MxZFN3SGF1M1BJQkdueTQ5QzNJaFpYNkZ5VVJYcE5kRmExWTQ5NGp2NE50TnVlaGM0VUl0MTY0V0xXYVMtNGVRN3NjbWNmMTNZN1ZnOFI4Z0lvZUxibmhsaVRmT2podjFzZXh3TUpGOFNtcl91c3owY3VJdzB5Y0luWGdJVmktQ3lxS3FqWUNVdw?oc=5",
+          "published": "2026-11-30T09:57:00+00:00"
+        },
+        {
+          "title": "UC issues 'all clear' after sending safety alert overnight - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXZ3d0xINFlxTTZYdjJwNkVLM0l6dEVHa2h0c1oxRlFrQkhuTVVjTDdzWHpQampNVmpWaUJHYmtBaTAxUEFuYmJLQ1JwbjhTZzJQc1ZIRTZQRFNKM2lNcDFrVmdYVThFX3A2RXk0OEZzNUx6NmFnTEJjcmRQUjhxeEZtWDBOM3pwOVc4LVBGbE1XTDE3LXpwaVNCbkk?oc=5",
+          "published": "2026-11-30T09:44:06+00:00"
+        },
+        {
+          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzZobDF6NE5pUVNKN24tMFdRbjBMT25PVDJxOFp5S1NGZk5vbS1NbEViM1dwWXlCNFQtSHMzYUFxYUh0eGU1aVBqZ3VVOGE1WkhxWU1Mb1E0d0ppcVhUbEd3bVZnM0ZabHBaTThxM1hQVG1xWnNRb2ZEeWVCWUl0bGMwWDBkcm1zaG5COFFyOG82dy00OXlkWW80Ymo3ZWdxUGh1UVZSWUN2dUdYclE?oc=5",
+          "published": "2026-11-30T09:44:00+00:00"
+        },
+        {
+          "title": "Italian business morale slumps in November but consumers more upbeat - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSE51TlFJeDY2bVpwc2x6dUpSSXJoQ3FGNUx4SlVWaXZ6MGRDMGh4elRxR0dXdy1xMHdJamJsMEVqbUh5Ujh4UGg5U1RUV18wYWhmRVhNWTVxbHplZEp5Ul9KV2J0ZDdEbUxRNkt1cWlSSXFIc2RReXFpVzlwTVltb2FoUnJaVlZmbm9yc0I1TGlMbFRRcVFla01wOF8tdE5JU0JaZEZKWTlubkF1aU1RcUtCRTd4UThkNFp6bG9BRjVqVHU5c29RcUpKalowM2ZKTXRSeTZIV0h5SVJzT2ppSzB3VHpOdVdCcEdmbjNqTWE2aUhBY1p1RllFVTA?oc=5",
+          "published": "2026-11-30T09:40:05+00:00"
+        },
+        {
+          "title": "Hoymiles launches HoyUltra 522A, a single-cabinet 4-hour C&I storage system with double the capacity - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUt0Vm1MS2ZZdzEtVHRTTVlpc2NIVmNMWEk3Z1Q5WkY5cndqSjhfUE5xX0pyZDdlN2x1SkVlbG92eURzSnRvSXR0azdLak5yVjZBcjNLUzdyZFBFSGFLWVhGSi02ckxoanBPd1VhVVVFRl92U3BnWHdvcHdua3BnbjJqY2lGS1RuV3lmaV9FYWVVV2E2Y2dIZlNFaXZkNUFDNmNVanFmSk5FeGRZeGlPZGZWb09XMjFfRnA0UEVxME8tRk5MLXhQRU5ra0t1UQ?oc=5",
+          "published": "2026-11-30T08:50:29+00:00"
+        },
+        {
+          "title": "2007 Honda Accord LX in Salt Lake City, UT - KSL Cars",
+          "domain": "cars.ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53OURxNE5BNkJXMlp2bmNWTHNadmRxSTRQUjBRTi1LQlhTSkpvS3pWZ0d1bjVOT1A0bV9EX0FHeTcxdHFQLWs0Q1JLVE9YQQ?oc=5",
+          "published": "2026-11-30T08:08:26+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.787,
+        "y": 0.579,
+        "r": 0.221
+      }
+    },
+    "taiwan-elections-and-china-pressure": {
+      "kind": "major",
+      "title": "김정은이 중국을 방문하며 미국과 대만을 둘러싼 새로운 삼각 구도가 강화되고 있다",
+      "region": "아시아",
+      "summary": "여기 실린 기사들은 주로 대만이 아니라 김정은의 중국 방문에 관한 것이다. BBC, DW, El País 등은 이것이 수십 년 만의 첫 국빈 방문이 될 것이며 김정은이 시진핑을 만날 예정이라고 전했다. 일부 보도는 이 방문이 시진핑이 트럼프와 푸틴을 만난 뒤에 이뤄진다는 점을 강조한다. 제공된 자료만으로 대만 선거와의 연관성은 확인할 수 없지만, 중국과 미국, 북한을 둘러싼 외교적 삼각 구도가 강화되고 있다는 점은 분명하다.",
+      "picture": "그림에는 작은 나침반 섬을 향해 종이학이 날아오고, 확성기가 함께 놓여 있다. 이 이미지는 섬에 가해지는 외부 압력과 그 주변의 커지는 정치적 소음을 전달한다.",
+      "mentions": 50,
+      "significance": 84,
+      "velocity": 83,
+      "domain_count": 53,
+      "articles": [
+        {
+          "title": "Церемония открытия \"Игр героев\" прошла в Москве",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/sport/28368839",
+          "published": "2026-11-30T10:53:20+00:00"
+        },
+        {
+          "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill: What President Trump is saying - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQkMweHYwUUlEUDQzZkdkVmhjbFlDc0RGOEt2b3JsdjFrNDJhWFhyTHk1QlBMOFZHMkFaSVdPTEhuS2tYN0dDcDlQdUhEa3BWVWNrXzY2TjVaRElTTzNyWWduLWR3RGt1NmpzMzlyYlBONkhCQjc2N3F0VHp6RzFaYkNDVjVRYzlTUXJ3NlhGcVFTbnA0WWtFYzdRMHM4NHZtZENYa0Q1ZVhuNFZsSXgyQVpDelo0OGJvOGlmb2s0T0FyNTRubUJLamJPU2JSbXk5Y2Q1ZUpWalI3SHZUam54engtbTVISzVYRTBRWG40cEJXMmhaaVAzOC1icGZJRlFsalk4dUlkTm01QnlYRTZTcUQydmpZckVWemc1MWNXdHgzeThNQ1lOdFp5ZzdPS2xPXzBQLU1B?oc=5",
+          "published": "2026-11-30T10:47:00+00:00"
+        },
+        {
+          "title": "Мирна угода з РФ була б компромісом для половини опитаних українців і перемогою для 30% – опитування",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/30/8065318/",
+          "published": "2026-11-30T10:46:00+00:00"
+        },
+        {
+          "title": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
+          "published": "2026-11-30T10:32:07+00:00"
+        },
+        {
+          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+          "domain": "dw.com",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
+          "published": "2026-11-30T09:54:00+00:00"
+        },
+        {
+          "title": "Kim Jong Un to visit China, says state media",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-30T09:53:36+00:00"
+        },
+        {
+          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzZobDF6NE5pUVNKN24tMFdRbjBMT25PVDJxOFp5S1NGZk5vbS1NbEViM1dwWXlCNFQtSHMzYUFxYUh0eGU1aVBqZ3VVOGE1WkhxWU1Mb1E0d0ppcVhUbEd3bVZnM0ZabHBaTThxM1hQVG1xWnNRb2ZEeWVCWUl0bGMwWDBkcm1zaG5COFFyOG82dy00OXlkWW80Ymo3ZWdxUGh1UVZSWUN2dUdYclE?oc=5",
+          "published": "2026-11-30T09:44:00+00:00"
+        },
+        {
+          "title": "Sources say Thomas' two-year deal with Jazz comes with … - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGV5cmpRVDBaakNSRDRSQXlOZDltRG4zMmswMHc2UmRoVTZtaDYtSkM3NVNiWVRFb2dOMU5rR2tkaUFjT0JjQkotTlNHYXpjeV8tdXZkQkJNZUdCTUFhWDB2Wld2QkxSdWhjYVNVck1FTGVqQzI5ZE9HRmtjVTdERFVZX0RZT2FpMGNrSE1DZmlnTENMS2NEZXZHNjBzbkhHdHJ6U3RSM2JMd3JDc1pXTHduX0tobjVOLUFlMDFndUJLUGxQakF0dXpnd3IyMXJ2cHk1UkZUMmliT3hUZFZsbEI5eC1YeXRN?oc=5",
+          "published": "2026-11-30T09:36:56+00:00"
+        },
+        {
+          "title": "Weather Alert: Rain, Gusty Winds This Morning; Drier PM - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BVm80SElydk1TWHRRenZEVGk4TkNrRTFaTnRuZFJNd3FHVFdkdTdYa1cxdno3LTdUZ1JaZ0pNQUlxaGJCaDFaU0J5QjJJRUVwclV6VUZsQWc2akpHXzFXQVFkYTJrbjVpTW5jLTZhONIBdEFVX3lxTE5Cbk4xT21RZzBJQTg1SjBkUkRRdVhOWm04N3gzNTRoU0VBQlkySXZUdWJvRUlKVXNjaktrcHB5M3lDdGJQV1RvODFLZVJFOU8yUEFqenVBN2xXYnMxUi1CX3pHbEJkVk5qNFpiUzRIaVNhZ0Vn?oc=5",
+          "published": "2026-11-30T09:20:04+00:00"
+        },
+        {
+          "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+          "published": "2026-11-30T09:14:39+00:00"
+        },
+        {
+          "title": "Controversial “Netflix Tax” On BBC Licence Fee Set To Come Into Force – Report - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEpTeXNxVWdjSnRjLWRSOGtEcS0zejNkS1otSE80WExrTUFibWdjXzNPX0E0MkZnRElpcjR2ZFI1RG5sSlNXZ0twU2N4T0ktVWI3bG5pMlQ3b1k1WkJTaTNCTVVyQ093RzdrRU00Vkh0ZlVlSFBWNnNPM2YtVzlRRDJvLVNseTlneVFPSGxn?oc=5",
+          "published": "2026-11-30T08:54:00+00:00"
+        },
+        {
+          "title": "North Korea’s Kim Jong Un to head to China on state visit after snubbing Trump - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTF2LXQybTJNbUNMbnY3enJ5YVg1SmRCYTFxMEUxeEVqaVpyeFkwTS1mMTFySHRwZ3ZTREVwM0tnMUVNWVhrS19CNGk4TVNITXg1VFhuSElKeGVNUklfV2VZclJobzVzNXFPaDA4dzExdjVPMm4zZndBS3gwUEJwaGtpcmxTUWFrSGlObGd4RmNUWG5kd0NFVkVoQnZwSm1pUmc?oc=5",
+          "published": "2026-11-30T08:52:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.429,
+        "r": 0.202
+      }
+    },
+    "ukraine-libya-ship-strike": {
+      "kind": "major",
+      "title": "러시아와 우크라이나의 전쟁은 드론 공격과 에너지 시설 타격으로 계속되고 있다",
+      "region": "우크라이나",
+      "summary": "Le Monde는 월요일 밤 22개 시설이 러시아 드론의 공격을 받았고, 그 결과 우크라이나에서 정전과 영하의 기온이 발생했다고 전했다. TASS는 헤르손주 알료시킨스키 구역에서 우크라이나군 공격으로 사망자와 부상자가 발생했다고 보도했고, Pravda는 추후예프의 민간 기업이 공격받아 1명이 숨지고 1명이 다쳤다고 전했다. Meduza는 러시아 당국이 데이터센터 공격 이후 VK와 Yandex에 대한 국가 지원을 논의하고 있다고 보도했다. 기사들은 기반시설 타격과 상호 공격의 지속이라는 두 흐름에서 일치한다.",
+      "picture": "금이 간 방패 아래로 드론 떼가 몰려들고, 얼어붙은 집 위로 끊어진 송전선이 이어진다. 이는 민간 기반시설과 에너지 부문을 겨냥한 전쟁의 상징이다.",
+      "mentions": 44,
+      "significance": 97,
+      "velocity": 71,
+      "domain_count": 43,
+      "articles": [
+        {
+          "title": "Cangchao Zhihui raises tens of millions of yuan in angel++ round for unmanned survey vessels - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVozNGtLZVI1STd3QWJWVnB0UExEb1JMYWNMbDhkZzgyaEZDNG1uc3B3SzU4d3Q4emI4cUJ4WE9tcWE5LUI4QjMwT2t4ZWZfakVzaHpkOUlubk9LOHFSZWFDQy03NktjZmpjNGlPTzcteHIzS0tPWk1CYTdUWFQtbElYM1dMWmctTUxFa3l4eHBNeXJHYXl5a2pJOTBMUV9ubFR0b3Zybld1dlBvdGF4VmRSSWNfZjhQc094d1FHNUtxdw?oc=5",
+          "published": "2026-11-30T10:52:59+00:00"
+        },
+        {
+          "title": "Body Found Washed Ashore at Calif. Beach on Thanksgiving Identified as Missing 47-Year-Old Woman - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW1rMW9CTXFyUTFqNE5UcVVISl9qSlItWjZ4MHlrakNpWGFYNEV4TDdud19BMXByOE80YTVRSUxwS0ZBSDltNWlQd3l5QkpIdjNJMVpxclE0dkNlMXVRaGhESzhZaUpMckFVblV6OTdGY1A1UkcxeVNqd1RjS2t3SnBvSk01ZWpWV1Zoelg0b0RyMDBmU3RMMTgtM3BRQk0yQUs0ZEhlNkhyajJiLTBhYw?oc=5",
+          "published": "2026-11-30T10:43:21+00:00"
+        },
+        {
+          "title": "В Алешкинском округе Херсонщины при атаках ВСУ погибли два человека",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28368771",
+          "published": "2026-11-30T10:40:45+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
+          "published": "2026-11-30T10:28:14+00:00"
+        },
+        {
+          "title": "EPA releases test results on lead levels in air after Iowa detonation - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYlNZRjdMaXhXZ2RaOFZzRzNwYnFkaVBrUnVFeUxFZ043UUttOVR0VVZZQmVwWmZxVzl6d3htd2x5WVo5b1JuZ2t3aktiU0lRUzdsQ3VBSXNIWG9hSE5hc1lmZ0NRVFFneTk4ek1DM0RMVWdkcFhmZHBmOUZaTGk3NFN1amRiM0VIT0poSzIxVW5mWjFMTW52dXc3WTJNazVEaHo00gG3AUFVX3lxTE9Fd0VodHFJdnBhd0JTS3ZVOFNhc3B6YVNEbjFrdWZSeVU3VmxRc3JjN3lFYlhFRXI4UkFGUzRMOTdrdllzNFg4c1RIY3VHZ0Y0d3VjcHJaV2VKbnlwMWxXOVFBVDdjd0NyMFJCd1FDdHpKSFpNN3ZTWE1WVUszV1ZqcXZuRjRfZUJPbTNHZk5abUpzblB0Sjk1OGh2UWVrRXVrN1VxejlJU2NrN2p4Q2N4bHNkcllZUQ?oc=5",
+          "published": "2026-11-30T10:24:00+00:00"
+        },
+        {
+          "title": "Musk denies reports that Iran used Starlink to carry out attacks on US bases; President Trump says 'it's possible' - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfYXlBTzBoZnRIVTlrc3hIWXFadm5TcFRGb2pzVWdHZnFKXzU5bWZiNzFzNUp5eG84QzZvLVBIS2hwSnR4THVMbFBrNTBSU2sySW4tb2t1U1hlWlN1Z0FXcktjVUJrNU1CZ2xiTHFyOTdOVzRiN1ktLXhYX05XUnVZLTg2UHhlTlJJV2tlNjdqRmIwTVA2aWxMTDlJT2JiY2VXX0ZVT1JfNDhxSklnMUluOVJhQVdVbndrTUlSbGpBRi1pb1p3X2JJOFNwSjh3b2NyU1RYSU1yY3M1SUtiQ1dKQzJ2aXhzMXFPbWVOMFRxbmM?oc=5",
+          "published": "2026-11-30T10:22:00+00:00"
+        },
+        {
+          "title": "У Чугуєві внаслідок російського обстрілу загинула людина, ще одна постраждала – ОВА",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/11/30/8065315/",
+          "published": "2026-11-30T10:17:00+00:00"
+        },
+        {
+          "title": "Власти решили оказать господдержку VK и «Яндексу». Их дата-центры попали под удары ВСУ",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/11/30/vlasti-reshili-okazat-gospodderzhku-vk-i-yandeksu-ih-data-tsentry-popali-pod-udary-vsu",
+          "published": "2026-11-30T10:05:03+00:00"
+        },
+        {
+          "title": "Founding Beach Boys member Mike Love dies at 85 - vertical - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSm5BZmpGd284bmpvQUcyUmZKM1FHXzM0NGROMU0wY1ppQmVSRjBnVW5xRGdLOEJuZTVRUE9HT2tMYXNfeE1kdUZibTBVNFRfdFcyYjRhei1jUkFoR0RfdXRGVC1zdHBCM1ptcmlxZDh5SklRWUpVRzlFbTYwdURJbFl0YmlUV0NJeGZPNUtkVVpNOXFFTUJN?oc=5",
+          "published": "2026-11-30T09:57:00+00:00"
+        },
+        {
+          "title": "UC issues 'all clear' after sending safety alert overnight - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXZ3d0xINFlxTTZYdjJwNkVLM0l6dEVHa2h0c1oxRlFrQkhuTVVjTDdzWHpQampNVmpWaUJHYmtBaTAxUEFuYmJLQ1JwbjhTZzJQc1ZIRTZQRFNKM2lNcDFrVmdYVThFX3A2RXk0OEZzNUx6NmFnTEJjcmRQUjhxeEZtWDBOM3pwOVc4LVBGbE1XTDE3LXpwaVNCbkk?oc=5",
+          "published": "2026-11-30T09:44:06+00:00"
+        },
+        {
+          "title": "Indonesian and Malaysian Animation Leaders Tackle IP Continuity, Copyright and AI at JAFF Market",
+          "domain": "variety.com",
+          "url": "https://variety.com/2026/film/markets-festivals/indonesian-malaysian-animation-chiefs-tackle-ip-ai-jaff-market-1236960715/",
+          "published": "2026-11-30T08:47:36+00:00"
+        },
+        {
+          "title": "Australian state pauses Anthropic's big data centre application until 2027 - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRElndDA0M1FHeUstZEVub2hJVFFGcXZkVU9ldXZ6NXZPZTRSTklSYjgxQ3piY2RrMEVHMjhKZVgyU0xwczYtY1FLbVVDX1lLX1dKeUQ2WVpBZnZzM0JYT0xkTkxibFRaeFpmdnlRc0FWdkRfWmw0d0YzcWJKT0xUTHI2bFNFZUl6dHpMb09fUV9qUktHVzRZcUx4aWNNYmJYODlkTU1nYzNJT2FWeWQwYlltbVBCVG5QMHl3bjRuV0NoUnVJZnZCMl9QUEFCVkFZMVFLRE14ejdZTnhDYU9XRGZOdERzSHFBSloxSld1azhrdDI5b2haREhEMjNxR3F4OWhZ?oc=5",
+          "published": "2026-11-30T08:15:47+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.792,
+        "y": 0.262,
+        "r": 0.21
+      }
+    },
+    "spain-far-right-election": {
+      "kind": "major",
+      "title": "스페인은 우파 승리 이후 Vox와의 연정 구성을 모색하고 있다",
+      "region": "유럽",
+      "summary": "여러 매체는 스페인 조기 총선에서 알베르토 누녜스 페이호가 이끄는 국민당 보수파가 승리했지만, 과반을 위해서는 Vox가 필요하다고 보도했다. FT, Bloomberg, Reuters, AP 등은 페드로 산체스가 패배를 인정하고 사회당 대표직에서 물러났으며, 스페인에서는 극우와의 연정이 가능하다고 전했다. 각 매체가 동의하는 핵심은 우파 연합이 정부 구성의 기회를 얻었고 스페인이 새로운 정치 단계에 들어섰다는 점이다.",
+      "picture": "투표함 옆에 왕관이 얹힌 사다리와 톱니처럼 생긴 사다리가 나란히 서 있고, 그 뒤로는 갈라진 집이 보인다. 이는 선거 이후의 연정 선택과 정치적 분열을 상징한다.",
+      "mentions": 43,
+      "significance": 91,
+      "velocity": 70,
+      "domain_count": 42,
+      "articles": [
+        {
+          "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+          "published": "2026-11-30T10:58:03+00:00"
+        },
+        {
+          "title": "Партия действующего премьера-социалиста проиграла досрочные выборы в Испании. Впервые со времен диктатуры Франко в стране к власти вернутся ультраправые",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/feature/2026/11/30/partiya-deystvuyuschego-premiera-sotsialista-proigrala-dosrochnye-vybory-v-ispanii-vpervye-so-vremen-diktatury-franko-v-strane-k-vlasti-vernutsya-ultrapravye",
+          "published": "2026-11-30T10:51:53+00:00"
+        },
+        {
+          "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox",
+          "published": "2026-11-30T10:45:03+00:00"
+        },
+        {
+          "title": "Spain's Sanchez quits as Socialist Party's leader after electoral defeat, El Pais reports - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
+          "published": "2026-11-30T10:39:24+00:00"
+        },
+        {
+          "title": "Spain faces government backed by far right for first time since Franco era – Europe live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+          "published": "2026-11-30T10:38:09+00:00"
+        },
+        {
+          "title": "Spanish election result moves country into ‘new era,’ says analyst - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUgyeVJ6RzhIVXZ4azYxVU9DbGpPajdSQW1wemdEbnNzeWY3ODVGd0FSSVE1ampENURVT3JOMWp1ZkRGLU5ZR1pJZFdtaTluTlZZMFpDZzFmYVFWVm9xQV9PaVJ4eE5rek1qNWZSSFFQb2o2dU9hUThvMTlyQW1JVXVuUXZpZ250cmJFLXllc1NkeHJJZG5vNXRsOGlsREJsWnYw?oc=5",
+          "published": "2026-11-30T09:59:32+00:00"
+        },
+        {
+          "title": "España da giro a la derecha; VOX, el gran triunfador",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/espana-da-giro-a-la-derecha-vox-el-gran-triunfador/",
+          "published": "2026-11-30T09:59:10+00:00"
+        },
+        {
+          "title": "EN DIRECT, élections en Espagne : après la défaite de Pedro Sanchez et la victoire des conservateurs, suivez les dernières informations et réactions",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html",
+          "published": "2026-11-30T09:58:17+00:00"
+        },
+        {
+          "title": "Spain Election: Pedro Sanchez Socialist Party Loses To PP & Vox - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGFfSnRBMGNKa3lQYm1Pal95UFBoUkVrYlpkZ0hEaDVNR2RVZ2N3QjEtVGlaM0UwZ3FlLWEtNWpMZFdhbzNqcW1VX29LRFZXU2ZNQU5PbDVjZ3ZKc0FTbzdwSVVpbTlMd3ItV1RGYnU2UTQ5bXJoWExPSXNSOWlJb0RlLXBfWWgyeUlkUFRVel9NTFZjeW9r?oc=5",
+          "published": "2026-11-30T09:41:00+00:00"
+        },
+        {
+          "title": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "published": "2026-11-30T09:07:34+00:00"
+        },
+        {
+          "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+          "published": "2026-11-30T09:05:50+00:00"
+        },
+        {
+          "title": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHE3b3NMNk4wTGNKVXNuMThXSVprNUR5MUN0b2hFbktFUmg5ajc3VkpGSFFMQ0llbEdfWWF2MTdoc29IdU1vaEIxaFhSMFR0TUxFRVZkUDd5enlkTzhWVXNzRzdCNVpqblFmWDluMmZYY1JSM3E2bzQ0N1Y3YUdKdnluRGpxMWRrNWZBcVN0cXZtYjh5MVFBemx6ZVFKX1pBWnp5djgySHVLTXVRaWx4aWljWTBCSXY0c0NhUVZTVDVpNG53b1daZUREWTU?oc=5",
+          "published": "2026-11-30T08:32:17+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.212,
+        "y": 0.35,
+        "r": 0.221
+      }
+    },
+    "astronaut-returns-china-foreign-mission": {
+      "kind": "progress",
+      "title": "외국인 우주비행사를 태운 중국 임무가 승무원을 무사히 지구로 돌려보냈다",
+      "region": "우주",
+      "summary": "AP, Reuters, Euronews 등은 중국 우주정거장에서 활동한 세 명의 우주비행사, 그중 첫 파키스탄 출신 우주비행사가 역사적인 임무를 마치고 지구로 귀환했다고 전했다. Phys.org와 Al Jazeera는 외국인이 참여한 첫 중국 우주정거장 임무였다는 점을 강조했고, 파키스탄에는 우주 프로그램의 중요한 진전으로 평가된다고 전했다. 기사마다 강조점은 다르지만, 승무원의 성공적인 귀환이라는 사실 자체에는 차이가 없다.",
+      "picture": "그림에는 우주선 캡슐, 세 명의 우주비행사, 빛나는 지구, 그리고 구조 장비가 보인다. 이는 임무의 종료와 승무원의 안전한 귀환을 보여준다.",
+      "mentions": 100,
+      "significance": 82,
+      "velocity": 86,
+      "domain_count": 6,
+      "articles": [
+        {
+          "title": "Pakistani and 2 Chinese astronauts return to Earth after China's first space mission with foreigner",
+          "domain": "phys.org",
+          "url": "https://phys.org/news/2026-11-pakistani-chinese-astronauts-earth-china.html",
+          "published": "2026-11-30T10:00:16+00:00"
+        },
+        {
+          "title": "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/11/30/chinese-spacecraft-with-pakistani-astronaut-returns-to-earth-state-media-says",
+          "published": "2026-11-30T09:57:01+00:00"
+        },
+        {
+          "title": "Pakistan's first astronaut returns from China's space station - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+          "published": "2026-11-30T08:16:44+00:00"
+        },
+        {
+          "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+          "published": "2026-11-30T07:51:28+00:00"
+        },
+        {
+          "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BGZ1dwa2RrTmNzZ29LczdlY2V3RlhXemh4MVBvOWxDSDZvZVlzMTREOVZPUTBDMmdOeWJkV1FLMHNSZnd0RzF4c3hjSVVRVHZiNllnOGVBcUdRQkFGT0RMZWxpUXlLekV5ODVnUmVqZ2dJTHRXd3QwSWhqQ3JpdU9Hb053MV9kOFNHeDA4a2pWZnhnckdOTg?oc=5",
+          "published": "2026-11-30T00:23:00+00:00"
+        },
+        {
+          "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+          "published": "2026-11-29T22:57:57+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      }
+    },
+    "brain-computer-interface-als-speech": {
+      "kind": "progress",
+      "title": "중국어 뇌-컴퓨터 인터페이스가 ALS 환자가 실시간으로 말하도록 도왔다",
+      "region": "의학",
+      "summary": "South China Morning Post는 중국어 뇌-컴퓨터 인터페이스가 ALS 환자 차이레이가 실시간으로 ‘말할’ 수 있도록 도왔다고 보도했다. 기사에 따르면 그는 7년째 병을 앓고 있으며 마비 상태로 말을 할 수 없지만, 새 기술이 의사소통을 가능하게 한다. 이는 보조 신경기술과 중증 언어 장애 환자들에게 중요한 진전이다.",
+      "picture": "그림에는 인간의 머리, 회로선, 말풍선, 환자의 손이 함께 나타난다. 이는 뇌와 언어를 인터페이스 기술로 직접 연결하는 것을 뜻한다.",
+      "mentions": 29,
+      "significance": 88,
+      "velocity": 86,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time",
+          "published": "2026-11-30T09:00:11+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.729,
+        "y": 0.083,
+        "r": 0.156
+      }
+    },
+    "qubit-lifetime-extension": {
+      "kind": "progress",
+      "title": "물리학자들이 오류 수정의 반복 측정 없이 큐비트 수명을 연장했다",
+      "region": "과학",
+      "summary": "Phys.org는 오류 신드롬을 반복 측정하지 않고도 큐비트의 생존 시간을 늘린 두 가지 실험을 소개했다. 기사에서는 양자 시스템이 일부 작업에서 고전 시스템을 능가할 수 있지만, 매우 연약한 상태는 빠르게 붕괴한다고 설명한다. 이번 연구는 더 안정적인 양자 컴퓨팅을 향한 중요한 진전이다.",
+      "picture": "그림에는 큐비트의 기호, 방패, 그리고 동기화된 두 파형 묶음이 보인다. 이는 양자 상태를 붕괴로부터 보호하는 이미지를 나타낸다.",
+      "mentions": 29,
+      "significance": 78,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+          "domain": "phys.org",
+          "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+          "published": "2026-11-29T20:00:01+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.188,
+        "y": 0.036,
+        "r": 0.188
+      }
+    },
+    "moon-time-standard": {
+      "kind": "progress",
+      "title": "과학자들이 달을 위한 공식적인 단일 시간 기준을 만들자고 제안했다",
+      "region": "우주",
+      "summary": "Nature는 달에도 자체적인 공식 시간 기준이 필요하며, 과학자들 사이에서 그것이 어떤 모습이어야 하는지 아직 합의가 없다고 전했다. 이는 미래의 달 임무와 항법을 위해 시간을 표준화하려는 시도다. 현재의 사건이 아니라 과학계의 제안에 관한 것이다.",
+      "picture": "그림에는 달시계, 달, 초침, 그리고 보정용 눈금이 그려져 있다. 이는 지구 밖에서도 정확한 단일 시간이 필요함을 강조한다.",
+      "mentions": 29,
+      "significance": 70,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+          "domain": "nature.com",
+          "url": "https://www.nature.com/articles/d41586-026-03889-0",
+          "published": "2026-11-30T00:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.896,
+        "y": 0.06,
+        "r": 0.156
+      }
+    },
+    "mars-oxygen-device-efficiency": {
+      "kind": "progress",
+      "title": "화성에서 극지 얼음의 구성을 더 정확히 밝혀, 예상보다 훨씬 깨끗하다는 사실을 확인했다",
+      "region": "우주",
+      "summary": "ScienceDaily는 화성 북극의 얼음이 이전에 생각했던 것보다 훨씬 깨끗하다고 보도했다. 과학자들은 먼지가 적은 비교적 깨끗한 얼음층을 발견했으며, 이는 행성의 고대 기후에 대한 새로운 단서를 줄 수 있다. 이 수정은 화성의 역사를 이해하는 데 중요하다.",
+      "picture": "그림에는 화성의 얼음 코어, 돋보기, 붉은 행성, 결정 격자가 함께 보인다. 이는 화성 얼음의 숨겨진 구조를 과학적으로 연구하는 모습을 전달한다.",
+      "mentions": 29,
+      "significance": 68,
+      "velocity": 35,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+          "domain": "sciencedaily.com",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+          "published": "2026-11-29T12:55:28+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.107,
+        "r": 0.125
+      }
+    },
+    "basketball-festival-trees": {
+      "kind": "micro",
+      "title": "자선 농구 축제 현장에 축제 분위기가 가득합니다",
+      "region": "미국",
+      "summary": "이번 묶음에는 Player's Era Festival 대회에 관한 짧은 기사들이 포함되어 있으며, 루이빌이 자신감 있는 경기력으로 우승 후보로 거론됩니다. 소식통들은 자선 축제의 세부 사항을 자세히 다루지는 않지만, 분위기 넘치는 농구 대회였다는 점은 확인해 줍니다. 이 행사는 스포츠 성격의 이벤트로, 화려한 축제 분위기와 맞물려 진행됐습니다.",
+      "picture": "그림에는 농구 골대와 축제 배너, 환호하는 선수들이 보입니다. 이 장면은 경기의 승부욕과 축제 분위기를 함께 보여줍니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "STATEMENT: Louisville look like CHAMPIONSHIP contenders after DOMINATING Player's Era Festival! - kens5.com",
+          "domain": "kens5.com",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZGRaaTdGNHZyOC1FQnBRNElkRk9reHpwVzJpRUtPRWxtZkF5b051NEtwRkdRT1BHd0pTU0EydGVmTi1IOXRFdXJwRzRWWVNVRFV6NFVHLXB3a3RUSVE5ODFJYUtpM0JHdmJ5V0NFRGhBMGxpTXlhdWMzalh4cjBySjZfM0c0UFVtZC1CeGMxWHpJNEJIenl1SjJTV1JKWGJKbnh0STNpbzFYcFJVZm9nOThIQ01EUS1ZdkVpdnpiN3JZMVlxcmx4Um0yWkRCUTZlMmVOTkxMYy1jVUhxLThNWjdsRjZtMUtBcVZLTWppa0lKQllXeGlEZzFtRlM2dkRVUTJCQU5HU3hZeVFtMTFuRjAzVmlkSVo1ODhYTEI1Y1huemV5VXVsS3U3Qjg5aGozYVpNU0FhY2xsdw?oc=5",
+          "published": "2026-11-30T07:32:16+00:00"
+        },
+        {
+          "title": "STATEMENT: Louisville look like CHAMPIONSHIP contenders after DOMINATING Player's Era Festival! - WLTX",
+          "domain": "wltx.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMkJvOWhja2dMMmVoN2dRNF9HOFZvejYzbmFabktCSFB4dmxNUmkwak1qcFJQcDdnTEU2ZXdSNGo3QmN1TmR5OFJnVFIwaldvb1FFV3gwNTRDMDdvMDkwLTBLcHFQTTlVM1oxNlhrc0c1dFVLNHpIQ1RuRzZUUGppbk5sTW5VMk1ILUdEZUFsUVlYOEVvR29PR0N6bzVHc21IS1VuMHAzSnpsS1hSWjVISlNoSE1ieW1kZUZrNnFub092NDkwaWtEQWFqbGxDRkFWUUhsVEFDUkU0dWlsaVJRVHNVX1M3VjE0MUhUU2Q1bTNwWHRKeXZHdVh2NllqOXFlYmdCMU1PZDhncEZTa2tOU21uNS1EX2NJaXpEejhCQ09IRmZRMEJXZXRsYm1qTnpwRklFdnF4c1I?oc=5",
+          "published": "2026-11-30T07:27:00+00:00"
+        },
+        {
+          "title": "STATEMENT: Louisville look like CHAMPIONSHIP contenders after DOMINATING Player's Era Festival! - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPcGVDbFhOcHZVbXJjdHN1WlRzSHVSV2puak1wdDk0dG1LMU14NHNkbWs3aS1VUDV5R1oxZkUzWkpPdkxkdVppMzF2Y1U5bFVTOWxRY0owS05jdm9YZC00YVIzOERWNkRDWVFDRmN5WW1hT0VkR2M0eWNGak9IWmtXYUFnbldDZWk0QTZFMnl6Mm14MUpaVXJNUmVlQUVEZWExQ3FjWVBjQWxwalFYTnRTaDVaZnBQd1BrV3lKaVZTVVcxMjB4ZmZZUkJ6YUFORFFzNEdKYnhzbHJvWHpUMUpySEdhcUFMNE5sc09CeHlhSy1aNmVLNTVkYV9wbUw2LW54NGVvTXlIYmhKOGpfaVRBQm5JSUlXN0Z3OW1uWkNCRVpwN0x0VTVnTkN1bHNvNU9CWFhud1RrSQ?oc=5",
+          "published": "2026-11-30T07:27:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      }
+    },
+    "new-york-dog-show-winner": {
+      "kind": "micro",
+      "title": "내셔널 도그쇼에서 희귀 품종의 개가 우승했습니다",
+      "region": "미국",
+      "summary": "뉴욕 포스트는 내셔널 도그쇼에서 우승한 견종을 소개하며, 그 품종이 뉴욕에 어울리는지에 대해 질문을 던집니다. 기사에서 분명한 것은 희귀 품종의 우승자가 화제를 모았다는 점뿐입니다. 이번 묶음에는 해당 동물에 대한 추가 정보는 없습니다.",
+      "picture": "그림에는 우승한 쇼견, 리본, 핸들러가 나타납니다. 이 이미지는 대회의 승리와 우승 품종에 쏟아진 관심을 뜻합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "This breed just won the National Dog Show. Does it belong in NYC? - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkp6ZGoyaHhQUmJ0OXBpdzlvMXI4bEtMUndWdC1DX1hSM0c2N1lqc3BpbDAzVDR5SW0yTHpOUHFNT3IxeTlqSkJkclYwOS0wNkx6XzZtYUt2U0VpX1RGTUxjQVVOeGFnTUhMSW8wcFJaQlpEYzBoNXhlWEJZa3VpOHdQdzZUcGNqaVJLWFVBckVHbkZheFNmSThONGhzUExkMUlydGlDSQ?oc=5",
+          "published": "2026-11-29T12:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.312,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "christmas-tree-delivery-saints": {
+      "kind": "micro",
+      "title": "이제 크리스마스트리를 세인트버나드가 끄는 썰매로 집까지 배달합니다",
+      "region": "미국",
+      "summary": "WLWT는 크리스마스트리를 집까지 세인트버나드가 배달해 주는 농장을 소개합니다. 기사에 따르면 방문객들은 이 독특한 연말 서비스를 보기 위해 찾아옵니다. 가족이 함께 즐기는 이색적인 체험과 전통이 어우러진 지역 크리스마스 이야기입니다.",
+      "picture": "그림에는 세인트버나드 한 마리와 크리스마스트리, 목줄이 등장합니다. 이 장면은 독특한 트리 배송과 연말의 시골 분위기를 강조합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "WATCH: Visitors are flocking to this farm get Christmas trees delivered by Saint Bernards - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlQ2a2dsSG8zTzNUck9sMnBCV25HemYwQjR0NldSQUo0dk9tSDVlTG1XWTVIX0dCMFJ6cWNRTkM0Z1RqMkM5T2c0WDNGOWhnTDRXdFNERW9qWjVFdTJnWFlSVEV1Q0FKalNPd0xEdE1jZmlsSTBWT2FDa3ZKTW03RThSZGs2cW5sdHVPbDJ6Y3l6QnFDV2pBeXlfYw?oc=5",
+          "published": "2026-11-30T01:34:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "festival-of-lights-parade": {
+      "kind": "micro",
+      "title": "도시는 수십 대의 장식 차량이 참여하는 연례 빛의 퍼레이드를 준비하고 있습니다",
+      "region": "미국",
+      "summary": "이번 묶음에는 Festival of Lights와 Festival of Trees에 관한 여러 지역 예고가 포함돼 있습니다. WSAZ, KOTA, WSAW는 연례 퍼레이드와 그 준비 과정을 전하며, 조직에 몇 달의 작업이 필요하다고 설명합니다. 이는 장식 차량, 불빛, 계절 장식이 어우러진 지역 축제 행사입니다.",
+      "picture": "그림에는 빛나는 장식 차량과 전구 장식이 보입니다. 이 장면은 밤 퍼레이드와 겨울 축제의 분위기를 전합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "38th annual St. Albans Festival of Lights - WSAZ",
+          "domain": "wsaz.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvZUQ1em1ndDVaeV8wb1p4M3hxSmNMblJPckJwOWR4SUxkNlRXZE1jTEtIaW92QUtVUEg2cFNlRUtVWlNERGpnOTFfZUpYanpwQ0dhVWpfQy1XaVRaQjdKUWctSkY5VE5xaVlITXdPZWhINGJIVXpDSGRR0gGOAUFVX3lxTE5WV1hXVXZkTzNMckRWU1FVRUNVdktURlN1TTJCYnJvUF82a2VJTTgxdVE4R19lbUZaeXlLR0tHTDZ0WnRKM19EMFNWTkpGS1d3R0I1NUdZUnRiNTRVaXAwSGZEUkNuenFhdFVzU0x2LS1rcUtRWE8tMEJfMjM4aVVpOVYzaDhNSEZHZVh0VkE?oc=5",
+          "published": "2026-11-30T05:43:00+00:00"
+        },
+        {
+          "title": "Rapid City’s 28th annual Festival of Lights Parade requires months of planning, organizers say - KOTA Territory News",
+          "domain": "kotatv.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNazYxSGprWmNGeVdWd05NcUdDSjBsb2dNVkNFaEJ2VEdKNkF3Y1A3RzFSSkFiRU9KX1NBLTdZVXZyRVVscDFMaW5nd3kxYTNSMDVKQUR5U2pxbThqQmJQcEhYZ1BlNld3bDZzMW05LTlWYk1ZNGlvQUxjZVZQMDdwTUpFcV9NWkNGam1TamoycldMY2lQak1NQ3Zqdi1UUkttdkpKMG9LcjJ4Q2gwT0toNV9NWGc2aUp0N0U2bHgwOVJrbzRHX1E?oc=5",
+          "published": "2026-11-30T03:29:48+00:00"
+        },
+        {
+          "title": "29th annual Festival of Trees - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fUklRVlpMYUxCYUpzdHBsQmxoR01vTGJ1UmRiaFVIZ19ONnJIN1hKbGRiMUhMdEZmaWFpRGZWNC1kTklPMFp4akdSVmRhWDBjcjlETWNqbnJGd0llZnQ4RGJHZEJ4aVp2anE5aWVvdDB6TlU?oc=5",
+          "published": "2026-11-30T00:34:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "charity-cup-hong-kong-football": {
+      "kind": "micro",
+      "title": "홍콩 축구 클럽이 자선컵을 28번째로 개최했습니다",
+      "region": "아시아",
+      "summary": "사우스차이나모닝포스트는 홍콩 축구 클럽이 자선컵을 28번째로 열었다고 전합니다. 해피밸리 경기장에서 열린 이번 대회에는 다양한 연령과 수준의 선수들이 참가했으며, 행사는 자선 목적과 연결돼 있었습니다. 이는 지역사회의 모금 활동과 이어지는 오랜 전통입니다.",
+      "picture": "그림에는 자선컵 트로피와 축구공이 묘사돼 있습니다. 이 이미지는 스포츠와 대회형 기부 활동을 함께 보여줍니다.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Kick-off for kindness: Hong Kong Football Club holds charity cup for 28th year",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3376308/kick-kindness-hong-kong-football-club-holds-charity-cup-28th-year",
+          "published": "2026-11-30T10:12:50+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "hong-kong-school-merger-incentives": {
+      "kind": "micro",
+      "title": "홍콩, 유명 학교 통합을 위한 인센티브를 발표했습니다",
+      "region": "아시아",
+      "summary": "사우스차이나모닝포스트는 홍콩 당국이 평판이 좋은 학교들의 통합을 촉진하기 위한 인센티브를 제안할 예정이라고 보도했습니다. 조치에는 캠퍼스의 유연한 활용과 폐교되는 기관의 남은 보조금 이전이 포함됩니다. 이는 학교 통합을 쉽게 하려는 정책입니다.",
+      "picture": "그림에는 학교 건물들과 병합을 나타내는 화살표가 보입니다. 이 이미지는 교육기관의 통합과 행정적 개편을 상징합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Hong Kong unveils merger incentives for well-established schools",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
+          "published": "2026-11-30T09:45:43+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "matsuri-rent-rises-kowloon": {
+      "kind": "micro",
+      "title": "홍콩 기업들, 구룡의 사무실을 더 자주 살펴보고 있습니다",
+      "region": "아시아",
+      "summary": "사우스차이나모닝포스트는 홍콩 센트럴 지역의 임대료 상승으로 기업들이 대안으로 구룡을 더 많이 주목하고 있다고 전합니다. 기사에서는 센트럴의 오피스 시장 회복이 시침사추이와 다른 업무 지구로 세입자들을 이동시키고 있다고 설명합니다. 이는 사무 공간 수요가 재편되는 이야기입니다.",
+      "picture": "그림에는 오피스 타워와 이삿짐 상자가 묘사돼 있습니다. 이 이미지는 더 저렴한 임대료를 찾아 이동하는 기업들의 흐름을 보여줍니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space",
+          "published": "2026-11-30T06:00:12+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "beijing-marquez-final-race": {
+      "kind": "micro",
+      "title": "마르케스, 고별 레이스에서도 다시 시상대에 올랐습니다",
+      "region": "세계 / 암호화폐",
+      "summary": "BBC와 AFP는 마크 마르케스가 발렌시아 최종 레이스에서 2위를 차지하며 모토GP 커리어를 마감했다고 전합니다. 보도에 따르면 그는 동포 라울 페르난데스에게 뒤졌고, 시상대에 오른 채 챔피언십을 떠났습니다. 이는 모터스포츠에서 가장 눈에 띄는 커리어 중 하나의 마지막 장면입니다.",
+      "picture": "그림에는 오토바이 헬멧, 결승 깃발, 트로피가 보입니다. 이 이미지는 고별 레이스와 스포츠 커리어의 마무리를 뜻합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "WWE superstar Rey Mysterio to retire in Mexico City in 2027 - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkxQNzkzZkhsdjFRcWI4SVEwV096eWVrd09FTEdPampRSXAtajljWDRFY2lmamQtLUdqYkY4NTNMOE9oLU9YMlJnN1phWjU1aENfc0lXWEltUTZCWlJKVU5jWXJlcWdybE5sb1c5TDdKS3ZBdVhLZkRWRVdVd2t5bEl0UU5ITXRIeXNWdXVXbDJDbmU5MHpHeng5QdIBoAFBVV95cUxNUDI2SC1xbEJqRFIxR05WNmZrZlNBQUtCd2xFaUR6X2RIVWY2N3RmOVdsZFd5X1FsNmtPaXQ3cnZOMUNabHRJUEZObDFkNnZidUtpNGJiOVp6OXQzQWxzSkhzaVZuc0dUS2YyaTJBdWtUdHY0Nm12UXppdFVrSTN0VHQwd0hvRjZMOGZRUnFrZjloRXJVRU04azFSdU5hbk96?oc=5",
+          "published": "2026-11-29T20:58:09+00:00"
+        },
+        {
+          "title": "'Eternally grateful' Marquez bows out of MotoGP in Valencia - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DTl8zMHEyMkVjNkN4ODhfMnNzVVRwVXhVWEswQno0OVhjd3N6MGhoWE5BMXFRNEhoTjNsTGxpcHplazktVEIwamVWX3ZvbXJfa1lkNEZHbnpJZm04QTlNNTdSRmxvZ0FjbkcxdVp0NS1ScGlnYmJ1Z0ZvYXZiUFU?oc=5",
+          "published": "2026-11-29T16:05:12+00:00"
+        },
+        {
+          "title": "Retiring MotoGP champion Marquez second in final race",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T14:57:56+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "davis-cup-italy-title": {
+      "kind": "micro",
+      "title": "이탈리아가 데이비스컵 4연패를 달성했습니다",
+      "region": "유럽",
+      "summary": "로이터, BBC, AP, 알자지라는 이탈리아가 스페인을 꺾고 데이비스컵을 4회 연속 우승했다고 전합니다. 결승전에서 로렌초 무세티가 이탈리아의 우승에 힘을 보탰고, 카를로스 알카라스는 다시 트로피를 놓쳤습니다. 주요 보도는 하나같이 이탈리아의 대회 지배력을 강조합니다.",
+      "picture": "그림에는 테니스 트로피, 라켓, 환호하는 팀이 보입니다. 이 이미지는 또 하나의 단체전 우승과 이탈리아의 승리를 상징합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+          "published": "2026-11-30T07:25:09+00:00"
+        },
+        {
+          "title": "Alcaraz remains without a Davis Cup title after Italy beats Spain for 4th straight trophy - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVVpJYkNoWXAyLUJ3eUNjSnZvelhYckVpS0xXQkd4SFZ3cnVoSG1ULTg4RlBybURPZjc1WkNEWVJQcE94NUpmYVpHbDRmVkFueEdXX05hRm1maGxxQkV4MndKWmd1MTFLaXdNNnBfNTZYMHpBYkJObWZzMVA2aW1WNlFWaWhnTTVUVHNpTEZ0ZXR2czA?oc=5",
+          "published": "2026-11-30T01:23:00+00:00"
+        },
+        {
+          "title": "Musetti leads Italy to fourth straight Davis Cup",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T23:53:23+00:00"
+        },
+        {
+          "title": "Italy beat Spain to win Davis Cup for fourth successive year - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlCTkxDRnMtVlNjRURlNkgzN2NmUU1oUDBKb2t6RkczTDZIbWxjZWhONHhQaGhqYWs2c0xpbkRFbWNvVDZzVXZnQkNxUnVIOElSWHN0MDhrZFBPNC1iVFJvdjBUSEpJN2xhbWI3TUdSSlRILWhtUzREcE1LaDZlR0paLW5leUdldHZENGZwSGt4ZkM4U29tazg2RjNZV18xTV96NWlB?oc=5",
+          "published": "2026-11-29T22:03:44+00:00"
+        },
+        {
+          "title": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjA2YmZ1WW1WOWc3RWxKb3k0ZEZteGNfOVlTRmdCdmN4R0gzdm04SWtiRGp1N25QVXE0NTlkTW04Y1cyZEZMWjFXc2NmUkhTUGxUaXhvZC1hb3ZMcUZ1Q05Qc0hDMHdjNnFJOXhtM1FXaFZOdWNRLTVXU0JGT1RrbUZOWVFiRnRoVWhWeGVyTThfR1dVdXR4RGVSM0lYTWZkYjRHZFlOalpDMXBpb3AwNjJQQldHTG8?oc=5",
+          "published": "2026-11-29T17:39:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      }
+    },
+    "rugby-final-thriller": {
+      "kind": "micro",
+      "title": "럭비 결승은 마지막 순간까지 긴장감 넘치는 명승부였습니다",
+      "region": "세계 / 암호화폐",
+      "summary": "AFP, 로이터 등은 프랑스가 긴장감 넘친 결승에서 남아프리카공화국을 꺾고 네이션스 챔피언십을 차지했다고 전합니다. 다른 기사들에서는 아르헨티나의 스코틀랜드전 승리와 앙투안 뒤퐁의 팀 운영 방식에 대한 언급도 나옵니다. 핵심은 새로운 럭비 대회가 달력에 확고히 자리 잡게 한 극적인 결승전입니다.",
+      "picture": "그림에는 럭비공, 트로피, 환호하는 선수들이 보입니다. 이 이미지는 팽팽한 결승과 우승의 기쁨을 전합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Thrilling final seals Nations Championship's place in rugby calendar - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWg0Wi05UERvbFdHNjZUbXNxSjNfOXl4VEp5Y2dReXZUdWxsVU5aYXBQRHJlMTdNbEZ3ZzV2Q1E4RVQ5d3I1bXhpSmhQaGlkVWk2SnRfSEFVcmpncGVfX09zVm9EX2kzUHpMaWJ5NjZkOFNNSXFpb1lGQXlTd2E4S1FubHI4YTY0QktyX2FfOU0?oc=5",
+          "published": "2026-11-30T08:35:28+00:00"
+        },
+        {
+          "title": "France wins rugby’s Nations Championship after beating South Africa in astonishing finale - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHpSdWtiYVZneUtsdnoxXzZOdUdXN2Rva3JhY3BJQk9MaWt2dHZLTU5tMGxweDhSdjdNMk9tYzZVUERRTFdwMzJnZEZyQ0l2aW10U1gyajhiTzlGM3JZZGExT2dJN2pETWEzTmFtamJhZHFrMG10MnNzNzNZTUVZMzYtQjAxRFdZSkRiQXlPOXA5b1h2NVdZSGt5VC05Q0d3cjN3bmpzS2V1RGZHU3FjQW0yek95ZHhXaGp6NkwzQXc5aGtfaXpYSzZ30gHPAUFVX3lxTFAydkRBU2lYdTcxYnlVVWdUZnJRV3JZa3FMOGptSlF1Ry1SLUREc21GYllDTTNVUEhNNDR5TzRrX2pRWGxza0ZodkhxZHBKcDVLV3V0dldaeVBDVlBqc0lfczJ1OUdjb0k5eVdkOXRLcUMwZUhHdnZ3RC1CWlNFRFhYQTdQOW5PYkxVOHo1cUpfZVgxSUNWMHk0WUtwMjRzaUhreEU2N01aWGFZLUxjQ1Nkd2JJengya25MR1F3YldKbVhKT3o5WFpZRmE5ZDZHVQ?oc=5",
+          "published": "2026-11-29T20:48:30+00:00"
+        },
+        {
+          "title": "France wins rugby’s Nations Championship after beating South Africa in astonishing finale - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQl9OQm54TUxaRl9Gc3oyTXZyRzIycEdacWpqZnZfbEtqaTRtYnVoMDFYYW01NmM3T1FZbHd2bHlYZGhvZmpNUUktSlF2NjFxcWhXMVRFMVMzVFpJVUx4bnlsRERvTjg1OF8wbUg3YTBvaW82NTVTVEdVdzJoTDgtaFRHTGhiVjd6dXV1WV9qZ2gwLVhtRlJ3M3oxMmJXWlVOWjVDQmFmd05NeU1BWXhvdEhlTDZzWVVSN18tTzVjMWwwNktLZHR4TzBB0gHPAUFVX3lxTE8yODFsRVZUbWRwSmpNOFJvWWhPTVZDNUZxNXU4NmhBVGwxekdDSzhLQTFxZUhEUGdsX2NIZ1N4NUlpeC0xRVhfdno4Rkw0dWtteFl2ODVWR1k0YTFHZEFpYUNkZ0FDQUtRT1p1dDZCVXk1SHluU2tiRTRLYlJNbW53eHhyOEVQdlZrQkZIcXkwdWdXUDVqOFItTzMxWkR4THJSMEZhMkVIU1ZId196bFhSNkZjNXNsVFRGckxrSUZjTDV2QURLWEdSZF9JM3Q1bw?oc=5",
+          "published": "2026-11-29T20:26:59+00:00"
+        },
+        {
+          "title": "Argentina surges past a flat Scotland 34-26 in the Nations Championship rugby playoffs - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeVB6UUVzbXdLQlotVGtScDd0VkJ2Q0VfVHFJOFBSUlhwdjFrRFFibzVBUmFveFI3LXViLXg3bGtZdHRpVTV2d0w1WllxbUJWZXFJUkJDZ3Vfa2ZhZHlDOWVxbWhKVUNfdkV3Vk9vM2V1a1J0TjZheVJTYnJ3YWhTY3d3Wk4wZDBSVUxxRmtIQnZZVUpnM3NQTnZheFFUN19tNlJEdGdPLUJqNTdERE9OTllZRmp5U3lIZ2tZdzhLWQ?oc=5",
+          "published": "2026-11-29T18:09:52+00:00"
+        },
+        {
+          "title": "France edge Springboks in Nations Championship final thriller - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeV9WMzlMa0dsdHVnYW1sbjc1RmRnN19DUGVhcWhQaFdRV2ZHTTdHTnd6X3dpeG4xQk1qME1mcEFjMHQ4QUpwX3RCVjRkeFBnVzVtb1JoT2RVVmdMSFdFMzlibEpkcFZBaXRiZFdZSWxldVBzMkdtck80eUo3cFZhekNvQUFSOGVC?oc=5",
+          "published": "2026-11-29T20:02:19+00:00"
+        },
+        {
+          "title": "'Win at all costs': Dupont hails France after Bok victory - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wT2FwUDNGRUJwUVpvYnZtckRPd0NRbXpaRVFmSlVYVUZNLWdtbXdGYnA5Rl9lTVg5Q0RVUnZNRDBLNHdCZkxOUE9oUmRFclpyUXROVkxwR2d6dXBYOXVjdmczRk0zLV9SeGEzd0JRejZfWG1Ob3JZQkt0T2pRV1E?oc=5",
+          "published": "2026-11-29T20:02:19+00:00"
+        },
+        {
+          "title": "Sublime Scelzo guides Pumas past Scots to 7th in Nations Championship - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVS0zbVBjdVU2OXdiYlFRalFzVkFvQnpaelBZV3MtUW5LZVBZVXRIYk1WVlJ4SzEtMno5V2NaOE1lMGN4SjUzMTN2aXJ3M3kxRjZzMm9yUjFrTDNvZmVpQVAxWHRmd20zQWpZM1Z1czFOOHp4SkNJTWdPQ29qT2lxZTYyUVlwVml3RmpKTE1WVQ?oc=5",
+          "published": "2026-11-29T16:05:12+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "arsenal-man-city-drama": {
+      "kind": "micro",
+      "title": "아스널과 맨체스터 시티의 경기는 판정 논란이 거센 경기로 끝났습니다",
+      "region": "유럽",
+      "summary": "로이터, AP, AFP, 알자지라는 아스널과 맨체스터 시티의 2대2 무승부가 판정과 VAR을 둘러싼 거센 논란과 함께 나왔다고 보도합니다. 알자지라는 핸드볼 판정이 뒤집힌 뒤 시티가 사과와 설명을 요구하고 있다고 전합니다. 각 매체는 이 경기가 매우 논쟁적이고 극적이었다는 데 의견을 같이합니다.",
+      "picture": "그림에는 축구공, 심판 휘슬, 들어 올린 손이 보입니다. 이 이미지는 VAR 판정 이후의 논쟁과 감정적 긴장을 나타냅니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 7,
+      "articles": [
+        {
+          "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+          "published": "2026-11-30T09:23:59+00:00"
+        },
+        {
+          "title": "Arsenal salvages 2-2 draw with Man City in Premier League after benefiting from two late calls - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeklmLXBVbEp0SXQ3SUdXOU9VNGNyWGVnT1dQX2NpRS1Bc1ZWZE0xS0lpX3k1M0pxekdNSkt4NFpOY0toMzVaWjExNEpfdEVYVWFiZmZqVjFFMmkteC1mRG5sZC00b19fQUk1SHZTNFdMVVpCZW9mSnc4TFdINU1haXF1UEJocGZNYU5MR01rZTVrM1pGbEVvOHFSWVVfZWtTRndNb3I5VUXSAa4BQVVfeXFMUEhfUGw2aVhBQ1dXdXZFbVY0SXRtZUdrdkprWThPUDQyRnVyXzlSM0MxUXlpV1BXNXBJYU1jX2RpbTBRbjUyaHk5Qm5CQU1UM3o1R2d2a1lxYmxPTDd2d0NpSU5ERG1zTDBkS2VxNEhQR1JjSC1aWnRvckdPTmtkOVdIdFhyMlNfcm9FdEFHOVU3LXlac28zVWpsOGNpUHYzU1FzRzNhX1VpRTB1MTF3?oc=5",
+          "published": "2026-11-29T22:35:58+00:00"
+        },
+        {
+          "title": "Arsenal salvages 2-2 draw with Man City in Premier League after benefiting from two late calls - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekpBVXlNREREcUlQeFdlVlpRUGRaeUU4cUhuWWZoaU1YQl9oR19HdnFOUllYVTQtZWxzTWwtbTRraDRuMFU3MUxBT3J5WG01MTNRQXhSLXVNYWVvbjY5Y0x6OGs3VXhua1JCQ2dFN1h2TUFtS0R3N0Njam9BZzljbFFhQVNkNVlOdVlfR3RlNG8tQmVOUTd5WVN0aWN0MUE1SFJrTE9nLXl6Vlk5WXfSAbMBQVVfeXFMTldERDRSX2JEODVrMDlmeElteVgwT2RzNk9HQW5DamhZRXA3Q29LUHZ2dkdiREVjTEJNZEtqWW9jR0FDU3FpTW5LLWh0SlltbkMwRnAzVHFXODlaM3Y4WjA0OWhIVFFwUFRCRFZDZ3ZTMTE1NENHZkxNVVI0aUhvMXk4MXQyRWVfWnlXaGprYzRHdjduLV9UV2VZWWZ2ekpyVEZxSG01ZlJrdVJ2RTVZQ3ZPems?oc=5",
+          "published": "2026-11-29T22:35:58+00:00"
+        },
+        {
+          "title": "Arsenal salvages 2-2 draw with Man City in Premier League after benefiting from two late calls - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2NVLVllcUl6RDJjcDgyRWtjVkt2SUEwajdKN3M1c0hCa3hneEE3RDVwWXNkbUhIX0xTZEdGYjdTYkVxeklHR3hmbThHQnhZVjVod2VVa19VendfRUF0SUtDZ1EyTzlhVXpudTdLbE9GZTFvT0NkeExhY040UU1peFZtZTcyU3hFNVlOVU8yRXRiM1JEeEE3czlMSzI1NmVaTm52YzRibERKSjRzVW84VVdR?oc=5",
+          "published": "2026-11-29T22:35:00+00:00"
+        },
+        {
+          "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+          "published": "2026-11-29T21:50:01+00:00"
+        },
+        {
+          "title": "Arsenal survive late VAR drama to draw 2-2 with Man City - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBoNWNYWDYwdkhZUVd4a2VRQ3gzd3JsVkFkRU16R2w2clFPS2pLdG02NXFrMGdLUTQySHl2LWVfbjAyZ3RVWWM3RE1oZDF2cUxRZGhtbHpld1pLSU1BQThzbXBhTFJpLTNKRHUyZFlXOVdfYkFDMVhNLWdBMExxNWg1T0NvRnVkNjNha2NaT0toSExOZmRCYktLdk0tcnRO?oc=5",
+          "published": "2026-11-29T20:22:11+00:00"
+        },
+        {
+          "title": "Man City denied in controversial Arsenal draw, Liverpool held by Everton - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVFQNGcwcW5fZGVrYWI3VC1NczFfNGlldTNVQkk2b1pSdk1YWGtKWTdpYnVaM2p5WXdET2lQcmpMdFBSWDNQekJBaTFwcF95Q0VKcWNnU1dud2llOWFQbUowdkNCUnprX2hmcTd1b0hxS0N2Q29mSFh0WTdTMk1FdVdlQVY1c2MxV3AtWWc0OTJBdw?oc=5",
+          "published": "2026-11-29T19:04:04+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      }
+    },
+    "hunger-games-box-office": {
+      "kind": "micro",
+      "title": "헝거게임이 다시 박스오피스 1위를 지켰습니다",
+      "region": "세계 / 암호화폐",
+      "summary": "AP와 AFP는 헝거게임이 페커스 속편과의 경쟁 속에서도 미국 박스오피스 1위를 지켰다고 전합니다. 또 디즈니의 새 영화 《Hexed》는 부진한 출발을 했다고 전해집니다. 익숙한 프랜차이즈가 선두를 유지한 눈에 띄는 흥행 주간입니다.",
+      "picture": "그림에는 영화 티켓, 팝콘 통, 영화 포스터가 보입니다. 이 이미지는 흥행 선두를 둘러싼 경쟁을 전합니다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "'Hunger Games' fends off 'Fockers' sequel to keep top box office spot - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczR4ZGhZUnFNcW5RQjdhSzVxX2R2ZERsY2I2cFV5ZkpWZU5jakE2S3VqYkNoRGUtOGoyMzI0NzJPZjE0eU5YWXRiUjdQbWJXcDRYc3dmVmNCY2dkbVBGc0t6cldCNjBRbkJkMmNPcGlkeWNEV2NDVVV6VndoSDRzMVpOYnRuUW1Q?oc=5",
+          "published": "2026-11-30T00:02:12+00:00"
+        },
+        {
+          "title": "‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjZrMHV3djh3SWdoQ1JlU2dHS3N1N29DV05BR0xxT3J5eXRUOUgtZGNia0xuZkRkbzNsX25HQmd5QUpQV013VWE0cXUxR0lOUnkxdk5mSFZyek9ubTFDQVFLaFQ3ck5Vd0E3WlViaTl1TjJhakI1TzdQTWtaOEtjUmVDeGpsdm1ZSkxMdDAySQ?oc=5",
+          "published": "2026-11-29T18:36:00+00:00"
+        },
+        {
+          "title": "‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpVcmNVM2Y4cTNfdzJMcmRuNVppM2pnS25MWWZVTWVyc2FSOWZQTEwwZmdxWVN2bGswSlBfdGdrTGg0SVpmc2IwMkJKOGdIdmRzTG9KN0lqc3Y2bUF3STJkNzI0ZTRNUEpIZE1GWXdJa0dPa1U0NnU5a2VXVEYtdTNBdDVJV3Z6YXpvZVZhdnVSdm80eVZuNnZOT2xudzBhak8xTlBLMGJ6TTdaa0IyUlpiVF93Z1JsMHpGdtIBwgFBVV95cUxNemQ4RmY0WmQ4UUZ2cWFMRWNnSVVPTHBWR2xXVVpCT1ltZF9mVk1TaDBtU2ZCS1BaLWg0T2FWYzZMSW8wampjd21Db3huR0l3UEtFakFyQ3JYaldXM1N4UFZVeDZRaWZSOWtxNFlWdXJWZTBGbmhadUkyQkgyR2VyZVZlQ25vTlFIVDF0Wnh3UHZHMy1UWmRXTFRqUXhoTWFKTEUyTXlwdmhNUE9VUkNVY1VHX2NaY0RURHROUndPaVdOdw?oc=5",
+          "published": "2026-11-29T18:01:13+00:00"
+        },
+        {
+          "title": "‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnVtVEZnUHhMWGp0bG14dlhOVTR1Q0JtSEJDcVhramJqc3EwTTc1YkFtVlhSSlNsc2ZkREtaNEU3SEptdktGZ1l1U0k2cElhLVRPUDVoOFZOanV3V21QQjBaUU1nd3V1dy1oVEZleFllWjFpQ0ZTNG5DMGIzYTItRk1KdGZIMmJQc04yMG55NDFadU03X2VtWklRYzNvVVdIWW9EVA?oc=5",
+          "published": "2026-11-29T18:01:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "festival-of-trees-season": {
+      "kind": "micro",
+      "title": "여러 도시에서 다시 크리스마스트리 축제가 문을 열고 있습니다",
+      "region": "미국",
+      "summary": "지역 매체들은 겨울 스케이트장 재개장과 여러 도시의 Festival of Trees 준비 소식을 전합니다. 이번 묶음에는 일정 발표, 축제 공간 설치, 시즌 개장을 알리는 기사들이 포함돼 있습니다. 이는 겨울 행사의 시작과 함께하는 지역 축제 시리즈입니다.",
+      "picture": "그림에는 장식된 크리스마스트리와 장난감, 불빛이 보입니다. 이 이미지는 축제 시즌의 시작과 도시 겨울 축제를 상징합니다.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 10,
+      "articles": [
+        {
+          "title": "Redmond calendar for Dec. 3-9: Festival of Trees - Redmond Spokesman",
+          "domain": "redmondspokesman.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGRwaUhTNWl3SEhyTDFYX2dtVDR2blA2SGFVZWJoVUNmYmNkelI5dG1SUnQ4ck5lSzFXd2ZmYm9fNnZJVHlwLUtfSE1wdm5fa2xENjQ1eGlkNklCeDRkRVYzMUc1WnZ1anQ4S21ZTGtxdFRyOFNVWkRDa3A4bVlIMThVQUM3WV9Ec3N1T1VHUlg?oc=5",
+          "published": "2026-11-30T05:49:36+00:00"
+        },
+        {
+          "title": "Winter Village Ice Rink returns to Hillsboro for the holidays, helping fill void left by Lloyd Center closure - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN2RPbjZyYnBwbjhhN1duVXBwRjZFanNBTEJyZmFZcGNWU1d6U2VBLWQ2bVZmOE9tRDBhTUliMm0xaTl5S2p2WkotQ0p6STZIbVJTYmVHeFlWMWlRZlFVdkdNcGVjMlFQTFZJMVFHYWVtblhLd3VvbWlDWWpucFVWNTZrY19UeXh1Si11cmhZcThmM1NidFFWaGZWUktEX0RZWnBjRWFWd2RUY09WdlVlNE5yNGlibEpGMk00cGo2Q2pEcHVYN3RXWnh6d3NERzRweTlNdg?oc=5",
+          "published": "2026-11-30T05:39:00+00:00"
+        },
+        {
+          "title": "The Festival of Trees is setting up - KOBI-TV NBC5 / KOTI-TV NBC2",
+          "domain": "kobi5.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVVWbFJsS0piazY0eGxCaW1Pd1U5UGRlOXNJVVB0S1RJVWhpRlFJS1hmVmE5ZnhEVmZhSWQ3QWJXVmZIOU0xeUQ5QV8xQnFwZnFkRlMzdGx1UHV5NUFzU0IzZV9zVjNDLXBEbllRYkNKX3I0UGQwcEMwZmxMYjBsaVVnSQ?oc=5",
+          "published": "2026-11-30T02:49:54+00:00"
+        },
+        {
+          "title": "Ice Rink at Summit Park - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTJHS3ZGZFJqal9CdHFwRjI2RG1McTc5ak1sUlFiM3dxd0V6NWhlMThyNkdrcy1VNEc1dG9TSlpxNlpDaGZPbnF2X0ZGazBTVUNZc01STk9zS1ZobnJOdHBzTTRrYmZ3X2V5T1hTRUg5bFZIZDl3S1FDY0NhOVVkeGlmWTQtNFlCYm9uYzNfTmpsQVZrTUlTRDlybElUR085Ym1iYk9NeExpcDVpUXZQMEp6SzBFdw?oc=5",
+          "published": "2026-11-30T01:53:56+00:00"
+        },
+        {
+          "title": "Wesleyan’s free Festival of Lessons and Carols returns Dec. 6 - My Buckhannon",
+          "domain": "mybuckhannon.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbC1CNkFxUFB6MC1id2FZa21LWlRQZV90anhSNGJQYndWajF5YzZPclJvTXdYUk9jalBxak1YOElCX0VKYlY2Sk95LWVvaENlYVRVMm1vdVh1VUpNOHIwcXowd213b0RxU2VJc2tmdzRoYW44OG5IdEMzUFM3NEcyWkFFSklub3VwcW13UXN4WEl4ak0?oc=5",
+          "published": "2026-11-30T01:49:00+00:00"
+        },
+        {
+          "title": "29th annual Festival of Trees - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fUklRVlpMYUxCYUpzdHBsQmxoR01vTGJ1UmRiaFVIZ19ONnJIN1hKbGRiMUhMdEZmaWFpRGZWNC1kTklPMFp4akdSVmRhWDBjcjlETWNqbnJGd0llZnQ4RGJHZEJ4aVp2anE5aWVvdDB6TlU?oc=5",
+          "published": "2026-11-30T00:34:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "thailand-clean-air-bill": {
+      "kind": "micro",
+      "title": "태국, 오염원에 비용을 부담시키는 법안 마련",
+      "region": "아시아",
+      "summary": "AFP와 Arab News는 태국이 오염원에 비용을 부과하는 법안을 준비 중이라고 보도했다. 짧은 예고 기사들에 따르면 이는 대기 오염을 겨냥한 clean air bill이다. 환경 분야의 입법 추진이다.",
+      "picture": "그림에는 공장 굴뚝, 법률 문서, 잎사귀가 그려져 있다. 산업 오염과 법적 규제를 함께 떠올리게 하는 이미지다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Thailand to make polluters pay with clean air bill - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGtFbm8wdDEwU2JRZ0pWakotRWthU2l3cTBMNjdmSEdQWTduS1JxN1ZFZ1N1cUd5dzhFc0FPTUY1c2RDdWRodzl2cmFQMDBwN29ZWXpKRnY2MWJBQjdUc0hmaWVwSTU0OURyOFRDSElrVjBxVV9SZ092d2hFQkc0c0ZmZ3Nsd1lCVG9HTXFiWGRzZzg?oc=5",
+          "published": "2026-11-30T09:14:58+00:00"
+        },
+        {
+          "title": "Thailand to make polluters pay with clean air bill - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOREJ1UVZSS1UxRWp1RksyYkFuNlVncGlfTmY4ZkN0ZXFTWWp4b1lwMmpjZV9IQUdxX2Z3V0VXU3ZyWXFHSmJGZXBMQkR4RzYzWFRSWDVTT3lmMUxrU3FsbEF3WXphbzZOZ01ldGpMSGZKNTg?oc=5",
+          "published": "2026-11-30T09:02:45+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.714,
+        "r": 0.151
+      }
+    },
+    "swiss-fireworks-ban": {
+      "kind": "micro",
+      "title": "스위스, 소음이 큰 불꽃놀이 금지에 나서다",
+      "region": "유럽",
+      "summary": "Reuters는 스위스에서 소음이 큰 불꽃놀이를 금지하기로 표결했다고 전했다. BBC의 다른 기사에서는 무기 수출에 대한 엄격한 규정을 완화하는 문제도 함께 다뤘지만, 이는 별도의 이야기다. 이번 사건의 핵심은 불꽃놀이 금지 결정이다.",
+      "picture": "그림에는 불꽃놀이 상자와 지워진 불꽃이 있다. 소음이 큰 폭죽 행사 금지를 뜻하는 이미지다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Swiss vote to ban noisy fireworks - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUGNpRnVyMW5nbVgyVlNLdzRVa1p4QmlqY3JTaFZVQXQyZ1FtcksxYmp1YW1Nb3BFVWtqNHpKQnpmRFhiT0lJZXcwTVBkNE92TUhIYjRiSHVKYXhjcHJVejBfSWhtbUdvSjVXM2huZldJVURvTGtNTW10c04?oc=5",
+          "published": "2026-11-29T15:48:00+00:00"
+        },
+        {
+          "title": "Switzerland votes to ease strict arms export rules",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T14:09:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      }
+    },
+    "french-copper-thieves-temples": {
+      "kind": "micro",
+      "title": "일본, 구리값 급등 속 사원과 신사까지 노린 절도",
+      "region": "아시아",
+      "summary": "The Guardian은 일본에서 금속 가격 상승에 따라 도둑들이 사원과 신사에서 구리를 훔치기 시작했다고 보도했다. 기사에는 지붕 패널과 판재, 배선이 훔쳐지고 있으며 법이 강화됐음에도 절도가 이어진다고 전했다. 가격 유인이 성스러운 공간까지 영향을 미친 사례다.",
+      "picture": "그림에는 구리선, 사원 지붕, 도둑의 실루엣이 있다. 종교 시설에서 금속이 도난당하는 모습을 보여준다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+          "published": "2026-11-30T04:11:36+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.104,
+        "y": 0.917,
+        "r": 0.156
+      }
+    },
+    "galapagos-tortoise-fathered-800": {
+      "kind": "micro",
+      "title": "갈라파고스로 돌아간 거북, 기록적인 아버지가 되다",
+      "region": "세계 / 암호화폐",
+      "summary": "Futura는 약 30년 만에 갈라파고스로 돌아간 거북이 이후 800마리가 넘는 새끼의 아버지가 됐다고 전했다. 기사에서는 자연으로 돌아온 뒤 이 동물이 보여준 이례적인 번식사가 강조된다. 개체군 회복을 보여주는 인상적인 자연 이야기다.",
+      "picture": "그림에는 거대한 거북, 새끼들, 잎이 달린 가지가 있다. 종의 번식력과 긴 수명을 상징하는 이미지다.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Sent back to the Galápagos after about 30 years at the San Diego Zoo, this tortoise went on to father more than 800 young - Futura, le média qui explore le monde",
+          "domain": "futura-sciences.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVnlPeV8tVjNyaXl3dEdSVlVUNFNpQnJUclBoYWRtN0ZYaUU4VW83QldlSzgwaDYtV0J0RVMzNmo3ZlpYWkFoTm1tdnVkMjk3STB1S1FWeE9ISl9qT2NYdWVxMTBxVll2N0RtM2llVU51YTBIek4tVmdJYkVUTEtvNGhzX1BPQjZxSzVNSHF4X1JONzhtbklfNW1NNHZCZTJjVGNXeERNakRjVHJJSkRKcndFbWRJckRrQXdEV1NjLTlqOERCQWFyM3gtNHlHRTVKZGlMekRNM0ZDcks0X21WUkZLWmFhaDJONTZxTjYzQTNUV3QwVjZsNDdn?oc=5",
+          "published": "2026-11-30T09:29:39+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "north-korea-bbq-wealth": {
+      "kind": "micro",
+      "title": "북한에서 세련된 바비큐 식당, 새로운 풍요의 상징으로",
+      "region": "아시아",
+      "summary": "BBC는 북한의 새롭고 값비싼 바비큐 식당들이 늘어나는 부유층의 징표가 됐다고 보도했다. 기사에서는 돈이 어디서 나오는지 질문을 던지지만, 핵심은 소비 계층의 등장이다. 외식 문화를 통해 사회 변화를 보여주는 관찰 기사다.",
+      "picture": "그림에는 그릴, 고기 꼬치, 젓가락이 있다. 새로운 소비 유행과 부의 상징을 연결하는 이미지다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-11-29T23:19:35+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "weathering-travel-chaos": {
+      "kind": "micro",
+      "title": "명절 귀성길, 비와 바람에 큰 혼잡",
+      "region": "미국",
+      "summary": "AP와 다른 매체들은 미국 여러 지역에서 명절 귀성길이 비와 바람, 악천후로 어려움을 겪고 있다고 전했다. 보도에는 지연과 캘리포니아 공항의 지상 대기 명령, 연휴 뒤 돌아오는 사람들의 힘든 여정이 언급됐다. 긴 연휴 막바지에 흔히 벌어지는 도로와 항공 혼란의 이야기다.",
+      "picture": "그림에는 여행 가방, 우산, 젖은 도로가 있다. 비와 바람 속에서 집으로 돌아가는 고된 길을 보여준다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 5,
+      "articles": [
+        {
+          "title": "Clouds slowly decrease, colder temperatures for Monday - WCPO 9 Cincinnati",
+          "domain": "wcpo.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWY3VnFQdTFuX2hFaHVNTXVSYWU4TEZnc2RhaFRNV21xWTN0VWxidHZmVmMzUGtNTV9FVTFsQ0FtRW9zWFhTSERFMXRGZy1lTnFXZTREU2NHakI0Sm5Ocnc2eU1oTGNuUTBQaHVHY1NUS0laRmZONkRJV3pRZnBxb1RGd3BmOVY2LXc?oc=5",
+          "published": "2026-11-30T08:27:31+00:00"
+        },
+        {
+          "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
+          "published": "2026-11-30T04:13:00+00:00"
+        },
+        {
+          "title": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVEpickdRSDV5OGRkTFY4X3NkUXlsMkRUaEwtQnJZV0JDc25vLUEyZmxPNHFfTnlsZklZQTlsSDNVeGFNOVVWcWFETE5KOTZSeFJXc2IzU2E0Y0VfYk1EMko1Q2VtUjVxZjJjQ2NXV2pnWXBwTnJ0d1BoYk8yU2pncGVpTUJ0SEpKZEFPSzktWGthNmt6ekphbkN3UDVINjRBV25sa0dIclJIYzI2Uk9Eei1xeG8zXzdGN3J5LXF2LUJSNkhCbFZWSm9mcFFqOW8wamJ0QmtobFFzaUhSRHNzVEFpeFE?oc=5",
+          "published": "2026-11-30T02:42:48+00:00"
+        },
+        {
+          "title": "Thanksgiving travel hell hits California as state’s biggest airports see ground stop, mass delays - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmtZdjJYbnpsMGVacm9uWmd3OFpMb2ZhTWMwZWhaWjEyMXRod3Y5dUszc0tKclhNb2M2eldtelBrTVlmazdkY2h1VlpqdV9RT2ltZkNLR2YyLV8zMC1NQ2RILVF2Q3Q2d0EwR1VNR0txWVZqeUNheVJlVGhsbWhTcnUySExmckpjWi1ianF6bGxyX2pUdWdaYXQtb29oS3JGR3JHUFpIbU96Zw?oc=5",
+          "published": "2026-11-29T21:45:00+00:00"
+        },
+        {
+          "title": "Post-holiday travelers could face rough ride home as stormy weather hits parts of US - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVU3LWVJNXdwWUdNLWhMUDNZSkc2VUNYdk01MmdMdTM3S3dNeEkxUjNCLUs4SU5nSWlrNXRFME5NRndCRlh2NVVHbFh5NEhibDFneG9hUHZWWDR2bmNPT2FLTlFKZy05bUNOdW9kNkQ5ejFvY25EQkJZeUcwOHFDSzVhQTBkdGFwWEQ3MkZTQWlEd0QzUjdB0gGcAUFVX3lxTFBocnVRdm1RbW93SUttbXFCLUw2UkpDZVd3MThjczJZRTdnbkxURUR2UWFIeVRfeEZrWk9FVS1uQ0o3TXp6MktaVTRCUjdPdVRKQUZkYW52Z3IxMjZ0RVJBeE0yeTdzaTVxQW9la2xNY0FUZjJrOUZ6TzVzNE9KQlg4UmlReDVJUk5IVjJzckJuci1lVWVXOTZiWGZXNg?oc=5",
+          "published": "2026-11-29T18:03:57+00:00"
+        },
+        {
+          "title": "Thanksgiving weekend wraps up with busy roads and crowds in the Coachella Valley - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkRrcXZQTlRiQ21lOEMxbkVSU05mT2p4bTZXLTBsa0JaQmdQUGxncndfUU1sS0lyTmp2dFp2bjJibHh6MDA2SUU0MU01OHBRWTNEejFYUUFjdWpVU0o5MmhLcnhiTmt6WDZjbFZxN0xBWERGd3luYmlWMGR5UGtzSzNDckV3c1pVQ3NUZ2Exc0l4SUR4akgydmxDYXU5TDZJOWVURGV6VWQ5cC1BNmxIVE1hX2I?oc=5",
+          "published": "2026-11-30T01:47:11+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "cute-holiday-ice-rink": {
+      "kind": "micro",
+      "title": "도시의 겨울 스케이트장이 연휴를 맞아 다시 문을 열다",
+      "region": "미국",
+      "summary": "KGW와 Cincinnati Enquirer는 연휴를 맞아 겨울 스케이트장이 다시 돌아왔다고 보도했다. 기사에는 Hillsboro의 Winter Village Ice Rink가 다시 개장하고 Summit Park도 아이스링크를 운영한다고 전한다. 시민들을 위한 지역의 연말 즐길 거리다.",
+      "picture": "그림에는 아이스링크, 스케이트, 전구 장식이 있다. 계절을 맞아 다시 시작되는 겨울 스케이팅을 전한다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Winter Village Ice Rink returns to Hillsboro for the holidays, helping fill void left by Lloyd Center closure - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN2RPbjZyYnBwbjhhN1duVXBwRjZFanNBTEJyZmFZcGNWU1d6U2VBLWQ2bVZmOE9tRDBhTUliMm0xaTl5S2p2WkotQ0p6STZIbVJTYmVHeFlWMWlRZlFVdkdNcGVjMlFQTFZJMVFHYWVtblhLd3VvbWlDWWpucFVWNTZrY19UeXh1Si11cmhZcThmM1NidFFWaGZWUktEX0RZWnBjRWFWd2RUY09WdlVlNE5yNGlibEpGMk00cGo2Q2pEcHVYN3RXWnh6d3NERzRweTlNdg?oc=5",
+          "published": "2026-11-30T05:39:00+00:00"
+        },
+        {
+          "title": "Ice Rink at Summit Park - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTJHS3ZGZFJqal9CdHFwRjI2RG1McTc5ak1sUlFiM3dxd0V6NWhlMThyNkdrcy1VNEc1dG9TSlpxNlpDaGZPbnF2X0ZGazBTVUNZc01STk9zS1ZobnJOdHBzTTRrYmZ3X2V5T1hTRUg5bFZIZDl3S1FDY0NhOVVkeGlmWTQtNFlCYm9uYzNfTmpsQVZrTUlTRDlybElUR085Ym1iYk9NeExpcDVpUXZQMEp6SzBFdw?oc=5",
+          "published": "2026-11-30T01:53:56+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.893,
+        "r": 0.125
+      }
+    },
+    "charity-toys-for-tots-bike-ride": {
+      "kind": "micro",
+      "title": "자선 자전거 행진으로 아이들을 위한 선물 모금",
+      "region": "미국",
+      "summary": "KLTV는 Longview에서 Toys for Tots를 돕기 위한 자전거 행진이 열렸다고 전했다. 기사에서 이 행사가 자선 성격의 이벤트이며 아이들을 위한 선물 모금과 연결돼 있음을 알 수 있다. 지역사회의 나눔 행사다.",
+      "picture": "그림에는 자전거, 장난감 상자, 리본이 있다. 자전거 행진을 통해 선물을 모으는 자선 활동을 상징한다.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Longview bike ride benefits Toys for Tots - KLTV.com",
+          "domain": "kltv.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS3BMdnoxUnlUZVBZXzBpdk1ITVlxRTBGZ1Q3bjdRbzZsZGs2VzBqNWZiYkN6QnE2QmQxY3hUdGpQWjZ3VWFFUlJTZHJfc2hXYVRlTTBpcHczbXZNaGNrd3RpN2VrRi1nZFBENkdJeWp0TWRBa1pYZFl1XzZsWXdUZXdiXzhNLW1rWFRlTkhn0gGOAUFVX3lxTE1LcEx2ejFSeVRlUFlfMGl2TUhNWXFFMEZnVDduN1FvNmxkazZXMGo1ZmJiQ3pCcTZCZDFjeFR0alBaNndVYUVSUlNkcl9zaFdhVGVNMGlwdzNtdk1oY2t3dGk3ZWtGLWdkUEQ2R0l5anRNZEFrWlhkWXVfNmxZd1Rld2JfOE0tbWtYVGVOSGc?oc=5",
+          "published": "2026-11-30T04:40:03+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      }
+    }
+  }
+}
