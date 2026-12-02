@@ -1,0 +1,1982 @@
+{
+  "key": "2026-12-01-1",
+  "date": "2026-12-01",
+  "image": "img/2026-12-01-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "western-hemisphere-crime-and-order": {
+      "kind": "major",
+      "title": "В Америці та сусідніх країнах зростають політичні, кримінальні та міграційні тертя",
+      "region": "Латинська Америка",
+      "summary": "З добірки видно одразу кілька напружених сюжетів в Америці та сусідніх регіонах. У Мексиці PAN подала скаргу на Уук-кіба Еспадаса через слова про Ліллі Тельєс; за словами Рікардо Аная, той назвав Тельєс жінкою, «регентеадою» Рікардо Саліном Плего. У США Мін’юст просить суд дозволити в четвер привести у виконання смертний вирок стрільцю з Форт-Гуда, а в Каліфорнії обговорюють перейменування аеропорту Лос-Анджелеса, який хочуть позбавити імені Джона Вейна через його суперечливі висловлювання. Окремі повідомлення стосуються зростання мінімальної зарплати в Огайо, вироків у справі про стрілянину на парковці Discovery Center та збою FAA, що спричинив загальнонаціональне призупинення вильотів. Є й міжнародні сюжети — про залізницю Китай–Лаос, суперечки щодо шкільних заборон телефонів в Австралії та смерть Уоррена Баффетта.",
+      "picture": "На рисунку — переповнений континент із будинками, вантажами та прапорами, затиснутий між сиренами й колонами суду. Це образ регіону, де одночасно наростають конфлікти, міграційний тиск, кримінальні інциденти та суперечки про порядок.",
+      "mentions": 100,
+      "significance": 58,
+      "velocity": 76,
+      "domain_count": 218,
+      "articles": [
+        {
+          "title": "PAN denuncia a Uuc-kib Espadas por violencia política contra Lilly Téllez; “regenteada por Salinas Pliego”, le dijo",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/nacion/pan-denuncia-a-uuc-kib-espadas-por-violencia-politica-contra-lilly-tellez-regenteada-por-salinas-pliego-le-dijo/",
+          "published": "2026-12-02T01:14:03+00:00"
+        },
+        {
+          "title": "DOJ asks court to let Fort Hood shooter’s execution go forward Thursday - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "published": "2026-12-02T01:14:00+00:00"
+        },
+        {
+          "title": "John Wayne’s name to be stripped from LA area airport over actor’s controversial comments - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenJGQXExY2h0T1loWERQZXUycVRIQXJQendBY2RVZ2psakZFdjZVZWItN0tIbldsMlBSMmFJSjFBeGRTZ1VVOXNBeDNyaEZld0pHaG92MHZLU3NMZjlNb094Ylp2Wmd1RFg0SFR4N3BMaDRHM09RSXZhQ2RFT2lNckkwVjV3OHlHVHhIamVIZW5ybWVSR21Hdm1oU21hRHN5QVlJT0Z3ZHFpZmdOa2o1eC1yV1VQVlJDSUpxM2N0QlV4Tm1jRXk5Yk9lREJvMkZSc3ZFT1A4ajhOZVBfQzJGX1owSQ?oc=5",
+          "published": "2026-12-02T01:11:45+00:00"
+        },
+        {
+          "title": "Ohio's minimum wage to increase on Jan. 1, 2027 - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmNqeDV1UkdHbXc4Nks2UDBxX3hDY0N0LWN6bURSenUtR0ZJRlhQQWplcXM4OU4xcXRjaHBvUzZaZWtHT0REOFJpSHUxaTRkYUJYS3FHWXNUTEwzTjFWZnNocm4xcTlQdkJxQkJRS2hGcFVrdjExLUR2aTRibUdaQ1RuekEycnUyWnMzNA?oc=5",
+          "published": "2026-12-02T01:11:35+00:00"
+        },
+        {
+          "title": "Two plead guilty in Discovery Center parking lot shooting involving AR-15-style rifle - KVII",
+          "domain": "abc7amarillo.com",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdWFHS29KQzU2VXBNbDZaT2N1bVpvN2tzTVVMem9zb2Jjekg5ekdfdkc2aWVaWVBmOUxLc21rNWRvamdmRlV4a1dWNmcyQUdGek9IeUZNNnRKejNJeVJkUGFnVzVad1lISk5sa3BFU0dxTlktSmVEUFpESnd1M0FmZ1g1djJZekFRSTFzYW1jZU9xTmZjaE5Rd3RpeE8yaWo4UWFzUVJWS0ZxaTBFbDVQZy1tZFozSzk5bG4xWTduUmhuMTRvejlHRktZTkVheTRrV3pQTW1rakNuZldId0tvcXF5YUR3eVFJYnhnaTVjbl9HMFBQZFpUUW9YLTNoY3g0RURfUHVNM3IyWGpsbEpHdGFmUXk?oc=5",
+          "published": "2026-12-02T01:11:11+00:00"
+        },
+        {
+          "title": "FAA leader reveals cause of nationwide ground stop - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRlhLR0lhb2FEVnhIOVdvbWxEQXNrQUo2LVJOX25nTWJzdU1sa1lwT0JFcFlHOGFrNkdqQTFmWk5UUm9paUFkdXVENHl6YW96cDJSa0g0b0RpR0xZQld3aV9ZUy1VQ01DQThDUTNCYTNmb1IzdEZtNWxXSFpqRVhuaHQtNnVvaDgta3dUSU1qYktvYXFEeHgwcXcyT3hNMXJxb0JoWTRNMUpvdjI0S0lhVG5qNTFwdFFiVjFkUG9lQnA3UkFOY0RGeTBiV2paQnlhdERZWUtRVQ?oc=5",
+          "published": "2026-12-02T01:11:00+00:00"
+        },
+        {
+          "title": "China-Laos Railway carries over 82m passenger trips in five years - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84SHNpNWNnbzJsczN4bVJqcW1oRnl3bk55dVZPcEYza29tMTA0eUx0b25Uc3dYc3RNbVB2WHM1eVcxN0tOeFBRdUJnbTdYYXhSZHBEdWFLSHBZZlczaGJvQzZrQ0hRcUQySHVmS1FGRXBJZ2RBdHFPY2tUYmR4QQ?oc=5",
+          "published": "2026-12-02T01:10:09+00:00"
+        },
+        {
+          "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHhlSnZDSUw1cng2WVVKNlZleElja05DSGNDbVJ2c1l2VlJnOXBlcW85eDVEcElrN1RkVDRIOWVCMHYya3BPLUF0TlFzSTJVajVOa3lMYnlyN2F3SUZ5Wmg1amlKcWpabXdHdTJzYmg2R21PckdadFJYQXA2S0lMcGlSN2lGYjBlTkdhMl9NV3FNbmdkSlZiOS0zZk81dFowTURIR3d1ZVEyWmJicG5YSHcxLVBoaFBk0gHMAUFVX3lxTE9NMFp6OU9vUWhvMzRNY0ZWZm9jV3pvc3k2dmpuazhTd2JSZHRBZnliYkJJUGlFcjlKU1lHSC1IQkp4cUV5N1pyMGpzaWp2SVNqdU14blZ5ekdjRy02SXk0dmJCN0REeWlOQm9JTFc0dXZTTjIxNjJFV0pYN3dDY1k0bXVQUUZQSUdpcEFhOFVmek5xcHdjQ0FjN1Q1M3pHWThBZVJkb185RzN6UlB1czNsR1JsMXl5cC1xNDNQaWtNY0JMenVnVUZqaGFXcw?oc=5",
+          "published": "2026-12-02T01:10:08+00:00"
+        },
+        {
+          "title": "New research suggests student phone bans are improving school performance. But there's more to the story",
+          "domain": "phys.org",
+          "url": "https://phys.org/news/2026-12-student-school-story.html",
+          "published": "2026-12-02T01:10:01+00:00"
+        },
+        {
+          "title": "Wed 2 Dec - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByQ3V0WnVUMXgwNGszSUViQk12MXZyWC1DWUJSTzdKMWpQQjY5bG11azBpaHFyMkRvQ1d4SFlELXRXcC1leUt3MDBUSFVtYTJSQ2tweVRTZE02RnlxNm9QaEFvQ2xNMEpOd2M1NVRfb3JSQ0E3VVJJX19rbXBJZw?oc=5",
+          "published": "2026-12-02T01:08:36+00:00"
+        },
+        {
+          "title": "Gates says Buffett was 'cherished friend, mentor, and father figure' - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZk5HWEg5VVVkTF9aSDFta1BXdkZ3d2FJVUFxZ2hEWWFhQTlVbnFtVFBERHJINmJZWktvdnM2ejJVNUtaUW9CZ3RZclZfUjBvbTZpVDNCcElHY1AyZ25RMEp2RFBNN1U1MW9uYm1CQUlWdzhhMmJia0htdVlpVlYydFQ5UFg?oc=5",
+          "published": "2026-12-02T01:07:00+00:00"
+        },
+        {
+          "title": "В СФ назвали возможный размер МРОТ в 2028 году",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28374909",
+          "published": "2026-12-02T01:06:32+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.463,
+        "y": 0.779,
+        "r": 0.221
+      }
+    },
+    "football-stoppage": {
+      "kind": "major",
+      "title": "Бейсбол на порозі локауту: гравці та власники знову сперечаються про стелю зарплат",
+      "region": "Світ / крипто",
+      "summary": "Головний сюжет — новий виток трудового конфлікту в MLB: ліга оголосила локаут, що посилює ризик для сезону 2027 року. У повідомленнях ідеться, що спір знову пов’язаний із переговорами гравців і власників про стелю зарплат та загальні умови трудової угоди. Це вже переводить конфлікт із переговорної площини у пряму зупинку роботи ліги.",
+      "picture": "Порожнє бейсбольне поле із зачиненими воротами та стосом контрактів показує гру, зупинену не на полі, а в кабінеті переговорів. Образ підкреслює локаут і зависання сезону через спір про договір.",
+      "mentions": 70,
+      "significance": 73,
+      "velocity": 76,
+      "domain_count": 131,
+      "articles": [
+        {
+          "title": "DOJ asks court to let Fort Hood shooter’s execution go forward Thursday - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+          "published": "2026-12-02T01:14:00+00:00"
+        },
+        {
+          "title": "John Wayne’s name to be stripped from LA area airport over actor’s controversial comments - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenJGQXExY2h0T1loWERQZXUycVRIQXJQendBY2RVZ2psakZFdjZVZWItN0tIbldsMlBSMmFJSjFBeGRTZ1VVOXNBeDNyaEZld0pHaG92MHZLU3NMZjlNb094Ylp2Wmd1RFg0SFR4N3BMaDRHM09RSXZhQ2RFT2lNckkwVjV3OHlHVHhIamVIZW5ybWVSR21Hdm1oU21hRHN5QVlJT0Z3ZHFpZmdOa2o1eC1yV1VQVlJDSUpxM2N0QlV4Tm1jRXk5Yk9lREJvMkZSc3ZFT1A4ajhOZVBfQzJGX1owSQ?oc=5",
+          "published": "2026-12-02T01:11:45+00:00"
+        },
+        {
+          "title": "Ohio's minimum wage to increase on Jan. 1, 2027 - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmNqeDV1UkdHbXc4Nks2UDBxX3hDY0N0LWN6bURSenUtR0ZJRlhQQWplcXM4OU4xcXRjaHBvUzZaZWtHT0REOFJpSHUxaTRkYUJYS3FHWXNUTEwzTjFWZnNocm4xcTlQdkJxQkJRS2hGcFVrdjExLUR2aTRibUdaQ1RuekEycnUyWnMzNA?oc=5",
+          "published": "2026-12-02T01:11:35+00:00"
+        },
+        {
+          "title": "FAA leader reveals cause of nationwide ground stop - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRlhLR0lhb2FEVnhIOVdvbWxEQXNrQUo2LVJOX25nTWJzdU1sa1lwT0JFcFlHOGFrNkdqQTFmWk5UUm9paUFkdXVENHl6YW96cDJSa0g0b0RpR0xZQld3aV9ZUy1VQ01DQThDUTNCYTNmb1IzdEZtNWxXSFpqRVhuaHQtNnVvaDgta3dUSU1qYktvYXFEeHgwcXcyT3hNMXJxb0JoWTRNMUpvdjI0S0lhVG5qNTFwdFFiVjFkUG9lQnA3UkFOY0RGeTBiV2paQnlhdERZWUtRVQ?oc=5",
+          "published": "2026-12-02T01:11:00+00:00"
+        },
+        {
+          "title": "Разведчик Абысов: всех заброшенных в Красноармейск диверсантов ВСУ взяли в плен",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28374895",
+          "published": "2026-12-02T01:10:43+00:00"
+        },
+        {
+          "title": "Gates says Buffett was 'cherished friend, mentor, and father figure' - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZk5HWEg5VVVkTF9aSDFta1BXdkZ3d2FJVUFxZ2hEWWFhQTlVbnFtVFBERHJINmJZWktvdnM2ejJVNUtaUW9CZ3RZclZfUjBvbTZpVDNCcElHY1AyZ25RMEp2RFBNN1U1MW9uYm1CQUlWdzhhMmJia0htdVlpVlYydFQ5UFg?oc=5",
+          "published": "2026-12-02T01:07:00+00:00"
+        },
+        {
+          "title": "Fan of ‘Finding Your Roots’? AncestryDNA Kits Are $25 in Biggest Sale of the Year - The Hollywood Reporter",
+          "domain": "hollywoodreporter.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHRuS2NXS0g1MVZLbTRSQkl2OVZmbEg0RGpVSDg3bEk4bG92bjZ4Uk9jUmZ5SWhHTENMa1NEUkdlbHlYQmkwOF81ZzV4bW5zU1htT3FXTG56RWVCZEtpemVRQzVud09BTVgzOGR2LVFSYjFfV2Q2dU1CZ1VRNHJkeDA5aVB2bzFtZHV1NlBBeGg5dnFsbjBEUlE0eFY2UF9KY2lCS2RjcVdLLWJUdFg0cEFJRHg4MDhLNml0VFEtenE?oc=5",
+          "published": "2026-12-02T01:03:26+00:00"
+        },
+        {
+          "title": "Apple filed an amended complaint in its trade secrets lawsuit against OpenAI. - The Verge",
+          "domain": "theverge.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2E2MElfSVBnN3FLdGxLVUI2YkdJUnlweTBZM2dmTE5UQ0d6ZFdjaFNMemxzUWo0aHktYXpSa0hTTzdkOTdUcnlQYko3Q0M5UkxWWUxBUFlBT3NvZVFLWER3RlFSSUxqOEFaSFJvLTVHbnZ5QkV4YXJxRkZiZkNEaXprajl0QU9xc0Jsc3RHNjBwUGMwS0pDeUxpempvelBQcGZDZy1DNHVYdHRXSDNnU0dSSkY?oc=5",
+          "published": "2026-12-02T01:03:00+00:00"
+        },
+        {
+          "title": "Exclusive | Meghan Markle’s plan to dominate entertainment world is ‘off the table’ with odd career choices - Page Six",
+          "domain": "pagesix.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUhwT0tobzdUcmNDQWk3YUN2eFpLSFdsbG55WkpMaFFPalQ3QmZVS1B2R1lwZzdvenI1di1adVFzUXRqWjhST2hEVEJoZG1LQmxSUzlCQUpCODliMmlpTWF5WndpZC10RUR5RVF6QlNCeHJhcXQyYVdiZHhvZ0dKZzlya3FCZkdhZ3VuR19IMk5wN2Z4OTBsNmFmRWhEcjA2blBhREpjd1U2NEIwNlhMR1lFaldueFhNLWRlano3V3BDdW5JQkpuOTN4OFJTOHc0TnNZ?oc=5",
+          "published": "2026-12-02T01:02:00+00:00"
+        },
+        {
+          "title": "‘Phony’ Creator on the Finale’s Mind-Bending Twist, That Dead Body and How They Landed [SPOILER] to Play Sonny’s Dad",
+          "domain": "variety.com",
+          "url": "https://variety.com/2026/tv/news/phone-finale-parallel-universe-sonny-dead-body-1236961065/",
+          "published": "2026-12-02T01:00:00+00:00"
+        },
+        {
+          "title": "Why Fantasy Managers Should TRADE Kyren Williams Before the Rams' Playoff Crunch - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYXQxRkdtTVVpcUhzN29zdmItQnRmZ1R1SWtJOEtrZWtyX3B3WWZWeVVYUWduQ3RrR3NDT1JWSEMxelNZRUp2LWNUU0gteTJocDBJdnhfMTE1X0NFYWJxSDZ0ZDk5VTRLOG9KbURMRDBLWGlLV24wTEk0cVhjQmRLQ0EzN3FQaU8xblhvM1NYOWVuT2JfT3g1TFFNa3JwMl9Nemdna3d6YjBIVVI2SDIxX0FFQmZHTjJWa1Nuc2Q5WUkzSW8wanp3ZDdLR1QyR3E2Sk54M2NkV0FQUHNRUmVkUjNOVkZRYmNHY1hlZXgwLV9sM0VGRHctamxMTDhnQWs5Y214YXktXy1ud3lJNjNuWjRTQ3kzMnROQTQydEt5NkUwSTNw?oc=5",
+          "published": "2026-12-02T00:57:00+00:00"
+        },
+        {
+          "title": "Tim Cook and John Ternus Pay Tribute to Warren Buffett - MacRumors",
+          "domain": "macrumors.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kV0ZWX2FHQWhkZlR2MGxzOVlkSGNZNlpUZkZqQlR0Znh2VEtNSDJSQWYxSEZxSk1XQ3JET2VTMi1wRjhxYXpIWGZOUnFLU0k5azlTSEJEeEJDWEtFU0JHRXRuQnZFdTBYTnVtcFpnaV9VSHNva2lKVzZWZG8?oc=5",
+          "published": "2026-12-02T00:56:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.357,
+        "r": 0.151
+      }
+    },
+    "spain-far-right-election": {
+      "kind": "major",
+      "title": "Європейський правий поворот посилюється на тлі суперечок про міграцію та коаліції",
+      "region": "Європа",
+      "summary": "Добірка вказує на посилення правого повороту в Європі на тлі суперечок про міграцію та коаліції. У статтях поруч із цією темою обговорюються й інші міжнародні питання, але саме щодо європейської політики тут виокремлюються повідомлення про напруження навколо міграційного порядку денного та формування союзів. На цьому тлі також фігурують економічні новини та зовнішньополітичні сюжети, що показує широкий контекст політичної турбулентності.",
+      "picture": "Виборча урна, розділена на дві драбини — гладку й колючу, символізує вибір між простим шляхом і політично гострим маршрутом. Це образ розходження векторів на виборах і в коаліційних переговорах.",
+      "mentions": 60,
+      "significance": 67,
+      "velocity": 77,
+      "domain_count": 106,
+      "articles": [
+        {
+          "title": "John Wayne’s name to be stripped from LA area airport over actor’s controversial comments - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenJGQXExY2h0T1loWERQZXUycVRIQXJQendBY2RVZ2psakZFdjZVZWItN0tIbldsMlBSMmFJSjFBeGRTZ1VVOXNBeDNyaEZld0pHaG92MHZLU3NMZjlNb094Ylp2Wmd1RFg0SFR4N3BMaDRHM09RSXZhQ2RFT2lNckkwVjV3OHlHVHhIamVIZW5ybWVSR21Hdm1oU21hRHN5QVlJT0Z3ZHFpZmdOa2o1eC1yV1VQVlJDSUpxM2N0QlV4Tm1jRXk5Yk9lREJvMkZSc3ZFT1A4ajhOZVBfQzJGX1owSQ?oc=5",
+          "published": "2026-12-02T01:11:45+00:00"
+        },
+        {
+          "title": "World remembers Warren Buffett after his death at 96 - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWFSTVBnZFJaYXZsbFdKb1Z1amJyREVESmhaZG1TZzV2RUlWT0ZuZFZyQ0tOci0wRHdqclRjeTBVV2dwNWNlZVllZ3JrQk56NEMwRTRMVWlYUC1hSUhlWTZqTHMwcmhiZ0RqWGNwbHJzSDEzUEEzb0dYWkpsWmhGODhMZk9PVF9NYVNwVGo0TWcwZw?oc=5",
+          "published": "2026-12-02T01:05:31+00:00"
+        },
+        {
+          "title": "Caregiving skills open doors for youngster - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjZkx4TmIwZUpRS0hsNUl1MHJhNHJEY1UxWGtrRFBlaXJHMndaY3hhOWd0MjY3S0ZaenN0dzV1Vjk1LVYyVlBoS3oxM2VYUzlRZ3d6TFdGeE9NR051cnAtN2FOYzlRclpyZFluQ19EQjk0SGZtR2N3bmlCa2VLQQ?oc=5",
+          "published": "2026-12-02T01:04:45+00:00"
+        },
+        {
+          "title": "Apple filed an amended complaint in its trade secrets lawsuit against OpenAI. - The Verge",
+          "domain": "theverge.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2E2MElfSVBnN3FLdGxLVUI2YkdJUnlweTBZM2dmTE5UQ0d6ZFdjaFNMemxzUWo0aHktYXpSa0hTTzdkOTdUcnlQYko3Q0M5UkxWWUxBUFlBT3NvZVFLWER3RlFSSUxqOEFaSFJvLTVHbnZ5QkV4YXJxRkZiZkNEaXprajl0QU9xc0Jsc3RHNjBwUGMwS0pDeUxpempvelBQcGZDZy1DNHVYdHRXSDNnU0dSSkY?oc=5",
+          "published": "2026-12-02T01:03:00+00:00"
+        },
+        {
+          "title": "Sistema Cutzamala alcanza nivel histórico con lleno de 97.5%; prevén suministro hasta febrero de 2028",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/nacion/sistema-cutzamala-alcanza-nivel-historico-con-lleno-de-975-preven-suministro-hasta-febrero-de-2028/",
+          "published": "2026-12-02T00:57:29+00:00"
+        },
+        {
+          "title": "Wall Street Journal seeks $1M in fees from Trump over tossed Epstein lawsuit - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT205VDZhM3VoTUFBdTUyMEsxUEhLTmN3cXN6Y1NnckphNXJRXy10SXJqNER3VG1RSDdRMGFrUWxVbzV3RlVjY0lEYTN0a3BMdXBIbFNqMkhrSTk1VW9MY1ZubmJnd0hzZ2I5R2RWN1phNkNTRjVUU0VOVkR1UHBqX1FKVi1hRm5VeWFHcVhKM0J5UFdvcy1JS3RjeXM5QU91SDhkb2s5UVVzZHplU0h4QXVmVFVRS1k5Q2xz?oc=5",
+          "published": "2026-12-02T00:56:08+00:00"
+        },
+        {
+          "title": "Breaking: Economic growth slows to weaker-than-expected 1.9pc",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+          "published": "2026-12-02T00:39:17+00:00"
+        },
+        {
+          "title": "Northeast Ohio weather forecast: Drying out and warming up this week - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWUlaRVd2b2l6QktZMUQ4V2ZLdnN3bmhLQzZzQ2tXeVNfeTBzOXlsZHNDZ2RUdHd3bmNsME9faTY3MXRpT3BTM0NOQnI0ZDRvRVBKUGstaTFScXBJZmZtcVdjMTBHMHNRMGlFaXo3RV9McHA0MXZOdko4X3RyclBaTHR4a0NuXzN3bS1sTml6Q1pZanBtMkF3T21DZjBUcFVDeWZ1bjhKSlZuU1lvVko5aVR5RDFLcGlhZjhmVkVZb2FfTkdFaE9GYUs3b2kwb3A0dzVsLTFqUEsyUjk2cWNvcXlOb0RRdw?oc=5",
+          "published": "2026-12-02T00:38:00+00:00"
+        },
+        {
+          "title": "Chicago weather: Snowless November was city's warmest since 2001 - FOX 32 Chicago",
+          "domain": "fox32chicago.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2dEYTlTaWdwZHh4aTZqdDVfU0tXME5RZEJhSHNwVTNReHVodmU1UHg4UHY4Nk9XZF9WVXVpQ3ZINTBlQkhsRGpKZU53LV9fcVNnUG5EaU12Wl9oNGx6dGxscEdORGQxLVlHZ2U5UEF1T1l6dHdqMGktSVowNUZIcHVBWHg5T2hLNjFEV0FNaS15djcwZkl0VlpTSUg1Q09y?oc=5",
+          "published": "2026-12-02T00:33:21+00:00"
+        },
+        {
+          "title": "Alabama tumbles from College Football Playoff rankings, while Iowa nudges into the top 10 - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2VBUng2N040RGZrZVh6ZmdXWWc3TUNxTTlXTDN2cnhfTkpFNVN3Tm5INVJnYXI2ZDEyNXJuYzBsZDVRNi02RVRPS2V4S3VuS3M2NVRnbVM0MVZKaWVUdC02VTdoUTUyVFJFMzk1aGtZUlE1TlVmN1VxelJtcXFObjFzY1ZrR2pRUDhkb29UZy1mS21HV2E1ZGhhdTAzZHJ2RUc0TWNqOENTS3FzcXlMSjRqdWxWLTNxeExzU1R3U05rOWgwcWdF?oc=5",
+          "published": "2026-12-02T00:31:42+00:00"
+        },
+        {
+          "title": "China Rejects US Business-Risk Warning",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/china-rejects-us-business-risk-warning-video",
+          "published": "2026-12-02T00:29:03+00:00"
+        },
+        {
+          "title": "Veronica Vela - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85YTJpZ2tQRGNZRERsT2ZveUx4X3FxbVd1d050QmVJQmg5NERjUHJSbVpWb2RMXzNZTnlfMkg2YjhyRUR5TDhnR1llVWx0emtYTVJRa2xscHRyNThyMEExWXhxQzMxeVBY?oc=5",
+          "published": "2026-12-02T00:27:37+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      }
+    },
+    "schumer-leader-vote": {
+      "kind": "major",
+      "title": "Шумер утримує лідерство у демократів у Сенаті після внутрішньопартійної боротьби",
+      "region": "США",
+      "summary": "Чак Шумер зберіг лідерство серед демократів у Сенаті після внутрішньопартійного виклику з боку Кріса Ван Голлена, пише The Washington Post. Це означає, що боротьба за керівництво фракцією завершилася на користь чинного лідера. У добірці також є інші новини дня, але саме цей сюжет виокремлюється як внутрішньопартійна розв’язка.",
+      "picture": "Потерте крісло Сенату, оточене конкуруючими знаменами й з руками на підлокітниках, показує боротьбу за владу всередині однієї партії. Образ передає, що місце лідера утримали, але воно залишається предметом суперництва.",
+      "mentions": 43,
+      "significance": 69,
+      "velocity": 78,
+      "domain_count": 65,
+      "articles": [
+        {
+          "title": "Schumer fends off challenge from Van Hollen for Senate majority leader - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjVJNTgtYW9wUjhrcXlUejBVWlhYUUd0cjlkTDg1LTBEdUZqU2l4WVNHVkJtakNHTUhIY19NUUhlMlFEQjJVS21HMm9WZmFDdVJoN2JuZVdNQkJfejEtOHhoRXB2VDlRWEJRb0RBVEtuVlNZdDhOZjVjdXNFNHRTTmtBYy1PQ1dFRW5qbUI3em96WTlMSkhsY2REM0I5VndzLVE5QXNLd1hhc0ll?oc=5",
+          "published": "2026-12-02T01:05:58+00:00"
+        },
+        {
+          "title": "World remembers Warren Buffett after his death at 96 - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWFSTVBnZFJaYXZsbFdKb1Z1amJyREVESmhaZG1TZzV2RUlWT0ZuZFZyQ0tOci0wRHdqclRjeTBVV2dwNWNlZVllZ3JrQk56NEMwRTRMVWlYUC1hSUhlWTZqTHMwcmhiZ0RqWGNwbHJzSDEzUEEzb0dYWkpsWmhGODhMZk9PVF9NYVNwVGo0TWcwZw?oc=5",
+          "published": "2026-12-02T01:05:31+00:00"
+        },
+        {
+          "title": "Пару из Москвы осудили за контрабанду устройств для сброса авиационных грузов",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28374907",
+          "published": "2026-12-02T01:05:30+00:00"
+        },
+        {
+          "title": "Bexar County adjusts 224,740 property tax accounts after school tax measures fail - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmJDU3hfcm50a0p3QklVTVlSaGx5VElBOTIwQ0JSLVJvUHZ4S1JlT1hacl9SUk9TdlBRZzNlVU1CMWxLZFVTSmZJOEdXdXo5MXl2QjkzYzJvWVJoVXR6dHduR3lFMGlHT3lpVWJxcnUtTG9EWU5HTkktQVBxTy1WdnZnMjVZSXNYcDFJZVEzX0RXcEFoY0I4V3lYRjVNazRtSEpLY2ZDSWZIaU1vWDZKRlBzYXRBa1VGWDh4Ym1MNzdUdw?oc=5",
+          "published": "2026-12-02T00:55:07+00:00"
+        },
+        {
+          "title": "Reaprenden a exgobernador Ángel Aguirre; es acusado de trata de mujeres indígenas",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/nacion/reaprenden-a-exgobernador-angel-aguirre-es-acusado-de-trata-de-mujeres-indigenas/",
+          "published": "2026-12-02T00:51:05+00:00"
+        },
+        {
+          "title": "Warren Buffett, billionaire and legendary investor, dies at age 96 - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUo3MDR6X1pKb2o5SWFxOVFVbWU0cENlQXk1dzZvaHVscjlJMGkyWGs1UXNzVGYyVi1xRElxLTNEcEZ5UmNaMW1iSEkxWGpsY2tIYi0ySzNxUThZUEdHU2FONXlrdmktZUtjd1ZZdU83WjdkSy1sXzM3V3g5ekUwRmNSbWo0UWVVMXNMZXF0QnFRWmhybjZ1cXlUZ1FNb2VTemxFUw?oc=5",
+          "published": "2026-12-02T00:40:00+00:00"
+        },
+        {
+          "title": "Supreme Court may allow Alaskan pilot whose plane was confiscated over beer to continue his fight - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2kzdF9aTTliVzMteTc5VGtkQldjVUdnV2pnU0pEQVBCTFNhTjYzMF91WXptMjJNbjlwaGtUNEp6SVBXY01XbnY1TnAtZHNxcTJJel9sSzlpWGZhd2FKYVdLdnZJTF83aFJEUDdFbFRUcW95b0U1VjlaQ3V2WHIwRnZxY3pOTUNWakhmUUYtSklzZw?oc=5",
+          "published": "2026-12-02T00:40:00+00:00"
+        },
+        {
+          "title": "December 1, 2026 - PBS News Hour full episode - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW9uTlgzRHd6dThhVFBsVnhBU09WT0ozWHdVM0tEUGRFcUc1SXdxSW9wbjc4MW55RzV3SGhQSUJUX1p3ejdmaEROS0pwc0JlSWNXSjlQMnZyR1ctVEI4b0VLV2xwTGI5STJUTExvVnFtQkIzZmZKdUpBNFpCWEpXR1V3?oc=5",
+          "published": "2026-12-02T00:31:52+00:00"
+        },
+        {
+          "title": "Surprises Galore As Awards-Giving Season Begins; Plus, Personal Memories Of Michael Caine – Notes On The Season - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZW9mWVdiZW5Tb2J4SjZlN1NtcFk4cTdaX00zQ0ZxMkxOMjZPaHNOZWRpa0ZtVjZkNExCbjlVWnJkZ042QUZQazdseWVjQjRld0pzVGdIUThiNk9VOUJoY1JKMVl1THo4ZXUyaDRadkhqTUx5WHhmTE92ZjdObG1JVXZReXBVZG1kREM1cw?oc=5",
+          "published": "2026-12-02T00:24:00+00:00"
+        },
+        {
+          "title": "Alabama tumbles from College Football Playoff rankings, while Iowa nudges into the top 10 - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3BVNS0zR0thYTBBRDQxV0tLbENta2NEcmJ4N2YtWGFhZXotNmREaHNUOWVwcFdoQXlpaWE0R0s2Sy1hRk1iYlJ4ODJzcGNUY1RTSTMtbGlpbUpYUno0OUlKdGFvQWI5Tk05UFRPa2JHNlpaMUVndW43X3pRd1NFVEhhX3diTU1rZDlUbHdGYVd2bzcyb0Q3UHFTQ3lEbkxiRkU0U1hVaDBBLVZ5R2paUUlUNHBjVk1xSm1Od2FHclVzNXM?oc=5",
+          "published": "2026-12-02T00:19:39+00:00"
+        },
+        {
+          "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96 - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWE45Ny1sYmpCQjhCcDB2Q0JEV3FIQjlncUNscS1vcVRNSHJKMXhONkwwSkRnalNsSHNaRENTRjVZNmxCS251UC1wT3RlTTl3c1NOTEQ2Q0xSSE16M1BSVlVIMW9pWEMzclRfc3JVQl9uTWV6cGxtS1BTdnhRakhfX2J1RndvTWhEYzBXa1Y3VWNURXpsQURHY0dsS2tsa1FpVEZxeFk3SnFUMkRsdk9Bb3FZSTZERUc2WVpjdmZjbEVVZ1R0MlFZNU0wRdIB0AFBVV95cUxPYlVhdTBkdENPZmZTZXpuYWhyVFZjQVdFZERLSXZiaV9xdHBmc0NWbzh3VXJ6TFZWSDRmMXhvb2FKNHc3NlRPRk5objRTS1Q0RW4yQ1F1dXRhbkxrM3pqQmpud28tTW10SVhGQ2Z6Q3hDd0wwZ1IzbXVTV3ZVSkl2UnpNc05pZ0tEbmo4N3Nqd1MzUHZ1aTZFTlNpVXVwSm5vanZOVmhxX3NYWFF4M1QtSlA0VHRoT3dhcUZfbmZ6b3JLdDFtdENMN3gySVYwQ25D?oc=5",
+          "published": "2026-12-02T00:12:44+00:00"
+        },
+        {
+          "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHVnRnpjdzRWRUpseVVjdS1zT3JJT0VaLUx3bVRZZTUyalZ5azU5SVh3di1xY3BoNUVFLWZaOU9HSjdnd2lPc3FFeDZvLTJ6MkNRR3M1YS0wdkd1UURtdnp5UVk0OUl1VklMbzRLa2Foakg3MTVyUEhrSUFpZ2xtU1lVX3VyRzBzV1pSbkNlRFpTVTV4MUxRNi1JbWc?oc=5",
+          "published": "2026-12-02T00:09:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.464,
+        "r": 0.125
+      }
+    },
+    "huang-congress-spy": {
+      "kind": "major",
+      "title": "Дженсен Хуанг відбивається в Конгресі від підозр у витоку технологій Китаю",
+      "region": "США",
+      "summary": "Глава Nvidia Дженсен Хуанг опинився в центрі багатогодинних запитань у Конгресі у справі про ймовірну китайську шпигунку. За повідомленнями, він заявив законодавцям, що не вважав свою колишню партнерку Аліс Хуанг агенткою розвідки і не передавав їй чутливої інформації. Reuters, AFP, PBS і The Washington Post сходяться на тому, що слухання були напруженими та торкалися ризиків навколо Китаю і технологій.",
+      "picture": "Великий виробник чипів стоїть перед терезами правосуддя й запечатаними папками. Це образ технологічного лідера, який змушений захищатися від підозр у витоку секретів.",
+      "mentions": 39,
+      "significance": 92,
+      "velocity": 76,
+      "domain_count": 57,
+      "articles": [
+        {
+          "title": "Nvidia chief faces marathon grilling over China spy affair - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWVvcEpyaHFCQ01YLUl5MldBSXNxT2hrdlh5WU1zSlZFYk84RGQ4U2RELUJOOVFlbzBRVmItdTJTcWpWNzlPcFpTNTAyLXVmYnZmd1ZVZm11TVZKYk9oYjNoMFV5NWM2RGVVMWhhZE51T29mNGMzN2c4aHhNcFRleGpUSW52UEl0?oc=5",
+          "published": "2026-12-02T01:04:56+00:00"
+        },
+        {
+          "title": "Президент Бразилии заявил, что 97% игроков отказались от ставок или сократили их",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/obschestvo/28374891",
+          "published": "2026-12-02T01:01:13+00:00"
+        },
+        {
+          "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+          "published": "2026-12-02T00:40:11+00:00"
+        },
+        {
+          "title": "Enbridge Gas launches winter heating assistance program for Ohio customers - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeUpPUEE1N3lRWWFydDJLYVR3QkdGWkVJbmRqaDRGcmg3VlF1VWVIbkVoaVRUSHJtbmdfdTU5eVNnRTZMbFNrSXdaLWJxVE1DT2pKZF9mS1ctNU9YNDUxQzVTOWh0MkZkWjJOSXBDak9WLTNsZ29yMVp1NnhDMk0zenFFZ0pLSURRMVBSMThmODgxSzgxMHdFSUVmd1N1cmMtOWtzWjg0RUNEQklkZW9FZG02X1FXcURTaWptcDNyM1hmeC1zN3ZRQkFlb1VaSnc5UXZkMktZX2JGOTBUcmc?oc=5",
+          "published": "2026-12-02T00:40:00+00:00"
+        },
+        {
+          "title": "Jensen Huang says he doesn’t believe he provided ‘sensitive’ information to suspected spy - Los Angeles Times",
+          "domain": "latimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYnA1OUhUM0ktVEtZbXgzR1BzdkI0QzByV3VtQ0tjd1Y0XzdQakptenlkbXNhMzhpdmFZcHpfaFRPZHNiVGllbGF1V3diLVJFMFZsTUZUNDlNdVN3ZjRlZWZVUnRKZ3hacm5XaHJTNklGZkdYZjFscW9FVVZRQXJiQ0E2V2VGT2pCajdzYXE5ckd6NElsUzNXeTlTS2FqSWhXYzlETWFwTDNPLXVvMUNxaVp4RFhNMWl3Ymt3RTB0bGJFUQ?oc=5",
+          "published": "2026-12-02T00:31:06+00:00"
+        },
+        {
+          "title": "Huang tells Congress he didn't believe affair partner was Chinese spy - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2lUQmZzVGhwZGR2Z1VCZUZXc1VMTndqUzJPT0g2MXdya2xoeUh5elh0Y3F0Rl9DNjcwTmZDNUdJTVRCeHI1TExWckZXNGJZck8wX2drS0tsN2hVS3NXdVZFeFpHUHpnX01uSjlBZ3BLbGsyU2lucjRvNjRRc2ZZeFRhSGJqUzlKMkd0Rm1sWm8tbEcxWmRKdk5PNlVxNWJ6OWRGVQ?oc=5",
+          "published": "2026-12-01T23:55:57+00:00"
+        },
+        {
+          "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
+          "published": "2026-12-01T23:53:35+00:00"
+        },
+        {
+          "title": "Huang’s long day - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjLUxlLUxQYTNBN0dYa0lZbHdUb3JxbkxPVk5EajExZXFuc0NFZndFUUtBVWpLRElmbk5WXzV3ZzBteXNuRS03SWY1Q1FVSnV2T3lHUmcwX3lfWWlRYVAtS2JEbmdUY3ZTMG00R3BHV19iNUlzNHfSAXtBVV95cUxNNkFaclFLbEdLTGc0ZEJwUDQ2dFR4aHpSckVSZzdsdk8zM2NjVlg0SzYzTXVTMlhNTEVrVXBRM1RjNDRhOVlmRC1ZSHZlbl9EZzhuQlc2Y2ZMNTVUYzFjczZmelloUkdFa2ROd0ZUT2t3NlA0dkNnUEI2NTg?oc=5",
+          "published": "2026-12-01T23:53:00+00:00"
+        },
+        {
+          "title": "Warren Buffett Dies: Billionaire Investor, Philanthropist, Former Berkshire Hathaway CEO Was 96 - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qcjZqWUhwa1EwODJFTW8zVVd5Qk9QUlh0SWd3UGF4SDY5Zml3amZJb2RZZWNPUW0yN1k1TVhGQUJHYUVBWXdUcTRmaWJ4YjZIU3VyM3loX2k0LW9PVDhRbmpKVnBWVFBiLV85Mg?oc=5",
+          "published": "2026-12-01T23:50:00+00:00"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5",
+          "published": "2026-12-01T23:32:31+00:00"
+        },
+        {
+          "title": "Pentagon says China recently tested a space weapon - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3E0UEtzV1J6TDFHV05rckNjRFZUVGtVSU5vTFVxMXdjY1Y1RGh4RVJrOFF1ZlhmcHdNSy1wa1NkYWExOURTS2VKdTcwUmZjSHdDZkliYXlVMVktMGZ6cF9ha2s3ZHlpYjVWX2NkNUxRbXVkaVRiZklTQjlBTEJNbThrR2Vvb05rTWhxYnFpSQ?oc=5",
+          "published": "2026-12-01T23:18:05+00:00"
+        },
+        {
+          "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPal84dXhDRnJpMndkVldUMzl4ck5RS01tSTJKOVFrVWtWbUhUSG1fVFRDSmVKVDdZYTlqQ0FqNlI3MXNMSEFxblNCX1ZKdmVOQWxBV2RWeG5ZOEhkV3V0dnR2V1VDaDdtLWFNbXFubkhxelRUSUxEY211QWZ5eHRVd0lDdEhwWDdkeDVnTVRNUGV4dGRIZ3NqZUZyY19CNUR6RjVUa0tkcWIzY090R2lxaW5Ia0plcno3RnAwMW1hQ0dJaUU?oc=5",
+          "published": "2026-12-01T23:13:34+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.357,
+        "r": 0.151
+      }
+    },
+    "economic-confidence": {
+      "kind": "major",
+      "title": "ШІ-гонка прискорюється, а разом із нею зростають страхи за безпеку й контроль",
+      "region": "Світ / крипто",
+      "summary": "Тема сюжету — прискорення ШІ-гонки на тлі зростаючих страхів за безпеку й контроль. У добірці поруч із цим проходять повідомлення про розслідування проти китайської громадянки по лінії рідкоземельних матеріалів, про нові жорсткі AI-ініціативи в Каліфорнії та про претензії до китайського бізнесу з боку США. Reuters, AFP, Politico та інші джерела показують загальний фон: технологічна конкуренція дедалі тісніше переплітається з питаннями безпеки, нагляду та державної політики.",
+      "picture": "Світна схема мозку, оточена замками, сиренами й заплутаними дротами, символізує ШІ, який одночасно обіцяє прогрес і викликає тривогу. Це образ технології під наглядом і в режимі ризику.",
+      "mentions": 39,
+      "significance": 88,
+      "velocity": 47,
+      "domain_count": 56,
+      "articles": [
+        {
+          "title": "Пару из Москвы осудили за контрабанду устройств для сброса авиационных грузов",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28374907",
+          "published": "2026-12-02T01:05:30+00:00"
+        },
+        {
+          "title": "Nvidia chief faces marathon grilling over China spy affair - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWVvcEpyaHFCQ01YLUl5MldBSXNxT2hrdlh5WU1zSlZFYk84RGQ4U2RELUJOOVFlbzBRVmItdTJTcWpWNzlPcFpTNTAyLXVmYnZmd1ZVZm11TVZKYk9oYjNoMFV5NWM2RGVVMWhhZE51T29mNGMzN2c4aHhNcFRleGpUSW52UEl0?oc=5",
+          "published": "2026-12-02T01:04:56+00:00"
+        },
+        {
+          "title": "GAO finds steep job cuts to Education Dept. research arm bred ‘uncertainty’ - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUM4YUM0SWJoN0E0cy1IS0dqWTlCeWpaY1Z6Y1Z6M0Z1OEVyU3llUHBKYS1ic3g4UzV4b3R0V2hmdlpmRXFVWGFYdlY3eDlRdENMTnhYNzBEV1FNRW1ndWItWE1LOUNNTXB6WXM4eTN3LWk5ZWJtQkw5a3hXMXVyQTNCdmdLd1VQNVY2dHVIZkEtUG9QTUxEanlKTVJFd1ZuZVM5UHBOX3hVMkNfTF9lY0RtT1lVUzZyZXJXcEVBRQ?oc=5",
+          "published": "2026-12-02T01:01:51+00:00"
+        },
+        {
+          "title": "Presidente de Corea del Sur lanza flores a Sheinbaum tras adoptar su estrategia de comunicación; \"Hay mucho que aprender de ella\"",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/presidente-de-corea-del-sur-lanza-flores-a-sheinbaum-tras-adoptar-su-estrategia-de-comunicacion-hay-mucho-que-aprender-de-ella/",
+          "published": "2026-12-02T00:57:48+00:00"
+        },
+        {
+          "title": "Conservationists angry as court clears way for Robbins Island wind farm",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-02/tas-robbins-island-wind-famr-appeal-dismissed/107450160",
+          "published": "2026-12-02T00:55:51+00:00"
+        },
+        {
+          "title": "FBI accuses Chinese citizen of gathering intel in US on rare earths, Treasury bonds",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376499/fbi-accuses-chinese-citizen-gathering-intel-us-rare-earths-treasury-bonds",
+          "published": "2026-12-02T00:52:55+00:00"
+        },
+        {
+          "title": "Rubio says he had no involvement with Huang's return to Nvidia",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/",
+          "published": "2026-12-02T00:50:27+00:00"
+        },
+        {
+          "title": "(News Focus) Struggling S. Korean automakers eye EV support measures amid Chinese competition",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261202003000320",
+          "published": "2026-12-02T00:44:44+00:00"
+        },
+        {
+          "title": "California AG Bonta calls for tough new AI laws - Politico",
+          "domain": "politico.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0lBWVg1NER2UzdrNW9yNEw4eHdXQ3kxYklqcVRGMzRzSnFWb1FhbXNkVTQ0UGoyaU84SF95RVpGbVo0QWplMU4yTnowdVdPbGxpa1dkS1VkOEdHcmpWaDB0QkJfeFk5eDZPczYycF85WTlzU19KNmROMFhBSTVZOS1MNUs?oc=5",
+          "published": "2026-12-02T00:39:00+00:00"
+        },
+        {
+          "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+          "published": "2026-12-02T00:33:23+00:00"
+        },
+        {
+          "title": "China Rejects US Business-Risk Warning",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/china-rejects-us-business-risk-warning-video",
+          "published": "2026-12-02T00:29:03+00:00"
+        },
+        {
+          "title": "Hackers breached some Canadian government data: PM Carney",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece",
+          "published": "2026-12-02T00:23:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.163,
+        "y": 0.85,
+        "r": 0.221
+      }
+    },
+    "us-bank-failure": {
+      "kind": "major",
+      "title": "Помер Уоррен Баффетт, символ старої інвестиційної епохи",
+      "region": "Економіка",
+      "summary": "Уоррен Баффетт помер у віці 96 років, повідомили AP, The Washington Post, The New York Times та інші видання. У публікаціях його називають «Оракулом Омахи», легендарним інвестором і філантропом, який побудував величезну імперію Berkshire Hathaway. ЗМІ також згадують його біографію, стиль життя та спадщину в американських фінансах.",
+      "picture": "Гігантська монета на палиці, що повільно віддаляється до стосу маленьких бухгалтерських книг і доларових листків, показує відхід епохи старої інвестиційної школи. Образ підкреслює вагу його постаті та спадщину, яку він залишає.",
+      "mentions": 35,
+      "significance": 98,
+      "velocity": 45,
+      "domain_count": 49,
+      "articles": [
+        {
+          "title": "Warren Buffett: del pequeño inversionista al \"oráculo de Omaha\"; así construyó uno de los mayores imperios financieros de EU",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/cartera/warren-buffett-del-pequeno-inversionista-al-oraculo-de-omaha-asi-construyo-uno-de-los-mayores-imperios-financieros-de-eu/",
+          "published": "2026-12-02T01:10:24+00:00"
+        },
+        {
+          "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
+          "published": "2026-12-02T01:09:00+00:00"
+        },
+        {
+          "title": "Warren Buffett's Life Summed Up in Less Than 3 Minutes",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-life-summed-up-in-less-than-3-minutes-video",
+          "published": "2026-12-02T01:01:24+00:00"
+        },
+        {
+          "title": "Warren Buffett, legendary investor, dies at 96 - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFJ1bGZYdU9FdkdPTkR3RmhMRmpERjFhUm03RXlIM25fb1RNRE1rZ3ZzbjhHMjBMQVdOc1ppMnJOMzdSeDhhU2pURU9ibHVwdjFPRVJ4S2tqOWkwX055Skc5clhEMXluMHBESjd0bVQyaHBxckhrTU1kMXY3NDVZeGpxS09XRmU5d1k0VnoybE16cXp1a2VoUkZFNzVRWFN3SnFDeDhB?oc=5",
+          "published": "2026-12-02T01:01:08+00:00"
+        },
+        {
+          "title": "Warren Buffett, homespun investor who built a vast fortune, dies at 96 - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdnpGYlp3V3B1WmVPenVqRkNzSWU0bmJ4R2MxRm5CNzVpN2trNlY5ZV9xN1ZXeVh3YVBER1kxenhweXpteUtLeTZNSDhqNU5ieWxRejFEWEsxc0w4bGJ5N3hNQk5Gdm9ORC1GYmJFX3hWQkxaWWt2ZEtON0I2Sl91Y2RwNHAycDJTUEpsaE1QenBTajRPZHdScjJRUFVzMldOdjFmYXdRV2FEQzMwOG9NOXZ1aUt4cWV2?oc=5",
+          "published": "2026-12-02T00:56:57+00:00"
+        },
+        {
+          "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93 - CBS News",
+          "domain": "cbsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wSWZnclRyUFdvcDBwUDF4d3R1QUhrRFpfdjJjUnlaTzRmZ2pmOUdOVVJfa1VGbTBuMV9oN3BlSjJhMy1iNmtFV0M4SnhJNVRGMjJncUZENG1iSXU2WnQ1c2tfZldxVzB2Ui1iNU5LdXBCMUt2Zmc?oc=5",
+          "published": "2026-12-02T00:54:12+00:00"
+        },
+        {
+          "title": "Legendary US investor and philanthropist Warren Buffett dies aged 96 - Sky News",
+          "domain": "news.sky.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTEx0eDJqTFU5b2dTZkc2UDFHaDVWekhwUnY3SndWaUNpc3QtRGxTbFJqeHV6bXdXZEhZUWV5ZUxjU0NPcENaN2pOb0d3ZXZCZmtabWc3Uk4zVl96dnBnR0EyZER5ZG1WMjJkR1ZsTkdJR3pPQmtPMF9EdG5NMk1qMllmbjhoa3czSEdZSmtiLVZpSWJBU0dsQ3hYaHQyNkN5RTJoUUgwRQ?oc=5",
+          "published": "2026-12-02T00:45:00+00:00"
+        },
+        {
+          "title": "Warren Buffett, billionaire businessman and philanthropist, dies at 96 - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0VzZ2MUlpemItb2d1RlJDamNWdmlhU2h0cDhNR2hiV1pubXYwQTJhclJYSkVrNGRWV2FOMWx3YWZWaThkdWNmbDRCUWxPbnZxWjVyMzlVbV9nTmJwR0xPZE1odHJOUHE4eWpDOWk4c2pObXNs?oc=5",
+          "published": "2026-12-02T00:45:00+00:00"
+        },
+        {
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 - The New York Times",
+          "domain": "nytimes.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3eWl5OUl4RmNmbjlMOUlDUS1qeGhTWFUwQW5FZVVkRlJrMG5STVk5SlkwZHZrRjl1ZXpLSFFVbWJvci1TZVJKMVpXRnpkbDNRS3czMl9OalpwaTA5akt0dFVVbXNGNHB2anVCcVlPcjc3dHU4OEM0?oc=5",
+          "published": "2026-12-02T00:37:19+00:00"
+        },
+        {
+          "title": "From modest Omaha office, Warren Buffett built Berkshire Hathaway into a $22 trillion empire - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mbEZQU3hUS0wzUmY4N2lWU2ZPOHVQRllRdXUtREd4QnJHTmZzdG1zQWxINWtOMTJ6R1c1UUdSYUhFNWxRY2F2eHRUclB4S2E2RkZhdXYzT1RuOW9kTzl1V1piU1hqbnZXM3ZDWFpCQm9IXzdseWNR?oc=5",
+          "published": "2026-12-02T00:37:00+00:00"
+        },
+        {
+          "title": "JPMorgan Chase CEO Jamie Dimon comments on death of billionaire investor Warren Buffett - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRmI2QjNwaHIzMDQzSmlKOGQ2cklKOW5PWk5BN0ViRkJWeEl1MDdDRFJPTWlOODN5WVlZdGRqNUZlRVJtMjYyX0FsTmJ2WjlsY0FyMEh1Z2dBdU9fQmRGeEJvQTNnZ202ZTdaSFZOX2laZ2dITWVVbGhqdWNiSTVtVWtzTkt5bGk0SHZGc2VNRUd1d2s3QkhVbEpMSGNWMFpIYXJnTTFOOFV1OVJPNU5fSkg0dzFzc0FPejZPY3NsWlNwbWJESkdOenVn?oc=5",
+          "published": "2026-12-02T00:36:54+00:00"
+        },
+        {
+          "title": "'Rule No. 1: Never lose money': 15 Warren Buffett aphorisms on business, investing and life - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0liMmhFVFl3ZGotblM0akxfTnM4T3dDNWZiQ2FHZjdDV1Z3azVQZjV5ckxHRWdHc1EtQVZ5TE5RNVVfLS1NQlRMalY1M2xFRklJbUlXdlVHcmVGaWYzaXRxalVVbjBqV0xhanNHZHZ5MERzc0lud29BQ2xfNmZKbERSN3EyLWpFWXJjbEhQUUE2UFFqcFdvSjZEamJJbzRVb0dzMVg1UWh4UnFiNmRaSkNhZGtadTdoYTBBSjlwak5tc094RnVOZF9qcDdMVEU?oc=5",
+          "published": "2026-12-02T00:23:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      }
+    },
+    "taiwan-elections-and-china-pressure": {
+      "kind": "major",
+      "title": "Кім Чен Ин зміцнює союз із Китаєм на тлі регіонального торгу",
+      "region": "Азия",
+      "summary": "У добірці по цьому блоці головним виявився не Тайвань, а візит Кім Чен Ина до Пекіна та його переговори із Сі Цзіньпіном. Yonhap повідомляє, що сторони домовилися спільно захищати суверенітет і безпеку, а Washington Post і AP пишуть про спробу зміцнити зв’язки та про тепліший прийом Кіма в Китаї. Reuters і WSJ пов’язують зустріч із посиленням позиції Пхеньяна та регіональною конкуренцією великих держав.",
+      "picture": "Два віддалені правителі схиляються над спільною картою, а потяг і ліхтар пов’язані стрічкою. Це образ дипломатії, де союз зміцнюють через символи лояльності та взаємного розрахунку.",
+      "mentions": 28,
+      "significance": 86,
+      "velocity": 30,
+      "domain_count": 36,
+      "articles": [
+        {
+          "title": "Боец Чех: нацбатальоны провоцировали ВСУ к перестрелкам в Донбассе",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28374897",
+          "published": "2026-12-02T01:02:00+00:00"
+        },
+        {
+          "title": "(3rd LD) N. Korea's Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261202001452315",
+          "published": "2026-12-02T01:00:47+00:00"
+        },
+        {
+          "title": "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5",
+          "published": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
+          "published": "2026-12-01T22:42:00+00:00"
+        },
+        {
+          "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1BNTnBzeW8ydG5HYWZxZnpCTm5yNmFkYWZ0aXZra1BudE01YmF6b2czU2FUS1FnWTRPZDhTdVdTbUlWVHBPM29FYkEwRlRHRmtkYk1OYkF4R1NOcHVIcjFsMlhHT0dETDhkend2YktJb1VKWEZESy1YcGtqRFZXTmdjei1laEZpTDNDeXdsYkpONkxvM3RvSUhvZ2VjWWVqSXNuS3h6VUI?oc=5",
+          "published": "2026-12-01T22:37:34+00:00"
+        },
+        {
+          "title": "COLD CASE: Roxanne Paltauf disappeared from Austin motel in 2006, FBI seeking information - WOAI",
+          "domain": "news4sanantonio.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMmN5WkZMMHVDcHE4Z0VrLVpxaS1iY2hTR1pCMGlFYlRlSjhoTnpwNFN5MVJubXA4QWllQnlnOWdQdWVWTXgyOGZmQTE5eFhsTDU4cUdGY1FUekJQa2ZuNzVMWUx2WHZJbnhXWVpDNlpXTzhiZDUyeHBtaXc5NFpzZFNjXzNxdms5NGs3UUdjaW1JbGtvTjZSMzRBcncyYjRucGZOdlJRcUt1Y244ODNjRkFIcmJjaUNmX2RpM2oxMUxJck43?oc=5",
+          "published": "2026-12-01T22:06:29+00:00"
+        },
+        {
+          "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDU1dnYtQUdZbUIzV3BQc24ybzdCTmlOXy03akdnWTZjZkhSaEJOWVl6bmpOTlNCSGZ1U1cyeFA0OUlUNVRiVTlIei1wT0xHV2RGMmNTbHRpV0VDa043RDR1YTc2blF6cEozUXdwUlVmLXRzOUNZdW1NWEQxMTNfMTZTVmg3ZHIyNmljN2xXU2Q4V2RYN3h2Nm5ja25MSldSajJxY2pRVHk3SDN2NVhpMks2dmhnZHc?oc=5",
+          "published": "2026-12-01T21:11:15+00:00"
+        },
+        {
+          "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties - TribLIVE.com",
+          "domain": "triblive.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGFTN1lUX3R5czBTZzVQU1VzZm1VSzdwejY1VWJ2QkthMnRuY0kwa3V3UlgzMFQ3YUt1cld1Z2FCV2Y1TWZYTGkyc2o5UkdwV0pxZVJjeEN1TTJkV2t0RElpLWhQaTMxX2Y0eGUybUFNdFdqY2p5Mkg1SEE5RW53ZXZxYTBmMTByQmg1Z2VCbTFFNGJGajNWb1lQaUsyTkwybWFOYW1sV3V4LVhaZ2ZIWmxIZnVJZw?oc=5",
+          "published": "2026-12-01T21:02:52+00:00"
+        },
+        {
+          "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXJxcUswc0VSUmlsR0NPaV83X1dSbXNpWVRfZ2ttQ3ZyTHhFbXhjVzJCYmlQMUZ5NDA4UEE2TXZxUEFjX1RFSlB2cER4V2drN2pqSW1hcmpvU1BEQW5sMUwyVkNZQnJqVEJsdno2b1g1NU15a3N4UGtSWjdFV0VvTXRNRkI0X0JlRVU1cm13c1dTaFMxelVZRmk3d0hIQ0lPLWExQ3RieTM4NlFKZlJudkwxRS05WXpEYUNXdXhxM0Y5c03SAcgBQVVfeXFMTVJDdzZqaHNjWDhQOFpwVnI0T1lPR000YU9weUY1YUNjYmp4RS1qOFZYbFY4OWxHZHRfT1Jfa1BoSTdJdDkyZHhhdHRNMTdKZDNfeU9vWHVmdlBKSjlvbU5zT1pOZGFvOFRTWDJXQUNMb1IyZGxKcXBMTXJzSFBZY0pzTW1lUzVZT0xEWHJfY2lzTktqcWJRcS1xaWl3SzZNQTVCSzhmQmV2V09EbFFKZm5BamJaOXZEY3otVWJPSklQQVdtZEpiMXM?oc=5",
+          "published": "2026-12-01T21:00:57+00:00"
+        },
+        {
+          "title": "'Wicker' Directors Reteam With Black Bear for New Movie 'Repossession' - Deadline",
+          "domain": "deadline.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUFCbjYwOWpOTGZWcnpZSktGTXdBUmlBV2d3RWkxOWJYY1JhUUo0OEtSSnZZYXNPcHJHbmZKeWpkRDk0Qzk2TXlMNjl2aFprM25uXzhORUVINmZNUUxCNG9KRUVMTEs3YTIwVjFWcV95cWl3dGhiVlRQTkhqMkJtYkR1cWFxTDRoQVJhX3c3SThsZ19ZZ3c?oc=5",
+          "published": "2026-12-01T20:15:00+00:00"
+        },
+        {
+          "title": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
+          "published": "2026-12-01T18:30:36+00:00"
+        },
+        {
+          "title": "Kim Jong Un arrives in China in heavily-armoured train for historic first state visit - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ192ekVXM2dqU3RBamN2dnUxYU5uMy1pQjZIdXQtaE1mQ0ducjVrcTNRSUxxaDl4d1hLaEJINlJ4WXpGXzhLRU5rYklxR2NZQjg1NUtMRzBTaXBNMWFEOXZTUkR0WDdLTTFEYktvZlZJV3RHMWlSVXJoMjFkSWxmTG9QbmJmQUJ5dlhHRFlGLW5SX21GcTBtcFQtSUx6bVBVRFdJ?oc=5",
+          "published": "2026-12-01T18:19:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.125
+      }
+    },
+    "gaza-ground-operation": {
+      "kind": "major",
+      "title": "Газа знову впирається в переговори про мир, заручників і відновлення",
+      "region": "Палестина",
+      "summary": "Щодо Гази в добірці видно акцент на переговорах про мир, заручників і відновлення. Окремо повідомляється, що Генасамблея ООН підтримала резолюції на захист палестинського самовизначення та проти ізраїльської окупації сирійських Голан. Також ЗМІ пишуть про будівництво Ізраїлем траншеї та укріплень, що позначають «жовту лінію» в Газі, і про те, що в регіоні тривають взаємні звинувачення та дипломатичні суперечки.",
+      "picture": "Зламана колиска між зачиненими воротами та ношами, довкола яких кружляють папери, показує вразливість мирних людей в умовах війни й переговорів. Це образ країни, де надія на відновлення сусідить із насильством і бюрократією.",
+      "mentions": 27,
+      "significance": 94,
+      "velocity": 34,
+      "domain_count": 33,
+      "articles": [
+        {
+          "title": "Warren Buffett: del pequeño inversionista al \"oráculo de Omaha\"; así construyó uno de los mayores imperios financieros de EU",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/cartera/warren-buffett-del-pequeno-inversionista-al-oraculo-de-omaha-asi-construyo-uno-de-los-mayores-imperios-financieros-de-eu/",
+          "published": "2026-12-02T01:10:24+00:00"
+        },
+        {
+          "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
+          "published": "2026-12-02T00:18:17+00:00"
+        },
+        {
+          "title": "Zeba Warsi - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NMHpIaHZId0FPb3h3YmNXM0hKcjlhcWlhUjRwSTZTWnNiU0RRdXNLdzZMS0gwelNuQW9SNWFSSkZaVVNiZ09rVHMtT3A4VUVVOVpoeFRmVGdOQmFLODhvSEU2VGI?oc=5",
+          "published": "2026-12-01T23:55:37+00:00"
+        },
+        {
+          "title": "Storm pounding Southern California with extreme rains and causing water rescues - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSGF6TXBhbHh3ZlZtclp5dzdDdG1LVkUxTEtGNkZWRDhTRk1YMndfSmVNWm83Q3VReVJ0NUw4TlYzenZlcV85WnBjT0R4ajZ0SlFYS2M3c3M5dkdvY20yZGNSWVJPb3YxTS03NU56ZVZ0WUx2R2VSZE9SdE5HeHlZSzBvYVdkVGZmeVA0aTdDVkFLNHdWaUYyN1VYVjQ0U2tHcUZpeU50NWFyNEt6cHdEWmptM3VDbk1JWlE?oc=5",
+          "published": "2026-12-01T23:52:33+00:00"
+        },
+        {
+          "title": "Israel conclui trincheira e fortificação que demarca 'linha amarela' em Gaza",
+          "domain": "redir.folha.com.br",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-conclui-trincheira-e-fortificacao-que-demarca-linha-amarela-em-gaza.shtml",
+          "published": "2026-12-01T23:16:00+00:00"
+        },
+        {
+          "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0RDOUk0NEdxOGdZcFNZS1ctTlFhM1JiOUlnQW5MN2tSVTVYSjNRXzNVcTBTVDNnRFVMaWtDZlpiNVc3NDE2N3ZMLVBEcy1maEw4TGpsTDFQMEt1N0hvQTl2MXVDNXhtdG9VWk5jOGF1bTFVU0pWX0h4bXlKQ1RfNHI4akgwZWozZ05iemZGb2JYanRTQUhTeXR5YmFPQUJBeVRJQmRQTU5sTHBNZ0lSNG5WcjE5MXZzb2ZRYw?oc=5",
+          "published": "2026-12-01T23:03:08+00:00"
+        },
+        {
+          "title": "UNRWA schools were pipeline for 800 Hamas terrorists — including dozens of top leaders: report - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWU0V2pqVmtRSU5CMHZnSVR1S2oyNVM0c050NmZ1ckpqYk1UMHAzeXVHX1Vvc3FJTUFuNkVFam5YM3o4dWUzX1JOOTRfRkszOTRCUXpDQjRwalNuMTE3OTJnVkJZV180MENlR0tJb09XOGNQVTJoTmNXUzZiRWV6Q3hQNHoxWDk5ZU5mSnVabEpGbWwtMml4NGZKZzZqemw3Y3lId0QydFgzaV8wUmgtWkpZdVpYS1JORy0tWWdBdw?oc=5",
+          "published": "2026-12-01T22:27:00+00:00"
+        },
+        {
+          "title": "El Nino-charged storm inundates Los Angeles region - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iYnRneVp2eG9uOGJ4MExxQ3NIWnJ4SUc1QmNUak1GU3Y3VUVVYUdzZUM4YnF6VDZKNDlpYzIycjY0VEFiRGNuYVQ3NFR5WkZMbG56WFAtMjZkbzFPdGVOTWVfZGpSSnBPTXlxTUZsZUZTbW82cHVwNWd3YXd4UQ?oc=5",
+          "published": "2026-12-01T22:03:02+00:00"
+        },
+        {
+          "title": "West Bank churches attacked by Israeli settlers, Church officials say - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTVBhT04xQ212YWR6d3lUNFdJZ0xvZUdVYmNJdzRES0d5YkFlaENFYllySW9QSW83c2Z3NFFvckp1Q0ZQNTBYZ2pOOS1lNmFRRDE0TXlRQ0ZCZGdFWlBZS2JpaEtPUG9JazUxNnJxb09vSzg2cXV1RVNPOWZGbm8wdllyQ3dCNFJpV0s2bFZCZHd3bGJweG9vdHpNSmtuclM5UXVJMXd6WFRjTTlZZ21BMnprMW7SAboBQVVfeXFMTzhCM3FZY0RHbFlzb3J0VDNFWWNMYXE0MVBHQkdDUm15b1U4STBUVUpzdnZqc185RkZhTDBxYTRlbms1YzVCUVJTMXZaNUdXcEVKMWVRUzVpQldkenlIOV9iVEhiOXRDY211UGQzTC0xYUtpUEYwRFdEajA1NDJ3c1A4UUlnS2JPTVhudUgyU1R1cEs2WUlZWktXdXRVQ3dGUjRrdWM0cnVDV1hCN01UclFkTDhZQmU2a1dR?oc=5",
+          "published": "2026-12-01T21:56:06+00:00"
+        },
+        {
+          "title": "Colonos israelíes atacaron y vandalizaron iglesias cristianas en Cisjordania: repudio del Vaticano y de los líderes de Israel",
+          "domain": "clarin.com",
+          "url": "https://www.clarin.com/mundo/colonos-israelies-atacaron-vandalizaron-iglesias-cristianas-cisjordania-repudio-vaticano-lideres-israel_0_6UnAxS9ltD.html",
+          "published": "2026-12-01T20:50:48+00:00"
+        },
+        {
+          "title": "Lee Chang-dong's 'Possible Love' named best film of 2026 by Rolling Stone",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261202000300315",
+          "published": "2026-12-01T20:38:36+00:00"
+        },
+        {
+          "title": "Eisenkot moves closer to forming government after coalition deals",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+          "published": "2026-12-01T20:26:52+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.786,
+        "r": 0.151
+      }
+    },
+    "ukraine-libya-ship-strike": {
+      "kind": "major",
+      "title": "Росія посилює удари по Україні, пошкоджуючи інфраструктуру та дипломатичні будівлі",
+      "region": "Україна",
+      "summary": "В українському блоці повідомляється про нові удари Росії, які пошкоджують інфраструктуру та дипломатичні будівлі. AP і Reuters пишуть про пошкодження будинку британського посла в Києві, а Fox News наводить заяву Росії із закликом до дипломатів покинути Київ після денного удару. Окремі повідомлення стосуються війни загалом, а також прикордонної та військової напруженості в Європі. У добірці є й повідомлення TASS про полонення українських диверсантів у Красноармійську, але загальний фокус — на продовженні ескалації та шкоді цивільним об’єктам.",
+      "picture": "Тріщинуватий щит над мостом, довкола якого кружляють дрони та обірвані лінії електропередач, передає удар по інфраструктурі та захисту. Це образ обложеної країни, де війна б’є по зв’язку, енергетиці та дипломатії.",
+      "mentions": 24,
+      "significance": 97,
+      "velocity": 30,
+      "domain_count": 28,
+      "articles": [
+        {
+          "title": "Разведчик Абысов: всех заброшенных в Красноармейск диверсантов ВСУ взяли в плен",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28374895",
+          "published": "2026-12-02T01:10:43+00:00"
+        },
+        {
+          "title": "UN migration agency ends support for US deportees sent to Cameroon",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
+          "published": "2026-12-02T01:04:56+00:00"
+        },
+        {
+          "title": "Lituânia vai enviar tropas para fronteira de Kaliningrado",
+          "domain": "redir.folha.com.br",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lituania-vai-enviar-tropas-para-fronteira-de-kaliningrado.shtml",
+          "published": "2026-12-02T00:09:00+00:00"
+        },
+        {
+          "title": "Crane incident at Ranch Hand facility in Seguin leaves at least 1 critically hurt, city says - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS193RUVEZ2RTZkRtODhOaHRlRnJUdG02T3ZBWGNoNXk5aERjaGdfZnV1aUVXWFp1dV9nNDA1TDBIcEx3bXdYaVRvSmJtTTFubjBFWnhnbUZkTWpIeVlEWTFoUjdWb1NoT2lUb3YwQlVDeDdNSU9zUzZLOFEwRFNBRGpsYU5DMUFSSUUydlFoeUJ4N2xYQkhjUFNDSkJMOXpUbm1LdFp1RXVKNUNMM0dCdXZpVlZDdmw3TGZ4aFRBeUpETGRuaksxQ3ExYmF3NFVv?oc=5",
+          "published": "2026-12-02T00:08:43+00:00"
+        },
+        {
+          "title": "Investigators probe ‘unknown substance’ found at UK-US military base",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
+          "published": "2026-12-01T23:12:04+00:00"
+        },
+        {
+          "title": "Trump envoy says progress made in Ukraine talks, Democrats skeptical - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
+          "published": "2026-12-01T23:07:25+00:00"
+        },
+        {
+          "title": "What you need to know about Travel Tuesday - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfV3kteVZsZExXNS1TZDdHME1KYUR3YTZXNUp0aDNYOHdVUF80aS1kWXRud0RubF9rbkIxQnJqSkt3TnNHX25WalNtUDg?oc=5",
+          "published": "2026-12-01T22:48:24+00:00"
+        },
+        {
+          "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+          "published": "2026-12-01T22:00:00+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+          "published": "2026-12-01T21:44:20+00:00"
+        },
+        {
+          "title": "[DITTrump vows to ‘clean up' Fairfax County over immigration concerns - NBC Los Angeles",
+          "domain": "nbclosangeles.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1kxUEh2ZzIyM2ZSZE9nUHQwbUxTS2U2VldFaW0zZjdnNV9EZzMtU1ctYzh0Skd4cjZ6Xy1qUU5PM1BhRkVOeXdVQzN3aUcwT2RDV0p1aV9RQ2xaTEdPang4QmNJRHlXUzZhZ3R0WHE1VHRQSGxEeG4tSHVHYXN0SVRyN1doMG1DbGZjUngxYUFBWU1YSkxaNWVBamNUSC1fVm5xMEV3NGNZX1RKdmVNNS1qQTBPZzB1ODFUOGVrVVVtUF9PUmtybmsxRGIzcnlZdDFwR2FfSdIB3wFBVV95cUxPSy1aa2x5SjMwTFU3a2RFOFQ1ZUJ2UF83cFNSZU9wQmpSWXBnX3NIUkpPc0NUclJyeEpCZE96UHBXU3VRajRQeWdlNjRWcXdNRjlpaDJpRDhIWEthT3pMR0JuZlNhaGh0bXFneFV2Vm9jVGRPV0N4dVNuOThUSkpDeW12b29MNUJzUTZwdnNnVjJJbjhBTTNzb1pxay1QMWp2QURCX1ZvemNUckRJLTFFZTAwbTFYdFVZUjJzSG03eElKZzhTNS1sZ19JM0xVTHE4aDVCbS10MXg1cUhJYUFN?oc=5",
+          "published": "2026-12-01T21:35:34+00:00"
+        },
+        {
+          "title": "Arkansas court backs neighbours’ claim to disputed strip after 14 years of recognising a fence",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/us/an-arkansas-couple-bought-a-home-in-2024-and-sought-the-removal-of-a-fence-that-crossed-their-surveyed-boundary-judges-upheld-their-neighbours-ownership-of-the-disputed-strip-because-earlier-owners-accepted-the-fence/articleshow/136320170.cms",
+          "published": "2026-12-01T21:30:00+00:00"
+        },
+        {
+          "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home - Fox News",
+          "domain": "foxnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FYazlBM1VqWUd3MG1Vb1hHRjVxeTZacmtXalByUVVBZjFPTS16SGVRbFFHR1hGd19nODU2eFNSRGpZTWZwekxQWklBR3J6cEZpWnhnbjVEYTd3Y0k2SGJaSWlCanhTa1F2ZWpsamRlSkg2czJ0YlhHa1cxT0poN2c4OXlsM2dlZEM0N3dHQlc1UmZyX0V5VExtSU9GSnl4R3c3cGpCSmVfZ3lSc1HSAbMBQVVfeXFMUGE4d2JKNjBmT3dDNTBDbEgyamdSSjNjT0tLcWs5MkdMbzMyLUptYzRNcExLUFlzODc0WVNlVU5ldzNHd3AwLUJDeEdGV2V5N0JzWWlNTFlMLWgyS2ZXTDFONWVZdXBBcmJfcUxkYU1fc1JwWTNTQ2tfbWx0aG9ocXJzT1FWY3ltbXBYUXRaczA4eXBvZjBlb2p2ek9IZ1pxejhmSHZpRTQzX1RaTkV6Q3pCVFU?oc=5",
+          "published": "2026-12-01T21:28:28+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.214,
+        "r": 0.202
+      }
+    },
+    "eisenkot-government-deal": {
+      "kind": "major",
+      "title": "Ізраїльський опозиціонер Ейзенкот близький до угоди, здатної змістити Нетаньягу",
+      "region": "Ізраїль",
+      "summary": "Ізраїльський опозиціонер Гаді Ейзенкот близький до домовленості, яка може призвести до зміни уряду Біньяміна Нетаньягу. Reuters, The Washington Post, PBS, NYT та інші видання пишуть, що він просунувся до коаліції з партіями, які виступають проти Нетаньягу, і може сформувати новий уряд у найближчі дні. The Hindu уточнює, що угода з партією Беннета ще сильніше послаблює шанси Нетаньягу залишитися прем’єром.",
+      "picture": "Шахівниця з двома коронами, нахиленими до третього порожнього місця, показує боротьбу за владу й очікування нового гравця. Образ передає наближення зміни уряду.",
+      "mentions": 24,
+      "significance": 76,
+      "velocity": 77,
+      "domain_count": 28,
+      "articles": [
+        {
+          "title": "UN migration agency ends support for US deportees sent to Cameroon",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
+          "published": "2026-12-02T01:04:56+00:00"
+        },
+        {
+          "title": "Judge allows attorney for man charged with killing Santaquin officer with semitruck to withdraw - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnd6Q2tBWmdJMUR2NDJFRGFrZDV6V05seTVnRXFLODdlU0M0eVEyOGtzaXZFV29vbUMxOVZOUzVlXzljalI3WVNHbVhCcEhuNFlOcjZWYXI3d2tERGNJc2hBREZiakZ0UjNXRFU3bjFKaV9TTmd2UENuODN1NF9QTjgtdWxQcWxxcVBLNTdOSUcydjBYN3cwN3dGM3Nya3dsOTJnUlZJaTAtbGhkbC1kSm5BWU9qdWJ1YTlqTE1sUDg0MWxEY1lWTElmVXM?oc=5",
+          "published": "2026-12-02T00:50:00+00:00"
+        },
+        {
+          "title": "US House votes to pass sweeping reforms of federal permitting rules",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+          "published": "2026-12-02T00:27:09+00:00"
+        },
+        {
+          "title": "Israeli opposition parties near final agreement on coalition to oust Netanyahu - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFB1RllwaFZFUTdScmFNdUlHWmpQcnkxM0NYdFdBeDk5cFdPWUNQeENJSzl3czlWQ1lJbWVVTUt1VG1PLWlHWDRZZFhWdDN1Q0ZfQWVQcTllOWcxWEJ4QWFRWDEtX2NYZzRUZHl0bjFsVUFUZjVtbzFnVERSQkdZNEY0a1lGR21OLTg2R0NIazBZcUlmQUhRVV9rQ001ZXEzeE0tenVrYS1PNFJqWHZOUEozWG5iUk1lUU1IN1dR?oc=5",
+          "published": "2026-12-02T00:25:32+00:00"
+        },
+        {
+          "title": "Israeli opposition leader says bloc ready to form new government - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2dKbE4tZ2dNV3lOeGpZYVlSbmxSZDVwWWRvZVRKMmVreU4xY2dwcFAzLThONlRkTXowNmdOanJwaDdudklnTGVybGg4cmtoZEFZMTVKNVlFX29sSTNOUHBvWk9mVktMUENvaDNva1MtMlZoWDBjVDFVV0c3M3Q2X1NqYURUX3lXYmtqNVZBTFhIR1N6UWwxbXgwZEs2MXM?oc=5",
+          "published": "2026-12-01T23:40:05+00:00"
+        },
+        {
+          "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government/article71766953.ece",
+          "published": "2026-12-01T22:53:04+00:00"
+        },
+        {
+          "title": "Republicans Ask Federal Judge to Send Even-Year Election Challenge to Discovery - The South Shore Press",
+          "domain": "southshorepress.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWERrelJWRy1xdDNfLURLVVROV1JoS3BoM2F1UVNkaEpSemNwMFBzY2tpOXUyTHU4UjRURG12cm1rWWlJcVotVU1raUpOc3k0ajU3bC01VlZncXlYUTNOQm9iODRaa2IzYzhCQm1YZGpCOTloY3c0QlQ2RXplaWVrZUdOMTlRYUVzaUZ4cXM5M3ZaY0F4WFVJSklMR281Q3pCdEpfcjdOUlhYcm40RWZPUkdfaEtVUHZIM2RtLXJKcjdvdXNj?oc=5",
+          "published": "2026-12-01T22:31:55+00:00"
+        },
+        {
+          "title": "UNRWA schools were pipeline for 800 Hamas terrorists — including dozens of top leaders: report - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWU0V2pqVmtRSU5CMHZnSVR1S2oyNVM0c050NmZ1ckpqYk1UMHAzeXVHX1Vvc3FJTUFuNkVFam5YM3o4dWUzX1JOOTRfRkszOTRCUXpDQjRwalNuMTE3OTJnVkJZV180MENlR0tJb09XOGNQVTJoTmNXUzZiRWV6Q3hQNHoxWDk5ZU5mSnVabEpGbWwtMml4NGZKZzZqemw3Y3lId0QydFgzaV8wUmgtWkpZdVpYS1JORy0tWWdBdw?oc=5",
+          "published": "2026-12-01T22:27:00+00:00"
+        },
+        {
+          "title": "Норвегия разрешила университетам вводить гендерные квоты. Резервировать места хотят для мужчин",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/01/norvegiya-razreshila-universitetam-vvodit-gendernye-kvoty-bolshinstvo-vuzov-hotyat-rezervirovat-mesta-dlya-muzhchin",
+          "published": "2026-12-01T20:30:07+00:00"
+        },
+        {
+          "title": "Israel's Eisenkot nears government deal that could oust Netanyahu - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
+          "published": "2026-12-01T20:18:30+00:00"
+        },
+        {
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "published": "2026-12-01T19:38:42+00:00"
+        },
+        {
+          "title": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+          "published": "2026-12-01T19:38:38+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.713,
+        "y": 0.65,
+        "r": 0.221
+      }
+    },
+    "europe-budget-ukraine": {
+      "kind": "major",
+      "title": "Естонія остаточно закриває кордон із Росією через саботаж і страх ескалації",
+      "region": "Європа",
+      "summary": "Естонія закриває кордон із Росією після того, як влада поклала на Москву відповідальність за саботаж і підпали. AP і Reuters повідомляють про закриття всіх прикордонних переходів і про підозру в атаці на підрядника оборонної сфери; NBC News додає, що це розділило родини по обидва боки кордону. У добірці також є повідомлення про схоже зміцнення кордону — з колючим дротом, бетонними блоками та протитанковими «зубами дракона».",
+      "picture": "Стіна з бетонних блоків і колючого дроту, що прогинається під потоком будинків, символізує кордон, який стає майже непрохідним. Це образ страху перед ескалацією та розриву між людьми по обидва боки лінії.",
+      "mentions": 17,
+      "significance": 84,
+      "velocity": 17,
+      "domain_count": 18,
+      "articles": [
+        {
+          "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+          "published": "2026-12-02T00:21:00+00:00"
+        },
+        {
+          "title": "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5",
+          "published": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "title": "House passes sweeping overhaul of permitting for energy and infrastructure projects - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcU5MemFyN092MkxZYXhEXzZGMmI2ZzFFV1JCOHFqT2NTV0thVzdQY2w1ODNBUXRfUGpkTkNYMGxIN1JaNGpVWFd6SFZ2WGpzRVllbjVDSkRuRUpMcGhyNjkteWtoNzdvWkpSSFk3eW9vU25qajY5ZFdSTTVZa2w5LTk5Y0tfaG9KTkJLSjV0N3dlZVdsdnM1UkhHRFdEZHNSMXZWSDRGWlJiQ1BtdnBFYWtjNFZ5eS1rbTJGR0hQQXo2a2PSAcMBQVVfeXFMT3FOTHphcjdPdjJMWWF4RF82RjJiNmcxRVdSQjhxak9jU1dLYVc3UGNsNTgzQVF0X1BqZE5DWDBsSDdSWjRqVVhXekhWdlhqc0VZZW41Q0pEbkVKTHBocjY5LXlraDc3b1pKUkhZN3lvb1Nuamo2OWRXUk01WWtsOS05OWNLX2hvSk5CS0o1dDd3ZWVXbHZzNVJIR0RXRGRzUjF2Vkg0RlpSYkNQbXZwRWFrYzRWeXkta20yRkdIUEF6Nmtj?oc=5",
+          "published": "2026-12-01T23:15:42+00:00"
+        },
+        {
+          "title": "Estonia shuts all border crossings to Russia, dividing families",
+          "domain": "nbcnews.com",
+          "url": "https://www.nbcnews.com/now/video/estonia-shuts-all-border-crossings-to-russia-dividing-families-274454597660",
+          "published": "2026-12-01T22:19:08+00:00"
+        },
+        {
+          "title": "Barbed wire and dragons' teeth: Estonia-Russia border becomes new 'Iron Curtain' - Sky News",
+          "domain": "news.sky.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdF9NM3pMb01DZ2o5anpKZFFrenBVZDh3ODI5M2xoRFZKRnlSYklyNzhkTGFJZnEtTlZpazYwVWZFQXpPQ3BWYmdHVS1XMG5lS0Q2aUxVdzhtNVJRSDktRHlrcW1BUHZjZjVSaXVqb3NkekZUUVpaUzBwNGxQY21MOEkyeUc2cWxWVXhNWEl6eVlfcjZ0QUdQT1JKMEEyTTJBXzQyVlkwMlJIamRkaXRPeGhiemVrb1dWU3VJdg?oc=5",
+          "published": "2026-12-01T21:44:56+00:00"
+        },
+        {
+          "title": "Broncos' Jamar Cain was found unresponsive by another Denver assistant coach, report says - KSL News",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXRSNkRoMUxqVzdYSmtxQktjaGZEa1JvZzJYc01id2ROTmJFQ2F4OWNGUm9EcVJNUGpmMEFtOF8ySlhFLU5fenV1TUxtcEY4Y1NqMW1USFp6T2ZxR2hRajFaTXh1Q0MyaXlFTFJ4QU1JR00yeHlTdGN5MG5CQ2hSN0NVX2g1N1VKUXdjWFVnQklNOFZ2SG9xaG1XOVV5OGFlZ2ljdTdOejZqRHQzZUYzQS1uZlJmc3ZEZFlVNWJldVluQQ?oc=5",
+          "published": "2026-12-01T21:04:36+00:00"
+        },
+        {
+          "title": "California city mulls New Orleans-style party zone with outdoor drinking - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG9nU3FsZ3p1RTBOSXhJUl9JcjE5ZndFeWdSVEJFbUNiR0Rqem1UVGRSUzQtSzJmWlNURnV5UXVacWZScWktS3JpVzAzOVpCYXNOU0ZhZ2ZLa2xBcjczQ0U4RmlUQ0Q0dEFqNm9xaTVWZ2RmYzNvXzVnY05VTnJUSUFPVDlBdjNUR3NmaktwcUpEQ3U1M0Z4Y3N4ZklQVTYw?oc=5",
+          "published": "2026-12-01T20:36:00+00:00"
+        },
+        {
+          "title": "Guerra en Ucrania: un brutal ataque ruso en Kiev dejó cinco muertos y dañó la residencia del embajador británico",
+          "domain": "clarin.com",
+          "url": "https://www.clarin.com/mundo/guerra-ucrania-brutal-ataque-ruso-kiev-dejo-muertos-dano-residencia-embajador-britanico_0_jkXu6SqofN.html",
+          "published": "2026-12-01T20:28:12+00:00"
+        },
+        {
+          "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
+          "published": "2026-12-01T18:57:41+00:00"
+        },
+        {
+          "title": "Israel's Eisenkot nears government deal that could oust Netanyahu - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkZMbTlHVTgtNDAyN1NYZE1QWXlUUjFtbGpPeG5jRlhqRDU5Y0l5MnRNMEhjNzQxc2Y1dlpfdEtKb3FSUjRTdlBHMmdxMVRuc0xzcDdXVFVZS1B6c3RmT1BsdEhwZjFCUGk2TlpjbEk0U0NVT2pIUk1oZlVtSU1tSmFHTkIyem15Zk1ja2YwNXdiNXBLcmdUVFZPeTFGVXNhU1cxX2hnbXlhb28?oc=5",
+          "published": "2026-12-01T17:57:10+00:00"
+        },
+        {
+          "title": "Catastrophic flooding threatens Southern California - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tUWF1WkJ0X1ZUWmZmQ2Jpb1dCMWhXRF9CZkhMYjd6UWVkQUFQZnFuVDg4ZXpDekpkNHEtandlWHhlVmgyQkxERnhjU2I?oc=5",
+          "published": "2026-12-01T17:45:32+00:00"
+        },
+        {
+          "title": "El nuevo telón de acero en Europa: concertinas, dientes de dragón y bloques de hormigón blindan la frontera de Estonia con Rusia",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
+          "published": "2026-12-01T17:37:49+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.25,
+        "r": 0.188
+      }
+    },
+    "us-energy-permitting-bill": {
+      "kind": "major",
+      "title": "США прискорюють видачу дозволів для енергетики та інфраструктури",
+      "region": "США",
+      "summary": "Палата представників США схвалила масштабну реформу системи видачі дозволів для енергетичних та інфраструктурних проєктів. Reuters, AP, PBS, The Guardian та інші видання пишуть, що закон прискорить федеральні погодження і відправлений на підпис Дональду Трампу. Суперечка навколо нього проходить по лінії «будувати швидше чи краще захищати довкілля», а голосування підтримали і частина демократів.",
+      "picture": "Величезна печатка дозволу, що пробиває тунель крізь стоси паперу та пагорби, показує прискорення бюрократичного процесу. Образ символізує закон, який має різко скоротити строки погоджень.",
+      "mentions": 17,
+      "significance": 74,
+      "velocity": 86,
+      "domain_count": 18,
+      "articles": [
+        {
+          "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+          "published": "2026-12-02T00:30:28+00:00"
+        },
+        {
+          "title": "Congress passes permitting reform bill, dividing the US left - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRndHSFN3S3NmdXV1cUFFRFpmdXZGR2hvTmVuQWVVTFpQTzMxSVdrTnlxWWpDYkRQMG1VREttWnZqblNGZFJWaktZTXR6ZHlJX1lQUnN5S1RZMUZhM0oyTXNRNFB0Y1lPWHM2eXdqM2tTRUJiV2hwSUNuSFhuNkVUVkkzYU8?oc=5",
+          "published": "2026-12-02T00:17:47+00:00"
+        },
+        {
+          "title": "House passes sweeping bill to speed up energy and infrastructure projects - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEdGYW11WU5TcnZQcWRfYmFkdEtSUmZyYmN5WUNyQkhJSW9jZHNpNk5rT1VLakI2UGJCNlk3RGk4UVJsTlpWMEFsY292UDJEUmx4OUdlNU1EMEFPRHN4WEg4VDhlRXlEaFFrUnZ6TjE3S00tMnRIS2JTX2hDSkdUbU1RTHJENmNI?oc=5",
+          "published": "2026-12-01T23:56:00+00:00"
+        },
+        {
+          "title": "House passes sweeping bill to speed up energy and infrastructure projects - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTEyZ1ZqaWxsXzNMLUhCa0gyS2lWWnE0UjlKMHR2OEFFcFNIY29XOFQ4bE1ZVGlJeTQ5NEhJdTJ2a2xiLVpFQzJnVkdBTm1fbGg5QUZVQ0g2Z1U0V3FtRGVJYlprX2IxY2ltSTBQWDAzSThjX3l5U2V3dWt0U0FiVzJwUWNleEtl?oc=5",
+          "published": "2026-12-01T23:56:00+00:00"
+        },
+        {
+          "title": "US House advances sweeping energy and infrastructure permitting bill - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbmVWY0c2eGVUaFlzSjNCVGdFY0NmaWt1eXFkdG0xNjFRdWF3LUJQNjNRdEJQR0dteWo2WEZ4SlFWcnpQcDZDcVBwYVY2dU02eWI3bjJSNUlqLVp6VjF6OTlHVlNXaHozMzRaeFRHNXFjM2I5YWtQTXN1OVp5UkZRSmRYVUgzdndYN2NzQms1Rk4tVUEyVm9wVUFVWGxYRDJ4eXJxN1lwamlCb0RwdDFkNHRjS0xNU0xyTllpT0lVZ3BEblY4XzJZQXpfVTJkZGhlc2lHOUViMklqMVNfNlQyaXZ5ZmdHQ1dtZ1JhRldMdkdGekxrczNMQ0dTWTE?oc=5",
+          "published": "2026-12-01T23:55:27+00:00"
+        },
+        {
+          "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUgwV19rSkRSYzIzQllqbTg2UWtTNjNIX2dJY3hmR0ZubmlDbGlST3Fmb19UUnVYSndjWW9QM0JqZEN0VUlQNF9OZVpLeEJxQXh4TnlXc0VaVHcxNUJCUjhzeEtlZ182Qk5sLW4wbnRGOVFOUEVSRTJCaU1FRHFOUkxHd1RweXBfZFUzaHRSVktXNlYxUVd6WDVXTE9XcTB3Sjh4WUNPazQ?oc=5",
+          "published": "2026-12-01T23:47:00+00:00"
+        },
+        {
+          "title": "Build faster or protect more? Congress passes sweeping shift - USA Today",
+          "domain": "usatoday.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVJRb1hrbzdXVmZPVFhMVTJ2MXBZTUxnLWFXaXh2WmdoeW80N1ZrcEE0blhVcV9fMlFCT0FZb0Nic3BDVGV3WmpTd2lkem1waTlETzk5ODdqdGJtc25EU2ZSZnU3Y3h2RzVSZ2hSQ2w2NUVFb2ZyT3JIRDF6YTBqT0Iwb25RaGxkVXVUYkVUa3RQcklNcFh1MDF0UFkzT2FiQUdSTEM2TU11Q2YwN1pkZk1oS0I?oc=5",
+          "published": "2026-12-01T23:31:00+00:00"
+        },
+        {
+          "title": "House Passes Sweeping Permitting Overhaul in Final Weeks of GOP Control - WSJ",
+          "domain": "wsj.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3g0bm04amFkbG5DTGFNY3ZFR0Z5X0Y0X3NRYTdYMFFZazJuR0lVV0l2U2hnNkhyaGZrYnY5M2VDOTFVYktwbFpQWS1kUXYzS2xGMzZPTWlYRjNQTWtnV2JtX1RrQzBMTzgyUzVOcndPVkI5VkhiaVZsLWdyeXlhVENva0pEN3I3N0hsN01iZDRjank2bnk0Q2g1dS02SDU1dUpmcXFvLURXNU52THVXbDByV3ZLRDg?oc=5",
+          "published": "2026-12-01T23:06:47+00:00"
+        },
+        {
+          "title": "US House passes landmark energy permitting bill - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzduSTVWQTRsWG5wM25zQmo2TU9IX0NLMTBtSVVjOERBbmZNb3RCX1hydkdfaXpRbzNHd3BtYno1VklmUjNJM2hOc3lkUjR4MTRFT1Bnck94UXZ5REZoR21JQUMwWVUtWVN2TGVSX1RCdk5yYjc5cURUZGJIOEwwOURrUU16aDZrN2gybkhVcklCejRWdXlManN2WmhLTHowNEE?oc=5",
+          "published": "2026-12-01T23:02:12+00:00"
+        },
+        {
+          "title": "House passes landmark permitting reform bill, sending it to Trump’s desk - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTRVZmppNWFFZDF0Y0N6YjVTV3l6SFpnM2ZBMkRQc1l2RTc2WHRjNXV6LVQ4WnI4aXJ6MWh1dHRCWVBIbVpNMDZxSVF1S1RTOVI3aUtpblZWR2ZveHUxOTYyazBDeG82ZzM2ek9fUEV3WUNKRzZtSVJScnk3ejE2N3dKR0c3MXVXcExWU2ZoR0lJdWo0Y3BYZDBEaWViR0tvdVJiWEc3TXU4QdIBrwFBVV95cUxOeVZCY1ZQZFprdXdmZ3RQY0RjTU9OZ1NMQTdHSUVvTThSMUdqX0xGSnQtakRQMUR1V1p4SGNHNFhjZnNzXzFxS2NTcHh1WmdPN1hnNW0xZzRVVjhXMzc1SmxxYTZsSWpqYVJPN3dVWnl2TFZ0eDFaQ0hYYmxzV216dFVqbFJGQmt5RHYzaDMxNks4dnNNajNfOWtYVGtNY2lJWkZ1N3JCaFVuX3VXUDB3?oc=5",
+          "published": "2026-12-01T22:59:44+00:00"
+        },
+        {
+          "title": "The House sent a bill to President Trump's desk that would speed up energy permits - Axios",
+          "domain": "axios.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOREZaUWFoNWNLRjJuRWtGWnEwd2pCVVNwMTBIMzVPTFZvaldCUzV6Mm91clJxbFlteTZkdlNKU3VERWloRUZfWUdsUGRwcURETmFmbjZMVmQxZkxqcVZEQmxSSlg1ZThoVzdoWHhJUWg1Z3JOQjVlU0NnX0w5SGxFRkdMUjJpVTg1RUFLQTFJU2hTY3RlY0N0cQ?oc=5",
+          "published": "2026-12-01T22:57:24+00:00"
+        },
+        {
+          "title": "House passes landmark permitting reform bill, sending it to Trump’s desk - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUldMSndkT3ZFMklsUk5rdzd2R1FiNnhKOU9XQzNsX1VBMEZVN2VCc3JkVXJYT2otLUk0Mmg0bHRyZV9mLU03NFRQNEVLa0R3bFA2dDhnWWtoaVkyVVpScEkzX0tONXgyRHV0OUpfV2RkeHBJT3FMVkI5QmxmREVYYlVfXzlhT3FFN1RjZFpxMzQ0ZkZmQ2YxUnpoMTPSAaIBQVVfeXFMT2ZyN3k2YktjOUR1UkxVWnowMnpYS0sxSmQxcnFFZzVNQl9sd0g3RVhwUVNrUjVoZFJ1dG5SYW1XaFJNTU1JODhNNE1tdmVVQlBkbVRYRDF6dDlWTzlrdl82MWs3ZXI1UG43V0FLM05DNDF4bWRZOU84NHpqVW9lQU5wVTZhRmthc29xc3BYTzlabmNPbzU1MURvdm1xdmZoZ3dB?oc=5",
+          "published": "2026-12-01T22:57:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.625,
+        "y": 0.5,
+        "r": 0.151
+      }
+    },
+    "earthquake-alaska-and-aftershocks": {
+      "kind": "major",
+      "title": "Південна Каліфорнія потопає в потужному штормі, повенях і зсувах ґрунту",
+      "region": "США",
+      "summary": "Південна Каліфорнія потерпає від потужного шторму з сильними зливами, повенями та зсувами ґрунту. Guardian, Reuters, AFP, Al Jazeera та інші джерела повідомляють про масштабні підтоплення і воду, яка спричиняла рятувальні операції; один 72-річний чоловік в окрузі Вентура, за даними влади, вважається загиблим після сходження грязьового потоку. Новини про шторм ідуть у зв’язці з попередженнями про значну повінь по всьому регіону.",
+      "picture": "Місто будинків, на яке тисне гігантська хвиля з дощу й бруду, показує масштаб лиха. Це образ стихії, що буквально накриває житлові квартали.",
+      "mentions": 16,
+      "significance": 91,
+      "velocity": 34,
+      "domain_count": 16,
+      "articles": [
+        {
+          "title": "U.N. in turmoil over selection of new secretary general - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1pTNXhCb2ROdVNEVFdyd1FjY2ljZE1GWkNvcGR0cnJKbnVYMThuZzhvbXNqVlE1OEI3S09WUXVWS01aNkJvUU94S3JyTUFkX3hBWWQ4ODFBVF9GYXhsWWoySm9LQ2JTWEh5MDdmaFVKQXdaeWV4TGFudWZMSGVmVEtiN0xLa3lFTEhvYUdoUzBnNmNCWlp4RTBNTVRmQUxXenFocS0wTW5jTExZ?oc=5",
+          "published": "2026-12-02T01:01:04+00:00"
+        },
+        {
+          "title": "Внуково и Шереметьево обслуживают рейсы по согласованию",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28374881",
+          "published": "2026-12-02T00:41:17+00:00"
+        },
+        {
+          "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+          "published": "2026-12-02T00:33:23+00:00"
+        },
+        {
+          "title": "Newsom: Warren Buffett was ‘my kind of capitalist’ - Politico",
+          "domain": "politico.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZlB6REZwcFpOVjQxclhHV3lnTXZpM2RWZWd6WEJxbmY3bVRwbmQxdnVtN0QtbzlhQkZ6ekNDdHlwY3FxM19TV2h6TlNpcV90anduSm15d2JjT2pYNkYwcmtNeGtTdmxlS1QwcWxwdHpqaER5WHFRU3dGWVlEVTB4em5JRUc4UHZXUXotbndUOFVkMTFkTHhWY2JEUGVTUQ?oc=5",
+          "published": "2026-12-02T00:07:00+00:00"
+        },
+        {
+          "title": "Storm pounding Southern California with extreme rains and causing water rescues - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSGF6TXBhbHh3ZlZtclp5dzdDdG1LVkUxTEtGNkZWRDhTRk1YMndfSmVNWm83Q3VReVJ0NUw4TlYzenZlcV85WnBjT0R4ajZ0SlFYS2M3c3M5dkdvY20yZGNSWVJPb3YxTS03NU56ZVZ0WUx2R2VSZE9SdE5HeHlZSzBvYVdkVGZmeVA0aTdDVkFLNHdWaUYyN1VYVjQ0U2tHcUZpeU50NWFyNEt6cHdEWmptM3VDbk1JWlE?oc=5",
+          "published": "2026-12-01T23:52:33+00:00"
+        },
+        {
+          "title": "Vance tells Republicans to 'stop licking our wounds' after losses and to address economic insecurity - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnhTc2lYUlE4VnRWbGdYUzJvcnR1OEw1U3lPUEVQOFRkUklDb3ozNlRxZXFDS1RNXzFXVThHejNuVjlSbDFYV1hRVjlJa2Z4emV5RE5paGhNYTE0Z3RWcXF6TnNBZGwyY1gxMGN1bFUwcTRXcWRubHpSMHRrUkFWNlFPNl84TkJ6RGw2bFR1Q2dWbU5fd2c2R0dGUU96NzRYSW8zNU43a1RvdUZzSWZWZw?oc=5",
+          "published": "2026-12-01T22:58:00+00:00"
+        },
+        {
+          "title": "El Nino-charged storm inundates Los Angeles region - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iYnRneVp2eG9uOGJ4MExxQ3NIWnJ4SUc1QmNUak1GU3Y3VUVVYUdzZUM4YnF6VDZKNDlpYzIycjY0VEFiRGNuYVQ3NFR5WkZMbG56WFAtMjZkbzFPdGVOTWVfZGpSSnBPTXlxTUZsZUZTbW82cHVwNWd3YXd4UQ?oc=5",
+          "published": "2026-12-01T22:03:02+00:00"
+        },
+        {
+          "title": "США опасаются, что война России и Украины выйдет за пределы двух стран, заявил Рубио",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/02/ssha-obespokoeny-vozmozhnym-rasprostraneniem-rossiysko-ukrainskoy-voyny-na-drugie-strany-zayavil-rubio",
+          "published": "2026-12-01T21:41:04+00:00"
+        },
+        {
+          "title": "Heavy rain pummels California in US as millions face flood risk",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
+          "published": "2026-12-01T20:49:37+00:00"
+        },
+        {
+          "title": "Powerful storm hits Southern California, spawning widespread flash floods - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
+          "published": "2026-12-01T20:19:00+00:00"
+        },
+        {
+          "title": "Southern California braces for potentially a foot of rain from severe weather - CNBC",
+          "domain": "cnbc.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGN6QTR5WDZSNjk2aWNlR3JQQnplVWZHX1FzNUdCWlRLa2RNQmR1RVZkVkFaeGU2eE5MSDdrdWhWSnhpYlNlNXlqckJ1Q0ZnWVhBdkI0YUJDUEI2SW5aR3FoM2NObjZDdkdCWFVDdTRad0NPRmhDcEcwUHlkU0d6ZDJvQ2o1WjZHLTVvWklKcEktRjYxQkVrZjBkMzFFaVlaOUs3NkFMYnFUTnhVMF9qNDdHdG1UVzVrdldMMg?oc=5",
+          "published": "2026-12-01T18:37:17+00:00"
+        },
+        {
+          "title": "Latest news bulletin | December 1st, 2026 – Evening",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-evening",
+          "published": "2026-12-01T17:00:26+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.479,
+        "y": 0.631,
+        "r": 0.156
+      }
+    },
+    "china-space-weapon-orbit-test": {
+      "kind": "progress",
+      "title": "Китай, за повідомленнями, випробував на орбіті нову космічну зброю",
+      "region": "Космос",
+      "summary": "Pentagon, за повідомленнями AP, заявив, що Китай нещодавно випробував у космосі нову зброю. Reuters уточнює, що, за даними джерел, випробування відбулося на орбіті в жовтні. Обидва повідомлення подають це як тривожний крок у військовій космічній гонці.",
+      "picture": "Супутник із прихованим списом поруч із маленьким орбітальним щитом показує космос як простір збройного суперництва. Образ натякає на приховані можливості та оборону на орбіті.",
+      "mentions": 100,
+      "significance": 82,
+      "velocity": 86,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Pentagon says China recently tested a space weapon - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGUxQURiSTIzZlZzTEZIZk9YQS1HbThQakFBNjRGUUhsSktPbVZYaWdRaHZjTmJqNDVyWDhaVk9rQ0R3LWVqZml5V28xQ2hVQzctWEFkU0pycmZNbFRUeXdZQmtwOGZvOXVzZkdrR2dPeWU4bm9Kc2h0YW1tT2dfclFCbDZEN1dyZFpZSGRIdUREU0JkZExDRU1ZQzZhV2M?oc=5",
+          "published": "2026-12-01T23:05:00+00:00"
+        },
+        {
+          "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
+          "published": "2026-12-01T18:20:50+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.06,
+        "r": 0.255
+      }
+    },
+    "new-ebola-vaccine-trial": {
+      "kind": "progress",
+      "title": "У Конго почали випробування нової вакцини проти Еболи, щоб зупинити поширення хвороби",
+      "region": "Медицина",
+      "summary": "У Конго почалися випробування нової вакцини, покликаної зупинити поширення Еболи. AP пише, що препарат тестують саме на тлі загрози подальшого поширення хвороби. Це важлива медична подія, пов’язана зі спробою стримати спалах на ранній стадії.",
+      "picture": "Флакон вакцини, що стоїть між вірусом і зачиненими воротами, показує спробу перекрити шлях хвороби. Це образ профілактики та захисту від поширення інфекції.",
+      "mentions": 62,
+      "significance": 86,
+      "velocity": 56,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3?oc=5",
+          "published": "2026-12-01T21:35:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.107,
+        "r": 0.188
+      }
+    },
+    "synthetic-dire-wolf-births": {
+      "kind": "progress",
+      "title": "Компанія з відродження вимерлих видів повідомила про народження ще двох цуценят жахливого вовка",
+      "region": "Наука",
+      "summary": "Компанія, що займається де-екстинкцією, оголосила про народження ще двох цуценят жахливого вовка. Reuters повідомляє про продовження проєкту з «відродження» вимерлого виду, але в замітці немає інших подробиць, крім самого факту народження. Подія належить до біотехнологій і генетичних експериментів.",
+      "picture": "Двоє цуценят, що виходять із тріснутого викопного яйця, візуально поєднують минуле і теперішнє. Це образ спроби повернути до життя зниклий вид.",
+      "mentions": 62,
+      "significance": 78,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "De-extinction company announces birth of two more dire wolves - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlp5bUxGZW9GT2dUZGp4VExacHhhZ2RwanNEdGJMd2l4Y3lobHJYS1JHOWtIOWN6LUFEOWdrWnlZaTF3VHJMYUFURnM5MkhWallWMGVUOHI3QkZ4UVhnWlFZdjRxM1cwSWstV2xPZWlRTnp0QXlGejM1ZkJteFlxMVVwVDN3aTNxLWlXN3pIWGd6NVo3bDNvbWxJMkpTZW5XakNFVQ?oc=5",
+          "published": "2026-12-01T13:14:09+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.188,
+        "y": 0.107,
+        "r": 0.188
+      }
+    },
+    "michael-caine-farewell": {
+      "kind": "micro",
+      "title": "Майкл Кейн помер у 93 роки",
+      "region": "Світ / крипто",
+      "summary": "Майкл Кейн помер у 93 роки, повідомляють AP і Sky News; The Washington Post окремо публікує добірку його найкращих ролей. У повідомленнях актора називають лауреатом «Оскара», чия кар’єра тривала майже вісім десятиліть. Після його смерті колеги також почали публікувати tributes.",
+      "picture": "Стара кіноплівка і статуетка «Оскар» символізують довгу й відзначену нагородами кар’єру. Образ виглядає як прощання з великою постаттю кіно.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 5,
+      "articles": [
+        {
+          "title": "Our favorite Michael Caine performances - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWNnaUVUSmt4ck9FX1Z3WWVnZHpzSnBZSk9WcGtydEp3TlJPT2E1eGxrSURwNFltaGYyREVxRC1PUTdqMmZmcXFRbGh4MTNZblZyVG5FNEJFSjNFMWhTZWY5aHJ0Tks4RVZ6SE9HQkwwOWF6U0VQUnh0Q0dTWUV6M2tJa3VZV252Sk1tcUk0OVNpN2tSRlFDTmhBWFRDSmZFTWN6eDZn?oc=5",
+          "published": "2026-12-02T00:26:46+00:00"
+        },
+        {
+          "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, dies at 93 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFQtaUNPbFVTRXhqRUpqYjJ2a05TdDVjbjJ2Nm9yc0VwVkNhRnoxNHlUMllyMGxnTzV2ckwyWk5SWGZKMTd3eXRwS0xVS3BaQkhYMzRSdUlQX3RtRmtKNklkTWdLWU5pLW5FamZSLXRNVDFhY3pNOFlMemptR0p5bmpXWk8?oc=5",
+          "published": "2026-12-01T22:13:00+00:00"
+        },
+        {
+          "title": "Sir Michael Caine dies aged 93 - Sky News",
+          "domain": "news.sky.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aR0VNbUJqTmtidVlWUDM1Z0xhQmpNYU9zenlveUExTFJ3N2RPQ09LRjgyc0NXczZkNEpFUVhHSUFTejFpOFVGVlM3VWl1aVFidHhzUVNtcGtXVkRQN2U1YWpGWWNqaE00aUQyNnZoeUtma25T?oc=5",
+          "published": "2026-12-01T17:43:08+00:00"
+        },
+        {
+          "title": "Sandra Bullock, Brian Cox and others pay tribute to Oscar winner Michael Caine after his death at 93 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGNWaWU0amVwTHd0cmNyUHJfZ3AzWkNoOHY1QUplcFJxQldyVFB4US1NajZIQnJvMXRva3NmbmZPUXhzZlJ6ZHU1MGFtd3ZZNWVvV0hHWFdEVFlqRHlDWThYcGVGRElGMnhwcno2OHM0U3J3RXhCRlFyVF9nYkUwSE1HSG1UUQ?oc=5",
+          "published": "2026-12-01T19:58:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      }
+    },
+    "epstein-files-release": {
+      "kind": "micro",
+      "title": "Палата представників вимагає розкрити нові файли у справі Епштейна",
+      "region": "США",
+      "summary": "Палата представників США схвалила законопроєкт, який змушує розкрити нові матеріали у справі Епштейна. Reuters повідомляє лише факт ухвалення ініціативи та її мету — розширити публікацію файлів. Це ще один крок у затяжній політико-правовій історії навколо справи.",
+      "picture": "Опечатані папки та скріпка показують закриті документи, які хочуть зробити публічними. Образ передає тиск на владу з вимогою розкрити матеріали.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "US House approves bill to force release of more Epstein files - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5",
+          "published": "2026-12-01T23:03:05+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "amazon-white-collar-layoffs": {
+      "kind": "micro",
+      "title": "Amazon скорочує офісні команди в різних підрозділах",
+      "region": "США",
+      "summary": "Amazon скорочує офісні команди в різних підрозділах, пише Reuters. Повідомлення вказує, що звільнення відбуваються на тлі гучного заходу AWS, що підкреслює контраст між публічним успіхом і внутрішньою оптимізацією. Деталі щодо конкретних відділів у замітці не розкриваються.",
+      "picture": "Офісне крісло поруч із картонною коробкою — це простий знак звільнення та відходу працівників. Образ передає скорочення в командах білих комірців.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
+          "published": "2026-12-01T20:29:49+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "vatican-rebukes-settler-attacks": {
+      "kind": "micro",
+      "title": "Ватикан засудив напади поселенців на церкви Західного берега",
+      "region": "Близький Схід",
+      "summary": "Reuters повідомляє, що Ватикан засудив напади ізраїльських поселенців на церкви Західного берега. Це коротка замітка без додаткових деталей, але з чіткою оцінкою з боку Святого престолу. Йдеться про релігійні об’єкти та насильство на окупованій території.",
+      "picture": "Свічка біля церкви поруч із тріснутим кам’яним хрестом показує святиню, що постраждала від нападу. Образ передає вразливість релігійних місць і засудження насильства.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Vatican condemns Israeli settler attacks on West Bank churches - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFIzaVJLUVhLYi1hTmhla0tOeXJ3YldVU254OF9ZLU43MVN1bmJTcDB6NU5yZGJjZnRaU0REMWRXRzZPeFN2SUxFWTVTMDVMaDQ5enpiWjg5QllGV2xKenBuVnE3VjBKNDQ5TXRWQzFyaGVJZGZiZjdkWGEydlBTcm13NHMtV25zT0hSenZCTkhIZjNzOWpFWk1jTy0tZGJOV1hB?oc=5",
+          "published": "2026-12-01T20:26:28+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "netflix-michelangelo-fine": {
+      "kind": "micro",
+      "title": "Італію обурив жартівливий документальний епізод про Давида Мікеланджело",
+      "region": "Європа",
+      "summary": "Італія оштрафувала Netflix за жарт про геніталії «Давида» Мікеланджело, пише Reuters. Судячи із заголовка, претензії стосуються не змісту фільму загалом, а конкретного епізоду з жартом про знамениту статую. Це культурний і правовий спір навколо меж допустимого гумору.",
+      "picture": "Мармурова статуя з маленькою хмаринкою репліки робить класичне мистецтво об’єктом сучасного жарту. Образ показує конфлікт між спадщиною та комедійним епізодом.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Italy fines Netflix over joke about Michelangelo's David genitals - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGdqaVVvSlBBRy1SNFNKMWlkR0pGUloyc2xxVnV4dWIySWhMWHZadVJjeVItS2xvQWpVbnpsVFR0Ny0xOTU5dXJhYUprdmxHS1RvMktvQm8tdXpIQTMtaGNJOHlhWU92cV80S01sZTNVM2hVSEhXY1NJWUlCUF8tNFhlWG9DeEpNYnhEdUx0UDBxcFhidVJUQ3lsNUY1eXM1MDNpS3B0WEFIbW5jc0pObl83Z0drU3k0eTBuOEJpa3I?oc=5",
+          "published": "2026-12-01T14:00:52+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      }
+    },
+    "prada-versace-rebrand": {
+      "kind": "micro",
+      "title": "Холдинг Prada і Versace змінив назву на 1913 Group",
+      "region": "Європа",
+      "summary": "Холдинг, якому належать Prada і Versace, змінює назву на 1913 Group, повідомляє Reuters. У публікації йдеться про ребрендинг компанії, а не про зміну брендів самих модних домів. Це корпоративна новина зі світу розкоші.",
+      "picture": "Сумка класу люкс із новою етикеткою символізує зміну вивіски без втрати статусу. Образ показує ребрендинг як оновлення фірмового обличчя.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Prada and Versace owner refashions itself as 1913 Group - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV29VZU5Wb3Qtd2lDN1FwTU1RRmZ4LUFZNy1maDQ1ZkVrdGNyNGxpelE3Q29mNWpPMlZ0SVllRDBad0lpS0lhNllmT0wtQVJNRERRTUNCWGtiVFFBQWtrRF9IUXBxeUhxWmUyMi1QZnRlZ0NqS3gzejJyNWxfeVNpbks1TjFyc2d6SXRzV0hYcmhndEF5ZUE?oc=5",
+          "published": "2026-12-01T16:32:21+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.25,
+        "r": 0.125
+      }
+    },
+    "ford-germany-production-end": {
+      "kind": "micro",
+      "title": "Ford завершує випуск легкових авто в Німеччині",
+      "region": "Європа",
+      "summary": "Ford припиняє випуск легкових автомобілів у Німеччині майже після століття виробництва, пише Reuters. Повідомлення говорить про завершення довгої виробничої епохи на німецькому ринку. Подробиці про майбутню конфігурацію бізнесу в замітці не наводяться.",
+      "picture": "Припаркований автомобіль біля зачинених заводських воріт показує кінець виробничої лінії. Це образ згортання багаторічного випуску машин у країні.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Ford to end car production in Germany after nearly a century - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
+          "published": "2026-12-01T20:56:51+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "china-visa-free-extension": {
+      "kind": "micro",
+      "title": "Китай продовжив безвізовий режим до кінця 2028 року",
+      "region": "Азия",
+      "summary": "Китай продовжив безвізовий режим до кінця 2028 року, повідомляє Reuters. У замітці йдеться лише про продовження політики, без подробиць про конкретні країни чи зміну умов. Рішення важливе для поїздок і турпотоку.",
+      "picture": "Паспортний штамп і посадковий талон символізують полегшені подорожі та перетин кордонів. Це образ продовженого безвізового режиму.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "China extends visa-free policy to end-2028 - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTdWMwTS0tcG5hdEZDNlV1VGhkUENiM2JUSl9KZnpCU3FVYjljSkR2X0JvWERnR3A4NXRJSi12RWdweFd1MUlIUDAyeU94RVZyV1VWNEtHblZUSk1tbFFNN1pJM1FLb0tPQXFNVmpkSzZwZGJ6R3VvYkpoSFNieVlB?oc=5",
+          "published": "2026-12-01T07:39:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "alaska-thawing-ground": {
+      "kind": "micro",
+      "title": "Танення ґрунту на Алясці стає дорогою проблемою для жителів",
+      "region": "США",
+      "summary": "AP пише, що танення ґрунту на Алясці стає багатомільярдною проблемою. Повідомлення стосується збитків для жителів та інфраструктури, але без детального розподілу за районами. У центрі уваги — економічна ціна кліматичних змін.",
+      "picture": "Тріщина у фундаменті будинку та вимірювальна стрічка показують, як просідає земля під житлом. Образ передає дорогі наслідки вічної мерзлоти, що тане.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Alaska’s thawing ground is becoming a multibillion-dollar problem - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1VlNExIekVyaUtUM1RZRHh6N1F4UThjUEtsemFUcDhSSGRrc1BVZmEzX1BVMF9hTExzRzh5bDdlSzktTW9aelFodVZlbUlsdGxvTV9SSTJ2cFN3SW5ONmhNcWJCbG1Bc3o4a1VvU0RqSWEwLTNGMnVqSjlGR0Q2UUk4b3BBcXhGQ0FYZzhRQmI1dVl1VWpNbERHUEN3MzZtTndSZTdfTXNSLTVLdmFtM1lfakFoZFU?oc=5",
+          "published": "2026-12-01T15:55:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "jigsaw-puzzles-de-stress": {
+      "kind": "micro",
+      "title": "Пазли знову подають як спосіб розслабитися й спілкуватися",
+      "region": "Світ / крипто",
+      "summary": "AP розповідає, як пазли допомагають знижувати стрес, концентруватися і навіть спілкуватися. У публікації йдеться про корисність цього хобі для людей різного віку. Це легкий матеріал про дозвілля та психологічне розвантаження.",
+      "picture": "Майже зібрана яскрава мозаїка показує процес, у якому порядок поступово складається з деталей. Образ означає спокійне й соціальне заняття для відпочинку.",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "How jigsaw puzzles can help you de-stress, focus and even socialize - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXBPajV1X1F1VG9BWVg5WV9BY0JMc1dGN3hvOExXWGFMRVJaUkMwT0ZBcHRQUjVWNEg5UzVkQm1MN2VleDJxRXdTRTh2WWlfYm1KSVdacUtqT3MwZGVjUjVucEp6Vkx1WnluaDJkLVRFeDBYMENZZnBpdy1BS2prWVhiVzVJdmx3Y2t3WXBQZWJ1bng5c1JxUk9rXy1OaHhER3UzOGdmVQ?oc=5",
+          "published": "2026-12-01T21:55:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "holiday-shopping-gifts": {
+      "kind": "micro",
+      "title": "До свят підбирають персональні подарунки та стильний зимовий одяг",
+      "region": "США",
+      "summary": "ABC News публікує поради щодо персональних подарунків до свят і стильного зимового одягу. У добірці одночасно присутні ідеї для подарунків і поради на холодну погоду, підготовлені стилістом. Це сезонний споживчий матеріал.",
+      "picture": "Запаковані подарунки поруч із в’язаним шарфом поєднують тему подарунків і зимового гардероба. Образ передає святкові покупки та підготовку до холодів.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Cold-weather fashion: Top picks for holiday dressing from a celebrity stylist - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczB4d1pjOGdrUnZCaG1RV0ZHLWdWYlMzRTRiNThDa3Rac0lTS184RThJTmt1T3dEeG5PWXBHS3BSSVM0TmU2dS1EalREdHMySEo2Uk15eXNNbzU3U0tSbXVXend1blY2Um1DdDRNSGNOZUNNOGVKTEJzWVMwc2JjVDFsRHNXOGFZVjJ3WmJMMkNoSjI5RmI3NXNnbDN2eTRIZmE2UUNBQnjSAa4BQVVfeXFMTWFxVUNxS29WQjYtaF9JSUpsNnZIZWo1M1pZQWtCXy1aWkVEcVBsS0Rhai1sSWxtRW53a1NDT1VZdElUc2tncm9PZzBQMEkyTVVBZ3E1dHE2dHNQRjBzVVhfejc5dFZySEZnUHdmMWtXX0pQVlFwd2EtVHI1RGVGV0Z4LWtmZE55b0hxRm5HNXc0UXFvbG9xUFBxZVhSVkd4RUxFTVg3R2E1elA4Y1Vn?oc=5",
+          "published": "2026-12-01T10:17:54+00:00"
+        },
+        {
+          "title": "Shop top personalized gifts for the holidays: Gifts for him, her and the littles - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVM3dUktLVFoV1RrQjNZWk1EeklnRXlodk1fQTV5OHF2OVlTWjVVeE9MSHpOcGhwMldlcUFvUDk3VFJMRmFoWkUwRUt6Sy1KV1VXRHRielhHVFZiWjhZM1U3YklVOHJEdEJlSXd2SEtvbWJzbzdENGJsa0IzMUxYNS1LMElBdl9PRUdFNkxCMNIBjwFBVV95cUxPYVM3dUktLVFoV1RrQjNZWk1EeklnRXlodk1fQTV5OHF2OVlTWjVVeE9MSHpOcGhwMldlcUFvUDk3VFJMRmFoWkUwRUt6Sy1KV1VXRHRielhHVFZiWjhZM1U3YklVOHJEdEJlSXd2SEtvbWJzbzdENGJsa0IzMUxYNS1LMElBdl9PRUdFNkxCMA?oc=5",
+          "published": "2026-12-01T10:04:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "starbucks-bearista-cup": {
+      "kind": "micro",
+      "title": "Starbucks знову розкуповують через ведмежу чашку Bearista",
+      "region": "США",
+      "summary": "Mashable пише, що Starbucks знову поповнила запаси скляної чашки Bearista й додала тримач для стакана в машині. У замітці це подано як товар, який потрібно швидко встигнути купити. Йдеться про споживчий ажіотаж навколо лімітованої чашки.",
+      "picture": "Стакан у формі ведмедика виглядає як милий колекційний предмет, а не звичайний посуд. Образ передає ажіотаж навколо рідкісної чашки.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Starbucks just restocked the Bearista Glass Cold Cup and added a passenger princess cupholder — how to buy - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVZEZ2I0SWUtTk1rS3dSU2s5bTA4UzJXVzZMN1BrT0t4UmJVX29qQ18tbURoOENlb0twdW1lZWgyckowU2F4N3lPRDNEcTd4eldVOHdGUlI4TGRJS0dDeHd1Ynp2U2xZNHdmZjZXV0prRDQtNkQ2Ml9yWWVnVUJ0V2dTNk4?oc=5",
+          "published": "2026-12-01T21:53:09+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.929,
+        "r": 0.125
+      }
+    },
+    "wordle-hints-rush": {
+      "kind": "micro",
+      "title": "Гравці по всьому світу знову шукають підказки до Wordle",
+      "region": "Світ / крипто",
+      "summary": "Mashable знову публікує підказки та відповідь до Wordle за 1 грудня 2026 року. Це регулярний матеріал для гравців, які шукають допомогу в щоденній головоломці. Подія невелика і стосується масової ігрової звички.",
+      "picture": "Проста сітка з літер і олівець показують повсякденну головоломку, де потрібен один точний хід. Образ символізує пошук підказок і розв’язання словесного завдання.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Wordle today: The answer and hints for December 1, 2026 - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xb042ak1pUXd5Yjh0X1h4dG9EeUdmbFk0RFhhRkV0UmNvS0RKajJmQUpaMlpNdlA5UjNndHNFeFZTV3ViZm5tcFVkdnNrOERwcnEwb2pxMDlUenRtdGhRalFxNFFQMmZXUDVuZ05USlFjSzVMOENrRGRR?oc=5",
+          "published": "2026-12-01T05:31:48+00:00"
+        },
+        {
+          "title": "Wordle today: Answer, hints for December 1, 2026 - Mashable SEA",
+          "domain": "sea.mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEdlR3kyaWM2MlJ4YWJON2RwUmpEWjJEMHhGRTdEai05cU5Cb3ZJcHJ0aURBVGJCMUFnZkdQWmtjSVV1YlpRNTlLWVRjU2tTM1ppR1hacXF0d1ViWEk1d1pvemU4R00zeFVYOEM1YURqZnJOUk5UQ042SEpvWnZoQ0Q3cDBjTkM4bFE?oc=5",
+          "published": "2026-12-01T03:23:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "cyber-monday-deals": {
+      "kind": "micro",
+      "title": "Люди полюють на знижки Cyber Monday на техніку й ігри",
+      "region": "США",
+      "summary": "Mashable збирає добірку знижок Cyber Monday на техніку, ігри та побутові товари. У списку є Meta Quest 3S, PS5, Xbox, Nintendo Switch 2, навушники Bose, дрони DJI та інші пропозиції. Це великий сезон розпродажів, який досі триває після самого понеділка.",
+      "picture": "Пакети з покупками поруч із ігровим контролером показують поєднання знижок на техніку та розваги. Образ передає азарт полювання за вигодою.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Buy the Meta Quest 3S in Amazon's Black Friday sale and get a free $49.51 credit: How to claim - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiNnpmaW1nTngzT1NrNDJPM3ZXRGF0U3F0bGRnS2xnYlVMbHIyd2VZZEM2YXBpR1lCMjBkb2xDYmNORi14cFo0b0U3djdFM1RVZXNzU0N6SElnNkQzNEVFVkx4a29OM2ZodXlVWjQ4QVY0UQ?oc=5",
+          "published": "2026-12-02T01:10:05+00:00"
+        },
+        {
+          "title": "Black Friday robot lawn mower deals: Mammotion, Dreame, Sunseeker - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRWxidGljZTNVR1dQUkNMUExmUkk5QnRQdGc0b0pNemtuY3lkWlRzdkI2bGF5dVVMOTNyQ1VZdkZWSEdGRDBacklubWprQWM2VHBNbm5aR3VfOXIzcV8wVGxQdjUyRjZyVmE0QkFEUGZIb1VtWTUtNWJlQQ?oc=5",
+          "published": "2026-12-02T00:52:28+00:00"
+        },
+        {
+          "title": "Cyber Monday PS5 and PS5 Pro deals: Check deals at Amazon, Walmart, Target, and Best Buy - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaRXFUZTlkalE3VUhzQ2Q0NG82OWRCbVFxeUVUbnpETDltTHB0R3lsSHo0WmxaV3Y2TmNiTUlOVVNtYjB0MzFfbmU3YUpJc0VOcWlpRU9UWXpFSTFZbGlib09Tbk9fQ0JhRjExQld1WHE?oc=5",
+          "published": "2026-12-01T23:43:32+00:00"
+        },
+        {
+          "title": "This Xbox bundle deal at Best Buy is a cure for 'GTA 6' FOMO - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lOGdWSmZiaTNHUFpWbHZlaVdHcllZTmd0T3h0YVhHcFhBellFaUtuZ3JKN3V3ZVdraUZocWFmWDV4b0ZFckctN05zc2FZVTEyUTJtQnA1SDZBZnU3VUk3cHIyQVJYZkZ5?oc=5",
+          "published": "2026-12-01T23:10:23+00:00"
+        },
+        {
+          "title": "Nintendo Switch 2 Mario Kart bundles are still on sale after Cyber Monday: Shop now for $50.99 off - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93QmJQdk1GRUFfdkFPMC1ubTlHWEFsT2FCMFNxakNfVUx2czlEdVpOLTZfLWpSN0FHSWpEM0JVaS1LR3NuZjRhLUZzUEhLNUdRMUQ1V1E0MGtuX2E0WVRUSU9OdmVTVHhaa2hVLVZFSldoQXQ2am5PNWJhbw?oc=5",
+          "published": "2026-12-01T21:37:58+00:00"
+        },
+        {
+          "title": "The Bose QC Ultra Black Friday deal I wouldn't miss: Save 46% - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNzdiczI1d2V5WF9lMUhQQ2w2bzNYbmtBTU90M09wcUo4YW84dVFNT2tWUEVCaTZaWHMwNm1OdFJLY2JRalRUSEVsVjZMRDZkY1cxMWEwaDRRNW9QY2xnQXJEcUUxYjAxUFZIR0o1R21BdHJTOWpDbHI3eG00NWRhQnpKSVp3dHc?oc=5",
+          "published": "2026-12-01T21:15:04+00:00"
+        },
+        {
+          "title": "Best drone deal: Save 20% on the DJI Neo at Amazon after Cyber Monday - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DUmVjcll1X2dGd29EQW5oaDBBX3hYYlhGdmctbzc5bUNfUy1ONDROZFowWmlYcVo0c21yZm1sek8yYlB5cW9vaTZYZEpRakF2Z2hpcloxS2FlQnMyZ0kzLWhNV1lUREpLc2l2VTZtQ3pqSmVQRTZn?oc=5",
+          "published": "2026-12-01T20:52:51+00:00"
+        },
+        {
+          "title": "The 13 best Cyber Monday extended sale deals: Apple, Oura, Lego, and more - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zd3pBVUFVU0lTWHpmUHZkMEE2UHp3RzNEeURub0dDNm9hZzctTXdta0dxVGJRVTVTc1BuR0JoQzZSNnc3UUIwbTAyZUFZUXNyTTJxc3RJdHRFZmIxVFZTdzJjbExQeHpUZUVYZUtJdkNfeml3RDJr?oc=5",
+          "published": "2026-12-01T19:31:59+00:00"
+        },
+        {
+          "title": "Amazon Cyber Monday 2026: Best live deals end soon - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PZmV5eGpiY0tGT25nY1g3anY4aWV4OW0tUUpPTGxXNHRncW5ZRlRzNVBLLTBEQzVPdjd5S3Zrc2ZVcmRMQ3RqbldjZERfcHUwTk1fdWYxcTB6X04zVVRKN0VzYkxuS3VqYVY0aTdIN01aa3Mx?oc=5",
+          "published": "2026-12-01T17:19:02+00:00"
+        },
+        {
+          "title": "Home Depot is giving away free cordless tools for Black Friday: Shop BOGO deals on Milwaukee, DeWalt, and Ryobi - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd21COUVXelo1LVIwbUw4S0k0dTVWYXBXdUxYTnNNRWkwQWZMeVdLRTFWbjgzQ0dDYVMtUzRGNk5tUTlhOWg1MjdkU0YwTzU1N0hmeUxJZm9tWVl3WGhGY0lQaGNoQkcya29saUtHbmtBVDhiaFJzUXJBbWZQTmpSRXhNYWNtTE0?oc=5",
+          "published": "2026-12-01T16:29:46+00:00"
+        },
+        {
+          "title": "Skip the coffee shop with up to 20% off these Ninja Luxe espresso machines - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoTXRYSktaYXl6cVZLa0NCMnZDdEpUY0xSM3BJbzQxMlNvbDlkbldtZHA4a1dqYko0ZElXSFlIbGNxYnB0NFdaRHlvUGZpNTBuamsyTUhwT1V1UTV6UWJjMlA1NHVjZjFRejlucTA2QTJPUmQta3hzbV90bw?oc=5",
+          "published": "2026-12-01T16:27:00+00:00"
+        },
+        {
+          "title": "Best Cyber Monday deals on Lego: 43+ deals to shop this weekend - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QWGFFbG55OU4zeUZHdWNTaW5aelB1ZWFoem91R3JhdmRQN29FSmdSaC1ha256TUNZaTUtcXdna3NjLUxlTkJvNTNNa2tPWS03Znppb0hyNXA1ZmVzU2pWMjJtSW95YndLZWt3eHNqck12QQ?oc=5",
+          "published": "2026-12-01T14:36:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      }
+    },
+    "gta6-controller-hype": {
+      "kind": "micro",
+      "title": "Шанувальники розкуповують лімітований контролер GTA 6",
+      "region": "Світ / крипто",
+      "summary": "Шанувальники розкуповують лімітований контролер GTA 6, повідомляє Mashable. У добірці також згадуються великі цифри релізу GTA 6 і падіння трафіку на Pornhub у день виходу гри, але центральний об'єкт — саме спеціальний контролер. Це черговий приклад ажіотажу навколо великого ігрового релізу.",
+      "picture": "Неоновий геймпад і гоночний автомобіль передають енергію та брендинг навколо GTA 6. Образ показує фанатський попит на лімітовану річ.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Pornhub traffic plunged on 'GTA 6' release day - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YNjRQdGJPRUUxSDdnTVNZN1RmTUQ2NDNLQTBCa0o2V0V2YXEtdWpwemxpeEZfQlB4bEN5WnB1QXEtSm1jNy0xam96TTFiRnZ2VnhPeUFvZTJwRVU?oc=5",
+          "published": "2026-12-01T23:33:29+00:00"
+        },
+        {
+          "title": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56dG5uaDg4ZXlPV3lJTHZoUWxSXzg1cEk1SGtrdkxfRGo5dUtxNmRjU05sa2gtMGdXcHF4a0ZSQ1lzbDllMFFJYjdia3FjYWlCd29VS01tZXJMVDBOM1dYN1RSTDlHR2xySVg5WGtwTDRlbF9KVV9SYkxXZVhYZw?oc=5",
+          "published": "2026-12-01T16:08:46+00:00"
+        },
+        {
+          "title": "YouTube's official 'GTA 6' release day numbers are staggering - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN1lhcDNoaHpBZUNTNTNTMnVfbnptakJ5bWRkX3BRSk5FNThhbUltZ09keVpNcmJqSnVZaXNOSVlPVy1xb1dDblNnU3h6V0wxTF9vMWtJX2VqbDRxRUZ4ZnhjdjlwV09O?oc=5",
+          "published": "2026-12-01T16:03:45+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "kindle-free-books-day": {
+      "kind": "micro",
+      "title": "Читачі завантажують сотні безплатних книжок у день Stuff Your Kindle",
+      "region": "Світ / крипто",
+      "summary": "Mashable пише, що знову триває Stuff Your Kindle Day, коли можна завантажити сотні безплатних книжок. Цього разу йдеться про трилери, детективи та горор. Матеріал має практичний характер і орієнтований на читачів, які хочуть поповнити електронну бібліотеку.",
+      "picture": "Електронна книга, з якої висипаються значки книжок, показує переповнену цифрову бібліотеку. Образ означає день масового безплатного завантаження.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Stuff Your Kindle Day is back: How to download 100s of free thriller, mystery, and horror books - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tcENXX2QtMEowVmczc1dQRnVFSWdRaEo1WktrOVlKT05ZYXEtY3BYUUJBeGNzY3N4em05a1c2OGt1d0lWOHc4TElxbTljRmhVbnBiNmtpejJBekZhdG1Wb29CdmRHOXAzbXhCNg?oc=5",
+          "published": "2026-12-01T23:01:22+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "google-authenticator-fix": {
+      "kind": "micro",
+      "title": "Користувачі iPhone шукають фікс для збою Google Authenticator",
+      "region": "Світ / крипто",
+      "summary": "Mashable повідомляє, що в Google Authenticator на iOS можливий збій, але для нього вже є виправлення. У замітці йдеться про проблему користувачів iPhone та спосіб її усунути. Це коротка технічна підтримка в новинній формі.",
+      "picture": "Смартфон із попереджувальним трикутником символізує збій у застосунку безпеки. Образ передає тривогу користувача й потребу у фіксі.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Is Google Authenticator on iOS crashing for you? There's a fix. - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZaWR4ZGt0b1VMbXAtUW11dGZVMUtyMVZHWFV0eDVicDgzQzJvY2tfMktOSEQwWkRMdlBRRXdKNW1BY2dGeFBSZm1pOUlXTzlxR0YxbWJPZ0JGUDBRZWpr?oc=5",
+          "published": "2026-12-01T16:05:12+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "moon-phase-today": {
+      "kind": "micro",
+      "title": "Люди перевіряють, як виглядає Місяць сьогодні ввечері",
+      "region": "Світ / крипто",
+      "summary": "Mashable публікує матеріал про фазу Місяця на 1 грудня 2026 року. Це коротка довідка для тих, хто хоче знати, як виглядатиме Місяць увечері. Жодного подієвого конфлікту тут немає.",
+      "picture": "Світний значок повного Місяця поруч із календарем показує простий астрономічний орієнтир на сьогодні. Образ передає щоденну перевірку фази Місяця.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Moon phase today: What the Moon will look like on December 1, 2026 - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waTM2N2F1dXBPSlRfZUU3b3plWjIwZi1UN0dNZ3UxOGtROWJZOUo0OUNqWENmNWN6OEtYRW5SbHN4cHJHaG56WVBINzZDak9PclRlc0pDV29TZm5LMWVpanhlZTBGT2s?oc=5",
+          "published": "2026-12-01T12:27:42+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "pantry-fundraiser-season": {
+      "kind": "micro",
+      "title": "Неприбуткові організації закликають жертвувати потроху наприкінці року",
+      "region": "США",
+      "summary": "AP пише, що неприбуткові організації наголошують на цінності навіть невеликих пожертв наприкінці року. На тлі високих цін і збігу із сезоном зборів вони просять жертвувати потроху, але регулярно. Це матеріал про благодійність і тиск інфляції на донорів.",
+      "picture": "Банка для пожертв, наповнена монетами, показує маленькі внески, які складаються в значну допомогу. Образ передає ідею «маленькі дарунки теж важливі».",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzVmbzZNaW5ZaVJ4akU0eWRxNmdCVmQ5QXpId2J1c2tSWXFlQ3hReEJuNzdSVGhiMF9KX21GT1NwNnNjS1drZUk3dVZKNFR6RnQzNHF0bnB0UDNsVmZENWpqOWV6M2EwLVozUlhCSklHSjhvQnhJV1BHT3IyOXZTSF8xVE9GRXJGamlaTHdTTUE1WmxGbFRXcVN2UVZYYndsUzZldw?oc=5",
+          "published": "2026-12-01T11:05:27+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "holiday-decorations-white-house": {
+      "kind": "micro",
+      "title": "Білий дім показав святкові різдвяні декорації",
+      "region": "США",
+      "summary": "Білий дім представив різдвяні прикраси на сезон, повідомляє Euronews. В оформленні використано садові мотиви, золоті зірки та футуристичну голографічну ялинку. Це щорічна святкова демонстрація, у якій важливі і символіка, і візуальний стиль.",
+      "picture": "Різдвяний вінок і червоні кулі — це традиційний символ святкового оздоблення Білого дому. Образ передає офіційну, але затишну атмосферу зимових свят.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Melania Trump unveils \"America in Bloom\" White House Christmas decorations",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/video/2026/12/01/melania-trump-unveils-america-in-bloom-white-house-christmas-decorations",
+          "published": "2026-12-01T10:23:54+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "naga-ancestors-return": {
+      "kind": "micro",
+      "title": "Останки предків народу нага повернули й поховали в Індії",
+      "region": "Азия",
+      "summary": "AP повідомляє, що останки предків народу нага повернули в Індію і там поховали. У публікації зазначається, що їх повернули з британського музею. Це важлива культурна й історична подія для громади нага.",
+      "picture": "Поховальне покривало і квіти символізують церемонію повернення предків і гідного поховання. Образ передає повагу до пам'яті та історичної справедливості.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Naga ancestors laid to rest in India after their return from a British museum - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnNzZk00N2ZYQ3N1Y3FYQWVJZlNxMVQtTkpPenpNLTlRMTZVTUV5WVVETWZRdEh6dVZJRFBfMkFJNjNndm53a1A1WXBZUThsVzBSblhPVzNzajRRTmpfZnBOa1VlTmdYM3RzbkFpSGNmdUJ5M09wdXdZNXZkZm9LaG80YllHNzlJZDNlYTVldGRFTjBHNEdOc20wSnlhYUpGNnJEVEMydGkybDNq?oc=5",
+          "published": "2026-12-01T12:58:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      }
+    },
+    "unesco-cultural-heritage": {
+      "kind": "micro",
+      "title": "ЮНЕСКО додала нові культурні традиції до списку спадщини",
+      "region": "Світ / крипто",
+      "summary": "ABC News повідомляє, що ЮНЕСКО додала до списку спадщини паломництво до Чорного Христа та традиції майянської кухні. Це рішення розширює перелік охоронюваних культурних практик. Новина стосується збереження нематеріальної спадщини.",
+      "picture": "Традиційний казан і шлях паломника показують побут і духовну практику як частину спадщини. Образ поєднує кухню та релігійну традицію в одну культурну історію.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmgzem5sVS1jYXE4TjFpQ1c0dTl4NFR5VGxkM2k3ZHBtbm5jWGttNC1BWHp1UHdyb3p6NnNEM2VISTkzZUFxeTBfN1d6MjI0bWhYWUg4RkZmd2s4a1VmZWIxR2I2dnlxYU5LN1lfd3hCMmxFZG9yNzVJcm5OOVVaeE02MVplXzVVeVRVa0tiakstTmVSMHROY0h5UmJLUW0wcEFSQU9kRnQyR2J0TUtSakNkMNIBuAFBVV95cUxPVVlOalBxSFJkMXNIdl82U2ZGOEJTZWdSRjF0NmlabzZwaWpFc2pCcThmZlpYV3EwMUVqTGJKVjhIMzlsUHJpTU42X2l2UTZXYTJwR2NVYllLQXFoampieG1qUnJVWGY2MER2aVdFaWxHQlkxV1ZraGdpcGNJdjVKWkxxWU5hcVpRMjdhNk9HTWlsMU9KQ2dWdHFsQW5tQXB4eUZVaXU0bEEwUERNUjRSREZaUUwtREVx?oc=5",
+          "published": "2026-12-01T17:55:54+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.312,
+        "y": 0.929,
+        "r": 0.125
+      }
+    }
+  }
+}
