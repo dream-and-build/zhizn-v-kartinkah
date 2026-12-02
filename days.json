@@ -1,5 +1,260 @@
 [
   {
+    "key": "2026-12-02-1",
+    "date": "2026-12-02",
+    "image": "img/2026-12-02-1.jpg",
+    "aspect": 1.7778,
+    "people": 8329451274,
+    "spots": [
+      {
+        "id": "spain-far-right-election",
+        "x": 0.25,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "europe-defence-and-sanctions",
+        "x": 0.487,
+        "y": 0.379,
+        "r": 0.221
+      },
+      {
+        "id": "western-hemisphere-crime-and-order",
+        "x": 0.438,
+        "y": 0.857,
+        "r": 0.202
+      },
+      {
+        "id": "space-security-race",
+        "x": 0.604,
+        "y": 0.512,
+        "r": 0.156
+      },
+      {
+        "id": "huang-congress-spy",
+        "x": 0.237,
+        "y": 0.407,
+        "r": 0.221
+      },
+      {
+        "id": "earthquake-alaska-and-aftershocks",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-libya-ship-strike",
+        "x": 0.562,
+        "y": 0.232,
+        "r": 0.191
+      },
+      {
+        "id": "football-stoppage",
+        "x": 0.75,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "us-gun-ban-case",
+        "x": 0.375,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "taiwan-elections-and-china-pressure",
+        "x": 0.787,
+        "y": 0.436,
+        "r": 0.221
+      },
+      {
+        "id": "faa-ground-stop",
+        "x": 0.406,
+        "y": 0.696,
+        "r": 0.222
+      },
+      {
+        "id": "gaza-ground-operation",
+        "x": 0.762,
+        "y": 0.764,
+        "r": 0.221
+      },
+      {
+        "id": "schumer-leader-vote",
+        "x": 0.438,
+        "y": 0.857,
+        "r": 0.202
+      },
+      {
+        "id": "iran-pressure-and-hormuz-risk",
+        "x": 0.75,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "russia-energy-under-attack",
+        "x": 0.625,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "michael-caine-dies-at-93",
+        "x": 0.479,
+        "y": 0.131,
+        "r": 0.156
+      },
+      {
+        "id": "gaia-milky-way-map-update",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "transmedics-space-medicine-manufacturing",
+        "x": 0.172,
+        "y": 0.098,
+        "r": 0.241
+      },
+      {
+        "id": "toy-cars-world-record",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "silver-soup-dish-auction",
+        "x": 0.125,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-dog-festival-app-removed",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "female-health-muscle-discovery",
+        "x": 0.062,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "wedding-reservations-in-portland-parks",
+        "x": 0.104,
+        "y": 0.512,
+        "r": 0.156
+      },
+      {
+        "id": "holiday-popups-in-los-angeles",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-tree-lighting-for-food-bank",
+        "x": 0.062,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "waitress-gets-tiktok-help",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "old-rock-memorabilia-found",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "jfk-new-terminal-opened",
+        "x": 0.312,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "capybara-rescue-viral-story",
+        "x": 0.396,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "tortoise-population-recovery",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "temple-cat-photo-shoots-in-thailand",
+        "x": 0.729,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "japanese-island-cats-getting-old",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "chinese-cuisine-unesco-status",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "thailand-royal-defamation-acquittal",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "south-korea-ev-support-package",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "huawei-harmonyos-100-million",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "historic-documents-on-king-abdulaziz",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "baghdad-kurdistan-agreement",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "ksa-parking-app-in-diriyah",
+        "x": 0.938,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "fabry-drug-analogue-russia",
+        "x": 0.938,
+        "y": 0.357,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-02-1.mp4"
+  },
+  {
     "key": "2026-12-01-1",
     "date": "2026-12-01",
     "image": "img/2026-12-01-1.jpg",
@@ -701,8 +956,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-11-29-1.mp4"
+    }
   },
   {
     "key": "2026-11-28-1",
