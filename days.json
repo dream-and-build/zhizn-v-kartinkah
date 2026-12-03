@@ -1,5 +1,236 @@
 [
   {
+    "key": "2026-12-03-1",
+    "date": "2026-12-03",
+    "image": "img/2026-12-03-1.jpg",
+    "aspect": 1.7778,
+    "people": 8329639948,
+    "spots": [
+      {
+        "id": "western-hemisphere-crime-and-order",
+        "x": 0.787,
+        "y": 0.436,
+        "r": 0.221
+      },
+      {
+        "id": "united-states-domestic-order",
+        "x": 0.787,
+        "y": 0.436,
+        "r": 0.221
+      },
+      {
+        "id": "global-markets-and-prices",
+        "x": 0.5,
+        "y": 0.75,
+        "r": 0.202
+      },
+      {
+        "id": "space-security-race",
+        "x": 0.625,
+        "y": 0.232,
+        "r": 0.29
+      },
+      {
+        "id": "europe-defence-and-sanctions",
+        "x": 0.479,
+        "y": 0.202,
+        "r": 0.156
+      },
+      {
+        "id": "iran-pressure-and-hormuz-risk",
+        "x": 0.25,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-libya-ship-strike",
+        "x": 0.25,
+        "y": 0.393,
+        "r": 0.202
+      },
+      {
+        "id": "huang-congress-spy",
+        "x": 0.487,
+        "y": 0.621,
+        "r": 0.221
+      },
+      {
+        "id": "ai-encryption-race",
+        "x": 0.5,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "gaza-ground-operation",
+        "x": 0.75,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "warren-buffett-death",
+        "x": 0.479,
+        "y": 0.083,
+        "r": 0.156
+      },
+      {
+        "id": "black-holes-universe-secrets",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "thames-water-debt-talks",
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "australia-beat-england-t20-final",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "twitch-ceo-steps-down",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "google-meet-recording-badge",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "dj-software-tracksense",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "openai-prices-dots",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "geminids-meteor-shower-timing",
+        "x": 0.188,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "buffalo-beagle-food-sniffer",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "man-found-playing-piano-after-driving-off",
+        "x": 0.062,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "verstappen-daytona-24-hours",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "apple-store-repair-parts-shortage",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "spotify-wrapped-city-stats",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "macys-parade-time-guide",
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "best-holiday-home-gifts",
+        "x": 0.562,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "reindeer-run-scheduled",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "ceramic-reindeers-class",
+        "x": 0.812,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "recorded-rain-neighborhoods",
+        "x": 0.812,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "art-museum-new-works",
+        "x": 0.938,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "creative-perfume-bottles",
+        "x": 0.812,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "mangrove-style-election-chaos",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "ethiopia-unblocks-independent-paper",
+        "x": 0.875,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "dr-congo-youth-on-the-track",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "wild-elephant-encounters-tourists",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "mclroy-admits-rustiness",
+        "x": 0.938,
+        "y": 0.393,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-03-1.mp4"
+  },
+  {
     "key": "2026-12-02-1",
     "date": "2026-12-02",
     "image": "img/2026-12-02-1.jpg",
@@ -731,8 +962,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-11-30-1.mp4"
+    }
   },
   {
     "key": "2026-11-29-1",
