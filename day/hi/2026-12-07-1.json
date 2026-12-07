@@ -1,0 +1,2594 @@
+{
+  "key": "2026-12-07-1",
+  "date": "2026-12-07",
+  "image": "img/2026-12-07-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "united-states-domestic-order": {
+      "kind": "major",
+      "title": "अमेरिका प्रवास, अदालतों, सुरक्षा बलों और राष्ट्रपति सत्ता की सीमाओं पर बहस कर रहा है",
+      "region": "अमेरिका",
+      "summary": "इस घटना के लिए संकलन में उपयुक्त सामग्री नहीं है: भेजे गए लेखों में ट्रंप के मुद्रास्फीति संबंधी बयानों की तथ्य-जांच, एक पुलिस घटना, खेल और अन्य विषयों पर अलग-अलग खबरें हैं, लेकिन अमेरिका में प्रवास, अदालतों, सुरक्षा बलों और राष्ट्रपति सत्ता की सीमाओं पर चल रहे व्यापक विवाद का कोई सारांश नहीं है।",
+      "picture": "चित्र में सत्ता की एक भीड़भाड़ वाली इमारत है, जो एक न्यायाधीश के हथौड़े, एक दीवार, एक पुलिस बैज और एक पासपोर्ट के बीच फँसी हुई है। यह इस विवाद की छवि है कि अमेरिका में प्रवास, कानून और कार्यपालिका सत्ता को कौन और कैसे नियंत्रित करता है।",
+      "mentions": 100,
+      "significance": 99,
+      "velocity": 68,
+      "domain_count": 168,
+      "articles": [
+        {
+          "title": "The last child of Kala Pani",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2049609/the-last-child-of-kala-pani",
+          "published": "2026-12-07T06:57:34+00:00"
+        },
+        {
+          "title": "'He messed up': Police officer pulls over mom, 2 teens at gunpoint after false Flock alert - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXhhYlVFaGczYnZubS1jUVUwdVpNNVhjbjVtUzJCWV80bGtxVGs5U2xnSEJVc3p0STZFUUp2YWczNUVHcEFTUE1DZmpsZDV4Q1pqeDVRclVURm9uRzZBNzk3aDJBQXRkWmpMOWdZRnN6N01wR1JscU5lSzdIYWJVdkVLbEhUTld3cDVkSXRtZFNYOTVWOEFFZ1FmakxuV2FhZGdCdkJueUNyWVFNMEcycFUtU2tUbndZUG5jX1FGYw?oc=5",
+          "published": "2026-12-07T06:53:00+00:00"
+        },
+        {
+          "title": "Vrushakarma Box Office Day 3: Naga Chaitanya Scores His 2nd Biggest Opening Weekend - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oOEpNZ2hSTFRqY0JlR2J2ZlB6bmM0QWxzdmVKeEcxM293bUQxc3ptZ2lYak95V0N6dDlvcTNtVnZQelBYV25GdFNSc3g1cnhLVkJfVmdEeDJGcVkzSEo4TDhPTWpac3c?oc=5",
+          "published": "2026-12-07T06:52:17+00:00"
+        },
+        {
+          "title": "Woman dead after two vehicle crash in Tracy, CHP says - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZbEFiTURwdVRfMmFMM08wSzhYNTNqVXh2VXRyQlBVWVE3R3ZEeWtXbTVEVERVeFgzSGhRTWJDUm83VGZJcmZJeGhMNlpJWjhydFFtaXVyV0c4WjAzc1FXZHZhMGxWM201bTF1ZjZJT1B6aWdSdmFJUmdKQms?oc=5",
+          "published": "2026-12-07T06:52:00+00:00"
+        },
+        {
+          "title": "China's young choirs find harmony in cultural heritage - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzBNZWpveFF3YXVEQ3ctdXp6blRWRkg1TmpSaWpTcDctNWgxVWFGYWFCVlQzcTZDVHF6ZDg1WGFOYVEtOEJzcFJXM243MUZhYkZOR3ZrRGZUVmMxNjJtRVVIOHhYcVpiS3RWd0RDZHRsZU9XdHpkTXpqUWc4eHRyd2dn?oc=5",
+          "published": "2026-12-07T06:51:44+00:00"
+        },
+        {
+          "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUsyNjlWc01OUW5faHNoR1dCNGJ6WmNGMjdxbXc3MXhsNmtEZ2J5WGJpUWo1Mi00bmM3cU02T0c2Yi1EblhoaGVsVi1OcDctNUVEVGt3enVBYU1FNk1KSG1GV0dBUG94SFdlYkZMcDJDUU1KRWFpVTB2akZPZ3h5T01yYmlRU3ZYWjR3cHF4TUFIZUVra0dxWjNjWHNUZEZXYm5OQnJ4Z2VMNU1QcE12VWN5T0Y?oc=5",
+          "published": "2026-12-07T06:51:34+00:00"
+        },
+        {
+          "title": "Couple gives $100 million to Minnesota's Mayo Clinic after decades of care",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-couple-commits-100-million-to-minnesotas-mayo-clinic-after-decades-of-receiving-care-at-the-hospital-donation-aims-to-transform-patient-experience-and-reshape-its-facilities/articleshow/136517505.cms",
+          "published": "2026-12-07T06:50:49+00:00"
+        },
+        {
+          "title": "Fudan University releases 'Infinite Worlds in a Square Inch', further exploring ancient Chinese sealing practices - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsdERhaDZrdDdvYnZjOGFwR2w0bkhUalhFNFhvWTlOVThQV2s0VFE0R1FSTTNGbkxIM0J3Z1g5UTBYNlhXNlphcnViQWJRVk51c0pwdElRV1RCcE41RUJuWlU0TEUtMmtQdFVoTjRzX1JuRmQ1UkM3MGpuU0ZfZw?oc=5",
+          "published": "2026-12-07T06:47:02+00:00"
+        },
+        {
+          "title": "Ducks to Alamo, Beavs get Poinsettia bid as hopes for head-to-head bowl matchup dashed - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHFIUVg3bTFHbzBSVVVkTUJjaWxxWnVVTUQ4cHhrZThpSld6dkFoZTluOHFLNW5zS2RJMlFLeVhnOUowZDFwNTFLMGtpNGlUVWQ4ejF2RXh3cy11dlNLTmZsd3lSam9GbkNzR1BoazJVZWZsR3A1Ylkyb0NHbHoxSWhfRW9ic0M4THFMaDhqZjlPQVZpUmxOSmc0bHRrNE5hVFdyWWNqS0hieVJMS2F1X1hlZzlZeHZLVzNQdEVpa1BLVUV0RVE?oc=5",
+          "published": "2026-12-07T06:45:00+00:00"
+        },
+        {
+          "title": "Xochimilco, refugio de aves migratorias",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/nacion/xochimilco-refugio-de-aves-migratorias/",
+          "published": "2026-12-07T06:44:41+00:00"
+        },
+        {
+          "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWZZV1lfM0JSZW1sWlZzZFR0aXllWTZKY0drNFYwLVRhNTJzb1FXSWJablNHRm4xX0FVSmEwMnBiQ09SZUdUUmtLTlhqaXB6Zy1zSjhKdUkweC1TaFltUHNUNnRaTWZyQnJEOVFPUGp4N3d1U3VsNHZVSGFRT2hDOW5tbzlmMDQ5T1VtMzE4OU1JbDhkODExb3pTUC16NUlTNkxNRDFtLWh1TlY0Rm5PZWJIQ3dESGdROEJuS1FaU21XUHVhbWVCdDBHZHg?oc=5",
+          "published": "2026-12-07T06:42:54+00:00"
+        },
+        {
+          "title": "South Hill SDA Church Hosts Journey to Bethlehem 2026 - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkdXZUVVSFgxT01nZVFsN2hHSVNqNWcwR1RGZG80Ri1HNmZJdDhjWDN4UG9OTkZXS1AweDB5RFFOOTFFbDhyd1Z1MjRYSVo3ZE1uZVljRUU0YWNXMGhZRTRmb0VnOHM1WlRJaFpFc3ZUNmNRaTNtOHRScl9UY0tfcDRTV0RtQlhvSWdwdTM2U3ZheUV0eU5WWllJYzZRZ2hsblo0RGVKUTF4X1hOUDZpd1REanBjY19vcEs0WEdEZUhnajFLRjhrbnBmZGM?oc=5",
+          "published": "2026-12-07T06:42:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.286,
+        "r": 0.151
+      }
+    },
+    "climate-disasters-and-weather": {
+      "kind": "major",
+      "title": "बाढ़, बवंडर, आग और तूफ़ान कई महाद्वीपों पर फिर से सामान्य जीवन की लय तोड़ रहे हैं",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "इस विषय की सामग्री में बाढ़, बवंडर, आग या तूफ़ानों पर कोई एकीकृत खबर नहीं है: भेजे गए लेखों में रात के तूफ़ानों और अचानक ठंड बढ़ने का पूर्वानुमान, साथ ही हांगकांग में रिकॉर्ड गर्म दिसंबर की खबर है। कुछ अन्य अप्रासंगिक नोट भी हैं, जो मौसम आपदाओं से संबंधित नहीं हैं।",
+      "picture": "चित्र में एक टूटा छाता बाढ़ग्रस्त सड़क के ऊपर है, पास में टूटी छतें, बिजली और गिरे हुए पेड़ हैं। यह अत्यधिक मौसम के सामने शहरों और बुनियादी ढाँचे की संवेदनशीलता का प्रतीक है।",
+      "mentions": 62,
+      "significance": 85,
+      "velocity": 73,
+      "domain_count": 85,
+      "articles": [
+        {
+          "title": "Vrushakarma Box Office Day 3: Naga Chaitanya Scores His 2nd Biggest Opening Weekend - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oOEpNZ2hSTFRqY0JlR2J2ZlB6bmM0QWxzdmVKeEcxM293bUQxc3ptZ2lYak95V0N6dDlvcTNtVnZQelBYV25GdFNSc3g1cnhLVkJfVmdEeDJGcVkzSEo4TDhPTWpac3c?oc=5",
+          "published": "2026-12-07T06:52:17+00:00"
+        },
+        {
+          "title": "Record December minimum of 25.5 degrees Celsius logged as warm spell lingers",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
+          "published": "2026-12-07T06:37:13+00:00"
+        },
+        {
+          "title": "Turkey Pledges Harsher Penalties in Wake of Fund Crisis",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/turkey-pledges-harsher-penalties-in-wake-of-fund-crisis",
+          "published": "2026-12-07T06:31:31+00:00"
+        },
+        {
+          "title": "Driver killed and infant hurt in fiery 2-car crash in Vancouver - WTOC",
+          "domain": "wtoc.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHdWOVdQT1QyX3dtUFJWanZFeW1oSFE0cEk2R3JscWZZaGF1LVRMd1JhUXVHMzAtaG9pclR0Q0RhejAyMHVnVldPR0d1V1ZaYmgtZHphcm95T3hXZTFRTlFzLVhPd2Z2WmU4T2oyY3J6OTlDUEVzZVdfS0JqN0JnWkNSenViSGZ2WDB4ZTFqaUpUQUgwMktJ?oc=5",
+          "published": "2026-12-07T06:24:00+00:00"
+        },
+        {
+          "title": "FORECAST | Overnight storms followed by a big temperature drop - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2ZZQlhnTHA4WGtrZWpMUHNkeHRMT2FrNDRKaFpMT2E2YXhfbGsyWWdCWlpCWjZLU2gwOTE4UXFvUmZIWXU1Z0hEQmJEWVdvZDYyc2N0UVg4RHJ1N3JTaTBFVjhvNEJOLXlyM0Q4ZUxvSUZtUVlqQ2RMX0FFX0ZEUEtmQ1phdHhKdWlZLWlRZVcxSWZGRHlONlIwM0pLeGJvclRPZEJfMm16UDBjOW8tTWVzZkhWME9DYmZ2S05lV1QtUGp3a09vZFNQdVVzZExWM1BFYjNBSmJQaHlM?oc=5",
+          "published": "2026-12-07T06:19:00+00:00"
+        },
+        {
+          "title": "50-year-old woman missing in Lincoln Co.; Search crews find crashed Jeep, bags - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQazdXdW5uNnJRVE5MeXFMaHpfSFY0ZTRVR2E4dVFzbml6RmlzSjBLWkVmeDVKSWtJM0pjTS1yRjlzOFVmcFNlS0JVZ3pTMVpfMGNDVzZJZHVLUjFtVXFlYWFOLVY0dDFadWdBU1hwQnNMdFRadTZ4RXVOUGp2WVVIbGNuWXhsYi0xZC1WZFJ3ZTAxdHN1b1BURU5zaXhLNEN1UnBBM3lMYXhpWWdMYVU0MnpXRm1lMXhYSVU3bmJqWHV0QQ?oc=5",
+          "published": "2026-12-07T06:17:00+00:00"
+        },
+        {
+          "title": "50-year-old woman missing in Lincoln Co.; Search crews find crashed Jeep, bags - WSMV",
+          "domain": "wsmv.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmlJR29CVmhlSll1bmc0blkybUcwbHg5ZU92dkRGREMyUGlKQVdfVG9FWkY5VHBmc3FWQTRwelJGNlNKbmhySWlyMzZ5R3JLYUxtdXVIMGt0dEcxN0pmOTBBeDRPQVpDWGNtby1IMGNYNmtmUmZoajR5RndzRWpKX3dMSVNKck4xaWJfWWg1X28yLW9mbkdxZmxPazBqTVVJNDROQUVrTEE4elBUdWpPRg?oc=5",
+          "published": "2026-12-07T06:17:00+00:00"
+        },
+        {
+          "title": "Истребитель ВВС США F-16 был сбит над Ормузским проливом «дружественным огнем». Пентагон объявил, что отказывается от этого термина",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/07/istrebitel-vvs-ssha-f-16-byl-sbit-nad-ormuzskim-prolivom-druzhestvennym-ognem-pentagon-ob-yavil-chto-otkazyvaetsya-ot-etogo-termina",
+          "published": "2026-12-07T06:15:44+00:00"
+        },
+        {
+          "title": "Lyon's 2026 Festival of Lights transforms the city with 27 immersive artworks - Euronews.com",
+          "domain": "euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjBjUmxDeFFRZVNMY184dHVfbzVLaFhPaHZfVzNVLVBFV09ZaUhjemFFRXNPZktJXy1Zal9QZUx0Vll3TmV5NWMyR3ZOT2R6YlVqNEF0MDQzdEVINEdkVGdPMjBzTmktREoxUUN0cVhVaDJZOWdBUzhfZmFLcGdoOTdBRGVSRDFlSFlqTzlkekZXekhOOXhVUVhUbXBNU0RFM0o1RXhPT1VDUTQyU0YzT1hR?oc=5",
+          "published": "2026-12-07T06:12:23+00:00"
+        },
+        {
+          "title": "Malaysia confirms search for missing flight MH370 underway - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemJkV3B5TXhZa0RFTUE2TDMtc20zdlpwQzJVWV81cnRlQ2NfT0lrVmZFTkdsaFJPWm02bGRUUUNTenNLZTlNSlgtbWdkY2EyRDZveVhVeFlzMmRvakV1NmwxX2V5V2k5Y1FmcXV2SmJiMER6b0QzZTAyYnpSNnBwSWcyaw?oc=5",
+          "published": "2026-12-07T06:02:54+00:00"
+        },
+        {
+          "title": "Summit Fire & Security acquires Texas-based CT Services to expand in Central Texas - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS29vWHd5MHBEbndLVjM3Q25ob3lIU1YxZlJxV2c5XzBJbUo3Unk0R21lbHl0U1ltaGFnQ3M0Mi0wUmxRX2k5WWU2MTVIb1BhZDN1WTMtelE4cFFjTGlZb2U5cUpHNXpaNDBLQ1ZDdXRFRmRMTmpjeGJuRW1WSnZOV1Y1RUdKMlJ2bDRiZjlfaG9GZHJ2T3NrZUFaVUdRNzZHdmN4eWRQcmYtTWZGbEdrVDdLMDM?oc=5",
+          "published": "2026-12-07T05:59:33+00:00"
+        },
+        {
+          "title": "Massive 2,000kg car bomb behind Pak Reko Diq mine attack that put 1,700 people at risk",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms",
+          "published": "2026-12-07T05:51:53+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.196,
+        "r": 0.191
+      }
+    },
+    "china-taiwan-tech-security": {
+      "kind": "major",
+      "title": "चीन नई सैन्य शक्ति दिखा रहा है और साथ ही ताइवान तथा अमेरिका पर दबाव बढ़ा रहा है",
+      "region": "एशिया",
+      "summary": "चीनी राज्य और अंतरराष्ट्रीय मीडिया चीन के दबाव के अलग-अलग पहलुओं की रिपोर्ट कर रहे हैं: Reuters ने नवंबर में मजबूत निर्यात गति के बने रहने की खबर दी है, SCMP ने चीनी वाटर कैनन और फिलीपीनी तटरक्षक के बीच टकराव पर विवाद बताया है, और Dawn ने अमेरिकी अधिकारियों की मौजूदगी में लड़ाकू विमानों, ड्रोन और रोबोटिक्स के प्रदर्शन के साथ चीन के सबसे बड़े एयर शो की खबर दी है। संकलन में चीनी निर्यात और निजी विषयों पर भी नोट हैं, लेकिन वे चीन के बाहरी और तकनीकी सशक्तिकरण के समग्र स्वर को नहीं बदलते।",
+      "picture": "एक ड्रैगन माइक्रोचिप, उपग्रह एंटीना और एक युद्धपोत को लपेटे हुए है, जबकि व्यापार मार्ग टूट गया है। यह तकनीक, सैन्य शक्ति और व्यापार के चीन–ताइवान तथा अमेरिका–चीन टकराव में गुँथने की छवि है।",
+      "mentions": 52,
+      "significance": 95,
+      "velocity": 41,
+      "domain_count": 66,
+      "articles": [
+        {
+          "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
+          "published": "2026-12-07T06:51:41+00:00"
+        },
+        {
+          "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
+          "published": "2026-12-07T06:48:40+00:00"
+        },
+        {
+          "title": "Asian shares mostly decline as caution sets in over AI-related shares - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlpHLVFVN2gtVWhYTEhEUVA4TTQ5X016LXNURGwyazdkdmFOUHFVU0ZxRG44V251VXRpMm1BTzQ0NW1fZnhaUXk1c0dnd1IwVVdsQjJBSDR0VVczaW9LbTM5YmtfdTRrckRXTUxDSlBJVGY3MG9sLXFwRm9aSU94aXFtZk4wZEVqU2R0R1dSN3JTbHgxQUQwS1E2dlpxVGFNbVhHN3JrdFhDS0ZRLVZYMw?oc=5",
+          "published": "2026-12-07T06:44:51+00:00"
+        },
+        {
+          "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
+          "published": "2026-12-07T06:41:46+00:00"
+        },
+        {
+          "title": "В ДНР частично обесточат четыре города на время ремонта",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28390437",
+          "published": "2026-12-07T06:38:06+00:00"
+        },
+        {
+          "title": "TWO THINGS ARE TRUE: USC Missed The Playoffs Again--And The Program Made Improvements - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWmxfSFd6ay1XWFNNbjVOMmZRZk9xTlZvLUk1RXBoTlN1dllvV2RPYVJDYkhlQ2tMdENtb09WclBzcDNLR0oxZWdzaEM2N0hCQTRWVnN3Q01JR0ZzYXhWNER5Y2JaVW5qUTVMOTBKajhfSGtuSVFWYmRuRldUcW0wNkpIRTdVV3pJWTJiZ0xQUXU2dThWQVY4XzBaMVZKVEU1QVVyeGtObWh1ZnRaUDR3ZWV1SHdfQzdabW1TaWt6cmQ4S1RLTGNEUVBCTVZKRmdkZC01VEN4SzlqZ3cxV29kREZnN2JFZjhCQkoyN05pVzdCT3VHQ21TNlFIbDdYWGxKbWdhWFJQZlJNbHlhZzZqSQ?oc=5",
+          "published": "2026-12-07T06:30:00+00:00"
+        },
+        {
+          "title": "Jensen Huang Controversy: Zoho's Sridhar Vembu Says Focus On Semiconductor Rivalry, Not The Drama - Mashable India",
+          "domain": "in.mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkF0UDVGenFyNlZvMm9ha09jNGJxdm1NVWVOdEdxVFJBRkJqa1o1UkJVSTBkbG5fRkQxYnUyQmJ5X3B6NnpaaHVNQ1B2a0kxRkg5RDNoWktMclZlNlRpNHptQjg5aTdpbnIwNEVBVlR4Z1FVNHY5Z3VUbDlJN3NfQ2s0QVRNRTBFTVkxVGtCSGhCSVN4SmFmTjFEVFJUNEwtRmh2Q1JnRVUyUVl2MVpjS1lxdG1YQVd6Mzlsc2dPQTl6blIybVJuMzNn?oc=5",
+          "published": "2026-12-07T06:12:53+00:00"
+        },
+        {
+          "title": "Boy, 13, pleads guilty to two shooting incidents in suburban Perth",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-07/gosnells-drive-by-shooting-boy-pleads-guilty/107471546",
+          "published": "2026-12-07T06:02:38+00:00"
+        },
+        {
+          "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2049619/china-showcases-stealth-fighters-drones-at-biggest-air-show-as-us-officers-look-on",
+          "published": "2026-12-07T05:57:11+00:00"
+        },
+        {
+          "title": "A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQV9IY29COERlSHZ4eEdWZVNoenVXcWJGbGVwVEpVY1Y3UzFkdzJhQVl0NGFYYlhFTHJocGJTN24yMzlsQm11cGlra0N1VXpGSzhqYVJZcWdWR24tS0ZmMktFeVBVT0ZVaVU5YXRPUDRaWngyOHpPbVJ5MlVBMnU0Umcwa3FFeTdVM0kxYUZJRWIwblZVVWdkeVdPbWl1bmRFSFZaaERSdV9zQzZ0czROd2J6RzZTWlJUWUhEcDJJNkNxOGNDLVJWbXNQVFIteEJ2cUVUczVTQlduQ1lPNWlsUFR1bw?oc=5",
+          "published": "2026-12-07T05:06:34+00:00"
+        },
+        {
+          "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+          "published": "2026-12-07T05:04:36+00:00"
+        },
+        {
+          "title": "Piloto que lançou panfletos em Cuba diz estar vivo após desaparecer em suposta queda de avião",
+          "domain": "redir.folha.com.br",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/piloto-que-lancou-panfletos-em-cuba-diz-estar-vivo-apos-desaparecer-em-suposta-queda-de-aviao.shtml",
+          "published": "2026-12-07T05:01:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.25,
+        "r": 0.202
+      }
+    },
+    "middle-east-tensions-and-diplomacy": {
+      "kind": "major",
+      "title": "अमेरिका ने अपने F-16 के गलत हमले को स्वीकार किया, जबकि ईरान और यमन पर हमले क्षेत्रीय युद्ध का जोखिम बढ़ा रहे हैं",
+      "region": "मध्य पूर्व",
+      "summary": "अमेरिकी सेना ने पुष्टि की है कि F-16 लड़ाकू विमान होर्मुज जलडमरूमध्य क्षेत्र के ऊपर गलती से मार गिराया गया, और कई प्रकाशन इसे ‘फ्रेंडली फायर’ या ‘गलत निशाना’ का मामला बता रहे हैं। उन्हीं सामग्रियों में आपूर्ति को लेकर आशंकाओं और टैंकरों पर हमलों के बीच तेल की कीमतों में वृद्धि की बात कही गई है। अलग से संकलन में अमेरिका और ईरान के बीच तनाव की खबर है, जिसमें तेहरान ने चेतावनी दी है कि संकट नियंत्रण से बाहर जा सकता है।",
+      "picture": "चित्र में एक लड़ाकू विमान टूटे हुए ढाल में प्रतिबिंबित है, पास में मिसाइलें, टैंकरों के ढाँचे और टूटा हुआ कंपास है। यह छवि गलती के जोखिम, समुद्री खतरे और क्षेत्र में स्थिर दिशा के खो जाने को दर्शाती है।",
+      "mentions": 48,
+      "significance": 97,
+      "velocity": 33,
+      "domain_count": 59,
+      "articles": [
+        {
+          "title": "Истребитель ВВС США F-16 был сбит над Ормузским проливом «дружественным огнем». Пентагон объявил, что отказывается от этого термина",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/07/istrebitel-vvs-ssha-f-16-byl-sbit-nad-ormuzskim-prolivom-druzhestvennym-ognem-pentagon-ob-yavil-chto-otkazyvaetsya-ot-etogo-termina",
+          "published": "2026-12-07T06:15:44+00:00"
+        },
+        {
+          "title": "US admits F-16 shot down by ‘friendly fire’",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+          "published": "2026-12-07T06:14:58+00:00"
+        },
+        {
+          "title": "ТАСС: Европа израсходовала 15 млрд куб. м запасов газа",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28390371",
+          "published": "2026-12-07T06:06:11+00:00"
+        },
+        {
+          "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVU0xb2xHNnJOV1h4U3NZdE1rUm9ZdUxrRVFvM0ZYdXRRT3Z5NllRYXVtN3Z5VGxQYVBiTEYwakxWcWVRSnhWNVlEV0U2bzJ5X1ZRQWhKeGhxZm1wcmdJYVhLdUxzVXBPV0dWOXRaUmpmcW13bjFDZElreF9kOHB3emRuWENNaEY4RkxtcUFPRC1qci1SeVBJTXplRmNaTE9s?oc=5",
+          "published": "2026-12-07T05:52:40+00:00"
+        },
+        {
+          "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+          "published": "2026-12-07T05:17:17+00:00"
+        },
+        {
+          "title": "Пентагон відмовиться від терміна \"дружній вогонь\" після збиття F-16 біля Ормузької протоки",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/12/07/8066376/",
+          "published": "2026-12-07T04:39:00+00:00"
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+          "published": "2026-12-07T04:38:25+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - WWLTV.com",
+          "domain": "wwltv.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMy12eF9HVFhJTXlkM3dfT1BXaThqZHcxYjBmS0d3bFd3RzhXTUdqN3AyTHNkSE41eUpRU1k4SlB3Nm42THVWVWlycVM5YVlNZEJ1QlI0aFdsWlpBSzBhZmNTSGo2VlFYa3JJcTU5VGVidUk2Q3hOX3RYeXdocWxJLVFMaVAwbmlwUEE5STk0bTV5Uy1taXNlZURablR3SlFLR29sVFdiN3RyeVJRWWFNYjF4M0d6V1ZVUjRqVTdkTTRuekM3WktHZkxXTTg2dkk3M184QTZHNkV3TFBhZ2JUZlhJWkJCUXQwYWFHTDFCUEVIUjVKWXdxMG5NNGg?oc=5",
+          "published": "2026-12-07T04:36:57+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlgzcVU0WWlnVjB4RVZLaERxbnVFbk5CeHI4aWdhbFVTM3V0S21CTDJfR2h1a1NHTlNpd0dsTkh4eUdCOTh6UU82MmFUQW9mRk9HalZsNzNKekJXMW8zT3hoT2xDZGRKUmpHSWtGc292dDNyaTh6dE53dnh6WWpmM19WWGlGLUE2ZlVVd2NLSDRtS1cxM3BoMWJUakk?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2dkOFBwa2ZDaGZrSW05TENXVFFodmt4WmN0akc2VUw4UGlaT0Q4UVdHWUJ3R041V1hUREJ4Zm1hUmQyMlQzcWZBR0JOQjVlRXVvZ2hqUzRSM2F5UzlVRE8taXlmSFN6RktXOWN1NDdXR3NjLW5XSGdmT3N2cVF6NXNzdlNCWXFWWWhobG15Yzc0bVh0QmVjUHBESEo?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KHOU",
+          "domain": "khou.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNUFmS1FaLVBET2dzLVZ1Tk1BMkRsMXhGdlhJVXVoNHg0OE5EbGtsV2dYRnRrcUpsQ2lRSGt2X1F6dzB2eGE0ejZqM00zSFhLU2NZUkJPbVhmN2tsVk1TM0M5ZGk3alptNVFzX2VYTFRLWDdSYkR3cDA0M0Y3YnlWb09UZlJfdFFYbWMtMmpvejRKbVFubV9mQnoxV01PdUlKTTRfczFzWUY3X2lJTTF5T2FxRGVWaW9iYlZRYS1zR3JCMHcwNm1IRW9iSmVobkdUejBHOHNnbGJHYTNPa2Z2OVh6LVJCcXcwYV9pZS1aUktEN2ZLNTdCX3pzcw?oc=5",
+          "published": "2026-12-07T04:29:25+00:00"
+        },
+        {
+          "title": "US military says F-16 fighter jet went down after 'incorrect targeting' in the Middle East - WJAR",
+          "domain": "turnto10.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNLUJ2b3phLTFZcXF6cXg0M1dhZ0ppUE8wS2RQRTJoRzhaOU9reTBzcWpLbmhQVExsODhOMEtQVXotT3BsRG1RWTNuU0tMM2VVbUJYYzdxeUVtVmRhNDM3aU5NV2RzeHh2SjZVYXNvRDZJUXBPZzJ6U3c4NmVLbHdqV0lkcU40dlVucjBZUWhxRjdfOEwydVd4ZFV6a3p5VXo0blVOUllvUFd3T3hqU3dicm4td2MwSGtUbURfZGwxbWVKa0RnTFhKRjMyalBXWWN2UlgxelBtcnFJa1Vhd2hlck4wZXVIX3RwVkJzUmUtZm55ZHZhbk0wUEY3WTRBZ0d0Wl9Zazl4dGF0WnlZN3JxWkdEeEhKS2c5RzZzVTVtTkJCU19OZUphLXFnVEhJUWxTck5KTW5IaEVjM0c1engyS1Z1NW1yUEhtQ2RQWEZpOFYzaUk?oc=5",
+          "published": "2026-12-07T03:43:11+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.821,
+        "r": 0.202
+      }
+    },
+    "ukraine-libya-ship-strike": {
+      "kind": "major",
+      "title": "यूक्रेन में और उसके आसपास का युद्ध सामरिक सफलताओं और वार्ताओं के संकेतों के बावजूद लंबा खिंचता जा रहा है",
+      "region": "यूक्रेन",
+      "summary": "इस संकलन का केंद्र वोलोदिमिर ज़ेलेंस्की की ब्रिटेन यात्रा और रूस को लेकर उनकी चेतावनियाँ हैं। Reuters ज़ेलेंस्की की ब्रिटिश प्रधानमंत्री से बातचीत और क्रीमिया प्लेटफॉर्म बैठक की रिपोर्ट करता है, जबकि BBC और Le Monde उनकी इस चेतावनी को प्रसारित करते हैं कि रूस हाइब्रिड हमले बढ़ाएगा और ब्रिटेनवासियों को उसे शत्रु मानना चाहिए। संकलन में युद्ध को लंबा संघर्ष और यूक्रेनी शहरों तथा अर्थव्यवस्था पर दबाव के रूप में दिखाने वाली सामग्री भी है।",
+      "picture": "तोप के गोले की नदी के ऊपर एक दरारदार ढाल, पास में थके हुए बचावकर्मी और टूटा पुल है। यह लंबे युद्ध की छवि है जो शहरों, परिवहन और संसाधनों को तोड़ता है।",
+      "mentions": 43,
+      "significance": 94,
+      "velocity": 35,
+      "domain_count": 51,
+      "articles": [
+        {
+          "title": "EN DIRECT, guerre en Ukraine : au Royaume-Uni, la mise en garde de Volodymyr Zelensky contre la menace russe",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-au-royaume-uni-la-mise-en-garde-de-volodymyr-zelensky-contre-la-menace-russe_6818765_3210.html",
+          "published": "2026-12-07T06:53:00+00:00"
+        },
+        {
+          "title": "SpiceJet’s Future in Doubt as Auditor Flags Funding Uncertainty",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
+          "published": "2026-12-07T06:40:51+00:00"
+        },
+        {
+          "title": "Edinburgh startup Indices raises $3M for AI web agent that outpaces OpenAI and Anthropic - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONnAtZlB3aDUwN2hmcVlLRWlzaGlHNTZVNlZUZE93U1V6SlpxaktxR2VmdktsbDc5V0RYMEdwMUQxYUZhSWR1LVVhWURUSE9HZ0NRMV9rS2YwS2N3RkttbG1CbnRaRGVLOElxSkFDNlZ5Y1B5WTFSeXlRTWQ1Z1d5OHdfYzRVT2lZSFhlbHQ3NTVMOUJrQmFnSVM4eEtFX2hqeGlBdjgzaTBObVJJT2J4S3JDd3RIWUg2Zm9vR3hR?oc=5",
+          "published": "2026-12-07T06:37:40+00:00"
+        },
+        {
+          "title": "Ukraine's Zelenskiy in Britain for talks with PM, meeting of Crimea Platform - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5",
+          "published": "2026-12-07T06:29:36+00:00"
+        },
+        {
+          "title": "Democrats extend olive branch to Europe after midterms victory",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1",
+          "published": "2026-12-07T06:00:05+00:00"
+        },
+        {
+          "title": "'They hate you,' Zelensky warns UK about Russia",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T05:49:18+00:00"
+        },
+        {
+          "title": "Breaking Ukraine’s Will",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+          "published": "2026-12-07T05:46:06+00:00"
+        },
+        {
+          "title": "This is the epitome of musical and sonically creative genius. Brian Wilson certainly had it in his head with ‘Good Vibrations’, but maybe the Beatles took it one step further. Here is the story of ‘Da",
+          "domain": "facebook.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUWxud3pWOXlzb3duMGdXOTFTcXFKVUhodDdKTWwySm1CQU9hRU42LW5xcXBCcnZNSWQyZWdZQ1d4Ym9GZjdBdkRLWGhtdVlsVnRhc1UtekpzUlhXV0RCNjBDaXFLNFhCUDJuRmJmbUcxc1F2dzFzY0hmUk9IRnhJWVFCWUMyUlJqaElReWgzZFFjSURCdXEtV3FxNDlzWFNKTnpvWXdVWHFKNE9PM1d2REZ5Nm9KUXBoY2JIMEIwS0NfejM3em95a3dsTC1uUUdsYjNKaUJWMG5WeDQ?oc=5",
+          "published": "2026-12-07T04:46:12+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2dkOFBwa2ZDaGZrSW05TENXVFFodmt4WmN0akc2VUw4UGlaT0Q4UVdHWUJ3R041V1hUREJ4Zm1hUmQyMlQzcWZBR0JOQjVlRXVvZ2hqUzRSM2F5UzlVRE8taXlmSFN6RktXOWN1NDdXR3NjLW5XSGdmT3N2cVF6NXNzdlNCWXFWWWhobG15Yzc0bVh0QmVjUHBESEo?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KHOU",
+          "domain": "khou.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNUFmS1FaLVBET2dzLVZ1Tk1BMkRsMXhGdlhJVXVoNHg0OE5EbGtsV2dYRnRrcUpsQ2lRSGt2X1F6dzB2eGE0ejZqM00zSFhLU2NZUkJPbVhmN2tsVk1TM0M5ZGk3alptNVFzX2VYTFRLWDdSYkR3cDA0M0Y3YnlWb09UZlJfdFFYbWMtMmpvejRKbVFubV9mQnoxV01PdUlKTTRfczFzWUY3X2lJTTF5T2FxRGVWaW9iYlZRYS1zR3JCMHcwNm1IRW9iSmVobkdUejBHOHNnbGJHYTNPa2Z2OVh6LVJCcXcwYV9pZS1aUktEN2ZLNTdCX3pzcw?oc=5",
+          "published": "2026-12-07T04:29:25+00:00"
+        },
+        {
+          "title": "US military says F-16 fighter jet went down after 'incorrect targeting' in the Middle East - WJAR",
+          "domain": "turnto10.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNLUJ2b3phLTFZcXF6cXg0M1dhZ0ppUE8wS2RQRTJoRzhaOU9reTBzcWpLbmhQVExsODhOMEtQVXotT3BsRG1RWTNuU0tMM2VVbUJYYzdxeUVtVmRhNDM3aU5NV2RzeHh2SjZVYXNvRDZJUXBPZzJ6U3c4NmVLbHdqV0lkcU40dlVucjBZUWhxRjdfOEwydVd4ZFV6a3p5VXo0blVOUllvUFd3T3hqU3dicm4td2MwSGtUbURfZGwxbWVKa0RnTFhKRjMyalBXWWN2UlgxelBtcnFJa1Vhd2hlck4wZXVIX3RwVkJzUmUtZm55ZHZhbk0wUEY3WTRBZ0d0Wl9Zazl4dGF0WnlZN3JxWkdEeEhKS2c5RzZzVTVtTkJCU19OZUphLXFnVEhJUWxTck5KTW5IaEVjM0c1engyS1Z1NW1yUEhtQ2RQWEZpOFYzaUk?oc=5",
+          "published": "2026-12-07T03:43:11+00:00"
+        },
+        {
+          "title": "When will we see the first images from NASA’s Roman Space Telescope? - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnJRTGstYUZvblBRSE92VWMzMVFLN0Y4S3VmTjk4dnNnNk5qa05VcTdlUnNXeTcyWHZYMzlTaWw5eUFsVG4yR1VkNU1Ndi1MOFI4Tkx4Rm5tTnVIYUZVbkJzdGJoSU9ZVE9sYVNhUlh1MzF5REN2RVk4cGZRM3RLOEwzaTI4cmVlTFE4bHc5cEhpdG9rMjFETHJoNEx2cjl0ZTN1bHZxSTdHR1RDVldneWZJejBGdWJabWw4Qjg5cmM2aXB2Z0E?oc=5",
+          "published": "2026-12-07T03:41:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.479,
+        "y": 0.226,
+        "r": 0.156
+      }
+    },
+    "houthis-hit-riyadh-tower-and-oil-shipping": {
+      "kind": "major",
+      "title": "हूथियों ने रियाद की एक मीनार और तेल टैंकरों पर वार किया, जिससे समुद्री मार्गों पर दबाव बढ़ा",
+      "region": "मध्य पूर्व",
+      "summary": "",
+      "picture": "चित्र में एक मिसाइल गगनचुंबी इमारत पर वार करती है, पास में क्षतिग्रस्त टैंकर और लंगरों की एक जंजीर है। यह छवि जमीन पर और समुद्री परिवहन पर हमलों को एक साझा संकट के रूप में दिखाती है, जो क्षेत्रीय मार्गों पर दबाव डाल रहा है।",
+      "mentions": 40,
+      "significance": 89,
+      "velocity": 72,
+      "domain_count": 45,
+      "articles": [
+        {
+          "title": "The last child of Kala Pani",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2049609/the-last-child-of-kala-pani",
+          "published": "2026-12-07T06:57:34+00:00"
+        },
+        {
+          "title": "ТАСС: Европа израсходовала 15 млрд куб. м запасов газа",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28390371",
+          "published": "2026-12-07T06:06:11+00:00"
+        },
+        {
+          "title": "Iran warns US tensions could “spiral out of control” without trust",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/12/07/iran-warns-us-tensions-could-spiral-out-of-control-without-trust/",
+          "published": "2026-12-07T05:56:51+00:00"
+        },
+        {
+          "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVU0xb2xHNnJOV1h4U3NZdE1rUm9ZdUxrRVFvM0ZYdXRRT3Z5NllRYXVtN3Z5VGxQYVBiTEYwakxWcWVRSnhWNVlEV0U2bzJ5X1ZRQWhKeGhxZm1wcmdJYVhLdUxzVXBPV0dWOXRaUmpmcW13bjFDZElreF9kOHB3emRuWENNaEY4RkxtcUFPRC1qci1SeVBJTXplRmNaTE9s?oc=5",
+          "published": "2026-12-07T05:52:40+00:00"
+        },
+        {
+          "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+          "published": "2026-12-07T05:17:17+00:00"
+        },
+        {
+          "title": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+          "published": "2026-12-07T04:54:11+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - WWLTV.com",
+          "domain": "wwltv.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMy12eF9HVFhJTXlkM3dfT1BXaThqZHcxYjBmS0d3bFd3RzhXTUdqN3AyTHNkSE41eUpRU1k4SlB3Nm42THVWVWlycVM5YVlNZEJ1QlI0aFdsWlpBSzBhZmNTSGo2VlFYa3JJcTU5VGVidUk2Q3hOX3RYeXdocWxJLVFMaVAwbmlwUEE5STk0bTV5Uy1taXNlZURablR3SlFLR29sVFdiN3RyeVJRWWFNYjF4M0d6V1ZVUjRqVTdkTTRuekM3WktHZkxXTTg2dkk3M184QTZHNkV3TFBhZ2JUZlhJWkJCUXQwYWFHTDFCUEVIUjVKWXdxMG5NNGg?oc=5",
+          "published": "2026-12-07T04:36:57+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlgzcVU0WWlnVjB4RVZLaERxbnVFbk5CeHI4aWdhbFVTM3V0S21CTDJfR2h1a1NHTlNpd0dsTkh4eUdCOTh6UU82MmFUQW9mRk9HalZsNzNKekJXMW8zT3hoT2xDZGRKUmpHSWtGc292dDNyaTh6dE53dnh6WWpmM19WWGlGLUE2ZlVVd2NLSDRtS1cxM3BoMWJUakk?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2dkOFBwa2ZDaGZrSW05TENXVFFodmt4WmN0akc2VUw4UGlaT0Q4UVdHWUJ3R041V1hUREJ4Zm1hUmQyMlQzcWZBR0JOQjVlRXVvZ2hqUzRSM2F5UzlVRE8taXlmSFN6RktXOWN1NDdXR3NjLW5XSGdmT3N2cVF6NXNzdlNCWXFWWWhobG15Yzc0bVh0QmVjUHBESEo?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KHOU",
+          "domain": "khou.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNUFmS1FaLVBET2dzLVZ1Tk1BMkRsMXhGdlhJVXVoNHg0OE5EbGtsV2dYRnRrcUpsQ2lRSGt2X1F6dzB2eGE0ejZqM00zSFhLU2NZUkJPbVhmN2tsVk1TM0M5ZGk3alptNVFzX2VYTFRLWDdSYkR3cDA0M0Y3YnlWb09UZlJfdFFYbWMtMmpvejRKbVFubV9mQnoxV01PdUlKTTRfczFzWUY3X2lJTTF5T2FxRGVWaW9iYlZRYS1zR3JCMHcwNm1IRW9iSmVobkdUejBHOHNnbGJHYTNPa2Z2OVh6LVJCcXcwYV9pZS1aUktEN2ZLNTdCX3pzcw?oc=5",
+          "published": "2026-12-07T04:29:25+00:00"
+        },
+        {
+          "title": "US military says F-16 fighter jet went down after 'incorrect targeting' in the Middle East - WJAR",
+          "domain": "turnto10.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNLUJ2b3phLTFZcXF6cXg0M1dhZ0ppUE8wS2RQRTJoRzhaOU9reTBzcWpLbmhQVExsODhOMEtQVXotT3BsRG1RWTNuU0tMM2VVbUJYYzdxeUVtVmRhNDM3aU5NV2RzeHh2SjZVYXNvRDZJUXBPZzJ6U3c4NmVLbHdqV0lkcU40dlVucjBZUWhxRjdfOEwydVd4ZFV6a3p5VXo0blVOUllvUFd3T3hqU3dicm4td2MwSGtUbURfZGwxbWVKa0RnTFhKRjMyalBXWWN2UlgxelBtcnFJa1Vhd2hlck4wZXVIX3RwVkJzUmUtZm55ZHZhbk0wUEY3WTRBZ0d0Wl9Zazl4dGF0WnlZN3JxWkdEeEhKS2c5RzZzVTVtTkJCU19OZUphLXFnVEhJUWxTck5KTW5IaEVjM0c1engyS1Z1NW1yUEhtQ2RQWEZpOFYzaUk?oc=5",
+          "published": "2026-12-07T03:43:11+00:00"
+        },
+        {
+          "title": "When will we see the first images from NASA’s Roman Space Telescope? - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnJRTGstYUZvblBRSE92VWMzMVFLN0Y4S3VmTjk4dnNnNk5qa05VcTdlUnNXeTcyWHZYMzlTaWw5eUFsVG4yR1VkNU1Ndi1MOFI4Tkx4Rm5tTnVIYUZVbkJzdGJoSU9ZVE9sYVNhUlh1MzF5REN2RVk4cGZRM3RLOEwzaTI4cmVlTFE4bHc5cEhpdG9rMjFETHJoNEx2cjl0ZTN1bHZxSTdHR1RDVldneWZJejBGdWJabWw4Qjg5cmM2aXB2Z0E?oc=5",
+          "published": "2026-12-07T03:41:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.429,
+        "r": 0.151
+      }
+    },
+    "schumer-retirement-us-politics": {
+      "kind": "major",
+      "title": "चक शूमर ने 2028 की दौड़ से हटने की घोषणा की, जिससे अमेरिकी डेमोक्रेटिक पार्टी का समीकरण बदल गया",
+      "region": "अमेरिका",
+      "summary": "सीनेट में डेमोक्रेटिक नेता चक शूमर ने घोषणा की है कि वे 2028 में पुनर्निर्वाचन नहीं लड़ेंगे। Reuters और अन्य प्रकाशन लिखते हैं कि जब डेमोक्रेट्स मजबूत स्थिति में हैं, तब वे दौड़ से हटेंगे और शेष कार्यकाल का उपयोग पार्टी की आर्थिक पहलों को आगे बढ़ाने के लिए करना चाहते हैं। यह फैसला अमेरिकी डेमोक्रेटिक पार्टी के भीतर समीकरण बदलता है और उत्तराधिकारी का प्रश्न खोलता है।",
+      "picture": "चित्र में सीनेट का हथौड़ा एक ऐसे मशाल के पास रखा है जिसे हाथों-हाथ आगे बढ़ाया जा रहा है, मेज़ों की एक कतार के ऊपर। यह पीढ़ी परिवर्तन और कांग्रेस में नेतृत्व हस्तांतरण का प्रतीक है।",
+      "mentions": 40,
+      "significance": 78,
+      "velocity": 62,
+      "domain_count": 45,
+      "articles": [
+        {
+          "title": "Week 13 Fantasy Football Takeaways: Carnell Tate goes off, Shedeur Sanders weathers storm and Kedon Slovis rises in Arizona - Yahoo Sports",
+          "domain": "sports.yahoo.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNN0s3ZHVtaktVR0RNTE5MMENlbVJhOTQyZ0ltV242bmxRUkdZUDZoUFA1T0JsT2gtNXVYMTZTT0RqbElpbWpPdm8wQmptcDdwVkIwZkFjcENQVjJObWdHVFJndWRQY1RKam1tTktOcUxLV1cyTW1XZndFc3pfZWkzYzRVUnkyQlhQLUwtend3c0RGV0pqWEZoQklzMWZpSXM5ZGFTLVNBNWVOUFl5eW9VZHk1MldNT1BzQ1pYQkV5NF9ES1pTb0VVSFZQbmdWQzM3MWZYQ1Fzeko2VXpaN1dqWGRlbHl3WFZ2a0NuWkZiR0p4UEVJbmlKeVNkSDQ3Vml6d3pPaW0tNkM?oc=5",
+          "published": "2026-12-07T05:05:00+00:00"
+        },
+        {
+          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
+          "published": "2026-12-07T05:01:05+00:00"
+        },
+        {
+          "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5",
+          "published": "2026-12-07T05:01:00+00:00"
+        },
+        {
+          "title": "IN THE NEWS | The Philippine Navy conducted its first recognized Philippine Mine Laying Operations Exercise from December 1-3, 2026, aboard BRP Waray in support of Exercise PAGBUBUKLOD in Subic, Zamba",
+          "domain": "facebook.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU3A5SXlkVTRCMXIyRWhrd2dyNUFmUkk1LXNoaU0wcGRSaUo2Nm95emlFTnZ6UTBfNldoejhKUmRwZ2YwU2h0d0pSSzNNZGpWNDgtNmc3VHY0Q0p0VTg3MTNrMFROZFhyNGJBMGtYOWI0RlZsSmY4TzVaMmZBVkRPNmUzREJFVUltbi1ZZHNZUkFxRmQtV2RHdThLbUdMN3FBMXhFOFZvNEZfWTBnaHd6N1RQZ0V1c0NJLUVYTFRtTDRQM25IUzZYcElBMHJoa3RyNWMtemwwRUhJOFRE?oc=5",
+          "published": "2026-12-07T04:16:42+00:00"
+        },
+        {
+          "title": "Shut down this terror-backing UN agency NOW - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHlBdFgtLVFxbzlIVU9lV0ZSdDRVb3JRZlNmZGNxTmpCRlZMYi04aVZGNkxuMTJ0NVltUFZab0w1NVRfX2FVazdfSFVidkZ3b3VUcEhtVmxsYWVfVzBaMnY1R0xuWnZpYXkzbXZENUFIdHFmTFBBTWdiZ3dnd2FaTk04M0dCSEl3UGc?oc=5",
+          "published": "2026-12-07T03:31:00+00:00"
+        },
+        {
+          "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+          "published": "2026-12-07T02:47:48+00:00"
+        },
+        {
+          "title": "Le chef des démocrates au Sénat, Chuck Schumer, annonce qu’il « passera le flambeau » en 2028",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/le-chef-des-democrates-au-senat-chuck-schumer-annonce-qu-il-passera-le-flambeau-en-2028_6818959_3210.html",
+          "published": "2026-12-07T00:28:03+00:00"
+        },
+        {
+          "title": "Schumer says he will not seek reelection in 2028 - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZmdVSW1oUW5ia25KYko1SUNoaHVxUUxSc3Z6Mlk1N090ZmNCVXl6UXE5ZHN4TTJfcC1GRUY2eV9UUXR6QTktVERCMGI1VUt1a0kwemhYckIxcE5Benk0aTFUNGJQaTlUTHJ3Q1p6VHRGbWNNUWd2Rmx4cWdkQzhSMWJDV2F1VlVXZmNJTXdvdnB5d1plNG1iNnVmb0d0QQ?oc=5",
+          "published": "2026-12-06T22:50:00+00:00"
+        },
+        {
+          "title": "Schumer says he will not seek reelection in 2028 - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkE3dmR3ZjhmY1Z5ajBkOWxRbm9lYWFpN05YNkZ3MkxDZG1VMksyMzYtR2NPd0lTbTVlZWhrSFdXLTd6bVQ0S0tzdVptQjZ0ei0zQTZSZjlZX0czTUpmdjRVYmFNRHVnWWJhd09LWlJKZF93ODNvdTZVMTVqcFlJYUtnc3ctQdIBmgFBVV95cUxQSjBnZkpXZnFkeWM5TUtOVDI3NXROTnhmdjRCMHFrRGJUOHJQcjZCNWItbUE1R1AyXy1VbUZPYjRTSWtjYk9Ucl8zbEYyb1cwVTM0QnV1YzlGT1o4WW9xX25CejVYY2VWQlBwQVk2UjFpRUpRMEhaM1JwSlZPMHhRNWZuOUE1S1ZzMTJUOC1oYi0xSEVseExRMkVn?oc=5",
+          "published": "2026-12-06T22:50:00+00:00"
+        },
+        {
+          "title": "Schumer says he will not seek reelection in 2028 - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd3F1R280NzRHbF85Slh4NEFoSkxkMXVwVGtwb240eF82NlZORTJKOTJrTkIxS0M0LWdHdjdrSHVxTGJxRlc2RUZabHg5N1JNYW9BMUJ2eGJMMTN1b2N6RllheWVSNF9VRHJIZkNmRFBvUzlRRHpCUFZjWEdrd2JGREpWZXJ2b0U0eE1nbXprUE9aZFE?oc=5",
+          "published": "2026-12-06T22:50:00+00:00"
+        },
+        {
+          "title": "Schumer says he will not seek reelection in 2028 - WTOC",
+          "domain": "wtoc.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUjVHZzFkWldQTUk0T1p1UEdkNVE3VXF1UEM5bjRZZ0dvNF83MnBvZ0Y3VFlobklDNVVBSncxeXNXODA1WWRCWU5IeWotWVRGSzR0S1VUU0lFUy0tTUY2RnlNeDZxNDVhRUtLQjJMWThOMExydlFzdXhlUmRNY2lSU1B3X2FGUkp4R0syQw?oc=5",
+          "published": "2026-12-06T22:50:00+00:00"
+        },
+        {
+          "title": "Schumer says he will not seek reelection in 2028 - WSMV",
+          "domain": "wsmv.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXAxVzJRZnRkckVLWm1KNDEyWEdBVGttZUlGMENTNEduZUhzQ0tWSHp4WHRLZVhvdjBXbGVWYWJtV09yMXZiZ3BXWE9udEtRSVd4djMwMU9ucUJUNVdSZXV3NUpHMkRiOXc1N0Z0QllGZ2pCTDhPSjFZQmNqOTVBMDdZZlRibEF1cmtaMw?oc=5",
+          "published": "2026-12-06T22:50:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.229,
+        "y": 0.298,
+        "r": 0.156
+      }
+    },
+    "global-markets-and-prices": {
+      "kind": "major",
+      "title": "फेडरल रिज़र्व के फैसलों की उम्मीदों और बाज़ार की बेचैनी के बीच वॉल स्ट्रीट चौबीसों घंटे कारोबार की ओर बढ़ रही है",
+      "region": "अर्थव्यवस्था",
+      "summary": "वॉल स्ट्रीट लगभग चौबीसों घंटे कारोबार की ओर बढ़ रही है: Reuters अमेरिकी शेयरों में 23 घंटे के ट्रेडिंग सत्र की शुरुआत की रिपोर्ट करता है, जबकि FT और BBC इसे एशिया के निवेशकों के लिए बाजार को अधिक सुलभ बनाने की नई कोशिश बताते हैं। संकलन में फेडरल रिज़र्व के फैसलों को लेकर बेचैनी और ट्रंप के उस बयान का भी उल्लेख है जिसमें वे दावा करते हैं कि मुद्रास्फीति कथित तौर पर नहीं है और फेड को दरें घटानी चाहिए। अलग से AI शेयरों को लेकर सावधानी सहित अन्य बाज़ार विषय भी हैं।",
+      "picture": "बाजार के ग्राफ से जुड़ी हुई घड़ी, जिसमें से गियरों के बीच से कार्ड और सिक्के गिर रहे हैं। यह उस बाजार की छवि है जो अब सामान्य दिनचर्या में नहीं चलता और जो गति, अपेक्षाओं तथा वैश्विक पूँजी प्रवाह पर अधिक निर्भर है।",
+      "mentions": 36,
+      "significance": 90,
+      "velocity": 56,
+      "domain_count": 39,
+      "articles": [
+        {
+          "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUsyNjlWc01OUW5faHNoR1dCNGJ6WmNGMjdxbXc3MXhsNmtEZ2J5WGJpUWo1Mi00bmM3cU02T0c2Yi1EblhoaGVsVi1OcDctNUVEVGt3enVBYU1FNk1KSG1GV0dBUG94SFdlYkZMcDJDUU1KRWFpVTB2akZPZ3h5T01yYmlRU3ZYWjR3cHF4TUFIZUVra0dxWjNjWHNUZEZXYm5OQnJ4Z2VMNU1QcE12VWN5T0Y?oc=5",
+          "published": "2026-12-07T06:51:34+00:00"
+        },
+        {
+          "title": "Politico: саммит ЕС в декабре может завершиться без соглашения по бюджету",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28390475",
+          "published": "2026-12-07T06:43:19+00:00"
+        },
+        {
+          "title": "Wall Street begins 23-hour trading",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+          "published": "2026-12-07T06:38:20+00:00"
+        },
+        {
+          "title": "UN appeals for €34 billion for humanitarian aid in 2027, up €3 billion from 2026",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026",
+          "published": "2026-12-07T06:23:10+00:00"
+        },
+        {
+          "title": "US stocks begin 23-hour trading in new era for Wall Street - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+          "published": "2026-12-07T06:19:59+00:00"
+        },
+        {
+          "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY09tRXRCdnBjLWZjMDdqQ1Z2QWE4YkJ0aTNrc0dROGVjYUU3TUd6V0tNbUpyV1RVU1lkMEZMMlhXbjNZZGs5MVZTS09POXRTMDBjUzFSNlUxQkJqRVhyUGZOVDdSbFVTdTdEaGdvTU1DVmpOX2YwZW1heEgwRkZYUHdZb3R1U2thRExTWXhudGExWF9WSHg2TGR0cnBYMGRUVFhiVkxrbTFtcUt2QmFLRVpqOWY?oc=5",
+          "published": "2026-12-07T06:14:35+00:00"
+        },
+        {
+          "title": "China proposes tougher regulation against insider trading - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHT3BvTHd5VEJieV9nNkphREpFRVNfSk5oTG1tZE93Z3BhX1JfVl9iVlk3UWRyeERqZUZnbWZaMnNMb3VYUnlELWtQOTB3T0lQcld4ZDk3bGpQVnFyQ3RmYjM0UGV4TWZUNnZVLTBhUUNqYVFFM3lfb0Jlb0ZnUQ?oc=5",
+          "published": "2026-12-07T06:03:52+00:00"
+        },
+        {
+          "title": "LSU, Northwestern State use matchup to promote game’s growth - WSMV",
+          "domain": "wsmv.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVQ0Y0xmNS1Vbm13LTlvTVA2WWpUMURtVU12NzFuM2I0b09kb2dmMnhqd3BNYTkxWThsYXlhWVRqUFM5SndSb2xHVkZIMnB4Y1hKMG1kdUVTT052eGgwdjF2UUxvRGxUZjBGVXhHbGgzaDVTTm9HWHlneFBZSHRpaVB0cXppTmpUVFhjVEZjbGpvVHFFRXplTFRn?oc=5",
+          "published": "2026-12-07T05:35:00+00:00"
+        },
+        {
+          "title": "Los gigantes del mercado de armas disparan sus ingresos en plena escalada bélica",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html",
+          "published": "2026-12-07T04:45:01+00:00"
+        },
+        {
+          "title": "A New York, Wall Street va fonctionner 23 heures sur 24 pour séduire les investisseurs étrangers et concurrencer les Bourses asiatiques",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
+          "published": "2026-12-07T04:30:21+00:00"
+        },
+        {
+          "title": "Ohio Lottery Pick 3 Midday, Pick 3 Evening winning numbers for Dec. 6, 2026 - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjhRR29RakI4MlBDWjRTaWZkUU9BODhYeW9MdmNyV0VtOE9BUFJwU1JTSk8weXZXQTQ0ZHVkVzBHZ0wzQjJkU3Q5U1NaQ1ZPaTZnQUVnQUwzd0N4YnBxRlhoLUYycS0zTWw0eXE2MTJiWWpTVDNYam9EX2dVTG9oUGY0WHVYQUJ6QjdFRVcwSXdTOHI2UWxJWUpNS1hJOE5jWUF1clg2ZkEwUVBJWFN0Vg?oc=5",
+          "published": "2026-12-07T04:30:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVEkyRDZ1cXpka1gteUFXYjlub0d5OEszaGxsLWU4U2JabGZ0blVJRG9YdExIUXh3UnVBZ2d5X0JBV1duaVNLODcyTDZwZXEwd0g1Q2dRUUVfSTRNQXlkUnl3eEtGblByY1I0UzFLTjVDTUR5aXVEdFRESFdyNmp5SlhlTHViUW04Z2tKZXhMeV9vLTltQUY4bW1CVUtvaU9CdWNtTXl2QnZFRFdFVnpLaHVFNmFkR0VjZ2p2ZFJfUS1DQ2ZScTJjbXJEdmZtaVg1V2x3NTZ1bGhNMHppRXNnWWhycDdqcF9hc25OdlpBS2lmSjBkcDVjYkxR?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.604,
+        "y": 0.417,
+        "r": 0.156
+      }
+    },
+    "ai-cyber-security-crackdown": {
+      "kind": "major",
+      "title": "साइबर हमले और एआई से जुड़ी चिंताएँ कारोबार, शेयर बाजार और क्रिप्टो बाजार को चोट पहुँचा रही हैं",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "साइबर हमले एशियाई कारोबार पर चोट जारी रखे हुए हैं: Reuters और AP ने हैकिंग के बाद LG Energy Solution के वैश्विक उत्पादन के निलंबन की सूचना दी है, जबकि SCMP और FT लिखते हैं कि हमले संचालन में बाधा डाल रहे हैं और जापान में IPO को पटरी से उतार रहे हैं। संकलन में यह भी है कि एशिया की कंपनियाँ एआई-सशक्त घुसपैठ को रोकने की कोशिश कर रही हैं, और टेक बिकवाली के बीच शेयरों में गिरावट आई है। प्रकाशनों का समग्र निष्कर्ष यह है कि साइबर हमले अब केवल आईटी को नहीं, बल्कि उद्योग और वित्तीय योजनाओं को भी प्रभावित कर रहे हैं।",
+      "picture": "माइक्रोचिपों से बना एक टूटा हुआ भंडार, जिसमें से सिक्के बिखर गए हैं, केबलें कट गई हैं और ताले बंद हैं। यह छवि दिखाती है कि साइबर हमले पैसे, उत्पादन और भरोसे, तीनों को भेदते हैं।",
+      "mentions": 30,
+      "significance": 88,
+      "velocity": 86,
+      "domain_count": 30,
+      "articles": [
+        {
+          "title": "(3rd LD) LG Energy Solution suspends global production after cyberattack",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261207004053320",
+          "published": "2026-12-07T06:55:13+00:00"
+        },
+        {
+          "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
+          "published": "2026-12-07T06:51:41+00:00"
+        },
+        {
+          "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
+          "published": "2026-12-07T06:32:18+00:00"
+        },
+        {
+          "title": "Cyber attack derails Japan’s biggest IPO this year",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1",
+          "published": "2026-12-07T05:41:37+00:00"
+        },
+        {
+          "title": "RDC : en arrière-plan de l’arrestation de 15 Français, le business florissant de la sécurité privée",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/rdc-en-arriere-plan-de-l-arrestation-de-15-francais-le-business-florissant-de-la-securite-privee_6819069_3212.html",
+          "published": "2026-12-07T05:00:13+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts factories worldwide after cyberattack - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnl2OVlLSEJyX1dsX3VDQ21TR21yWUJ1YktjR1NocE15Q3VNTWNNQ2RvaUdxTXJORkh5LVVka0xWTmktdERCWnI4bEZMZXkyRE1MSkRnVGlFekwwem44VUhzNzdzZnd2MjRURWxlRnZBd25RMXZLV09adTd2TG4xQkJJc1I2a0U?oc=5",
+          "published": "2026-12-07T04:58:59+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts factories worldwide after cyberattack - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHAtelFRR3R4a2hiWDlwWUxqdUJaWWtINFltZWpIMmJKcm9JQXZsRUJ2bTdfWmlhOFFPVmFXX01iUE5td2hWamhBNzI1aHJBQzU5dXZFMVNibTZXajEwaHlGdl9TLU9INUhsdGZIc1RfcFhoVUFndlVBVHNlWlByQjdzakZtRWc?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVEkyRDZ1cXpka1gteUFXYjlub0d5OEszaGxsLWU4U2JabGZ0blVJRG9YdExIUXh3UnVBZ2d5X0JBV1duaVNLODcyTDZwZXEwd0g1Q2dRUUVfSTRNQXlkUnl3eEtGblByY1I0UzFLTjVDTUR5aXVEdFRESFdyNmp5SlhlTHViUW04Z2tKZXhMeV9vLTltQUY4bW1CVUtvaU9CdWNtTXl2QnZFRFdFVnpLaHVFNmFkR0VjZ2p2ZFJfUS1DQ2ZScTJjbXJEdmZtaVg1V2x3NTZ1bGhNMHppRXNnWWhycDdqcF9hc25OdlpBS2lmSjBkcDVjYkxR?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNU5iWlFrV01nMmtLSWt0b3g2Vks0bGdZcDBqaHVNTWZzTU1TVTZfLXdmYWQ1X2QyUHpKSklsSlZoRlBmMVlFdGw2WDZfdThaSlNIbG1HWElCTi1hQkNDLUdvc0o0Tk9wRjNCa1Nsc1o3UE5LaWNTZE1uVWhTMmhnMkNsMTFkUGdRSGVwb0JhVWotLXZBZm9TRjE2cFEwN0hpY190RGwzNmEtZXUxZWl1WDFNUnRuUnBHOWtPa2hZYVJxaXc4T1h2ZXQtNHo3eTZ1SFNqWFhkZV9fZHpJenZoV3owMGFRRmR5N29WeXBzb19KUmlCVEdfNnN1OA?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        },
+        {
+          "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published": "2026-12-07T04:14:00+00:00"
+        },
+        {
+          "title": "Stocks drop as traders struggle to recover from latest tech-led losses - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHVSTEJWQXJyWFhKY3NoUmRBN2gzdlpUMUhzdlE0WVpYUTBuTkV1MlN0XzJxUHAwZFl2VkkyLThNNFA4LTk2cWkySkN0QUhpZ3pyakpYYzhjUm1STHU0RkZpQVMwdmZNOUFPSE16SVdyMy01S1dtWFVpcUR1elEyN19WbEtyelNYaFE?oc=5",
+          "published": "2026-12-07T04:02:25+00:00"
+        },
+        {
+          "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSjAzTXo3UHJGNFhlWHBDUDJGOWlZaTZzZEV6SVZoTzkzZ3h1WVJUdC1PZk5QNHpsTVQ4SzRFZlZHYkF6TUpzQTBrVWVuYUhKU3VELXUxNFN6dWZpYTZRUVloQmo5WVRKdFJab2xCcTEzaHJ1RkJZcWtyQjZfZHhGZXBRZ0JIeUdPaFF0dnpzOVVZbjBoUWxTbWt0WUxxSi1IME1oWlFWQWt6TW1iWkhQelk3Y2FkSnhMT1pjSVhGVW9EVE5uZlVwaXVWTnByNGp5TzVjd1o3NjkzN2ZQZFZNUFhqMEtaVVdqMHZycWtUVW1xTlE?oc=5",
+          "published": "2026-12-07T03:54:59+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.531,
+        "y": 0.446,
+        "r": 0.222
+      }
+    },
+    "israel-government-crisis": {
+      "kind": "major",
+      "title": "इज़राइली विपक्ष ने नया बहुमत जुटाया, जिससे नेतन्याहू को हटाने का खतरा बढ़ गया",
+      "region": "इज़राइल",
+      "summary": "गदी आइज़ेनकोट ने कहा है कि उन्होंने इज़राइल की नई सरकार बना ली है और इसकी सूचना राष्ट्रपति इत्स्हाक हर्ज़ोग को दी है, ऐसा Meduza से लेकर Reuters और AP तक की मीडिया रिपोर्टों में कहा गया है। उनके अनुसार नया बहुमत बिन्यामिन नेतन्याहू की सरकार को बदल सकता है, लेकिन इसे अभी भी नेसेट की मंजूरी चाहिए; कुछ प्रकाशन लिखते हैं कि आइज़ेनकोट के लिए शासन चलाने में अरब दलों का बाहरी समर्थन जरूरी हो सकता है। यह हाल के समय में इज़राइली राजनीति में सबसे उल्लेखनीय फेरबदल में से एक है।",
+      "picture": "मद्धम पड़ चुका मुकुट झूलों पर संतुलित है, एक तरफ नकाब पहने गठबंधन की आकृतियाँ हैं और दूसरी तरफ गिरता हुआ सिंहासन। यह नाज़ुक संसदीय बहुमत की छवि है, जो मौजूदा नेता को हटा सकता है।",
+      "mentions": 28,
+      "significance": 86,
+      "velocity": 75,
+      "domain_count": 27,
+      "articles": [
+        {
+          "title": "Гади Айзенкот объявил, что ему удалось сформировать новое правительство Израиля. Оно сменит кабинет министров Беньямина Нетаниягу",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/07/gadi-ayzenkot-ob-yavil-chto-emu-udalos-sformirovat-novoe-pravitelstvo-izrailya-ono-smenit-kabinet-ministrov-benyamina-netaniyagu",
+          "published": "2026-12-07T06:44:59+00:00"
+        },
+        {
+          "title": "Eisenkot Says He Can Form Coalition to Topple Netanyahu",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/eisenkot-says-he-can-form-coalition-to-topple-netanyahu-video",
+          "published": "2026-12-07T05:51:42+00:00"
+        },
+        {
+          "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
+          "published": "2026-12-07T05:04:59+00:00"
+        },
+        {
+          "title": "Gadi Eisenkot says he’s formed a new Israeli government",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542?syn-25a6b1a6=1",
+          "published": "2026-12-07T05:00:00+00:00"
+        },
+        {
+          "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3BRMTRCMHBMRTBHQWthN01ubEdiaV9FT2N4ZVFCR2JLQXVWX3VKNEROS21Oa3dPaFJaM19ua2J3TzVLSGRWc3hhcU53bXIzLWhoUTJZU2hQaUlOXzNZUWZMdFBadUR2YnZadE54WTlRR1QyeEdmanhtbFpsdzNxV3UyZ3pxZnptc2o3MFV1UG9hX1ZEcS1EWEhDVFBSN2NrYnU1M3dJYkRjbkNSTmljbEdIOGtJcVlPaFMwYll3?oc=5",
+          "published": "2026-12-07T04:58:22+00:00"
+        },
+        {
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T04:25:00+00:00"
+        },
+        {
+          "title": "Israeli opposition leader says he has formed a new government",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
+          "published": "2026-12-07T03:26:56+00:00"
+        },
+        {
+          "title": "Eisenkot announces new Israeli govt, set to unseat Netanyahu",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu",
+          "published": "2026-12-07T02:57:11+00:00"
+        },
+        {
+          "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+          "published": "2026-12-07T00:25:00+00:00"
+        },
+        {
+          "title": "Eisenkot says he has reached deal to become Israel's next prime minister",
+          "domain": "news.sky.com",
+          "url": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
+          "published": "2026-12-07T00:05:00+00:00"
+        },
+        {
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "published": "2026-12-06T23:34:57+00:00"
+        },
+        {
+          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "published": "2026-12-06T23:04:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.787,
+        "y": 0.579,
+        "r": 0.221
+      }
+    },
+    "eu-cyberdefense-and-ai-regulation": {
+      "kind": "major",
+      "title": "यूरोप एआई, साइबर रक्षा और डिजिटल अवसंरचना के नियमों पर बहस कर रहा है",
+      "region": "यूरोप",
+      "summary": "इस संकलन में ठीक यूरोपीय एआई नियमों, साइबर रक्षा और डिजिटल अवसंरचना पर कोई एकीकृत खबर नहीं है। सामग्री में, विशेष रूप से, Reuters की यह खबर है कि अमेरिका में NSA एआई-उन्मुख क्रिप्टोग्राफी पर प्रतिबंधों पर विचार कर रहा है, और The Guardian का हिल्सबरो कानून में संशोधन को लेकर विवाद पर लेख भी है। ये एक अलग यूरोपीय कहानी नहीं बनाते, इसलिए इस घटना के लिए संकलन में कोई सार्थक सारांश नहीं है।",
+      "picture": "चमकदार तारों का एक जाल ढाल, चाबी और न्याय की तराजू के बीच तना हुआ है। यह सुरक्षा, पहुँच और डिजिटल दुनिया के विनियमन को कैसे जोड़ा जाए, इस पर चल रहे विवाद की छवि है।",
+      "mentions": 25,
+      "significance": 63,
+      "velocity": 86,
+      "domain_count": 23,
+      "articles": [
+        {
+          "title": "China's young choirs find harmony in cultural heritage - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzBNZWpveFF3YXVEQ3ctdXp6blRWRkg1TmpSaWpTcDctNWgxVWFGYWFCVlQzcTZDVHF6ZDg1WGFOYVEtOEJzcFJXM243MUZhYkZOR3ZrRGZUVmMxNjJtRVVIOHhYcVpiS3RWd0RDZHRsZU9XdHpkTXpqUWc4eHRyd2dn?oc=5",
+          "published": "2026-12-07T06:51:44+00:00"
+        },
+        {
+          "title": "Kering buys into Willy Chavarria in selective emerging-brand bet - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXlKUWIyNGNUMzI3M1pqT09LUzN5ZERnWjkzMjl3Um5hcmRmVE56TEs3YTB3RXFfWDRhUk9pWkc2RjYyd3VRSTNiSzAyX3lNbHdsRE1NOGhSd2d1ZmY1dHJGbTJKYkJKbkh5VndVcHlQQ0gyTDFCelhBVUFWT0ZnS1J2ZkwtY2ZTU0tIdUM5LU8zalNNbkRwMmkwekVJSU0?oc=5",
+          "published": "2026-12-07T06:41:43+00:00"
+        },
+        {
+          "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/politics/2026/dec/07/row-hillsborough-law-amendment-lords-bill-final-stages",
+          "published": "2026-12-07T06:00:20+00:00"
+        },
+        {
+          "title": "Democrats extend olive branch to Europe after midterms victory",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1",
+          "published": "2026-12-07T06:00:05+00:00"
+        },
+        {
+          "title": "$10 Billion Healthcare Investment Firm RTW Expands to Abu Dhabi",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/-10-billion-healthcare-investment-firm-rtw-expands-to-abu-dhabi",
+          "published": "2026-12-07T06:00:00+00:00"
+        },
+        {
+          "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+          "published": "2026-12-07T05:57:09+00:00"
+        },
+        {
+          "title": "« L’interprétation permissive du droit international humanitaire est dangereuse » : la mise en garde de Mirjana Spoljaric, présidente du Comité international de la Croix-Rouge",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/l-interpretation-permissive-du-droit-international-humanitaire-est-dangereuse-la-mise-en-garde-de-mirjana-spoljaric-presidente-du-comite-international-de-la-croix-rouge_6819075_3210.html",
+          "published": "2026-12-07T05:30:18+00:00"
+        },
+        {
+          "title": "UK Foreign Office supports new world map which shows true size of Africa - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFU3d2d5UmZGTFk5QU1Oc1otckNFSVlaMm9jbE1OVFNBci1Lb3UtQVlLR2F4WnlwcHJzUW1PN09YNVA5VmU4QXhqdE1kekF4SmJSTDlkTlhlMkhDYUdoLUFQLTRqYko5VGZub1dZaXhNQ1BUZkhvTmdyUlNmZ2xOOEFObVVBcDJNdDk3TTVwTGp0N25lemVLbXVua3Z6VE9ncE1RMWFCamlpeUx2ajc0?oc=5",
+          "published": "2026-12-07T05:29:00+00:00"
+        },
+        {
+          "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+          "published": "2026-12-07T05:01:07+00:00"
+        },
+        {
+          "title": "Ex-Merkel adviser on how to avoid an EU-China trade war",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war",
+          "published": "2026-12-07T02:35:49+00:00"
+        },
+        {
+          "title": "Wounded lawmaker's office warns Australians against misinformation - AFP Fact Check",
+          "domain": "factcheck.afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCS1loa3R4UjFoMVRLMUNIbUppb3FXOUlsWE93Nk8tblVVRGxZMFh6aHF0QXZJTDJOX0MzVmpWU3ZZdTBhYUlMNU5ybXhrZG5zbEVpYnFHUmY?oc=5",
+          "published": "2026-12-07T02:32:11+00:00"
+        },
+        {
+          "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions - SiliconANGLE",
+          "domain": "siliconangle.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclhoWk9VcjNscW5RdUJxRUI1UnRUTzVaNzJ1aldxYW9TcVBUMlQ4NEJyLXM3bTJTcUJlOFdwUkdRTy1XbWtBMFB0RXZObnU3Qkx0S25oX0M4OGNUTl9WTDk2eHN3VFp6LXRGRmg2Uzl4VTZRTElWazlhbUlWaEZPNmhhdHZvbmpDUXFPU2g5QVlhTmpjQzdLSThUZGFhYnVhUFd4d09mcllhQ0FyNllrUzU5cTJrS1FoT3hfWDRZbWd6VjA?oc=5",
+          "published": "2026-12-07T01:47:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.229,
+        "y": 0.56,
+        "r": 0.156
+      }
+    },
+    "gaza-hamas-chief-killed": {
+      "kind": "major",
+      "title": "इज़राइल ने ग़ाज़ा में हमास के सैन्य विंग के प्रमुख की हत्या की सूचना दी",
+      "region": "फिलिस्तीन",
+      "summary": "Reuters ने बताया है कि इज़राइली सेना ने ग़ाज़ा पर एक हमले में हमास के सशस्त्र विंग के प्रमुख को मार गिराया। संकलन में इसे एक महत्वपूर्ण सैन्य घटना के रूप में प्रस्तुत किया गया है, लेकिन भेजी गई सामग्री में हमले के पैमाने या उसके परिणामों के बारे में अन्य विवरण नहीं हैं।",
+      "picture": "एक जले हुए सुरंग प्रवेश द्वार के ऊपर टूटा भाला उठा है, पास में टूटा हुआ मुखौटा और राख से ढकी जैतून की शाखा है। यह सैन्य संरचना पर हमले और साथ ही शांति की उम्मीदों के टूटने का संकेत देता है।",
+      "mentions": 23,
+      "significance": 92,
+      "velocity": 80,
+      "domain_count": 21,
+      "articles": [
+        {
+          "title": "В Харьковской области бойцы \"Севера\" уничтожили 130 НРТК с грузами ВСУ",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/armiya-i-opk/28390251",
+          "published": "2026-12-07T05:06:19+00:00"
+        },
+        {
+          "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+          "published": "2026-12-07T05:01:16+00:00"
+        },
+        {
+          "title": "Morven Museum & Garden’s Festival of Trees - www.njfamily.com",
+          "domain": "njfamily.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3RJeWYtYUNxTUt0QVdvWl90SFRRNlpPa1c4Rm5YMUlfMWl4ckE5RXpPOTB1dURMQjhqaW5fSzI2al9CRjRDVVYzODhlMEJ5WFVaTzhsMkhvWmRDNHhxSmVHbHB0Sl9jd2I1ZTJmNXRDdkZVTzRWanFGdWZONUNiYzlDY2ZPOTNxOTlSWG9B?oc=5",
+          "published": "2026-12-07T04:30:44+00:00"
+        },
+        {
+          "title": "How much will food contribute to higher inflation in 2027?",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
+          "published": "2026-12-07T04:30:04+00:00"
+        },
+        {
+          "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published": "2026-12-07T04:14:00+00:00"
+        },
+        {
+          "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+          "published": "2026-12-07T04:02:28+00:00"
+        },
+        {
+          "title": "SAFB hosted annual tree lighting and holiday festival - News Channel 6 | Wichita Falls, TX",
+          "domain": "newschannel6now.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3BZSE5ueFVIZlZ6WlB2MTAweGw0RGlSSlJvWHktdXJjQ0RsbERROWxTTDNiX05ZZmVVRHNnSWxsdUludTViMXRRb2N3ZHpoOW5mbFVWQWRRcHcxU2M4UnV1Z015eHhhcno3NG1QUnk2aTZVcjUtaktDRjEyblIwZG9MMG1jT2ZGaXRrZzY4eFhUQWRTVWp4dw?oc=5",
+          "published": "2026-12-07T02:37:00+00:00"
+        },
+        {
+          "title": "Caraïbes : une nouvelle frappe de l’armée américaine sur un bateau tue deux personnes, présentées comme des narcotrafiquants",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/caraibes-une-nouvelle-frappe-de-l-armee-americaine-sur-un-bateau-tue-deux-personnes-presentees-comme-des-narcotrafiquants_6818992_3210.html",
+          "published": "2026-12-07T02:23:39+00:00"
+        },
+        {
+          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+          "published": "2026-12-07T01:29:51+00:00"
+        },
+        {
+          "title": "Woods struggles again as Scheffler wins third Hero World Challenge - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONmp6R3RQd0Y1TVh0WFFhNjhfY3lUMHZlSnJiR0xwNjR2NXpXc2tjWW1yY2R6SzAzZ0tna3N4ZmhkV3cyQlNLRkx1Q2hSQXFnOXotQkdZMFFaNjF3Nnp3S01kSHVOZXo5N2hwcEg4X2FCV3J5dndUT1p1WWhnNktPYjJ6ZDA5OVgwTjZEUEM0TQ?oc=5",
+          "published": "2026-12-06T22:03:06+00:00"
+        },
+        {
+          "title": "Fulham twice come from behind to draw with Everton",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T20:00:15+00:00"
+        },
+        {
+          "title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound - Pitchfork",
+          "domain": "pitchfork.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalNSRldUeXMtbDR3c0RicU1sUnRlTVBZSTJjU2xpcS1MTWxDNFFYWnZxMnNpWWl1RmpEZDROUDk5NU5IUENyNUxVY1hSeFlObTI1bW5ySGQzYWh5S1EzQTRsN29ja21uU0Q4SE5LNkRVZERhbEJ4THlORjEtVnd0cmpfWjZCb1Y3dE1WV1hfck1EYVpv?oc=5",
+          "published": "2026-12-06T18:17:33+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.521,
+        "y": 0.56,
+        "r": 0.156
+      }
+    },
+    "nvidia-ai-probe": {
+      "kind": "major",
+      "title": "एनविडिया और चीन से उसके संबंधों की जाँच ने व्हाइट हाउस, कांग्रेस और एआई उद्योग के बीच टकराव बढ़ा दिया है",
+      "region": "अमेरिका",
+      "summary": "एनविडिया को लेकर अमेरिका में जाँच और राजनीतिक विवाद जारी है: Reuters और अन्य प्रकाशन लिखते हैं कि कांग्रेस सदस्य और व्हाइट हाउस कंपनी के कदमों तथा अधिकारियों की निगरानी पर सवाल उठा रहे हैं। बताया गया है कि अधिकारियों को हुआंग या एनविडिया द्वारा कानूनों के उल्लंघन का कोई प्रमाण नहीं मिला, लेकिन जाँच को और गहराई से जारी रखा जा रहा है। संकलन में यह प्रशासन, कांग्रेस और एआई उद्योग के बीच चीन से जुड़े मुद्दे पर टकराव जैसा दिखता है।",
+      "picture": "एक आवर्धक काँच चमकते चिप पर टिका है, पास में न्याय की तराजू और उलझी हुई निर्यात केबलें हैं। यह एक ऐसे तकनीकी दिग्गज की जाँच की छवि है जो राजनीति, व्यापार और विदेशी वाणिज्य के केंद्र में आ गया है।",
+      "mentions": 23,
+      "significance": 82,
+      "velocity": 76,
+      "domain_count": 21,
+      "articles": [
+        {
+          "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWjJJQ09qeDlrbXpyNWwtYVk3bkZaU0FMaldPbDgxRzBRVlZsLWw2QUR4MGUzSVNBeFZKd1lLMUh2dXRzTnY0dmtHR3luLVNRMk1GaGdlTUE1U1B4N1pnWHNIZHlYVW1nQ25UY29mY0xjd0ZDVlA4RGJENU1tdU1QTVdDeXlEN1l0VFFpMEFtUXRRdFI4aVI2Y0RkQVlpTkxzMUZ5RFZXZnJzaWg4d1MtRTN6aU1sX09pRWFCREt5dmYtUERpTF9PbHdvR0ZzbDhXa0oweGNVQWwwamNs?oc=5",
+          "published": "2026-12-07T06:17:09+00:00"
+        },
+        {
+          "title": "Thomas Begay, one of the last two surviving Navajo Code Talkers from WWII has died - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmk5RzF5eGpiRGp6RnBLVWRhRWhEUGQ2VmZ4ejlDQ3dVTVFxZXdBQW1lR3puOENDbS1ZUnFkWVZBOHlBUEVmODhpT0lQZ0dlby1LUEFDeGxwOUM0Z3oyQ2lqM3duZ010dWxIdndmWUhCekVJVmltcXlYQnBVaVFlalVobENYZw?oc=5",
+          "published": "2026-12-07T05:10:00+00:00"
+        },
+        {
+          "title": "RDC : en arrière-plan de l’arrestation de 15 Français, le business florissant de la sécurité privée",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/rdc-en-arriere-plan-de-l-arrestation-de-15-francais-le-business-florissant-de-la-securite-privee_6819069_3212.html",
+          "published": "2026-12-07T05:00:13+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts factories worldwide after cyberattack - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHAtelFRR3R4a2hiWDlwWUxqdUJaWWtINFltZWpIMmJKcm9JQXZsRUJ2bTdfWmlhOFFPVmFXX01iUE5td2hWamhBNzI1aHJBQzU5dXZFMVNibTZXajEwaHlGdl9TLU9INUhsdGZIc1RfcFhoVUFndlVBVHNlWlByQjdzakZtRWc?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNU5iWlFrV01nMmtLSWt0b3g2Vks0bGdZcDBqaHVNTWZzTU1TVTZfLXdmYWQ1X2QyUHpKSklsSlZoRlBmMVlFdGw2WDZfdThaSlNIbG1HWElCTi1hQkNDLUdvc0o0Tk9wRjNCa1Nsc1o3UE5LaWNTZE1uVWhTMmhnMkNsMTFkUGdRSGVwb0JhVWotLXZBZm9TRjE2cFEwN0hpY190RGwzNmEtZXUxZWl1WDFNUnRuUnBHOWtPa2hZYVJxaXc4T1h2ZXQtNHo3eTZ1SFNqWFhkZV9fZHpJenZoV3owMGFRRmR5N29WeXBzb19KUmlCVEdfNnN1OA?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        },
+        {
+          "title": "Hugging Face CEO calls Jensen Huang scandal ‘trial by headlines, not really based on facts’ - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekJRdDRKd2E4OUhkRTRHYnAwZFFKZS0xUUlZRFpvODJaMWMyeEcxeGNXUzlieHh0czFIblpLRzhya0JXMzhDZWp1YUMtcXdiWWI2NmdSQ2t0VWJoMXR3eUhhb1NJMDJmLUpaY0k0eVc2ZHc4RG92RG5qYnJ2YTNZWE8xWFBycW9XVURzMNIBkgFBVV95cUxNXzRXVzdLeFh6LUxmakRoYWRkVUZ2b0drS3hGaTF3bmRUcVdJQWtBc1pIUXpZVjlCdGx6VkFrdnFtV2xsSVpkWTNIZFFoNmlDUWdwNXNhX3B3TUo4a3U5b05vNm04Yi0tZ3RUcFYzb19iWTU4T0V4RnBzVUIzVld1dUgyTGtwT2VobkpKODhfeUxVQQ?oc=5",
+          "published": "2026-12-07T03:53:00+00:00"
+        },
+        {
+          "title": "ESET and StarHub launch phishing training for Singapore SMEs as 46% face AI-generated attacks - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTU12dUQtT0E3dG1oMDNCOS1oVkkwSk5WWlZDUjdTSkNxR0FTR050VnVpcEFBUi1RS1ZzLUdCal9KWmJIbFNjd3YteWEweEZpRk9IbDJOYUkwX1YyZS1ybDRWb1ZvbTZjSmZ5VXZrd0o1dTBxTmxES3U2NzBYRmUzVW5kRFJ1QjBsQTN1a3RtWVFEWFE1djNqSm1Ya0p6RVdPWUp4d2p0NHdKUkdPSllkNWtNcWIwR2hrUkxlMGQ5ek5jcEVW?oc=5",
+          "published": "2026-12-07T03:50:58+00:00"
+        },
+        {
+          "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - News Channel 3-12",
+          "domain": "keyt.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQalgzbjJXRFNUWkdBbno4STQyMm5tZHdfcTktbERneDhoRFdnX2N1enJkTWNGTFIwdEdGMnBNeUtBRTExclo4S0NfMjBGUDNBbC16dEZSeE5LSmR2amxzMkcwX3dfTXJSc05QRWV0dXZQVHE1U2VFT3p5MXQzT1M2SmpZemwyTWxEOWZ3cjhwS29vMnJYcExEMTMtR2xkSnhEUTB2TTJaQldWUTFiNXRUSGFKcFREMXpyRlFCVVcxUGZvRGlOVFFFaVlIOVBGekZ5RGp6d3JsVzNSbTBjNEtRZGNHVGgyc29DSjlBYWwxU1VwcUprRzUxRVNWU3Q?oc=5",
+          "published": "2026-12-07T02:06:57+00:00"
+        },
+        {
+          "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions - SiliconANGLE",
+          "domain": "siliconangle.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclhoWk9VcjNscW5RdUJxRUI1UnRUTzVaNzJ1aldxYW9TcVBUMlQ4NEJyLXM3bTJTcUJlOFdwUkdRTy1XbWtBMFB0RXZObnU3Qkx0S25oX0M4OGNUTl9WTDk2eHN3VFp6LXRGRmg2Uzl4VTZRTElWazlhbUlWaEZPNmhhdHZvbmpDUXFPU2g5QVlhTmpjQzdLSThUZGFhYnVhUFd4d09mcllhQ0FyNllrUzU5cTJrS1FoT3hfWDRZbWd6VjA?oc=5",
+          "published": "2026-12-07T01:47:00+00:00"
+        },
+        {
+          "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQkhydnc1c3c2OHU3TTd4YTFIeVB0WENpa255RWpUN1lZQXpDb2g5YTRlckVwNFBnTFV5Z05peU9VanJNdlFOeDd6WUZWNjhBQWxtXzN3NEJKTy1JNTVIVEdOQ3hKbVN5d2hBWWlIQ2xQNTdvMkZna1ZiYU1JLV9XeUxadnIwMGlTbldReGV5SFBqbVYwRkEtNUI2XzNVcEdsdHdhTVQ1RDZjMEtaTDFmRG9mbExvYnFSWkdwMDdjdHBOSXZGcTdZWE9mOUVCaFRFZ2pGYndELWtUY0dQOGctbFh2UmVRT2dwLU1ObERmQVBpZw?oc=5",
+          "published": "2026-12-06T22:37:06+00:00"
+        },
+        {
+          "title": "‘This is only the beginning’: Incoming House Foreign Affairs Committee chair vows to continue Nvidia probe - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3I5dWFLanUzZnpfMmY0SmNiUzNvMTdneGFYNGhmWjdkQ05WVlFkNVdKb0RXaU9nOUVQeU8wRV9keVJLLUxEWVRlcjlIZVJ4dWlkVkY3U0xfZDVLVVdBeTM5NUU2WlYyOWxsNmJ4dVdzRXNnSUcwa3FNT1NfTmIwNGdsN2pWSHRyQS13Ti13N3MtT1AzVkVLbElvQmpqU2F6bUN6dFoyVWlPNlVnTVHSAbMBQVVfeXFMUGxQTUM4NTlSbTUyTnkwdU94ek1HV3B0NEpjZ0FyU1l4WHlSNXh5MDhyWFVIVGh4NVU2UzhoRVk0RzBZYjRDWEw5Y3hLTW8zVUhJQ0kyQXFBcXl6ZlpDSXExb2FyQlREY1AzT3puYm9xWS0zOHhBN0xzeW51eXdFdmxhbzY2cklIeTNyY2ZCNFF6QnVUcGdSaFBVMzVVZnhUMUREd2l3QkNUeG1CM2syQjhqdjA?oc=5",
+          "published": "2026-12-06T22:17:07+00:00"
+        },
+        {
+          "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNmpUQWZSQ3NuT1lZa3lqbUNld1YwWjNLOEhFSHlhbEwyM0hhMmV5SU1VX1lPd0FiaDB6V0d2enFUTGNCcHlBajBNT091a1hnZ3dsd3pjd3VPbjFWWEFCZ0kxQmFva3dzWmpEbXZCODJIQXp3cFQwQlREVDVZcG1uQjhOMjdXbzgwM3NuOUk1OUJMSTRFMjBRYkl2YmlSTkQ3RDB1RWI4dHZtS185bWhLM2hYdFFWR3pTMlZxYVJReXVHR0NyRlV5YzFJOEFoenlLQmNOT3NPR3QzVGlFZkdtV3AyZWlXdHhubTFrMHcwT0RlVDFkOWdhY2psS0hRam9lT3RfZy1Kc2R2TnFyWTJZ?oc=5",
+          "published": "2026-12-06T22:15:11+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.396,
+        "y": 0.417,
+        "r": 0.156
+      }
+    },
+    "gambia-third-term-barrow": {
+      "kind": "major",
+      "title": "अदामा बैरो ने तीसरे कार्यकाल पर विवाद के बावजूद गाम्बिया में सत्ता बनाए रखी",
+      "region": "अफ्रीका",
+      "summary": "अदामा बैरो ने विवादित राष्ट्रपति चुनाव जीतकर और तीसरा कार्यकाल हासिल करके गाम्बिया में सत्ता बनाए रखी। Reuters, BBC और अन्य प्रकाशन लिखते हैं कि रुकी हुई सुधार प्रक्रिया और आर्थिक कठिनाइयों से असंतोष के बावजूद उन्होंने अपने प्रतिद्वंद्वियों को हरा दिया। यह फैसला उनके आगे के शासन को पुख्ता करता है और लोकतांत्रिक बदलावों पर सवाल खुले छोड़ देता है।",
+      "picture": "मतपेटी तराजू पर रखी है, पास में तीन मोमबत्तियों की लौ और मुड़े हुए जनादेश का स्क्रॉल है। यह विवादित तीसरे कार्यकाल और सत्ता के नाज़ुक संतुलन की छवि है।",
+      "mentions": 22,
+      "significance": 60,
+      "velocity": 60,
+      "domain_count": 19,
+      "articles": [
+        {
+          "title": "RDC : en arrière-plan de l’arrestation de 15 Français, le business florissant de la sécurité privée",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/rdc-en-arriere-plan-de-l-arrestation-de-15-francais-le-business-florissant-de-la-securite-privee_6819069_3212.html",
+          "published": "2026-12-07T05:00:13+00:00"
+        },
+        {
+          "title": "Pilot who dropped leaflets over Cuba missing after crash: US media - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzdmRDBkTHFYX3RjQ1ktM1RWcDEtM1Q5cDdDdXltV3Ixa1FUQmxfMG1nQnR4QUZ1Y0FadGJkOFIzLWRqS2VaaHpKTUdVdGU5Z24wbHNndThBY0tKVXlGczZhTVdySXlpaDRSUVE5U3k1aFV5bV9Lb3JGWU5VZnAyUlZDV3FPc2xjSmRJNW1PTnB5Zw?oc=5",
+          "published": "2026-12-07T03:06:15+00:00"
+        },
+        {
+          "title": "EAGLES SQUAD SHOW: THE DEBACLE IN THE DESERT EAGLES VS CARDINALS. Harry Mayes, Jason Myrtetus and Louis DiBiase try and comprehend an absolute debacle - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOV3kwOF9mWmFvNVV0cHJodks2eGFKV0ozWXRYSDRJV0RKQXhNYXVPQjBwbDVnYzJLdDc5dTA2ZWNXdHRTbF9jbDVoX19XS2ZBWGtyeVc1UndHQlV5bnZBSFFOV3JhVlRBNXNlNzY5SXpiX2JVdFcySnRKSnFaS2VSM0hYYzNWcmxpQ1poSER3a2MtbG91MURMUkFRVkRjWmh0RDdIWWhjNXJtOGRubVlvZmpmQmx4cHZlQ2lYUGZjWmlJa2ZhMmRHLTVZR3BlaVdGRWk5bDNXWjgzUFM4blVnTS1Bc3p5WmFwZ2RzRl8zdlBRREllOW5xdllwRVZCSElmUWpjZ3dwVGZLWERvd21WaEF4TEF3WjJuVjRrc2NYdllab0JfNFNIb1BtX25zaTVCeHFXQjFRVkdjdG10UTJyZ2NPR2c?oc=5",
+          "published": "2026-12-07T03:03:00+00:00"
+        },
+        {
+          "title": "Gambia’s president clinches controversial third term",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/world/africa/article/3377054/gambias-president-clinches-controversial-third-term",
+          "published": "2026-12-07T02:01:27+00:00"
+        },
+        {
+          "title": "President Adama Barrow secures controversial third term in Gambia’s election - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0ZYcHlpaDFOaWFhQ1dRTWdDaGtrZkg1bVl2cE56SVpwcWxZSzlxRlU5dE03eElzcEhJQmRVYWJRUzUtekpaNC1JSHQ3Zld3VWgzTkxJZVhsQ3RpVXQ3V2Zzd0YySkRhcFNaNjMwQXluYzdaZDBIYTA1V3ZhYjcxcXRLb2gxQVhjNF9oRGE3Y054c0VWTW1IcXNfSWhtZEVwM3VVLXVVVmxlV2FBZkRiWHlR?oc=5",
+          "published": "2026-12-07T00:40:11+00:00"
+        },
+        {
+          "title": "Gambian President Adama Barrow secures third term - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNTFMbzZyWVUxNDBWUWZienY0T2J5bnFSV25uYTBjZXM2d2lIOTVHR0UwVHdqREtyRkM0WXMwVDJtODhhb1ptQVNnOW9rS0g5TjRRNldlMTZWbXdSbVhpbkpJZU1EeGE1bFF4R0tBUWEydmZzX2pVMFVDVVpCQ0xrN2U0RkdHd0NKbkNSdNIBkgFBVV95cUxNZG1IZUM4cTdDNHdDTHZKb0xBaUg2dzV4NnN5a0RYdDhhajJlTkRFVVQ5c3NlSHlDYmlsdmZ0VlNjLUxXdkJVbW5yaFJaNjZuWUE5UUFBbGRTUDViYnFQZWFDaFRvcU5vQ0dMdVQ1enRvMXFtaU51eFpOUlNGcm1zT3R2SFFURnlwc2ZxMklpa3VIdw?oc=5",
+          "published": "2026-12-06T23:14:59+00:00"
+        },
+        {
+          "title": "Oh, baby! After seeing his second daughter’s birth, Brock Purdy stars for the 49ers - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3dYekhRNXNRc1FHMGJjSmgxdk1KTkVRcnFpR2FVVy1Gcl9aWnhuV3BJNGxnWUNoZ1N1eVV4RlFjWXRfQk1LU2NldFN5OWdFM0I4SkxlUEI2endGcnIzbmdjUGdmNDd3cXZ5d21LVlg2ZVFqNEFsNWNYWmxqeUdlUmhnNThzYzI3clFJc2t6RnRXSHlWSkRGMA?oc=5",
+          "published": "2026-12-06T23:13:00+00:00"
+        },
+        {
+          "title": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+          "published": "2026-12-06T23:10:09+00:00"
+        },
+        {
+          "title": "President Adama Barrow secures controversial third term in Gambia’s election - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFNCNVFzam5KMHRQTmd4Q2lVYWVwMlIxMlZYaWlSa0dxRGlQLTFpdEVlVzRobzlncGlLQUF5Mm5xdWpZZkhGVEdPYzV1SW03YWx1YnA2TUdOWXNQSWY4b0VIQ0N1Y09BWGNmcDlpMUxfRlZoQUV6VnNUWjQ4dnVEM0JfSTJyTUJSWWFCelQ5VVFHTHV4M29URk1TbVlRV1dSU2FOeXBVSmdtNHhXWk9FUUJmNno?oc=5",
+          "published": "2026-12-06T22:05:07+00:00"
+        },
+        {
+          "title": "President Adama Barrow secures controversial third term in Gambia’s election - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb255czlJbkZMdGs5c1RSM01XOFo3U0FOeklPUWJrclVjSE9uNFpneXZsYWFYbkJqYS1NckZMVm9LNEVnR0NVYUNobVI0VWVFWnk0Z0J4N3BaQUtYR3llR2wtcV9MVUxFQ0VzOE0xZGV2MWRVZjhXOXMyM3lZTlJ4VDdLcEpxY3EzSnl3bXJpeXY1MUhhem9EVVNlS3psREFTUjNrNEQ0SlFEZEFTekdOYTJOcEFHblI3eURJcHc4d9IBxAFBVV95cUxNdV9UUTBVa3UyNTREMHdMalFIcnlHTWF3TTNXdkJhQmFwSm4zWFppMTV4dTM0eXN5TG84RnZYdHhTYUNFVGtlT2hOcU5LV21DSjB6dUVYNVFjZHRIaDRnQlVoV0hxd2xuakZXd2doRjV6Z1l0NUl6djMzckJYVEdRRi1vUWVITnhCc2hRTGJwZDk5NndmV2ZaWHhpcjFicHY1ZzJlSjcxR2Qzc0l6SVpmQjJqTE9zYmZfMlY4UWkzbWlzZVZV?oc=5",
+          "published": "2026-12-06T21:47:00+00:00"
+        },
+        {
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "published": "2026-12-06T21:15:58+00:00"
+        },
+        {
+          "title": "Gambian president wins third term in tight election",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T18:53:33+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.714,
+        "r": 0.151
+      }
+    },
+    "nigeria-massacres": {
+      "kind": "major",
+      "title": "नाइजीरिया में नए सामूहिक हत्याकांड क्षेत्र को और अधिक अस्थिरता की ओर धकेल रहे हैं",
+      "region": "अफ्रीका",
+      "summary": "मध्य और उत्तर-मध्य नाइजीरिया में सशस्त्र हमलों के पीड़ितों की संख्या बढ़ती जा रही है: Al Jazeera के अनुसार मृतकों की संख्या 98 तक पहुँची है, Reuters और AP ने पहले कम से कम 72–80 लोगों के मारे जाने की खबर दी थी, जबकि BBC ने ध्वस्त घरों और लोगों के पलायन का उल्लेख किया था। प्रकाशनों के अनुसार हमले प्लेटो राज्य की कई गाँवों में एक साथ हुए और कम से कम 11 बस्तियों को प्रभावित किया। इसके बीच Amnesty International ने अधिकारियों से सुरक्षा सुनिश्चित करने और दोषियों को जवाबदेह बनाने की अपील की है।",
+      "picture": "एक गाँव को टूटे हुए ढोल और धुएँ की अंगूठी के नीचे दिखाया गया है, चारों ओर पदचिह्न और उलट चुके कटोरे बिखरे हैं। यह सामूहिक हिंसा की छवि है जो समुदायों को उजाड़ देती है और लोगों को भागने पर मजबूर करती है।",
+      "mentions": 19,
+      "significance": 83,
+      "velocity": 56,
+      "domain_count": 16,
+      "articles": [
+        {
+          "title": "Death toll in central Nigeria village attacks rises to 98",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+          "published": "2026-12-07T03:04:49+00:00"
+        },
+        {
+          "title": "\"Jesse Watters Primetime\" Episode dated 10 December 2026 (TV Episode 2026) - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11eldxQXFENFpQX2xFQmdNXzlYR1ltTnNQRTRwWlEteW8yQ0V5MmVQY3lLUUtNRUtIYVBESEQxWC0xOHFjeVYzclZ5aUtubGhtMWxfNnpWNjZlYms?oc=5",
+          "published": "2026-12-07T00:50:44+00:00"
+        },
+        {
+          "title": "Unas 80 personas son asesinadas en el centro de Nigeria por el conflicto entre agricultores y pastores",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-06/decenas-de-personas-son-asesinadas-en-el-centro-de-nigeria-por-el-conflicto-entre-agricultores-y-pastores.html",
+          "published": "2026-12-06T19:14:19+00:00"
+        },
+        {
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMl9yYWhaSTZSbzkza1dlc3ZaTFNIa0VXM3FaTVdHUC1QSEs4bE1BdmNZem9BWFd0VHhBTWFNY2VfVVpCQlUtci1Bb2JTVW5CbklwZ3B6TXZpN1JGZThTT3NMd1lEWlFkbzVFWjdnWFV5SnZIWUxnUHFIZ2JVYUoxakZScjlqdmZvZ09YS19zZnczQTMwRC16RVVLRWRXWGtiQjZWQlMtS0Q5UU8wVGF3d09fMU1QdjRoMjRqdQ?oc=5",
+          "published": "2026-12-06T17:56:36+00:00"
+        },
+        {
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeV9XaExvajhWQV9yYkUycXFxQkdhaWNyRGdIZkF4ZXNacGhMZXJQeTJNQzY2ZzRBbmFpUHUzTkkyX2lWd3M0aHpQbUxSQ3hFLVI1WVZjN2tDdjAwS3lfM3NicEJLNHRNdnZsMm92SWRDS1BiMTEyYnF2Q2FaVnhNV3FBYU9GYTRfQWwtT0tnc1IzbDJpZENsaFZzMk5zMnU5VVBrT2pPS3FPTjIyakZ4Qm5QczNHanZnRUVDbVZyMW1NTnZ0QlHSAcsBQVVfeXFMTzhjRFg5N2FoalJlal90NnM0VU1yRzhleXN5UGNoXzdSMHduRWJwa1JkZnM4QVdqeFVJcWJiSjF2ZnZvUXVXcmFRMkVlS0NybHItNVFVdHoxYjZKMDIxaHZfdjhUdVdaZWtrZFNYUVhMbFRHV2ZhbzUxeXJaZWdWZktuUzFWZkRGTFpmTGtaZzFDeDZZSXRDUi02WW5lNjBrejBxTFdGdll0WFRweHpsWWRmMTh6S0N2TWdiXzVUZ09IVGVpNER1V1N5d3M?oc=5",
+          "published": "2026-12-06T17:51:11+00:00"
+        },
+        {
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+          "published": "2026-12-06T17:51:00+00:00"
+        },
+        {
+          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T17:18:08+00:00"
+        },
+        {
+          "title": "Nigeria Plateau attack death toll rises to 80, says local official",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/nigeria-plateau-attack-death-toll-rises-to-80-says-local-official/article71783888.ece",
+          "published": "2026-12-06T13:49:11+00:00"
+        },
+        {
+          "title": "This Day in History for Sunday, December 6 - WTOC",
+          "domain": "wtoc.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOakpLQnhLVlJ6WU1WYnRmZTdrRThPMzhVaTdkeXZSalNlbW5UOUo0SFNpVl9kdThjeFlEZ0lfODZFZFN5ZUJaQ1FOQWJON0lVemRhazJTcFh0MWZBbVBFdE8yQXdWRl9IN1p2elN6SVpHZEcwZFpYeGFOMkR3V3c2cWMtWndyWlBzOTg4RnlhYjZIUQ?oc=5",
+          "published": "2026-12-06T13:03:00+00:00"
+        },
+        {
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZldRVlJNejRyQ1UtLXYwZ1lXT05tVXc1SWd3TF90cHVJMWllY2E3UmQ2Rzh2Qnd3TW9xQURzenBoRDk0ZDE4QXpDcm5SckRwOE0wTnZ0R2U4TTVQWGprdno4WEplSUVTTnJxNXJUQzVjT1RCWGtrdmpwSVFyNkxNN2ZWeE9CbXFUVExZOC1oSE9NQ2lJRVhHRVVMcnFQdnhBUjJqbHFBMkJIeFZVYkZxUlFn0gG3AUFVX3lxTE5LUGRsT3ZUZXRKRnNGM0duR05RNi04SU1aZ1lCR21ZXzc1eEVRYmJZaU8yZjJ4TDFTRklMY040ZlRBTThyeW05OTJfTVZpYy1fb2dybzdvM0N0a1FuaEFCMUhnbFBRY09kdkZ4Qm9heEY1dGhERUpLcHBqTzlSTnZydlRRQlNRUDNZS0Q5ZzRGcWp4RkV5SG8yb3pGTjMxUVMtdHZCdjdrbnlPVEpLSjRxNDZod3dERQ?oc=5",
+          "published": "2026-12-06T12:56:36+00:00"
+        },
+        {
+          "title": "Death toll from attacks in central Nigeria rises to 80, local official says - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbU1Id3JPWC1uYkZIcE4yUjNCMkswN1BUUXRSX1VRckE1cUNmM25mSVM3c3MtOEkzWVR2S2tYbFBrejNpb3lEQlhNRFB4R3ZqOGkzTjVsT2NVRGFMN3hzSUNvc1M0ZUFWT2wwVkpuRS1Ka2I0Q1YxVl9scTRvS1BzT3JTelh2eUNJOEZROG1ocDdfMFFFZE5Ral9GODNyakFldi0yNmlMTWZqUG5pUE5vRDVwUnhLU0piRW5mby02QlhQQQ?oc=5",
+          "published": "2026-12-06T12:40:23+00:00"
+        },
+        {
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1ktUUJJaE1JYTJENlR0aEt4d25CRTdLblVoWmN4b0s5eGVBY25xQXRubE43bDFsUXo0ZDB3YUlYTDBuNzAzc0w2NkxsZEJ0OWNMNFQ1cE8tVWExR1Rfa08wYm04a3VYeTY5emFFclNDZjFHVldaWEpYQWM5cjJpc25JSkdJTGtSX3dlX3BmdHV5MkwyeTZtaC1VWjZWQ0hZQWh2TmtyU1pJWmhJclgwbWRBWldGOUZtdTVJQ0J0SndNaDA5SnRlVFRZZTVpX3lhb2Z0bzR30gHbAUFVX3lxTFB0aDVYbDhTdkZOTGhXTFZRQnVXZjFLaTJoUHk3QVRNeXlCSnQtN21mRWIwbWlFSFEyR0ZGN2dUNVpYRDhOTG55ZGNBalpWYzVmaHNQSWFxMUREdlk1VUVDcmNULTFGYXhXUnhEaktoRDdDZXlzVnhNWXpZRVZyRGwzaUlmNGE5elZDc1BuRkxXcG12U1JxUVo2ajJLWkNOZFBoY3VtMVVWN3VyRFV5QUFWR0VBVk1SeHYtdVlsNGJmeGE5Vm1TNzJ6OHBRY0VsNkd6YkVoejVGcUpycw?oc=5",
+          "published": "2026-12-06T11:48:22+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.125
+      }
+    },
+    "europe-far-right-alliance": {
+      "kind": "major",
+      "title": "यूरोप के दक्षिणपंथी और अति-दक्षिणपंथी मेलोनी, ले पेन और सहयोगियों के इर्द-गिर्द नया गठबंधन तलाश रहे हैं",
+      "region": "यूरोप",
+      "summary": "यूरोप में दक्षिणपंथी और अति-दक्षिणपंथी नेता जॉर्जिया मेलोनी और मरीन ले पेन के इर्द-गिर्द नए गठबंधन के रूप तलाश रहे हैं। Reuters, AP और स्पेनिश प्रकाशनों के अनुसार, ले पेन ने रोम में मेलोनी से मुलाकात की और एक व्यापक गठबंधन की बात की, जिसमें स्पेन भी शामिल हो सकता है। रिपोर्टों के मुताबिक, यह यूरोपीय संघ में प्रभावशाली ब्लॉक बनाने की कोशिश है।",
+      "picture": "तीन आपस में गुँथे धातु के मुखौटे एक दरकी हुई मानचित्र के ऊपर खड़े हैं, पास में लॉरेल की डालियाँ और झुका हुआ मंच है। यह राष्ट्रवादी ताकतों के गठबंधन का प्रतीक है, जो यूरोपीय राजनीति को नए सिरे से गढ़ने की कोशिश कर रही हैं।",
+      "mentions": 18,
+      "significance": 67,
+      "velocity": 56,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "How's the keyboard on the new Macbook PROLED? - MacRumors Forums",
+          "domain": "forums.macrumors.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWXlJalNRN1U0VjZob0pUYllqLTZrdTRyeWoyRnYzWDNXa0ZHR3laVVBYYVNVYmg2OGplMldRWHpiVnE2Ti04QU5BbmN5eFNRTWZzZXNJMnBXeHQzczJMYTI5RmxHTjZrb2VVZzdZaUhmcGF2WVVtMDlUQWtNUWh0VVVhcDlDLVRIaF9zaXRqOWktLVU?oc=5",
+          "published": "2026-12-07T03:45:07+00:00"
+        },
+        {
+          "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3ExOWJwLXNDZGNNSnoxUXBIMWxEZjVPMTctVU5FeFNJWld1dFdKSzNiNFNadkVVeFB4T2tIamdxZ0JHYWJyUWhEZUhuenFUcjd4WnJZei1OcmFDRFdlbVRXb1ZydGtXa3ozczNVbHd4VzRvYzFBR0MyZDdkOHpGbEpVUFJWQ2RjU1hudk9FMmZqMnZTN21iV0EzMjN3a040cms3MmRzeWhWYVhBd3BpWGtYNWRvY1FhZWNsVFpLLXFkYzJRcjRiNWJWNlA2dzhuaFViRkNWVDVJUQ?oc=5",
+          "published": "2026-12-07T03:36:23+00:00"
+        },
+        {
+          "title": "Houthis hit Saudi Arabia’s first skyscraper as Middle East tensions mount - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenZuMDZqa2RGZGFNRldNdXVZZmY0S1lTbXVJTlNTa2o3OUFCZ2JBRkV0dFV1Q0hEX3dPLURsZFp2bERjMkdQRURUVG84RTlzZnU2V1ItMzY5YWw1VXhvMTgybms1M2VTYktnbGJXY0RBc0VyQVRqSXpxeENtRVlSQTVvZlVKbUZGWklYZnNhZWlCSlVRMnZ5MFRGOVd0MkFwS2JoUDJsUTlnQmFzTEFOdUhtOA?oc=5",
+          "published": "2026-12-07T03:17:00+00:00"
+        },
+        {
+          "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain - KTVZ",
+          "domain": "ktvz.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWXcyTFVqY3I5LTBiYkRKNl8zb0NrRGJlUTF4akRLRThtN3JOd1g5WF80X1AxTUdxTHQzWTNlVzBxdVozQmtWTzdrSVdRZ1VRcjQ1X2JrZXhXek9SMEk0N0hDQTV2NDFGMWllNUY3SzVwOXlmczZhN2s1T2tXclRWejZYNGZyN1FhY29NZmVNbE9FZndRMFVOUklMaWpibkExQjRGNTlCV2hZNndPTWg1RDhmRjA3T19DTUUwVWtOTi1vVms2WWhnemdFQldReHpfZUVuTzFxM2Y4Y3ZOU09ydDhJa2RsX0FFcnFR?oc=5",
+          "published": "2026-12-07T01:18:45+00:00"
+        },
+        {
+          "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+          "published": "2026-12-06T22:00:06+00:00"
+        },
+        {
+          "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlczOHVQQW9rcXlRdVZlOEVNLU4tcUhyUUcyb01KWVRQRlFpb1FfMHlvRzRHVldsRnU2VFZ6bWxLNDJFX1N0aFZXc2ZiZlI3ZkdUQkt4elBxLW1HQ2YyeFRXNXI5M1E4ZC1qTzVYMUhxMHh0UE1MWTlaNVJ4ZXZzc05WdVhGVkJmYXZEQmR5N2tDMEN4LTc2bWxWc0VnYUxVWkxWRXZhRTZOVlNocnJJYXpsUUtFY050WEowOERDZ3kwcTg?oc=5",
+          "published": "2026-12-06T21:32:45+00:00"
+        },
+        {
+          "title": "Marine Le Pen plantea una alianza de Francia, Italia y España; busca \"gran reforma\" de la Unión Europea",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/marine-le-pen-plantea-una-alianza-de-francia-italia-y-espana-busca-gran-reforma-de-la-union-europea/",
+          "published": "2026-12-06T19:40:14+00:00"
+        },
+        {
+          "title": "Free-market Lisnard gains in French presidential race, Le Pen still ahead, poll shows - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbndUTGRKQVpCejFPMWNnYjdGc2s1VlZ3NmpfcmZCNXZpakFjMjhWdE14RE9OU2RwOC0tanpvWnBKN1drR25IeENTV3QyTG5LY3Rmd3QwTHQ3WUgycllCNDBJUThPYmFIUkQ2Yk5VMkxFN09GaEdrZXg1aXY3NmRaSnBSdTNGSUlSeDdsNVA4TUNhZXJUTzZ2UEx5d1BhNlJuR1BNTV9GNHE0VEdSLUFwcG5VRTFmYkpNU2h5aUl6WQ?oc=5",
+          "published": "2026-12-06T19:33:43+00:00"
+        },
+        {
+          "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+          "published": "2026-12-06T19:24:33+00:00"
+        },
+        {
+          "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFhSNUdqaDRoa2FyY3M1eEtBWGZZa0RQbGYxVlZ3VkhYdnd0enAtU3UwSms3eUtyMmtSRVQ1bkZEaEZ6YkZnWldULVg0dFI1NEk3cmdHdnZRU2w5RmxSTUxycEVVOFRzR1dzRG9IY2pLNWFYYXQwZWF4WUJFWEVFNUprNG1vaFZBclBoV0ltT2QteWM0S2pia2NqMkpWMjdG?oc=5",
+          "published": "2026-12-06T19:01:57+00:00"
+        },
+        {
+          "title": "Arsenal held 1-1 at Tottenham to end run of wins in north London derby. Sunderland beats Newcastle - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0VhV3RWTnVDTExSc2YtSTJRem1QNFhqMGRsLUtuZVUtNHhTVFhJbHFaeEMxamw4Zm04VUZ1dmp2SUp4SnFCdmJfdFVvVEJFYk1sakRYSDQwT3lSOXJwZFlLaTczcnZQb2w3UU1UMkFvdnNTbGx3YWNqLWJwT1FvWmE0RHFfQU5nemRTME9zT2xZN0VnbURWalVJOFpDeVdxTDRjeE1LWGRzalY2SmJuRzFaTkJ1c3hObzQ4YmZrM01ZdUZLSHpxWGNGTWw5Z9IB0wFBVV95cUxPRlUwejlJaHhGVXE4anBHOXVmM0NaM1BhdHNMMmdHdXd5cHdsOGd0ZEc0UGdENmNNMFpxWGRRU18tdUx6MUdCcUJ6TS1xSlQzQlEtNE4wWmpfM2NUM2tCRzRTamJTRmpLSDlyZkMyVlBOTXN4VVNKNno1dmtTVHlMUko1c0kwV2xtWHdhc0ZXVlR5bTA4Uy1wd1QtcnJNSTB3dDhvOEZ0YXdQLW9aelJBTW1DbU5EdG5LdVp0OEtvbjJTQ05qb1Zwc3NraFJ6MUJRNWhv?oc=5",
+          "published": "2026-12-06T18:41:37+00:00"
+        },
+        {
+          "title": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+          "published": "2026-12-06T18:32:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.375,
+        "y": 0.5,
+        "r": 0.151
+      }
+    },
+    "china-philippines-water-cannon": {
+      "kind": "major",
+      "title": "विवादित जलक्षेत्र में वाटर कैनन की घटना के बाद चीन और फिलीपींस के बीच तीखी बयानबाज़ी हुई",
+      "region": "एशिया",
+      "summary": "विवादित जलक्षेत्र में वाटर कैनन की घटना के बाद चीन और फिलीपींस ने एक-दूसरे पर तीखे बयान दिए। AP, Reuters और SCMP के अनुसार, चीनी पक्ष अपने जहाजों की कार्रवाई का बचाव कर रहा है, जबकि अमेरिका और फिलीपींस ने फिलीपीन कोस्ट गार्ड के जहाज पर वाटर कैनन के इस्तेमाल की निंदा की। बीजिंग ने आरोपों को आधारहीन बताते हुए कहा कि उसकी कार्रवाई वैध थी।",
+      "picture": "एक छोटे जहाज पर वाटर कैनन तना हुआ है, चारों ओर उफनती लहरें और टूटा-फूटा बोया है। यह चित्र समुद्री दबाव और विवादित जलक्षेत्र के टकराव को दर्शाता है।",
+      "mentions": 18,
+      "significance": 71,
+      "velocity": 86,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
+          "published": "2026-12-07T06:41:46+00:00"
+        },
+        {
+          "title": "Thomas Begay, one of the last two surviving Navajo Code Talkers from WWII has died - WDSU",
+          "domain": "wdsu.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalU0czJwVHc1ZzdqRl85YnRoTVBxNUtZYktVSTUzTzJ6SERUd2FDdlpaYVFNc0xYcHJsa0g0aW9CYTI2a196TDBXc3ZxR0lVeTNyamV6ekZLY3UzWXN6QlVVRzdaTERVMXZBc2ZULUlQMkRPZjdUcFJiX21nUmhJdk9SZWZBdw?oc=5",
+          "published": "2026-12-07T05:10:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX09MN0JvSS1LdXVhVHhiVkNIT3ZsbnUwTGRlSUJHNFFxa3VoeUZVZHpwZTV4Y2VldEhFX2RXc19hTHV1TnFZYVpTelhXN2dpdzB0NldWU3ZCTURnMm5UUGUwUU41Um1qNWxZN3gtZUlKSEZ0bzV6Tkx1d282MXNmOG1pZi1hZUtxYlB1SG9fNjc4VnZFREhIQ0lLS2c?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2dkOFBwa2ZDaGZrSW05TENXVFFodmt4WmN0akc2VUw4UGlaT0Q4UVdHWUJ3R041V1hUREJ4Zm1hUmQyMlQzcWZBR0JOQjVlRXVvZ2hqUzRSM2F5UzlVRE8taXlmSFN6RktXOWN1NDdXR3NjLW5XSGdmT3N2cVF6NXNzdlNCWXFWWWhobG15Yzc0bVh0QmVjUHBESEo?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WLKY",
+          "domain": "wlky.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRS1hTDFPRi1PenZGdTBTVWR5Ql9kZHZoc21Ya2tfU0MzZ0Z1TC1lem5fb01oOUpKRDZTWEFCQmpKMGdKWl9PWmdBNkc1LWdaWVpvRF84R1o3Q2F0S19XMEJaY1hFdDJjZThEUDRJOE95TjZLTEJpd1hQaHZoQmdaVXNoUGx6MFJ4VkZqRi1zZWRSYkd1MjAzVUlERTQ?oc=5",
+          "published": "2026-12-07T04:32:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcVkxUzFfZk5qX04yckxiUDhzTnA3VUplUGkycXJWOUVlNWpSRExNc1BWWVg3U3IyelVyZThRaE9tY2owTGh3cVFsdXdmQ09LTHZVZWk3Nkt1R1BGa2ZaVFl1UXpJeTIxR1lTRWZqTjRFQzBmaTM4RjV6Y18tVzlSQWMzZGQzZDc0TU95bEpFeVFqT1dYMmRSUzlWNkM1QkxJVi1DVjFtWlV4VW9EYi1takxpTFNaRWJ2NjRXUkR1ekdHZEU?oc=5",
+          "published": "2026-12-07T03:40:51+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China’s use of a water cannon against a Manila coast guard ship - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSmJDZlJoRzRpRHdNUEptMV9EbWlxZzkxQ2FicjkxbGIyRV91MGxGOXZ1RC1YZXBYajdiNlhxQ0lwSnVCYmVYMkt6ckFaX29uUno1TnB3aXhGbU81WmQ5VVNIam4tWDk2QXJlSmtxRWZ1RTR0R0FPeXRoMzJLYThiX3duajduekYxZ2dJcGt6ZUFvSmtUMlZiUy1iUWFxMFRVRE9EVUREME5lTG9VLThhbVo3bTZ0d18zVUpIZ0F0bzR0VEJqNWxQZWw3SXpsRGRpUmVjRmp2dWkxQ3hY0gHiAUFVX3lxTE15dmRjcjBTQjY5M1NMZmFWc3pCSG5WZE8xX3ZoenZuR3YyZnR2aGFQSnpSWEdTU0hWNGUyempYZ2x0NlNwYzJKRHNTTjZfVnJ2MUlwSkZ5dkF1ZlpDQ25fQXluQ0FpeDdwdGxKRXhJOVBwYjdHQ1NxcnBhTC1jMXl5dk02YlRzeldqUFRaekRiSE9ZaWRFUFhLRnJONThZTnlGYlhkRkctV0NkeDllaEQwRTJ6Y2ZoM3hSY2RKRGdFcU1tMGVpbzdnYWJwQjBVc2tTbVkzTFRKdF9CanVoM1U2VVE?oc=5",
+          "published": "2026-12-07T03:34:59+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China’s use of a water cannon against a Manila coast guard ship - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcFJ1V2tybEtobUNaUVUwODR5RWFqaG40OGc1bkRkZUtxZThLZ3oxUzduVnZCQkJaWHFDNHZNRVlkZHB4d2dNTW9fLS1Ba0RuUERGZS1NUnlUNGxscDZ6RXlrV3hpVmh2cTRLZkhLcEdGNV83LUY2WmU5OVgyY2F1MDBWNktpZkpEQUE5NHNBUlRqdjZuMnd4dGRXR2pvajh1THhTVkZ6QW1JX040bFQ3bFJmQXppOE9HSGZMYkYzRk5Nay1YSEVhRURtQTRDajA0NWtlYlJ1ekdVSFVWai1V0gHfAUFVX3lxTE5wUnVXa3JsS2htQ1pRVTA4NHlFYWpobjQ4ZzVuRGRlS3FlOEtnejFTN25WdkJCQlpYcUM0dk1FWWRkcHh3Z01Nb18tLUFrRG5QREZlLU1SeVQ0bGxwNnpFeWtXeGlWaHZxNEtmSEtwR0Y1XzctRjZaZTk5WDJjYXUwMFY2S2lmSkRBQTk0c0FSVGp2Nm4yd3h0ZFdHam9qOHVMeFNWRnpBbUlfTjRsVDdsUmZBemk4T0dIZkxiRjNGTk1rLVhIRWFFRG1BNENqMDQ1a2ViUnV6R1VIVVZqLVU?oc=5",
+          "published": "2026-12-07T03:34:59+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China’s use of a water cannon against a Manila coast guard ship - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ05TNnBYMDF6MW9xRXpzd3NxNnQ1SktYLVpkY1NON3VNRTJEZW9fMlkyOVhoWjNyVllicldveWRSekhJdzN6VmozcGJucGVhUUZaTjNIb2xLWERkSGt4YmlSX0prdTJ4dUJ2cExLdVZwcG5LanM1X09GNnlGXzNRZ2JQc1c1Q3BsbzZ4RjkyaWJBUTBOREVITllOZDNXZTZJZ2o3U1NLXzQ0MEZsVWVka245WnlDUERCcHFqZWgwTTVQSDZaZFlYUDFOdWnSAdIBQVVfeXFMT0xCdnhEZmgxQ3FtRHFIMFl3RzFOSFhVRklFR3J5bUtBVldNSlk2NVhIc2xWS1RPMTJJZ3VwQ0pkUTAyRXFEdDQ4SEo0eWprVHM1enpFOXRKMlp4NG1VTzlvaDk3Zmtpd3phUEpab2FNcUFpdTdmdnIweW5EekNmVFdPWmItdHpsOTZPOU1PUUh0Tkdnc2dTQWRxZVBGQ0RyY0dMSmFRWDkyLVk2Zjhla1M5WEZCXzFQa1IzTElYMWZXamlPSE56VlJOY0JKTjgyaENn?oc=5",
+          "published": "2026-12-07T03:34:59+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3NkeklMYkc1N2xUdk4ybnBzc3A0eHFrMFJ6UnBYUWxJRkZrVHAzdGdnMTJ2SnZqOHRjOWhncVcybWlOb3VOeDRFNkNGaHZDTUQzeFV5cmgtejY1WXFTdTBfMUxidzVyUVFIWGxseVBfQTkwSGNGZF9SUUdmQmhEaEpKRHV5SC1RazBlVmNTb1N6S3Z2RHc1ZWF5Mg?oc=5",
+          "published": "2026-12-07T03:34:00+00:00"
+        },
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjlFZE5naXRYT2J1cm1NaVU5dW1Ta0JscTN4N0lxcjFwN2I5X0xYN3ZsTTA5M3RFd3hfbmxMbUl3OERkNGFCQmZJcVZoZDdlWUMwbjlaZmJMM2ktV0ZoUHNBOGdwVnZ3Y0JJMm04YWkzYzFmUEI3a2RDWkNid1BKYzJ2a2Q4MGFmOTktS1ZpQ0tZM3o0THZHV05DY0JUMmVtRG9qQ2s3LWFfTkNmb0JnUWJnc9IBswFBVV95cUxOSjlFZE5naXRYT2J1cm1NaVU5dW1Ta0JscTN4N0lxcjFwN2I5X0xYN3ZsTTA5M3RFd3hfbmxMbUl3OERkNGFCQmZJcVZoZDdlWUMwbjlaZmJMM2ktV0ZoUHNBOGdwVnZ3Y0JJMm04YWkzYzFmUEI3a2RDWkNid1BKYzJ2a2Q4MGFmOTktS1ZpQ0tZM3o0THZHV05DY0JUMmVtRG9qQ2s3LWFfTkNmb0JnUWJncw?oc=5",
+          "published": "2026-12-07T01:05:00+00:00"
+        },
+        {
+          "title": "US military says friendly fire likely downed fighter jet near Strait of Hormuz - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcklHZEl5XzllRUJCbHBLWGNNeW1OVHNQWmNrY0hXSzBoR3MwMHZNMVlfTjgybGo5d19FZXhXZkNieUE2N1Z4bEpHX3pnQW1jU2dsTEZFVHk3WlFwVGppalZHY1hkV0t1LXNRMUhDUm1CU2NrYUFNYVhSbkZpbHpRUnlNaFJ0Y0RjN1JPVHpsckJHX29HX20yNDhwZExCd3F2cTVmdnBFVXZ2RWY3OXpSWDNzYlpTZjRnUFlHT2xXaTBQR0NOb0pzZ1Q5TUQwSjlGMHozdkxwS0UyQzFlYndB?oc=5",
+          "published": "2026-12-06T22:41:18+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.679,
+        "r": 0.188
+      }
+    },
+    "lg-cyberattack-global-production": {
+      "kind": "major",
+      "title": "साइबर हमले ने LG Energy Solution का वैश्विक उत्पादन रोक दिया और औद्योगिक आपूर्ति शृंखलाओं की कमजोरी उजागर की",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "एक साइबर हमले ने LG Energy Solution का वैश्विक उत्पादन रोक दिया। Reuters, AP और स्थानीय मीडिया के मुताबिक, दक्षिण कोरियाई बैटरी निर्माता ने हैकिंग के बाद दुनिया भर के संयंत्रों में काम निलंबित कर दिया। Reuters के अनुसार, इस घटना से LG समूह की अन्य कंपनियाँ भी प्रभावित हुईं। यह कहानी दिखाती है कि साइबर हमले की स्थिति में औद्योगिक आपूर्ति शृंखलाएँ कितनी कमजोर हैं।",
+      "picture": "कारखाने की बेल्ट एक टूटे हुए सर्किट ब्रेकर की ओर जाती है, पास में बंद बैटरी सेल और कटी हुई केबलें हैं। यह चित्र दिखाता है कि डिजिटल वार कैसे दुनिया भर में भौतिक उत्पादन रोक सकता है।",
+      "mentions": 17,
+      "significance": 89,
+      "velocity": 86,
+      "domain_count": 13,
+      "articles": [
+        {
+          "title": "Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+          "published": "2026-12-07T05:11:13+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts factories worldwide after cyberattack - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnl2OVlLSEJyX1dsX3VDQ21TR21yWUJ1YktjR1NocE15Q3VNTWNNQ2RvaUdxTXJORkh5LVVka0xWTmktdERCWnI4bEZMZXkyRE1MSkRnVGlFekwwem44VUhzNzdzZnd2MjRURWxlRnZBd25RMXZLV09adTd2TG4xQkJJc1I2a0U?oc=5",
+          "published": "2026-12-07T04:58:59+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts global production after cyberattack - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbk9MeFVSb2NaX3ZBdXg4MTdjYjNuWDVlRVlLQVZzLWx3TVBmdWFITTJHT185UkVRVDhsOWhZaTRiZFVPVC1KSU5lanROS3QwbFJBdWxUMHM5QnJYYThXbFAyeEhiWnJZMVhmNnRMYVJNc2xleUMxSEwzRlhsaWFSeG1WRU5SRVE?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts factories worldwide after cyberattack - WLKY",
+          "domain": "wlky.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcXF2ckhfZURUWnhvTWVpZVJGTlAyenA3eVFHd3ZwcHNKdWdHT1RIR1dzeEV6MjdJemJjTGdFSG92dm9WTjFUalJBVDlMWjlId0p4eVhndFNxaDlxYlhNd092ZHJlX0tkNUsyQ3FnRmRhaVNRZ3lLXy1Hb0d1Um1zaFNGb1JJeWs?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts global production after cyberattack - WDSU",
+          "domain": "wdsu.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDZqM2RmbnZVeDRwWHZJMWVSX2FBSGxrNmdCRWlnT3Q2dmxFSThJX3lLVkU0VFNiQzgzR3lZX00yVkFaY0x4U0RDRHRnZTdEWmptYjF1TkcwbE90blhuNDcya3RUa2o3bXhXT2JpaEY1Qk83YXJnMXlzbjZHSUEtSGt3QUFVZDg?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVEkyRDZ1cXpka1gteUFXYjlub0d5OEszaGxsLWU4U2JabGZ0blVJRG9YdExIUXh3UnVBZ2d5X0JBV1duaVNLODcyTDZwZXEwd0g1Q2dRUUVfSTRNQXlkUnl3eEtGblByY1I0UzFLTjVDTUR5aXVEdFRESFdyNmp5SlhlTHViUW04Z2tKZXhMeV9vLTltQUY4bW1CVUtvaU9CdWNtTXl2QnZFRFdFVnpLaHVFNmFkR0VjZ2p2ZFJfUS1DQ2ZScTJjbXJEdmZtaVg1V2x3NTZ1bGhNMHppRXNnWWhycDdqcF9hc25OdlpBS2lmSjBkcDVjYkxR?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        },
+        {
+          "title": "Tesla, General Motors battery maker shuts down global production following cyberattack - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3YtYVQwLW80dmtpVmlXc0h1QjNIOU5mV2JURzRvNlQzMFRrVldHOTdVV3pQRHo3eGc5S1lhMVJmNEVTUnh6Rk1OYVo2MGU0QkNITEhicWdsT3NUMDNULWFPZ2VPamQ5c1NMMzQ0dThuRGZYdkpINng4S2pJWFcxc0g3dDdxZXVCWmx0MjE4dFZjSFdKSll5NjJfTnBkTFpTY2h6amlsY3Y0Mjd3UmVpSHBULUVaTkphTWs3RkpRWUswWDl0S1ljWnNCbHlaakFqYjZ6U2tqc3JOSnBfTDMxZVJZenBGTWFHTVAzeFd4OWNCbzcxNEswcUZBbw?oc=5",
+          "published": "2026-12-07T04:27:00+00:00"
+        },
+        {
+          "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published": "2026-12-07T04:14:00+00:00"
+        },
+        {
+          "title": "LG Energy Solution halts global production after cyberattack, shares hit two-week low - Dealroom",
+          "domain": "app.dealroom.co",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDc0RTVXNzhSM2MyWjMzTXB1Uk1ZaHNUYzRDRk5ONnhEU1loS21QTFh3dGh3NHIxWVhrT3QxZHFxTm9qVkxhZDBEUDdabnBPRHpJZng2RHRCWVpCTWs3Q05RMDJwbm4tZUhZNnlYM0phM3l6bWlGV2MtTW1pMU1lQUJ3LU5DVllIbUd5OF9zSGlxdjM3TmdXUW9iMDF1Y3RqX0RJa1FWN2RyVjF4Ql9LRjFnVmRoUmMzV3c?oc=5",
+          "published": "2026-12-07T02:52:45+00:00"
+        },
+        {
+          "title": "US military says F-16 crashed in the Mideast after 'incorrect targeting' by another US aircraft - FOX43",
+          "domain": "fox43.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnRJRDFKNDNHZDRVYXhrTmlhTi14VWxBNUwzb3AyU0lUaDZKUWR3LWRUNl9SLU05d3FfSTlXSThid2E3MWVBcDA1ZzFVeE5fTE5xUkthMUg2SG50LVpmSlFuekFkMGRMQ1RQaTBaZ24xQ0ZoUlVydG8xcXdnaW9fQlB1aGdHczg3Zld6V1ZFRE5JY0RBUGM3ckZRS1BNTWs0RnNlUFlacUQ0TkJGRFRyS1RYaWF0YXRYNWlZQ2FqRHNlczVZRkxDMDRpRXVVbFJzQkE1TEd4bzN1a1Jy?oc=5",
+          "published": "2026-12-06T21:09:00+00:00"
+        },
+        {
+          "title": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+          "published": "2026-12-06T17:02:50+00:00"
+        },
+        {
+          "title": "Warner Chappell’s Guy Moot Will Be the First Publisher to Collect U.K.’s Prestigious MITS Award - Billboard",
+          "domain": "billboard.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1ByVHdlNlMyWXRucWw2MklNZ05vMEJKX2R3SzVnQWNSVFhPb01pQ1B1MkVZTFA5eUx2WDBLdEVKaTJDbTR3aEtDS0sxeDJuNGFZbG5wOGxGTGIwU2NBNHVOeTdRdlppeWt1alZyYmlaQmZobG00UUN1N0dqbmhMTw?oc=5",
+          "published": "2026-12-06T10:04:31+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.396,
+        "y": 0.631,
+        "r": 0.156
+      }
+    },
+    "somalia-baidoa-fighting": {
+      "kind": "major",
+      "title": "सोमालिया के बायडोआ में लड़ाई फिर भड़की, अस्पतालों और राहत कार्यों पर असर पड़ा",
+      "region": "अफ्रीका",
+      "summary": "सोमालिया के बायडोआ में राज्य बलों और पूर्व नेता के समर्थकों के बीच भारी लड़ाई फिर भड़क उठी, और इसका असर अस्पतालों तक पहुँच गया है। AP और Reuters के अनुसार, एक व्यक्ति की मौत हुई और दर्जनों घायल हुए, जबकि यह संघर्ष South West State के नियंत्रण को लेकर चल रहे विवाद की पृष्ठभूमि में है। रिपोर्टों के मुताबिक, अस्पताल क्षतिग्रस्त हुआ और स्थानीय राहत ढाँचे भी निशाने पर आए।",
+      "picture": "एक अस्पताल टेंट दो विरोधी ढालों के बीच फटा पड़ा है, और स्वास्थ्यकर्मी मलबे के बीच स्ट्रेचर ले जा रहे हैं। यह चित्र दिखाता है कि स्थानीय संघर्ष तुरंत चिकित्सा और मानवीय सहायता पर प्रहार करता है।",
+      "mentions": 16,
+      "significance": 66,
+      "velocity": 56,
+      "domain_count": 12,
+      "articles": [
+        {
+          "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+          "published": "2026-12-07T03:24:48+00:00"
+        },
+        {
+          "title": "Iqbal Survé-linked media firms bound by R874m settlement, court rules - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjVyRUJtMlRVRHk4eVBHU2V3RFJCLWlvdFNiZkdRVHVlM0F4YVJQN2dJdGowVEF0TEdqcmc2ekNFRWU5NEhfOWNpYTZIejFxVjgtMlczZFNaQlFRNFBONFBpcUtNNzBMWEJjMzVtVFI5dzgzaHpvS0xNOElQQmdzeU5yTmJweTd1YkloU0gzTnEtdVZfSWlXMFYwQmlMX1BYR2xHOElHWVRKR2tfU29EeDVueC1NQk5OV0lKR2NHd0ZsUQ?oc=5",
+          "published": "2026-12-07T02:21:43+00:00"
+        },
+        {
+          "title": "DNS Benchmark+ 3 for Mac: test where your DNS actually sends you - MacRumors Forums",
+          "domain": "forums.macrumors.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUhLMnY1M3NwWFowSHhUQm03UXd2ck0yc19WU2tvUm00YnFSUUdVdTFWNTRadkE2OE9SaVd0eW5Lb0drUXEzRnktbmJVXzhGZmkxQ2wxaW00SzRKUF9qUmZWMXVyT21YVmZYWUZPWl9kVlM5Y0FQYmxwOGdOWEFvZ284dFpkUnhXUE45dFh6VjcwNGs3UWpvVHgyUXBmVVhLMzlIdTRJTHNRZ3I1?oc=5",
+          "published": "2026-12-07T00:07:45+00:00"
+        },
+        {
+          "title": "Hospital hit as fighting in Somalia’s Baidoa kills 1 and wounds 28 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFAyUkFBX2FKOWhwRy1WbUlCb2R1TXBnWFFaeUlMbXJTaUYweWpVUks5VmxvdWp4YWFISEc0eW9MMFQzbF9NbG4zOWJTbHFlN3loR0J1eHByZ0doMUZjSFAtSHI1d2JvenFxOHhQN2pKXzNuY0ZfSWZSbF9VRGRnTDBTTTRwUFNyblNMdmhIZURMVjEyMXk4enQtMUV5RGJw?oc=5",
+          "published": "2026-12-06T19:58:00+00:00"
+        },
+        {
+          "title": "7 players, 1 unforgettable win: Deaf football team brings a century-old tradition back to life - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXJSR0VFV0hpdTFxVlBfSmRDRDFEcnRzOFZ5eVZxQ0ZrMU1PQ3M3YjhrcDQ0QUZCVDhHOHRiR0s5ZnpZRXV5Wi16ZXFDdlVTcTFvN3BOVEhfdE95MENsXzFhR1ZBLVZpSUVfTFBDWVh3c2RQeE1lckZDWUtDUVZoR1VVLU1VUnhhT0N1ZTF0eXFpejktWjRSVU1EY1l0ejRpV3JHbXV6aDM2dVN0Y0ZKR2dRUnNBcTVKd1JMNw?oc=5",
+          "published": "2026-12-06T17:22:00+00:00"
+        },
+        {
+          "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWV6UEUxUy1hOU9YazFvcTFBeTNCcGNDVjhrQTlSb1czbE8wM3I5SldlQzV5OHBaODZfWWdxZzhBSHZMLTFSTHh1RGtRdmdmY1JuTHRwXzg1QTBhVFJTTkxCam9sT19DQl9sQjJseGdCdExyUktpeGVnM0txVTZmc1pXYl92OGRvMFZZdXVUdw?oc=5",
+          "published": "2026-12-06T14:30:40+00:00"
+        },
+        {
+          "title": "Heavy fighting erupts in Somalia's Baidoa - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUFzQ2VwNklTZzN2U2JvSjZEampZX2MzNmo1QkhlS1lMU0w1SVB5dnRURElIbElSWHFidEF6M2RJcGZNVGpER2l2aXpKeHNNbmp0dTg4Z2FNdHd1WS1sSmlrOC1JVHNsMHpxVFRQRlg4aE90ZFZWS1U5SHZFa083TF9YSEZDYzZBaUhPLWQ3T01qNjF5T0UtMC1XSndmSVk2WUNkWmlOTDhjb09vUkxrOTBFVWFmSDZJeGhCbkJ4dk5kMGN5aEN2bFJiM0ZNbjZnRjNTcA?oc=5",
+          "published": "2026-12-06T14:29:55+00:00"
+        },
+        {
+          "title": "Sen. Wiggins discusses Supreme Court redistricting and future changes - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUURHVmVxbU1CQzE5NlNYRVIwTFRYZGU3MHU3d0VfdWxmWFJaeHdYRFo4T2ZYcklxQ3lXazhYeVRJX29XUmVyZkRIRkdtak55clEzVGtadTZXY3g4RVdKcTdWRjB2RDUxc01jMTdmS2ZhdEQxR3VJTEt1QUVVUEgzcXFGX1ctcm1MZS1UQ1JUMnNQYW9maHRCVXhobG85ZWlkeGYtYUhLdXBfSnF2d0QzbjRmN3ZvVlE?oc=5",
+          "published": "2026-12-06T14:11:00+00:00"
+        },
+        {
+          "title": "New fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/12/06/new-fighting-in-somalias-baidoa-as-state-forces-ex-leaders-loyalists-clash/",
+          "published": "2026-12-06T14:06:13+00:00"
+        },
+        {
+          "title": "1 civilian killed and 28 people wounded as fighting flares again in Somalia’s Baidoa - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUhyT2ZSVFhvcGlKOGdWUk44TWdNcTVycGFLSjU2a3R0SWVBTTU3X2tWYzhObW9WVm56N3lWaGRpX0gxMEZ2Zy1mNUJoVXBCZkF1VjVBT0cyVHk2OVRyWHZkY25kTjNkMXgyZEN4VkhtOVhkZmxRRGhZeHp6M2VTaFhOWHFIcXhla3RkQjJmc0lWMHd2V1BWeFNKRVMxdm9obXRKbUZ1b1RUdDRES0V4Q1pZWmg?oc=5",
+          "published": "2026-12-06T11:03:59+00:00"
+        },
+        {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T10:51:18+00:00"
+        },
+        {
+          "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - KTVZ",
+          "domain": "ktvz.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDg0RjBRMjR6VlNIU3Nrak9PaVRNNV9YWDI3MERCV244XzRGQWg1UkhkdEkyam9JTGQ0Y080UEZvWjZyRmhaQU1INnNyQklLOGN3SklqWTJybllpNEFqNWltSFZfYVZxOHc0cXVFTUFBNHJIcThWR1JybFcxRjJMSkpVMWdrV05UMDIySi05a2M5S2cxZ1AtdkRDLVlyLWtySlN3eHBoZmUzWEZwamNVRGdDYjZJajJnNkdCM2tySkw?oc=5",
+          "published": "2026-12-06T07:16:54+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.779,
+        "r": 0.3
+      }
+    },
+    "haiti-gang-war": {
+      "kind": "major",
+      "title": "हैती में गिरोहों के हमलों और जवाबी कार्रवाइयों की बढ़ती लहर सामान्य जीवन की उम्मीदों को और कमजोर कर रही है",
+      "region": "लैटिन अमेरिका",
+      "summary": "हैती पर रिपोर्टों में गिरोहों पर बढ़ते हमलों और सुरक्षा बलों की जवाबी कार्रवाइयों का ज़िक्र है, जिससे रोज़मर्रा की ज़िंदगी लगातार बिखर रही है। AP और अन्य प्रकाशन लिखते हैं कि हैतियन अब भी सामान्य जीवन की उम्मीद रखते हैं, लेकिन हिंसा अब भी बड़ी बाधा है। इस संकलन में इसे सुरक्षा के लंबे संकट के रूप में पेश किया गया है, जिसमें तेज़ सुधार के कोई संकेत नहीं हैं।",
+      "picture": "एक टूटा हुआ घर माचेते, चौराहों और एक छोटे अंकुर के बीच घिरा है। यह समाज का चित्र है, जो गिरोह युद्ध और जवाबी हिंसा के बीच भी जीवित रहने और आशा बनाए रखने की कोशिश कर रहा है।",
+      "mentions": 9,
+      "significance": 74,
+      "velocity": 56,
+      "domain_count": 5,
+      "articles": [
+        {
+          "title": "'Welcome home, heroes' | Second wounded Montgomery County deputy released from hospital - KHOU",
+          "domain": "khou.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX183UHhYRFN4VW1UTmhLdTVwaWoyWmNrbzRNLXkxMF96Q3RueS1pejRWdHVMLW9pVE1tSVFlTXo1eERxU3dwVHFtdWxWODlfYk9rQmI3N1A0RjJsWjU4eG0yNGNXTm1BRUJUd1R3ZEZfbmZoeEdkN3dQRTdzMUpTcWpHQ2NBXzRYTUZrMEVwMXgySWw2ZWtFc2Q0blJVTHMyNnVFdW9iOW1oOG5ZNFBPaG1ubjNrSXpvVVo0?oc=5",
+          "published": "2026-12-07T03:36:31+00:00"
+        },
+        {
+          "title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music - Billboard",
+          "domain": "billboard.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHBDRkVmMDhUQnJHdnFaSGNpVHFMMlFLeHpVb1lmVEFsbHNDT0RGVTUyeHFvOHVaUFVLcWNoZ3IxV0ZyLTc1bW9nY0ZRam9HenJoQ09TaFBEd05EN0lGb1BMT0JGY05sUWJ4aV9od0ZBNzhEV1pyODlkQUdoZFN0dXBUQVpYRmJjVGpyY0tSZ3REQjZ4bFkxR0h5RktHRktoRmZHRmM0XzREUmFtYWxmSXpB?oc=5",
+          "published": "2026-12-07T03:29:49+00:00"
+        },
+        {
+          "title": "Haitians dare to dream of new life as forces sharpen attacks on gangs - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYVkxVWNhencxa0otM3J0ZlJ4Tmt0b0M0U0RqdGYxS0V3eXFhZmxkWWJSLUFPdzZxRHFFU1NLSW92RUtncWM1R2RQX0tsVFFYVEJoMEpfRk5HM2xnd1VLUlRER3hMdE5JSGNzQ2xGQUhWaGlNSU1oRng5SGY3aG9TTE1SNGMwZm9ORzFYeFFnVTBPbndGX2hPVjhna2ZxTHpnenhDT05xT2lnb2ZkUFhheGR2VTFGSDk1c3dNMkNxVkI2UdIBxwFBVV95cUxPR01OaDktTjF5S2s1LXlLaFM5czJIVkVOdGV4OFRWRTVVdGduYmlLWmQxaUxhaGFIU0EyR1dDNERxTk1TNlNMM1pVNDdkTmpQUm9naWVLclZKX2lMVkZ2cDlSSUdqN0lMNEd5Q0Z6X1pya3VlNm9xZHdLRE9HS2p0Wkw5YXV5VGl3VEYzMzMwS2dYQldUMWNVSThXZmhWQXAyVzBkZ293ZGdZREJOY1BJcHdUZEJpVklqcVhsaUczYnp1MExkQTRn?oc=5",
+          "published": "2026-12-06T10:03:24+00:00"
+        },
+        {
+          "title": "Haitians dare to dream of new life as forces sharpen attacks on gangs - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkc2OC1zQ3JaME1Va1NwYnB2aF92YVJSWmdrb0JnUl9pdzRJVTVNM0o0VVJjRnlZWTRqUjFyVVNpSW1CSWVxQzB2LTB3eGJKR1k5aWZ5MVh6WlJTNjFoSWxUbDExYV9SZlFNOGlHc09KVFZIN043bWpUSmRwYjVxLTB3MlVpMlBnak9Ma0FCNkdaR2xaN2RXXzZDMDJCLUx0T0VjMmVlY20zVk4tRXp1Wjdn0gG3AUFVX3lxTE9BUFA3dEJWQlItWEtQd2hteWEyUGl4eTUweElZdjJZcjJIYWY1NmNRSFVxYlNRN3BsWnQ5djkydDFtbFR5eTY4aFJmQzlLTHNycXR2T1NGTzJfaGV2bHliRzBlbll3LWFVekJFVmtrYjVQbXZkemFVbEo0Y2tnTEprVmZFcHkzX2R0UkMyWk5hdjFjZndoMER0LVhkTGlpbC1IbnRGeER6cHlzTEJtQ1pzczJPSzJPYw?oc=5",
+          "published": "2026-12-06T10:03:24+00:00"
+        },
+        {
+          "title": "Haitians dare to dream of new life as forces sharpen attacks on gangs - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjZTWWlnWTUyLXNtMkZwQVJ5QVNVSmdreVVPMkZyRGw0VTJMQVd4dkQwN1VWMXpWa0dSV0JRTDMyZDJ5U2tiZ3pCOU8zYU5kbVdxS2pGRjFKQ0Q4YU16UXp1RDVPVEpNMXNZaVV2YVAxem51UE5rM2EtRzV5UXpuVDhWc0ZRWkhRUVl6dzdlM2NmclR6Z1NNWnFFSG9aVkNYZkttRmhCbFVrLWtFcG5V?oc=5",
+          "published": "2026-12-06T10:03:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.929,
+        "r": 0.151
+      }
+    },
+    "world-short-course-swimming-records": {
+      "kind": "progress",
+      "title": "अमेरिकी टीम ने शॉर्ट-कोर्स रिले में नौ विश्व रिकॉर्ड बनाए",
+      "region": "चिकित्सा",
+      "summary": "अमेरिकी टीम ने शॉर्ट-कोर्स स्विमिंग विश्व चैंपियनशिप की सभी नौ रिले स्पर्धाओं में विश्व रिकॉर्ड बनाए। रिपोर्टों में यह भी कहा गया है कि बीजिंग में अंतिम दिनों में अमेरिकियों ने चार और विश्व रिकॉर्ड के साथ टूर्नामेंट समाप्त किया। यह रिले कार्यक्रम में अमेरिका के पूर्ण दबदबे को दर्शाता है।",
+      "picture": "एक तैराक नौ चमकती हुई घड़ी-श्रृंखलाओं को तोड़ता हुआ दिखता है। यह उस सिलसिले का प्रतीक है जिसमें एक ही टीम ने विश्व रिकॉर्डों को लगातार जीत की कड़ी में बदल दिया।",
+      "mentions": 100,
+      "significance": 76,
+      "velocity": 56,
+      "domain_count": 6,
+      "articles": [
+        {
+          "title": "US sweeps to world records in all 9 relay events at the short-course swimming worlds - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0R5X3Eyb093TW9PaW10UFBGQ0NmZEU5NFl1QkFVZE1KTWQ2RjRqbjZrWGlqNjRPTjBrZTQ0VnJJSzR5Snd1NGw1WG1CQWZaNGQyNFpJcXZrdC1CUUduZnZXVlM1NXpmdTVuVjNHVERYd3loNjEwRzNiejJNZGZCaTVibldsMlFOOUEwYmlVZjlsMUdQMFl4QWtnR25tVlRJLWRSTE9XcjRPYVJXTnJ0dm5NT0lva2JCVjcyTllqUDI?oc=5",
+          "published": "2026-12-07T00:31:56+00:00"
+        },
+        {
+          "title": "US sweeps to world records in all 9 relay events at the short-course swimming worlds - KSL News",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObm9QVmIxMlptMUVqWE5tajhBVE01YmNSTjVPUG43aHFsQ0xzaEdlQVQ0MW5jOWhTb3dDU3FMZzNuVEUwTmxFajlDTXV2dGtaa3duLW84dkp6bWQ2Sm8wVEtDR1Mtcy1qNVJVNl9KZHJFLTJocFY5TGVNellVQ2JLZUQ4TXlmTzdiV2RfRlBlNDIxcWtTR3lJTUtTekFkeFAwcmdsTlFCR3RjUEVlRVozbVNRdVdUU2M5aUxJLTZ3?oc=5",
+          "published": "2026-12-06T17:27:31+00:00"
+        },
+        {
+          "title": "US sweeps to world records in all 9 relay events at the short-course swimming worlds - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX0tDT3RtR0ZwZkdRX1d4NElweWJZNlE1VE8tU1lFMEp4LUUwc2Q5X21nTHVUbkJ5YllLSzFrTGhRQXdjUFQ1eHdjS0hXUG5nNUtEWDM2ZV82aF9kT2F1LTlNTWJIOGtCYVJscFJNOHBjSU9PS3gyaGlmMmxUOXZOZXFCZjNhN0JYejNjMW05dTc5U2NlVEY0cGFDVllrd2tRY09mY2JmOGNpMG5QREdzNDNHYkZROThDbFZTSUZENGY1UQ?oc=5",
+          "published": "2026-12-06T17:27:31+00:00"
+        },
+        {
+          "title": "US sets four more world short-course records on dazzling night in Beijing - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVNfQjdJS3QwYk92cjVlREJFQkNIc2xwSU5vR2trOVFqOWRJM2l5MmFYYlFlQkV2M28wZXpYVmQ2Y3lWa2hXbWU4UVByaTAtWmpSSHZwWFdQOGJDaHVZY1lRdnMzc1FyNEhiajhCRDBoRkJhbEoweEhnRFBRVUQ2ZmlLUUU1dFRHelp4Ni1ieHhWZG5H?oc=5",
+          "published": "2026-12-06T14:04:48+00:00"
+        },
+        {
+          "title": "USA’s Kate Douglass breaks 50m freestyle world record for third time at short course championships",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/sport/2026/dec/06/usas-kate-douglass-breaks-50m-freestyle-world-record-for-third-time-at-short-course-championships",
+          "published": "2026-12-06T14:00:34+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.071,
+        "r": 0.3
+      }
+    },
+    "douglass-third-50m-freestyle-record": {
+      "kind": "micro",
+      "title": "डगलस ने 50 मीटर फ्रीस्टाइल में तीसरी बार विश्व रिकॉर्ड तोड़ा",
+      "region": "अमेरिका",
+      "summary": "केट डगलस ने 50 मीटर फ्रीस्टाइल में तीसरी बार विश्व रिकॉर्ड तोड़ा। Reuters यह खबर उस संदर्भ में देता है कि अमेरिका ने चैंपियनशिप को दबदबे वाले प्रदर्शन के साथ समाप्त किया। यह परिणाम शॉर्ट-कोर्स में अमेरिकी रिकॉर्डों में से एक रहा।",
+      "picture": "एक तैराक फिनिश लाइन तोड़ता हुआ दिखता है। यह नए रिकॉर्ड और विश्व उपलब्धि को फिर से बेहतर बनाने का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Douglass smashes third 50m freestyle world record, U.S. caps dominant worlds - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdjltMUViY1ZaazZFb0JITEpsTndhMXA3c29mSTZzZ1pqc0dtWG1sZS1ldkNoQTlBNXBubElZRHpMOUl4clVkRU5fVkNwTUVQdGxfREREQi1QRHZ3VUVYUlhOMkg0X1J1cjZ0TzlPVF9zWlFzZGlOTlFLUkNocnU3ZDBrNU9QX0RxZkhjNkc5MjIwV0Y5NlNTbjVyNUlnY01kZm5jNUxOcGJlV3lySFpnaXB6Vmx2cmM?oc=5",
+          "published": "2026-12-06T15:45:35+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "verstappen-abu-dhabi-victory": {
+      "kind": "micro",
+      "title": "मैक्स वेरस्टैपेन ने अबू धाबी में सीज़न का अंतिम ग्रां प्री जीता",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "मैक्स वेरस्टैपेन ने अबू धाबी में सीज़न का अंतिम ग्रां प्री जीता। Reuters संस्करण सूची में नहीं है, जबकि AFP अलग से अबू धाबी ग्रां प्री की मेज़बानी के अनुबंध के 2040 तक बढ़ने की बात कहता है। जीत की यह खबर फॉर्मूला 1 सीज़न के समापन से जुड़ी है।",
+      "picture": "रेस कार के बगल में उठा हुआ ट्रॉफी है। यह चित्र सीज़न की अंतिम रेस में जीत और चैंपियनशिप के समापन पर मिली सफलता को दिखाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "F1 season ends with Max Verstappen win at Abu Dhabi - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdmhKam5ETVNuRXRBYmFHUEZPS2ZWMDZpR1dRaVVjUmtyTjgwVHFjV1prNndrSDJPOF9nTzlXVEs0SmVZcHFxRTktS282TGZQd3c4cFc3OG5aRm5ieWsyQS1JalhqdVg5VWxQM245SUljNFZhUVMzSXVOekhYUHBOcm90bWZPZUllVDc5WGgxdzNlcUhSUnNfRjJnanFPQU1KSzF3N2NFUVNsRXNseVFCWTM0OWdTMEgxaDRMb002TlQ3TnJqTGZ6cnQ2bWJYQWRiNEFXWlZhZGNwVl84TFdnQXVvOA?oc=5",
+          "published": "2026-12-06T16:57:08+00:00"
+        },
+        {
+          "title": "Khaled bin Mohamed bin Zayed Witnesses Announcement of Abu Dhabi Grand Prix Extension to 2040 - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSkVrQXRlQU5OZ05qMmhWSFZfWUFpQ2swZDg2WkNaZGlpdHBGTFFBdHBsU1ZHVmxxakdrYTkxQVBVemEzZ2tDM3Y5VHhqalJTSnE2UTdEOXdkaUJHUTgxX1JURFkyWDQzU203VzdPR3FBRVk3eHBaTHdMSFFMU2diOTc0NnlYeE9uRXphNXA1ZDdDZldwOFd4R3Qtb0M4b3NSTkhXbzZWS2dscEh5azVKZnRmMnoyRm5IM0dF?oc=5",
+          "published": "2026-12-06T16:55:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "byu-first-cfp-berth": {
+      "kind": "micro",
+      "title": "BYU पहली बार College Football Playoff में पहुँचा",
+      "region": "अमेरिका",
+      "summary": "BYU को पहली बार अपनी टीम के इतिहास में College Football Playoff का स्थान मिला है। KSL Sports के अनुसार, इसके बाद मुख्य कोच कालानी सिताके ने Indiana के खिलाफ मैच पर पहली प्रतिक्रिया दी। यह BYU फुटबॉल कार्यक्रम के लिए एक महत्वपूर्ण उपलब्धि है।",
+      "picture": "एक फुटबॉल हेलमेट प्लेऑफ़ ब्रैकेट के पास रखा है। यह चित्र टीम के खिताबी संघर्ष के नए चरण में प्रवेश को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "BYU football coach Kalani Sitake gives initial reaction to CFP matchup against Indiana - KSL Sports",
+          "domain": "sports.ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2N4aDU3MWcyTGVWVGV2YmIyMUgtbUxHX1Q0UzhEbHZKTXdLakxfbzNMSjJCTW1SMXRNd0piRnpKS1ZDNnUxOHBBM2J6TFhqblBiU0tTbFFKT0JjTERyZ2xhbWExMUVrcDZ2cURFYTJ3MF94TlVJS1BkdERkWHVFVktGTE5ZNUZLWDNNSkNsYWpoMk9vSDFrTnpFbVhwX0hHZFd4OHc1YkZMRUFyMGlIX2hEWThmd19YcEl1WjdfRnhrblFTYVBzYTFUSzhZa085Z21ubzV6U2pmS2laSUVfQldNVE8yVHM?oc=5",
+          "published": "2026-12-07T00:30:36+00:00"
+        },
+        {
+          "title": "Wake Forest cracks the top 5 in the AP Top 25 for 1st time; Georgia is No. 1 for the 5th week in row - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0M3dE8tOGRoUmM4c29vZzhrd3JUNWRNVGNhRmtaSWdjYnFIOFhIcmJGVHVaRlFMWDZqTjNET3A5VUFUc3V1a3JvM3ZqNFJuTFpZRUlJWGREUXR3ZkNURk9HQ1o2TF91MDd3dW9nUUd2ay1LcDJIVEgxREhKUTFMVUNXQkNsWERFQUdaXzV4M3FrRDQteFJuQlE4c2ZrdTJQMlRKenBwaFplZnNjWnBnNk5tdjJ4bFVHTEIwSDhMaEZCUnVuN19uNUw0ZVVYem9aNzRvUA?oc=5",
+          "published": "2026-12-06T15:59:19+00:00"
+        },
+        {
+          "title": "BYU earns first College Football Playoff berth in program history - KSL Sports",
+          "domain": "sports.ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRU1hUGdDY2NkYnpWVTJiSlNBV3ZBVWdxX09qRmh5VlpCdm5INy1IeTg1Zmh0RjNQNXFpbHZxQ2Z4UF9pUDBXelNjWWxQcGVEQVEta3hGdWJyZC10VzF0Q1JHZnB2dG5mS0xyRWNmY0xsQVE5c1RaNlNTZkdubXk5bWF6YlUxQW00UTJ0bzNCQ2s2Zw?oc=5",
+          "published": "2026-12-06T17:30:44+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "wake-forest-breaks-into-top-five": {
+      "kind": "micro",
+      "title": "Wake Forest पहली बार AP Top 25 के शीर्ष पाँच में पहुँचा",
+      "region": "अमेरिका",
+      "summary": "Wake Forest पहली बार AP Top 25 रैंकिंग के शीर्ष पाँच में पहुँचा है। AP के अनुसार, Georgia लगातार पाँचवें सप्ताह भी पहले स्थान पर बनी रही। Wake Forest के लिए यह मतदान में ऐतिहासिक रूप से ऊँचा परिणाम है।",
+      "picture": "कॉलेज फुटबॉल ट्रॉफी रैंकिंग बोर्ड के पास रखी है। यह दिखाता है कि टीम अभिजात वर्ग में पहुँच गई है और अब राष्ट्रीय तालिका के शीर्ष में है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Wake Forest cracks the top 5 in the AP Top 25 for 1st time; Georgia is No. 1 for the 5th week in row - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU05CZGtWV1RXcS1mNGhtUjNrTEk5TzcybkhDdkh4UU5YSHdISHhZSGhvQS1Nd2VzWjJvbkViNWZxZ3BhOFhqbDZWcm5xTzQzVVVlOVdVSmlfeF84a2ZFblhyLUt3SmtUVW1Uc3JnUVYwcTYtdG4xbXRoUjQ0R3Z1QVpvaFhGT1lzd0NGSnpn?oc=5",
+          "published": "2026-12-06T21:54:00+00:00"
+        },
+        {
+          "title": "Wake Forest cracks the top 5 in the AP Top 25 for 1st time; Georgia is No. 1 for the 5th week in row - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMmF4QVk5a2QwaE41X1BPNHp6bXI3cmtxZVd3dXZZRnhzVXFzTTBUajNtQzliSlpEcmxBa2phTTlhV2JXUnhvajU5MVRWQ3BCMjYtaV9Dd1pUVk15aHROM05lMWdiQlZDUUdKajZ0NVhXR3dZVURwMzF4WEp0SWFqczQ3VTljZWUtVFZneGJwTVRBbkZ0VVMzU1Jkbmt2NVBnbW9EREZaQ0ExMkZDMHZKbEdBS2NPUVhwbm03bHJlNW85alhiN2NfUXJhQmV2cHVLYTVfY0ppMNIB3AFBVV95cUxQR091ZjdfNGxpdUxYaWhka1RjSFdpLVZIdVZPaERqcTBpSWpZbG5xMnZlUnRNZnNtN0Q1bWRUbUFBTS13czhERlduYVdhM0YwU0E0dGgxOUhqQjBBX3Vzd1U3dVYxUWd2NXk5eVhpSTFrcWJWLUZTSlZRc1pVMmFoUkdsVkZJOTltQk5QUGx0eGkzbzRtNkliOW8zdkU0aGN0UjE5NC1PNXdCNXQyZVVWUjVPX0Z6LVlyWUtGeURXN2ZpcmZ0VUtNaHdpLUNLZUNDT0dmZko0Y3E4dU82?oc=5",
+          "published": "2026-12-06T18:03:17+00:00"
+        },
+        {
+          "title": "Wake Forest cracks the top 5 in the AP Top 25 for 1st time; Georgia is No. 1 for the 5th week in row - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0M3dE8tOGRoUmM4c29vZzhrd3JUNWRNVGNhRmtaSWdjYnFIOFhIcmJGVHVaRlFMWDZqTjNET3A5VUFUc3V1a3JvM3ZqNFJuTFpZRUlJWGREUXR3ZkNURk9HQ1o2TF91MDd3dW9nUUd2ay1LcDJIVEgxREhKUTFMVUNXQkNsWERFQUdaXzV4M3FrRDQteFJuQlE4c2ZrdTJQMlRKenBwaFplZnNjWnBnNk5tdjJ4bFVHTEIwSDhMaEZCUnVuN19uNUw0ZVVYem9aNzRvUA?oc=5",
+          "published": "2026-12-06T15:59:19+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "tiger-woods-72-holes-comeback": {
+      "kind": "micro",
+      "title": "टाइगर वुड्स ने लंबे समय बाद लगातार 72 होल पूरे किए",
+      "region": "अमेरिका",
+      "summary": "टाइगर वुड्स ने Masters 2024 के बाद पहली बार किसी टूर्नामेंट में 72 होल खेले। AP के अनुसार, उन्होंने चारों राउंड पूरे किए और पहले ही बाहर नहीं हुए, साथ ही वे अन्य प्रतिभागियों से पीछे भी नहीं रहे। यह उनके पूर्ण टूर्नामेंट मोड में लौटने का संकेत है।",
+      "picture": "गोल्फ़र के हाथ में क्लब और स्कोरकार्ड है। यह चित्र लंबी दूरी पर लौटने और सभी 72 होल पूरे करने को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Tiger Woods plays 72 holes for first time since the 2024 Masters. He's never finished further behind - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHc0Qk41Z1hJS0oxMXZEVHhsSkV4eE1KYWRTWF8wN2lJZXh6TFF1UWtFOW53S3U2UHk0eU9hS3lyZkhLdnZZY1l5QkEtM3RPMUtQSkN5ZFBpVnVwY25BN2F3WlhmelJ6OFBBc1pQUGtlX1FCeUpQc3pjS3hPYy1pT3hORTJBMHM0WGpDbEJrMi0xWmptNlNtc201X29nWlo2R1E?oc=5",
+          "published": "2026-12-06T22:48:00+00:00"
+        },
+        {
+          "title": "Tiger Woods plays 72 holes for first time since the 2024 Masters. He's never finished further behind - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVhHS1dGeFVCR0I5NWd5SVpFWVVsM0F4SDgwNHlBQ3JQUmdlUy1xeE9uVDNVejB5VW84REdsWi16cWMzWjAwc2tqU3MyYWdkQm5kNVFHRHVHMFQzbUp4bF81ZzZmWDFhREFNdm9OOGhkQzQ0ZUJRN2VyZEVRMDhJWVBObjUxQUxvY0J0VkJPZVlYMkhObTlhcENZZndwRk5SanFpRjI4QmdfT3FoYVVKREM1SERMWS1BSFB6ZGV2NmhXZ3JMSlB6cW53TUNLemxGNU92Rw?oc=5",
+          "published": "2026-12-06T21:01:31+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "dustin-baker-and-bruce-bochy-hall": {
+      "kind": "micro",
+      "title": "ब्रूस बोची और डस्टी बेकर को बेसबॉल हॉल ऑफ़ फ़ेम में शामिल किया गया",
+      "region": "अमेरिका",
+      "summary": "ब्रूस बोची और डस्टी बेकर को बेसबॉल हॉल ऑफ़ फ़ेम में चुना गया है। रिपोर्टों के मुताबिक, उन्हें Era Committee ने चुना, और WCPO ने विशेष रूप से Cincinnati Reds के पूर्व मैनेजर के रूप में बेकर के चयन पर ज़ोर दिया। यह उनके उच्चतम स्तर पर हासिल किए गए प्रबंधकीय करियर की मान्यता है।",
+      "picture": "बेसबॉल कैप हॉल ऑफ़ फ़ेम की पट्टिका के पास रखी है। यह चित्र दो प्रसिद्ध मैनेजरों के बेसबॉल इतिहास में आधिकारिक प्रवेश को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Managers Bruce Bochy and Dusty Baker elected to baseball's Hall of Fame - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS3RNa2ItM0VCeFVMbzdIYUFaVmRjaGVLQk9HRGFXbmxINE5CN0ZremZLWm5jVjJRSFdiV3pyWGZyT1h0enRtYzBndU84Vk0tREJMQ1VUSHQ2NU1WRUhxUmZXdzZSVF8tVFZEQW9vUWZmbXRseWNsUHVoTDlwbENIaUU5X1hFLXFNT2VV?oc=5",
+          "published": "2026-12-07T02:39:00+00:00"
+        },
+        {
+          "title": "Baseball Hall of Fame: Dusty Baker, Bruce Bochy elected to Cooperstown by Era Committee - CBS Sports",
+          "domain": "cbssports.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZW9la2ZEN3RXdUlweGdNODh3YWUtbzhDRVY3M0lJc3UtQjZBN25ZdUZzbWFBQVBZWTNxVDBERGlvaHVQclZKSENJa1IxbmUycGZ2cTlVbmMyaFZXT2MtZFZaTmhlXzhYaTlrS1JNYW5Jbm10akNzZ3ZQZHRvR0Nhb0JWbUtxZXlHUFhIQUczRzhIc1l0ZmlMa1ZURQ?oc=5",
+          "published": "2026-12-07T01:30:00+00:00"
+        },
+        {
+          "title": "Former Reds manager Dusty Baker elected to the National Baseball Hall of Fame - WCPO 9 News",
+          "domain": "wcpo.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdlVMVDYxOGNmaElLdmZ1SndERW5TMVhFenVDNGdOdmFKeUswZnByMkd1bE5ISHk1NGFWSTdHdDF4YWtOS2hzSXFDRGJrdTAxR0JycDhkbThhbFIzazhJd3pKcWt3V1FuUTh1bHBxQ0hDV0pOaG5GMUs0eFdGWG1BM3pPeC1US2xhaHFoeEotNHFfbHBodVhWYWluU1dmT3c2VnVOSUtpaDg?oc=5",
+          "published": "2026-12-07T01:29:25+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "brock-purdy-four-tds-after-baby-birth": {
+      "kind": "micro",
+      "title": "अपनी बेटी के जन्म के तुरंत बाद ब्रॉक पर्डी ने चार टचडाउन फेंके",
+      "region": "अमेरिका",
+      "summary": "अपनी दूसरी बेटी के जन्म के बाद ब्रॉक पर्डी ने चार टचडाउन फेंके और San Francisco 49ers को New York Giants पर 33:23 से जीत दिलाई। AP और अन्य प्रकाशनों के अनुसार, वह दो बेटियों के पिता बने और साथ ही उन्होंने शानदार मैच खेला। यह घटना इसलिए अहम है क्योंकि निजी ख़बर उनके मैदान पर बेहतरीन प्रदर्शन के साथ एक ही दिन में सामने आई।",
+      "picture": "एक क्वॉर्टरबैक शिशु और फुटबॉल के साथ दिख रहा है। यह चित्र पारिवारिक घटना और उसी दिन खेले गए विजयी मैच का मेल दिखाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0dlWndXTVJkUTdJYlRRRE10TDNXSWtIcldDS2EydzBicHlUajg5THRrSHM0eUJvT2wtWkNOcDJKcWJZQm9oMlhxc2hxZ3J6S1V6ZlJGMjNvVUFRQjg1ZWNZbHNfQzRUcWpKb0pnWDFlSHE3QVFUeVVOeldPZEl5dWFBbGk?oc=5",
+          "published": "2026-12-06T23:25:00+00:00"
+        },
+        {
+          "title": "Oh, baby! After seeing his second daughter's birth, Brock Purdy stars for the 49ers - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUozenJoNFFXcnZDeHA4ZUVPeFFrT3dwdVNwN2FkN2F6T3Z1VW9fSE93UEZ3Z2ZkM0ZfUURBUE94bGdSdmMxYVdobjVPZkpGZ29RWEtoZ2pMSTlpc2U4X1pVU2hmN0xYNHpEbE5mV1NleElnZ19nQ3E1cmVYV3VIallCazF2TEluaEw4UFU5SGY5VWJHRm9sbEVJeUc0OUdQWUU1MDBDOFNSY0s0c2h6dnN2akx3aWs?oc=5",
+          "published": "2026-12-06T23:13:32+00:00"
+        },
+        {
+          "title": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23 - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQXRfRTJRVzluZXFCYUVvVTJISFI1WF9zV0V6MC1Vc2Y4Q095VUNKRlB2bW1LZnBPUEQ5eWVnbkgxd3ZWUy1IU2FZZVZYRTRtZTlmcDVsYTRuNExKLUhfdnVWbG9jb09JaGF5TThSb3FONzdMM3pZZnJEQXdOclZHT2tJdERHMkoxYlRDQ1I5czdfcGdZLWkzdkg1ZVBjQkhZenNnQVNfYXJrOTZfcGZpaWlld09fQlNTX0ROTGR6M3J6c2h5MWx1bVFTQm5hQ052QlZCMmdn?oc=5",
+          "published": "2026-12-06T21:13:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "deviito-patriots-stun-bills": {
+      "kind": "micro",
+      "title": "डीविटो ने Patriots को Bills पर रोमांचक जीत दिलाई",
+      "region": "अमेरिका",
+      "summary": "टॉमी डीविटो ने दो टचडाउन फेंके और New England Patriots ने Buffalo Bills को 26:24 से हरा दिया। AP के अनुसार, Patriots की रक्षा ने अंत में जोश एलन को गोल लाइन पर रोक दिया। यह New England के लिए एक कड़े मुकाबले में महत्वपूर्ण जीत है।",
+      "picture": "एक क्वॉर्टरबैक गेंद को एंड ज़ोन की ओर फेंक रहा है। यह चित्र निर्णायक पास को रेखांकित करता है, जो तनावपूर्ण मैच में जीत दिलाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Tommy DeVito tosses two TDs in Week 13 vs. Bills - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTU9ZbFByd2g0YjFmVVc5UHo5UDFGdE5DMENnQkVvQXNVQnBNM2h6RnAzRV9zUjlJSE8xSW5mV1ZFR09faEFGVktTSWl5WWZkOENuSGVIc01YRHR1X214bUVUUXg5T0g3WnNHWm5wcUtTNlNtMlhCQ2JUdGpqVFVhYUs2d0lTYk82Und2YVBUbWk0YnQ2LTR4ak42TGZ3VTVEcENCZS1PSHVnNEhBQlprb2lCcDZ2NUZONWVjRW9oZWs3OHgzWVlmWERQcnZqYmZsdUpBLTNRWks4SVo4WlZRaQ?oc=5",
+          "published": "2026-12-07T04:48:29+00:00"
+        },
+        {
+          "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUno1Ymt5blRMcFlPLTItb2RmRHF1WWRROEZ0VDVfTURfSEl4Yk12c0JGZEVkRGc0ZkZyUXpRcGpyaWp6TEdfQmtKUHhlakw3OTZsbG1XaTJkeGwwVW05TTBLWGVfaWlCZDBDY0dyOVVTaGJFbS1wQ1J4aU9hbV9Fa2liaTZCSUE?oc=5",
+          "published": "2026-12-07T01:52:00+00:00"
+        },
+        {
+          "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTWNlTVczc2tVcUhzampWRnFCN0o1Q0ZYZFFOcWh5cFNETDdURnhRb2MzSXRhMXRrM3pMMjlOT2J2VGR1bmtvRXNIbEVKRU1Da21LdnNFZzZYQjhWekx5VkhFbkxtMFhocUE4YUtHZHc1Qk9TZTBMdWFwd0ZReUljRUstMC1IZFVpRVdYTm9pX3R2eXVZeGpZU0lIWXJQLW9HRWlxWEllSUVQeVhYMDYta3RvaTlMNkgwaV9TMTRTQk9kT3V0U18xcGtqRUQ?oc=5",
+          "published": "2026-12-07T01:03:40+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "steelers-edge-texans-at-the-buzzer": {
+      "kind": "micro",
+      "title": "स्टीलर्स ने आख़िरी सेकंड के फ़ील्ड गोल से टेक्सन्स को हराया",
+      "region": "अमेरिका",
+      "summary": "Pittsburgh Steelers ने क्रीस बोसवेल के आख़िरी फ़ील्ड गोल की बदौलत Houston Texans को 13:10 से हरा दिया। AP के अनुसार, मेसन रूडॉल्फ़ ने फिर से Steelers को जीत दिलाई, और निर्णायक फ़ील्ड गोल अंतिम सेकंडों में हुआ। मैच का फ़ैसला बिल्कुल आख़िरी पल में हुआ।",
+      "picture": "अमेरिकी फुटबॉल की गेंद और किकिंग प्ले साथ दिखाए गए हैं। यह चित्र उस जीत का प्रतीक है, जो आख़िरी निर्णायक फ़ील्ड गोल से मिली।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Texans fall to Steelers after Pittsburgh hits last-second FG - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWllMN2xWcXZ2eHAydG9ielBRM25rUGNFOEk1ajhBcU02UXkwZjU4dzlEVXY3bHE1SXNrblo0Q2UwYjR5NGZvS0I0SGJveExtNEJuZ3p6TGs4VDktLTRVVF9CaXFfVnJxbzlERHVBS21mODJNNVFkMWhHZGxfQVRJWmFPS3Y0OWFOMGd3T1lzaXRRSjVKS2dWR1I4VFRzN1gwZmc?oc=5",
+          "published": "2026-12-07T04:35:33+00:00"
+        },
+        {
+          "title": "Rudolph leads Steelers to another win as Boswell hits last-second FG to beat Texans 13-10 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXZVWXhtVTI0VjExUm9WaHNzSzBRQUp1YWo4MTVLMThrbC14b2tJZ3JXalN2ay1Jc3lXa25Sa1lFc1p6c19BQlBabVd2c3ZkUjFBY01vR01TaGgwLUpfZ0ZyOHU1WUlHZm9xU1FnaWdwQV92emNlSThFbXhDZzUtdnRESDBkc19E?oc=5",
+          "published": "2026-12-07T04:29:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "49ers-purdy-giants-win": {
+      "kind": "micro",
+      "title": "“49ers” ने पर्डी के साथ “Giants” को आसानी से हराया",
+      "region": "अमेरिका",
+      "summary": "San Francisco 49ers ने ब्रॉक पर्डी के साथ New York Giants को 33:23 से आसानी से हराया। AP और AFP के अनुसार, पर्डी ने चार टचडाउन फेंके और टीम ने स्कोर में बढ़त बना ली। यह इस दौर में 49ers की एक और बड़ी जीत है।",
+      "picture": "क्वार्टरबैक और टचडाउन के तीन निशान। यह छवि आक्रामक खेल की प्रभावशीलता और टीम की सहज बढ़त को दर्शाती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23 - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0dlWndXTVJkUTdJYlRRRE10TDNXSWtIcldDS2EydzBicHlUajg5THRrSHM0eUJvT2wtWkNOcDJKcWJZQm9oMlhxc2hxZ3J6S1V6ZlJGMjNvVUFRQjg1ZWNZbHNfQzRUcWpKb0pnWDFlSHE3QVFUeVVOeldPZEl5dWFBbGk?oc=5",
+          "published": "2026-12-06T23:25:00+00:00"
+        },
+        {
+          "title": "Oh, baby! After seeing his second daughter's birth, Brock Purdy stars for the 49ers - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUozenJoNFFXcnZDeHA4ZUVPeFFrT3dwdVNwN2FkN2F6T3Z1VW9fSE93UEZ3Z2ZkM0ZfUURBUE94bGdSdmMxYVdobjVPZkpGZ29RWEtoZ2pMSTlpc2U4X1pVU2hmN0xYNHpEbE5mV1NleElnZ19nQ3E1cmVYV3VIallCazF2TEluaEw4UFU5SGY5VWJHRm9sbEVJeUc0OUdQWUU1MDBDOFNSY0s0c2h6dnN2akx3aWs?oc=5",
+          "published": "2026-12-06T23:13:32+00:00"
+        },
+        {
+          "title": "Purdy sparks 49ers over Giants as Bears streak at seven - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nOGhrYTEtMDJfRGVQVDRFbEJpNWhyNm5QbDI3OWN2X3BXM1B1bzBSSUV6NWktOXhqZWp2SnNORkFLbGc5Y01nNkdsOEpUSG5iNXNyODdmNks0eDEtampyVzJhaHJzczVuUURIVnRQaW9wX2tIbmljNEtvVnM?oc=5",
+          "published": "2026-12-06T22:23:09+00:00"
+        },
+        {
+          "title": "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23 - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQXRfRTJRVzluZXFCYUVvVTJISFI1WF9zV0V6MC1Vc2Y4Q095VUNKRlB2bW1LZnBPUEQ5eWVnbkgxd3ZWUy1IU2FZZVZYRTRtZTlmcDVsYTRuNExKLUhfdnVWbG9jb09JaGF5TThSb3FONzdMM3pZZnJEQXdOclZHT2tJdERHMkoxYlRDQ1I5czdfcGdZLWkzdkg1ZVBjQkhZenNnQVNfYXJrOTZfcGZpaWlld09fQlNTX0ROTGR6M3J6c2h5MWx1bVFTQm5hQ052QlZCMmdn?oc=5",
+          "published": "2026-12-06T21:13:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "lakers-edge-thunder": {
+      "kind": "micro",
+      "title": "“लेकर्स” ने रोमांचक अंत में “ओक्लाहोमा” को मात दी",
+      "region": "अमेरिका",
+      "summary": "Los Angeles Lakers ने कड़े मुकाबले के अंत में Oklahoma City Thunder को हराया, और AFP ने लुका डोंचिच के डबल-डबल का उल्लेख किया। NBC Los Angeles के अनुसार स्कोर 117:113 रहा। मैच आखिरी क्षणों तक कांटे की टक्कर में तय हुआ।",
+      "picture": "स्कोरबोर्ड के पास एक बास्केटबॉल। यह छवि उस मैच को दर्शाती है जिसका नतीजा अंतिम मिनटों तक अनिश्चित था।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Lakers edge Thunder with Doncic double-double in NBA nail-biter - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXRsVE5ueFBBV0pFdW5nZEVIaFhNWk1ENEM3RWVqU2JSb2dCZFF3QXczYm9aRDdPTXVJczZWX3hXQ2RzbEpCR0tIQkUtOGZkeVNXN0VZR1RUbDU5Umg2U2pLNXV4VVo3NEd2dkJwa3FhRTUtZjV1aXByRnlodjBjQ2FPQnA?oc=5",
+          "published": "2026-12-07T04:02:25+00:00"
+        },
+        {
+          "title": "NBA highlights: Timberwolves 105, Clippers 104 - NBC Los Angeles",
+          "domain": "nbclosangeles.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzZvY1I3LWgyOUllNlE0NEhWVWxRU1JNN0VjVWJTTnA5Vk5zb21ndW5xRGNLSHJ2Vm10Y05EZVRBZDNub0NJSmVFa2R5ZE84UWRJWHhXSFQwZEQ0c0tQdGxnTGs1azdNTG1OdkNXZGNRdlZWcGlOdVczNWhJbS1xdjFoU3NIcFVwTWtiX0hLX0hVdUxielJOQ3E5WU8zOHJF0gGgAUFVX3lxTE1vNm9jUjctaDI5SWU2UTQ0SFZVbFFTUk03RWNVYlNOcDlWTnNvbWd1bnFEY0tIcnZWbXRjTkRlVEFkM25vQ0lKZUVrZHlkTzhRZElYeFdIVDBkRDRzS1B0bGdMazVrN01MbU52Q1dkY1F2VlZwaU51VzM1aEltLXF2MWhTc0hwVXBNa2JfSEtfSFV1TGJ6Uk5DcTlZTzM4ckU?oc=5",
+          "published": "2026-12-07T03:39:58+00:00"
+        },
+        {
+          "title": "NBA highlights: Lakers 117, Thunder 113 - NBC Los Angeles",
+          "domain": "nbclosangeles.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUERUcUszaV9ZUW9ZbjlkbUEyTWdPYzhsek0wZ243QVUtVEY1Rk5FR25DUU1id3g2aHB1QkJsRGx0c3NSRW1RVUNZbTV1OVlMMW9GOFBmSjZxbURNejFwOXRpMlowLS1GcFBvc1lkMndZc21UTHVvcFZfSks3dm1VYW5TZldTaE5mOEFLYdIBlAFBVV95cUxQbkZxOU0tNzQ4aXpBLTVpbEE0RVVLTWdadFppYjdmT2Jqa0YwX0NnMG15TkRvbERkcm5TYldFbmVPbmlYSmRhSEJNUkltUE11bWFib1JFbzVxdDNoaFNTdy1GTldwX1Q0UU8taW1VeVYyS3JITG9tZmg2THZHQTMwOWtDcXBrSWpadFJQNFgxYW5QNnNS?oc=5",
+          "published": "2026-12-07T02:45:18+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "wta-finals-svitolina-upset": {
+      "kind": "micro",
+      "title": "एलीना स्वितोलिना ने WTA Finals में अचानक सबालेंका को बाहर कर दिया",
+      "region": "यूरोप",
+      "summary": "एलीना स्वितोलिना ने सनसनीखेज जीत दर्ज करते हुए आर्यना सबालेंका को हराया और WTA Finals के सेमीफाइनल में पहुंचीं। AFP के अनुसार, शीर्ष वरीयता प्राप्त खिलाड़ी पर जीत के बाद स्वितोलिना अंतिम चार में पहुंच गईं। यह सीजन के अंतिम टूर्नामेंट में एक उल्लेखनीय उपलब्धि है।",
+      "picture": "टेनिस रैकेट के पास टूटी हुई टूर्नामेंट ब्रैकेट। यह छवि उस अप्रत्याशित जीत का संकेत देती है जिसने अपेक्षित प्ले-ऑफ ब्रैकेट को तोड़ दिया।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Svitolina stuns Sabalenka to reach WTA Finals last four - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NUFMQ3R5bkYtVHFPZVd1SmJld1ZyZVJ2b0lFWU5ZbTlIZnkyUkNoTWtMeWRyMHhUTDJBLXVWX2VtOU8ycV9IQkFrYw?oc=5",
+          "published": "2026-12-07T01:20:32+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      }
+    },
+    "real-madrid-betis-thriller": {
+      "kind": "micro",
+      "title": "“बेटिस” और “रियल” ने 11 गोलों वाला बेतुका मुकाबला खेला",
+      "region": "यूरोप",
+      "summary": "AFP के अनुसार, Real Madrid ने ऑरेलियन तचुआमेनी के रेड कार्ड के बाद Athletic Bilbao के साथ ड्रॉ खेला, जबकि Real Betis ने Atletico को 11 गोलों वाले मैच में हराया। यानी संग्रह में दो अलग कहानियाँ हैं: एक Real Madrid की चूक पर, दूसरी Betis और Atletico की गोलों की बारिश पर। दोनों सामग्री उसी दिन के स्पेनिश फुटबॉल से जुड़ी हैं।",
+      "picture": "फुटबॉल के चारों ओर कई गोलपोस्ट। यह छवि एक अराजक, बेहद उच्च स्कोर वाला मुकाबला दिखाती है जिसमें गोलों की भरमार थी।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Abde snatches Betis victory over Atletico in 11-goal thriller - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGFsQV9GZ2lGSThwbmY5ZTN3NWR3MzBjaThJV3J6NURzUWRocXdaWVUwcEdueDRoNF9GV0QyT1NVNm5sZzFhUERNLXlRTHJ2aW1FamNFRGVvMzlnenNKSlhiTjI5bElXM003MmlWNFR6dm1ZSXREWFRBOV9OVVR5US0xOTdwSkpn?oc=5",
+          "published": "2026-12-06T23:21:22+00:00"
+        },
+        {
+          "title": "Real Madrid held at Athletic Bilbao after Tchouameni red card - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckNxUzBOSGdIMThpdml5M2xPYUNkdGh3bVVvVEt4U01MQWtHN1VuNW9wMmxxeHJwU0NnNV9BX3NEa0JYX2NnTXBLVjFsT1F3OWRUNjV0NmdtMEc1VjJ4TTFrenpSdlZDcGJ1cGhMN2ZGT2tkUm5MM2RUSFdJQ18wVnN3ZE9YcTM1d3RhZ0R6Sy0yVTBHcjhNWkJJSDRDMGNvRng5Q2t3?oc=5",
+          "published": "2026-12-06T21:46:39+00:00"
+        },
+        {
+          "title": "Real Madrid held, Betis beat Atletico in 11-goal thriller - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFprd2s5LUtyUER4UUJDcjAzTVVQcThGV0lvZHpPa1pGR3lyR245RkxVcmxPYnM3LUZoZ0dja0ZUdzRFaU9Sb1liMnRTaHRQTGJqd08yNUdfZ0ppT203bXJkWk9sY2g1TXVMUC1kYTJRcEZMZHp4aHJSZVpFWHpadU5B?oc=5",
+          "published": "2026-12-06T23:03:14+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      }
+    },
+    "dortmund-beat-schalke": {
+      "kind": "micro",
+      "title": "“बोरुसिया” डॉर्टमुंड ने डर्बी में “शाल्के” को हराया",
+      "region": "यूरोप",
+      "summary": "Borussia Dortmund ने डर्बी में Schalke को हराकर बुंडेसलीगा की शीर्ष स्थिति पर वापसी की। AFP ने प्रतिद्वंद्वी के खिलाफ इस अहम डर्बी जीत की रिपोर्ट दी है। यह चैंपियनशिप में नेतृत्व की लड़ाई में एक महत्वपूर्ण परिणाम है।",
+      "picture": "पीला-काला स्कार्फ और एक फुटबॉल। यह छवि डॉर्टमुंड डर्बी और तालिका में शीर्ष स्थान के लिए मिली जीत की ओर संकेत करती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Dortmund sink derby rivals Schalke to return to Bundesliga summit - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGIyZm9DQXFOS2ZBNnRXQmx0c21xTk1uckxMSHprRWVWaUxqa0ROalpDNkRVSllpcF9kdmZUc2hULUdYM19lNmFJLTRfYTN4TUxvbDRJcDZTZllUTHFGZkFhb3liM0tjaEI1Ym5ubnZUZGRualFLRnBHYVlHZlMyWmp6NUJheUhGeGc?oc=5",
+          "published": "2026-12-06T17:23:18+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "otello-returns-to-la-scala": {
+      "kind": "micro",
+      "title": "“ओथेलो” ब्लैकफेस के बिना ला स्काला के मंच पर लौटा",
+      "region": "यूरोप",
+      "summary": "मिलान के La Scala थिएटर में “ओथेलो” का मंचन फिर से किया गया, इस बार बिना ब्लैकफेस के। AFP विशेष रूप से ओपेरा की मंच पर बिना मेकअप के वापसी की बात करता है, जबकि KSAT ने tenor Brian Jagde पर ध्यान दिया है, जो सीजन के गाला उद्घाटन में गा रहे हैं। यह थिएटर और कलाकारों, दोनों के लिए एक सांस्कृतिक घटना है।",
+      "picture": "एक ओपेरा मुखौटा और एक धनुष। यह छवि क्लासिक प्रस्तुति की वापसी और थिएटर परंपरा के महत्व को दर्शाती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "After doubting he’d sing again, tenor Brian Jagde takes on ‘Otello’ at La Scala’s gala season-opener - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYVBJUzJqODRBTUxGVXM1M3NCUDE2eHBIV0w2NTllWGpQVjNkNkp6LWhiTGdBMEF4MkY2ZWFpUTF5VXBWRlEtdmFqNVhoc2p1MVdwdzZTclZaankxLWhLb1BINmZSTTc3YWIzV0dmOUpNR2czXzZWeHRtTkJUNFdZLTlXN0swVUU3TWJETlM2ckN3R1ctREZKSy1ORHZjb0tUWTN2Z0FMVFk5Wk9YREtOMlYtWks0S1hIbjhiZGI0RUVhTUoyV2hVb0FiOVJqU1o3SlJRcjFCVnc?oc=5",
+          "published": "2026-12-07T04:45:44+00:00"
+        },
+        {
+          "title": "'Otello' returns to Italy's La Scala, this time without blackface - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDE3YktXVW5leTNZY1RIR1EyZl9MRkd6eUZ3NXMyMXl6aEFlNmlKNXNqeXBBYlctS3p4TW1pZFdhaENQQkEzU001Y1dOWkJXbmlzU01waFRzLV91d1lLQkZxQ2x5TDUwODFUQVl1NFJLSWk4ZElhb25Ib3ljaW8zbmdn?oc=5",
+          "published": "2026-12-07T03:06:15+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "christmas-tree-parades-across-us": {
+      "kind": "micro",
+      "title": "अमेरिका भर में क्रिसमस पेड़ों की रोशनी और परेडें जारी हैं",
+      "region": "अमेरिका",
+      "summary": "",
+      "picture": "चित्र में एक क्रिसमस पेड़ और परेड की रोशनी है। यह छवि उन उत्सवपूर्ण जुलूसों और पेड़-प्रज्ज्वलन कार्यक्रमों को दर्शाती है जो शहरों में मौसम की शुरुआत करते हैं।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 8,
+      "articles": [
+        {
+          "title": "Man dressed as Santa takes on a marathon piano playing challenge to break world record - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTHFxQ3F2bmltYjBHUWRKaTZuaTV2aVd0SVNURGRMQlItX19HeGhDSFF0d3dKektyMkNkV0dqUnRhMWh6VXhJVWp4ek80Y1RfcnJ6TlFOYUYxRjdyUnBubzJ6a1hoTWJhYnNwRFAwVFZZYndfZnU5SmpaTmNTZXNnQmlYYzdDeF9yVGx2T0s1N1hNQnE5M3B3blpqUlNQdlFMWndBWVAxMUhNMnVSaFRpTXJLSThTY3FLVTVCbGdPVktsZGY1ekE?oc=5",
+          "published": "2026-12-07T05:37:00+00:00"
+        },
+        {
+          "title": "Santa and penguins bring holiday cheer to Kansas City Zoo - KCTV",
+          "domain": "kctv5.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUTBiNHl3aC1jdjFoVDMybTNMUTFTQktjTEVzclhpZmlGOWY1ZWxObzFBWHY4UU90dWprNmNSUmxfWWZpckhnM2hnVXBKQWpqMjZBQlUxdkNLQ1VJMmhsS1RsOUpRVHNtOGdTQ2lqSWRDb1gzY1l0ZzV4WEJ0aGZUOGxtSmlFemlpTERWeNIBoAFBVV95cUxPT1pUZWRLSnNRSTduakVLdGVTM21RcDBYWGpnZE5ReElsSnYzbk9LalM1aXJDeTdfaTVlX1ZKdEpHSklleDNRSXJWeUhHU19jWFNDNUVSMVd4N0xpQ3p1ZURGY1VWbkZzejhGS2pkWkJUUkR4Q3BIcDBnaFBWejdWa2FkVjZ4aFVrY2RrSFgtMF9fXzQ2WWdMZXd5OTBTTVNq?oc=5",
+          "published": "2026-12-07T04:53:00+00:00"
+        },
+        {
+          "title": "Lebanon County hosts Christmas on 4th Street - FOX43",
+          "domain": "fox43.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZE5MSTJBUHVaZGstS294eG10ajZNMDF6SWV1aGJGVjB3QnFpXzZsVl9MamZxUnFCdTNzeHV0VWIyYWlfdjY0MXk3cWpVVi1JODUzN0lFMlJ3Q3lJM1JpZndxT2cyNDNNbThVYzYxNzc1QUwyRU5hOHYwekN6VTFUbVVJemJxclF2R1ZYRmM4QTR4R0JkUXJDVTY4MkhBMjJLcnhzUTA3Z0loWDgzMTZlVXJSOHRrck5SNVZBdmJCSm5QSUwwVUM1MA?oc=5",
+          "published": "2026-12-07T02:44:00+00:00"
+        },
+        {
+          "title": "Charleston welcomes holiday season with parade, festival at Marion Square - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQXJYSkZITGhkcjE1OVdsRDJZTW1UVmF4Y25iNzN6TjEzSW1XNWoxNmZ4MlhPNEl3ZWh3VU1GSWlHQm9TeVJZZENRYTgzeGtPMzBvZXlBRkRwQ0JxTlpWQXNTSGw4b09mdDRNWGRTdktsX1pQMkd5X3lSVlY0OVZxY1l4Q2ZhQUhXNGFQSjg0Y2hVUnFKUFFfYVhkNENkTGxzZVl0Q18xdC1aMHfSAb8BQVVfeXFMTWRfODdfdTZqWjVwZGlnME81TDlJNG50TUpGLWtWdUpzYTBZTUJpeEF1T082cndPRmZLTlR0Zm43ZFpweFo0S05HT3lKV3hYS2NnZHNhMGo0dnl1X0JSSlE4dTZXeUpkREkySUhEMnc3QXlXWXhob0ZXdHNZak5Md1poVTg0YjVIOUlSZGgxSlhOZVZ0YkFEUXVPWnY1bHJ1T0pEV2JUOGlxb2lrQlBQNDBQTjhWd29RckUxLVdOek0?oc=5",
+          "published": "2026-12-07T00:20:00+00:00"
+        },
+        {
+          "title": "Hinton Christmas festival includes parade, vendors and tree lighting - WVVA",
+          "domain": "wvva.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2NNN3djOEdaN0FWNlZpX0tYdm5QRTVvTHNiQ2JLRnNVUlQ4WWFaSXBCVUs5NVRVZElxbUFYb08wa3dZSnZmMHgzV0JwSW05SW55RDhld1hyTl9pTk9pVHFrRVE5UFpmMmNxejN5RXl6NFRNMnpZYWVSRzRTTVJLc3pETmJhSXMyWXJSbUJhNUtIUTVGdGtUa0hZeFPSAbABQVVfeXFMUEpIWFpxekQ4dUhHQXBkX04wclFMcGhGT005dm82SGhOY0NsanpDMThKdmJTOWpiYVZlSE80WWpVVTF4R3o2ZUdHNFFCbE5qRlJhcWZJOG1LTllLNTJCaW5qUzRhbXc2TTE3d2Rta0ZyZEw1ZWIzdTB1ZEtrLVUyZmRMcV9RUmFqcVY1NGJUQnJ2aFV2SmJuU3pDTzFFODIxQ1hkRF9ydTBpYjdQRm0zS0g?oc=5",
+          "published": "2026-12-06T23:27:00+00:00"
+        },
+        {
+          "title": "Gerald R. Ford International Airport hosts 30th annual Holiday Music Festival - WZZM13.com",
+          "domain": "wzzm13.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUEkxLXA5X3Ffd3laS3V0QWRWQ2pONGxicDF0c1RzWDdpQ2t2am5DUTBucEVZd1VaQm9Xb1VLUkU3WXQ0aUpEeGNuZDZHR3J1dUJ2X3hyOFhPblJOTWFqZ21lY1ZDWXh2LXRwN010anpCcEVjZWtXbldLbkJTT2JyUGR0REVVWldIZV9WZnFKOEFhdEhScmdvMmRTYkotc05PX2RFY3JSWkxyRjhIYkoxRGNzaWNueVFpeUU5R0czcmE3RE9PNDR3Q2FEWG53dDYzaTcyTkFoNlFOZTdiUng0WFBjTHVaQ0g5djZCSWxlTQ?oc=5",
+          "published": "2026-12-06T23:22:00+00:00"
+        },
+        {
+          "title": "Dickens of a Christmas brings holiday cheer to Roanoke for 44th year - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNVAtYWRNQjJfSDFXLWdIR0xKTU5ldmkyQUhneEdFUXd5NlRzUXpWWW8zeUQxTFotVXhWdmx2WXZEWFNadW1Ldm9wMnZUZVI2RERXOHZzaW1nZWNpLW95TUtJM1pXemV5Si1HUm9qeC1GS29pQUx5Q2l4TFRjUlY1cW1xSWRVOENBYkp0WUc4eHg0MHVTYWotN2ROckdkX2w3eVlDWEdXVUotNXgzenctY0Jn?oc=5",
+          "published": "2026-12-06T13:10:44+00:00"
+        },
+        {
+          "title": "Tree lighting, parade open the holiday season in West Linn - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakxHTXYtSldwRERDYnhuanhYR0U3aUtlQ0VIdmhtUF9jU2pxUnV4dXk2Z3RJMmdfTldueHBpRmU2R3lmRWZnblFTYUpONjVncW5GbTlNbWNBc1A5ZmEyNWY2N0g4cVQ0aW42dU1BTTJWZEFQYTBjQnJfLWVVVEFycXlfQkx4eXlmREI0cWNqWkF0SVRHalhNNXdZbC1rTDNqMWxuM3QwVEJkbUc0UTBTQnIyNGJxenJiODdKdFVTRWhJZzEyN0ZyZmpFellJRnY3c2QyVA?oc=5",
+          "published": "2026-12-06T07:32:00+00:00"
+        },
+        {
+          "title": "Christmas Market at Flinchbaugh Farms celebrates holiday season in York County - FOX43",
+          "domain": "fox43.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc1RHdGVobHhTNmdieUxxQzkyLVppNHZtQW9VNllBMUo2UERndFo2aFRHd0w0Smk1a2hETlhlNkxqekViS2VEZ3lvZ2RrX3YxWGMxSFRHZzZyckYtNkVUeDVfZ1RLUUU3eldwR3o3M3Y1d1ROTDEzSG5FTXh5cEhWOGFHeXItWU91SFBwTVN6dVE2OUtLM2RqUTBmZTNPQVctLXFab2NYLXU0NE52ZEFzQlVyak5QVXJ1R0o4czVLOFF5cWIyRmtpckJOVmZZc3U2YlNTRWpidE9UOW5JbFN1bkZ1UldBc1dOZGV6b0VhZS02LU8tY0E?oc=5",
+          "published": "2026-12-07T01:55:00+00:00"
+        },
+        {
+          "title": "Roundtop Mountain Resort hosts 10th annual Ullr Fest this weekend - FOX43",
+          "domain": "fox43.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOelRiejJIS3JNeWc3THA4Q1JhOUpsZlhwc2oxS2l1Nm9XWEtQOUJzQVJZMXpsSWFGSzdCNFRFY1RmMVo2Y01NSlVaamhkM0NDUGRJODZSZjRYa2ZKTzBBZU5GX2pRTS02bERXMGxOeFdEU1luUF9yUTJsU1h4cDRJTkZnQkZtSTV3XzRxcXRZeGpxdTgtbzVjeGtFZmM1WU1vNmRmTmVDQUJCTWRtWllzVVhrZ1ZPZkxZdldnbTFoektsdzRFRUpnOV9YTzNFS3N2ZUtDUVVMUWozcGdETTI1dml3dnh6dw?oc=5",
+          "published": "2026-12-06T21:09:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "french-oysters-get-police-protection": {
+      "kind": "micro",
+      "title": "फ्रांसीसी सीपों को क्रिसमस के लिए पुलिस सुरक्षा मिली",
+      "region": "यूरोप",
+      "summary": "फ्रांस में क्रिसमस के लिए सीपों को पुलिस सुरक्षा दी गई है। AFP इसे त्योहारी व्यंजन की सुरक्षा के उपाय के रूप में रिपोर्ट करता है, क्योंकि इस मौसम में मांग बहुत अधिक होती है। यह खबर स्वयं सुरक्षा के विषय के कारण असामान्य है।",
+      "picture": "छोटे पुलिस बैज के साथ सीप। यह छवि दिखाती है कि त्योहारी दिनों में इस उत्पाद की रक्षा एक मूल्यवान वस्तु की तरह की जा रही है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "French oysters get police protection for Christmas - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRRHJPak9tX19obnU1OWExM2E0bFkyTHBNR2FEQnFEeWhlUHRBX1lNTHV5eVV2T1BEMXFreEx0MWQ5TF9WeVNrd0IyRDdDemJIdVVIMDdpU2FJXzhlSGZXZW5fWTNCbTF4X0huYUZLb2pybzlNdEVUTA?oc=5",
+          "published": "2026-12-07T02:18:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "moldova-santa-parade-opens-market": {
+      "kind": "micro",
+      "title": "किशिनाउ में सांता परेड ने क्रिसमस बाजार खोला",
+      "region": "यूरोप",
+      "summary": "किशिनाउ में सांता परेड ने क्रिसमस बाजार का उद्घाटन किया। Euronews के अनुसार, लगभग 500 लोग सांता वेशभूषा में सड़कों पर निकले और उसके बाद शहर का क्रिसमस पेड़ जलाया गया। यह मोल्दोवा की राजधानी में त्योहारों के मौसम की शुरुआत है।",
+      "picture": "सांता की परेड वाली झांकी और बाजार की दुकानें। यह छवि दर्शाती है कि यह जुलूस क्रिसमस मेले के उद्घाटन का माध्यम बना।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
+          "published": "2026-12-06T13:31:53+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      }
+    },
+    "bethlehem-christmas-tree-lights-up": {
+      "kind": "micro",
+      "title": "बेथलहम में बड़ा क्रिसमस पेड़ जगमगा उठा",
+      "region": "मध्य पूर्व",
+      "summary": "बेथलहम में बड़ा क्रिसमस पेड़ रोशन किया गया, और समारोह में आतिशबाज़ी भी हुई। Africanews के अनुसार, लोग Church of the Nativity के पास Manger Square में इकट्ठा हुए और रोशनी जलाने से पहले उलटी गिनती की। यह शहर में क्रिसमस समारोहों की शुरुआत है, जो ईसाई परंपरा से जुड़ा है।",
+      "picture": "शीर्ष पर तारे के साथ क्रिसमस पेड़। यह छवि उत्सव की शुरुआत और मौसम के प्रकाशमय उद्घाटन का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Dazzling Christmas tree lights up Bethlehem as celebrations begin",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/12/06/dazzling-christmas-tree-lights-up-bethlehem-as-celebrations-begin/",
+          "published": "2026-12-06T12:30:28+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "australian-open-golf-playoff": {
+      "kind": "micro",
+      "title": "निएमान ने तनावपूर्ण प्ले-ऑफ में Australian Open जीता",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "Joaquin Niemann ने प्ले-ऑफ के बाद दूसरी बार Australian Open जीता। दो प्रकाशनों के अनुसार, यह जीत कठिन संघर्ष में मिली, और McIlroy खिताबी दौड़ में टिक नहीं पाए। यह गोल्फ टूर्नामेंट में एक बड़ी सफलता है।",
+      "picture": "गोल्फ़ गेंद, ट्रॉफी और स्कोरकार्ड। यह छवि बराबरी के बाद अतिरिक्त मुकाबले में हासिल की गई जीत को दिखाती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Golf-Niemann wins second Australian Open title after playoff - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObjBYV1dnWmd0ZHk1bTVtNW5JX3dheWpJVXJ3WjJmVWNGWkZXQjJhbG53SDVSX2ZXLVU2akNpeDFuRFVoc19xMHhRYTNkZzJmWEp0c1ZmRWdGNzNYME9vT3Jlc09MUF9BTU9VMDNJRUJoVGFLelJBNmpzZ19jd3JjT3VMa0xZMXpuWWpnT09QZWdQaEdJaFFQOW1GMmJsNURTQ1lmcEo4U2lYT09oWWpDSjBvSGQwZnV2OVRYdXd2M0ZHbWtJM2UzaFVqd3NfMmdaMFJXbnZPeGVJZjFkaVFoaDc5Wk9QQm42Ymh5VjRhVQ?oc=5",
+          "published": "2026-12-06T14:52:18+00:00"
+        },
+        {
+          "title": "Niemann wins Australian Open after tense playoff with Hisatsune; McIlroy fades - KSAT",
+          "domain": "ksat.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlpzamJ6SmhLclJYQ3JtOFNqeXVWR0Q5YUR4ZEFUeGVIZWNGeEtGRHNqa2hQUmlmNVV4NmhCSjNmMU9IemNBX2F4TTJjUllyXzVETzBseWVpN1FHRXRYdGRJeDljc0NpNzBCeEg1bWktVl9mSlQ0ZmM2WmJFTlZveWhOZ3JpSmRDUFd6RzdneDk5N0Vmc1haTzZ1d2pYVkJyd3B6Um12UTRkUFF4Q19JRzRjejk0VU16?oc=5",
+          "published": "2026-12-06T07:00:26+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "holiday-concert-at-vatican": {
+      "kind": "micro",
+      "title": "जेनिफर हडसन ने वेटिकन के क्रिसमस कॉन्सर्ट में गाया",
+      "region": "यूरोप",
+      "summary": "जेनिफर हडसन ने वेटिकन के क्रिसमस कॉन्सर्ट में प्रस्तुति दी। WPRI के अनुसार, पोप लियो भी “Respect” गीत के प्रदर्शन में शामिल हुए। यह कार्यक्रम उत्सवपूर्ण संगीत संध्या का एक खास पल बना।",
+      "picture": "माइक्रोफोन और क्रिसमस मोमबत्तियों के साथ एक गायिका। यह छवि वेटिकन में आयोजित भव्य संगीत संध्या को दर्शाती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with ‘Respect’ - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFltZlg1d2tBbmg2MXlJSHZNS0UxTks1Y3gxelQ4SVZYVXY3LU8wVEg0N0FqZkozLVNhcHowTV8ydW5TMEc4SGxiMk5IeE1vdlNWUzdKQVFKRzBhZko5eV95bkMxNjU1ZWRRSnVPUG01c3JCcDdzamV4MUFORC0tYlBKSlVUMVVTa3lEc3h6OWJXc0xsQzdULUlmaHJ6T29wU0hVcFFrMEZUdFBoWHRTTm1ZazVTUDhJcnI2cG5FUGtoM3BiOWJxcU5BaDVhYVQyaUI2VmdEXzNOMFQ2bVltbWl5dzdLQTTSAewBQVVfeXFMUDNBMHR3bDd3d1c1bXZFTUtMbGFCSkNLaW8zTzl6bEZTWFl4eWRxa0I1b2lWYXR3Z2NqbUp2WGxLZ1BPNVo0elhmWURuanlGTDctX0pWUk9Fa0lzTFd6WGxrSE1XOFNfWUJobS1TMDhfTkJKNWQtTXR5RlJNVGtLLWlZRUpnbjdNTTVvakhYYUgtZjJMZGlGU0FjdEpSM0M4eW1ZczFVbXE5NU45ZDVSSzJTbzNCR2lDT0xPb0J4LVR6c3VTQ2g3MnRDcnJsdXM4M0lEc3JwblJkbl9DVGNPNzZNM0pzNEcxLTlaakE?oc=5",
+          "published": "2026-12-06T17:23:04+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "american-choir-viral-indian-song": {
+      "kind": "micro",
+      "title": "अमेरिकी कोयर ने प्राचीन भारतीय गीत गाया और हिट बन गया",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "एक अमेरिकी कोयर ने स्विस चर्च में 500 साल पुराना भारतीय गीत प्रस्तुत किया, और वीडियो ने YouTube पर लाखों बार देखा गया। अलग-अलग रिपोर्टों में आंकड़े थोड़ा अलग हैं: 4 या 5 मिलियन व्यूज़ बताए गए हैं। यह रिकॉर्डिंग अपने-आप में एक अप्रत्याशित इंटरनेट हिट बन गई।",
+      "picture": "संगीत नोटों की पृष्ठभूमि में गाता हुआ कोयर। यह छवि सामूहिक प्रस्तुति को दर्शाती है जो संगीत और रिकॉर्डिंग स्थल की वजह से वायरल हुई।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "American choir’s rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0NQcUJKUFE1bVdIX1hFc0ZhZF9vbnhvNXdVMERFNzZ3WmdBbmozbGtQcTJTWUdINVRoZXlYZko3eGNONXBJQjVMcTV0OWtYTUkxclpaQTh0WEhPU29WZERhMzhPOTNaZFJvREJSdG1WNFlVNlNNcWZKTG42QUV6SFB1X2tEd0c2aTFBMVZKZFJDMGNpVE1PdDJrdmhGTFgzYUhpRmdoUnIteGU5akJFRmRXRXJWOUU4WGt5cFduZzEzSnZxalVxOUM0SmZxeUpOWFlfLTlhMm1fc08xNkE?oc=5",
+          "published": "2026-12-06T21:29:26+00:00"
+        },
+        {
+          "title": "US choir’s rendition of 500-yr-old song becomes a surprise hit with 5m YouTube views - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcmFUUmJGTFBIQlFUNGd4VkxodFpOendIcVBoM0RUNHBYTDNrUHp3b1VSU3NjLWdibjFiQ29paW4zOTV4clhfaDEyT1R2QlRuLWpQNlpsLXc5UEF4TENCOWhLOW1KU2xxaEU0OXNVcndJaGV2dTZxRlBQbW1QejJqUVRrLW5zdFNQZWkycXBWdDY5UlhNSFBObl9HejBHWGY4SnBWTVlpZWUyeEZCNnB0ZzhKSlQzWVZUcGFpMGFYeXBHNFJEanc?oc=5",
+          "published": "2026-12-06T19:15:00+00:00"
+        },
+        {
+          "title": "American choir’s rendition of 500-year-old Indian song in Swiss church racks up 5M views on YouTube - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWGg5cEJvSFhRMTNEemxXWU8wLU5SME9MQmVxeXpCQkdVa1p1bXItQnJrZXhCZW82YnBxRkY4dThpNWJrdUpFdzYwMml3UkVaMzJkZ3FrMVJhcV9QemQ4Nm1LNnlpWnNIRTN4Q3VFMTZkSU83dE1RajVBaG1WdHlVN3BxdjV6U1k3Q1pfbVZ6dkZVT1NLeXFnaFR1NWxJc3ZlSXhaTTdBeDNteVZ5cnMxdnRvTWJyamhJa0ZSQ2Z6UWFmZjdkN3lzc1NqSjNPQXlSTG9KRlVwbVBJX043SGxUN3FieEdHVFQtZ3fSAe8BQVVfeXFMT1JWSkQwRUlqNWZSbGRDd0IxUndLeXh1WURRdVNhVUhFTDAtcFI2eWxNTVZDQTROYVEwam1zX0VQVlhUZU0tdUEzM01jT3FfT0tBbkxmM1cteUNvZXhYQVVqTTZvUHBseUdJSlhBZ0k4YlFadXVhVURFYkRwUDRVaUNDa2QtMmxrdGJRaGVUVlNGSVdlQUNQSlA3Yl9jcDg5SHBtYktJdUtoX1pWVlp5a09qVU1uT1NRdkFQMDBrSnJ0RHN0STlMR0tYY2tfYmgzTmlYaVVxajlWVTgycDg4WWpuNGxyZ0hNYTJabHgwcDA?oc=5",
+          "published": "2026-12-06T12:00:06+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "thai-couple-helped-by-holiday-cheer": {
+      "kind": "micro",
+      "title": "दुनिया भर के लोग गर्मजोशी भरे त्योहारी सरप्राइज और मदद अभियान चला रहे हैं",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "",
+      "picture": "उपहार डिब्बे, रिबन और मुस्कुराते लोग। यह छवि त्योहारी आपसी मदद और सर्दियों के दौरान होने वाली गर्मजोशी भरी पहलों को दर्शाती है, जिनके बारे में लेख बताते हैं।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Shoppers drop off gifts for KGW Great Toy Drive at Washington Square Mall - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTi1YLWg5UE9UMEU3VDdQR2luY0VzejEyUkZSR2lIaFJyRU9PWEVHWG1sb1lndC1PbnJGeUt2bzJoakZRTjdnb0lfbFFYMEtwbTQ4ZHBTWjRRb3RzWnlreTgzd28zWEF4WlRFLTBaV3JsdE1ILTJHRHlubjdDU18yRGNrRktPUXktbmFEZU5Na2ZMNHpoMlhKSkg2S0Q3S3NOLU1EZ21oZXhfV0NKUzVfR05ULUdXcm5XbFhjaWVzVUxOek4zbnVVR0F4blNrMURSNjF6eGprVkdNZ1B6NzRCOXYyM1E3a2RtQm56dHRvVXVlclRXQUljMU9OWWxaSDhS?oc=5",
+          "published": "2026-12-06T07:34:00+00:00"
+        },
+        {
+          "title": "Tree lighting, parade open the holiday season in West Linn - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakxHTXYtSldwRERDYnhuanhYR0U3aUtlQ0VIdmhtUF9jU2pxUnV4dXk2Z3RJMmdfTldueHBpRmU2R3lmRWZnblFTYUpONjVncW5GbTlNbWNBc1A5ZmEyNWY2N0g4cVQ0aW42dU1BTTJWZEFQYTBjQnJfLWVVVEFycXlfQkx4eXlmREI0cWNqWkF0SVRHalhNNXdZbC1rTDNqMWxuM3QwVEJkbUc0UTBTQnIyNGJxenJiODdKdFVTRWhJZzEyN0ZyZmpFellJRnY3c2QyVA?oc=5",
+          "published": "2026-12-06T07:32:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "japan-train-delayed-by-backscratcher": {
+      "kind": "micro",
+      "title": "जापान में झाड़ू जैसी समझी गई पीठ खुजाने वाली छड़ी के कारण ट्रेन रुकी",
+      "region": "एशिया",
+      "summary": "जापान में ट्रेनें तब देरी से चलीं जब एक स्क्रैचर को crowbar समझ लिया गया। SCMP के अनुसार, एक “संदिग्ध व्यक्ति” के बारे में सूचना मिलने पर पुलिस मौके पर पहुंची, जिसके हाथ में crowbar जैसी वस्तु बताई गई थी, और इसी कारण JR लाइन पर सेवा 30 मिनट तक बाधित रही। यह घटना भीड़ के समय हुई।",
+      "picture": "ट्रेन के पास एक छोटा स्क्रैचर। यह छवि दिखाती है कि एक सामान्य घरेलू वस्तु को खतरनाक समझ लिया गया और उसने देरी पैदा कर दी।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Trains in Japan delayed after backscratcher mistaken for a crowbar",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/week-asia/people/article/3377095/trains-japan-delayed-after-backscratcher-mistaken-crowbar",
+          "published": "2026-12-07T06:21:39+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    }
+  }
+}

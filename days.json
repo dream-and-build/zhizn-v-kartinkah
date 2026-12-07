@@ -1,5 +1,290 @@
 [
   {
+    "key": "2026-12-07-1",
+    "date": "2026-12-07",
+    "image": "img/2026-12-07-1.jpg",
+    "aspect": 1.7778,
+    "people": 8330394646,
+    "spots": [
+      {
+        "id": "united-states-domestic-order",
+        "x": 0.25,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "climate-disasters-and-weather",
+        "x": 0.688,
+        "y": 0.196,
+        "r": 0.191
+      },
+      {
+        "id": "china-taiwan-tech-security",
+        "x": 0.875,
+        "y": 0.25,
+        "r": 0.202
+      },
+      {
+        "id": "middle-east-tensions-and-diplomacy",
+        "x": 0.75,
+        "y": 0.821,
+        "r": 0.202
+      },
+      {
+        "id": "ukraine-libya-ship-strike",
+        "x": 0.479,
+        "y": 0.226,
+        "r": 0.156
+      },
+      {
+        "id": "houthis-hit-riyadh-tower-and-oil-shipping",
+        "x": 0.875,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "schumer-retirement-us-politics",
+        "x": 0.229,
+        "y": 0.298,
+        "r": 0.156
+      },
+      {
+        "id": "global-markets-and-prices",
+        "x": 0.604,
+        "y": 0.417,
+        "r": 0.156
+      },
+      {
+        "id": "ai-cyber-security-crackdown",
+        "x": 0.531,
+        "y": 0.446,
+        "r": 0.222
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.787,
+        "y": 0.579,
+        "r": 0.221
+      },
+      {
+        "id": "eu-cyberdefense-and-ai-regulation",
+        "x": 0.229,
+        "y": 0.56,
+        "r": 0.156
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.521,
+        "y": 0.56,
+        "r": 0.156
+      },
+      {
+        "id": "nvidia-ai-probe",
+        "x": 0.396,
+        "y": 0.417,
+        "r": 0.156
+      },
+      {
+        "id": "gambia-third-term-barrow",
+        "x": 0.25,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "nigeria-massacres",
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "europe-far-right-alliance",
+        "x": 0.375,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "china-philippines-water-cannon",
+        "x": 0.688,
+        "y": 0.679,
+        "r": 0.188
+      },
+      {
+        "id": "lg-cyberattack-global-production",
+        "x": 0.396,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "somalia-baidoa-fighting",
+        "x": 0.438,
+        "y": 0.779,
+        "r": 0.3
+      },
+      {
+        "id": "haiti-gang-war",
+        "x": 0.125,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "world-short-course-swimming-records",
+        "x": 0.562,
+        "y": 0.071,
+        "r": 0.3
+      },
+      {
+        "id": "wta-finals-svitolina-upset",
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "real-madrid-betis-thriller",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "dortmund-beat-schalke",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "otello-returns-to-la-scala",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "french-oysters-get-police-protection",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "moldova-santa-parade-opens-market",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-concert-at-vatican",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "verstappen-abu-dhabi-victory",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "australian-open-golf-playoff",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "american-choir-viral-indian-song",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "thai-couple-helped-by-holiday-cheer",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "douglass-third-50m-freestyle-record",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "byu-first-cfp-berth",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "wake-forest-breaks-into-top-five",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "tiger-woods-72-holes-comeback",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "dustin-baker-and-bruce-bochy-hall",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "brock-purdy-four-tds-after-baby-birth",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "deviito-patriots-stun-bills",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "steelers-edge-texans-at-the-buzzer",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "49ers-purdy-giants-win",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "lakers-edge-thunder",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-tree-parades-across-us",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "japan-train-delayed-by-backscratcher",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "bethlehem-christmas-tree-lights-up",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-07-1.mp4"
+  },
+  {
     "key": "2026-12-06-1",
     "date": "2026-12-06",
     "image": "img/2026-12-06-1.jpg",
@@ -677,8 +962,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-04-1.mp4"
+    }
   },
   {
     "key": "2026-12-03-1",
