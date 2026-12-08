@@ -1,5 +1,212 @@
 [
   {
+    "key": "2026-12-08-1",
+    "date": "2026-12-08",
+    "image": "img/2026-12-08-1.jpg",
+    "aspect": 1.7778,
+    "people": 8330583321,
+    "spots": [
+      {
+        "id": "public-executions-and-war-crimes-debate",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "global-markets-and-prices",
+        "x": 0.5,
+        "y": 0.75,
+        "r": 0.202
+      },
+      {
+        "id": "eu-cyberdefense-and-ai-regulation",
+        "x": 0.212,
+        "y": 0.65,
+        "r": 0.221
+      },
+      {
+        "id": "china-taiwan-tech-security",
+        "x": 0.787,
+        "y": 0.364,
+        "r": 0.221
+      },
+      {
+        "id": "climate-disasters-and-weather",
+        "x": 0.512,
+        "y": 0.264,
+        "r": 0.264
+      },
+      {
+        "id": "ai-cyber-security-crackdown",
+        "x": 0.463,
+        "y": 0.364,
+        "r": 0.221
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.787,
+        "y": 0.507,
+        "r": 0.221
+      },
+      {
+        "id": "nvidia-ai-probe",
+        "x": 0.25,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "united-states-domestic-order",
+        "x": 0.229,
+        "y": 0.369,
+        "r": 0.156
+      },
+      {
+        "id": "middle-east-tensions-and-diplomacy",
+        "x": 0.771,
+        "y": 0.774,
+        "r": 0.156
+      },
+      {
+        "id": "mh370-search-resumes",
+        "x": 0.75,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.75,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "south-africa-port-cyberattack",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "roman-space-telescope-first-images",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "notre-dame-new-stained-glass-windows",
+        "x": 0.738,
+        "y": 0.121,
+        "r": 0.221
+      },
+      {
+        "id": "new-golden-globes-nominations-announced",
+        "x": 0.271,
+        "y": 0.083,
+        "r": 0.156
+      },
+      {
+        "id": "new-anti-collision-tech-for-planes",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "new-obesity-drug-trial-outperforms-current-best-seller",
+        "x": 0.104,
+        "y": 0.083,
+        "r": 0.156
+      },
+      {
+        "id": "stonehenge-weddings-2027",
+        "x": 0.125,
+        "y": 0.25,
+        "r": 0.125
+      },
+      {
+        "id": "banksy-michael-caine-tribute",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "vatican-christmas-tree-nativity",
+        "x": 0.104,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "hanukkah-lightings-across-cities",
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-parades-and-festivals",
+        "x": 0.104,
+        "y": 0.726,
+        "r": 0.156
+      },
+      {
+        "id": "zoo-red-panda-debut",
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "lost-cat-reunited",
+        "x": 0.521,
+        "y": 0.917,
+        "r": 0.156
+      },
+      {
+        "id": "lost-records-smash-vinyls",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "midair-bike-swap",
+        "x": 0.875,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "dog-rescued-from-tire",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-market-artists-and-crafts",
+        "x": 0.104,
+        "y": 0.774,
+        "r": 0.156
+      },
+      {
+        "id": "cathedral-choir-christmas",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "brownie-birthday-museum",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "whales-reunited-after-rescue",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-08-1.mp4"
+  },
+  {
     "key": "2026-12-07-1",
     "date": "2026-12-07",
     "image": "img/2026-12-07-1.jpg",
@@ -713,8 +920,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-05-1.mp4"
+    }
   },
   {
     "key": "2026-12-04-1",
