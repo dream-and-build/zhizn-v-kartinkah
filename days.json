@@ -1,5 +1,170 @@
 [
   {
+    "key": "2026-12-09-1",
+    "date": "2026-12-09",
+    "image": "img/2026-12-09-1.jpg",
+    "aspect": 1.7778,
+    "people": 8330771995,
+    "spots": [
+      {
+        "id": "global-markets-and-prices",
+        "x": 0.438,
+        "y": 0.786,
+        "r": 0.202
+      },
+      {
+        "id": "eu-cyberdefense-and-ai-regulation",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "shutdown-and-border-powers",
+        "x": 0.263,
+        "y": 0.407,
+        "r": 0.221
+      },
+      {
+        "id": "middle-east-tensions-and-diplomacy",
+        "x": 0.762,
+        "y": 0.764,
+        "r": 0.221
+      },
+      {
+        "id": "united-states-domestic-order",
+        "x": 0.212,
+        "y": 0.264,
+        "r": 0.243
+      },
+      {
+        "id": "us-shutdown-budget-fight",
+        "x": 0.537,
+        "y": 0.636,
+        "r": 0.221
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.833,
+        "y": 0.345,
+        "r": 0.23
+      },
+      {
+        "id": "ai-cyber-security-crackdown",
+        "x": 0.547,
+        "y": 0.312,
+        "r": 0.241
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.812,
+        "y": 0.554,
+        "r": 0.191
+      },
+      {
+        "id": "fed-rates-inflation-pressure",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "claude-dwarf-planet-candidate-discovery",
+        "x": 0.487,
+        "y": 0.093,
+        "r": 0.221
+      },
+      {
+        "id": "chimpanzee-painting-museum",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "eccelectro-on-champions-league-night",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "england-japan-five-try-win",
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "football-golden-race",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-tv-traditions-guide",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "fyre-festival-back-again",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "squirrels-steal-christmas-lights",
+        "x": 0.5,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "spurs-cup-final-dream",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "zebra-fans-museum",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "aoc-senate-run",
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "rare-twin-cyclones",
+        "x": 0.938,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "djokovic-record-australian-open",
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "newjeans-return-as-duo",
+        "x": 0.938,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "roden-sculpture-for-new-museum",
+        "x": 0.938,
+        "y": 0.25,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-09-1.mp4"
+  },
+  {
     "key": "2026-12-08-1",
     "date": "2026-12-08",
     "image": "img/2026-12-08-1.jpg",
@@ -659,8 +824,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-06-1.mp4"
+    }
   },
   {
     "key": "2026-12-05-1",
