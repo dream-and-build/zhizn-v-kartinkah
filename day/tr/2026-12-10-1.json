@@ -1,0 +1,1772 @@
+{
+  "key": "2026-12-10-1",
+  "date": "2026-12-10",
+  "image": "img/2026-12-10-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "ai-cyber-security-crackdown": {
+      "kind": "major",
+      "title": "Yapay zekâ saldırıları ve siber soruşturmalar dalgası kamu sistemlerini, şirketleri ve düzenleyicileri vuruyor",
+      "region": "Dünya / kripto",
+      "summary": "Birkaç yayında, kamu sistemlerini, şirketleri ve düzenleyicileri etkileyen yeni bir yapay zekâ saldırıları ve siber olaylar dalgasından söz ediliyor. AP, bir kaynağa dayanarak saldırıların en az 17 ABD eyaletini etkilediğini yazıyor: işsizlik ödeneği sistemleri hedef alındı ve yedi eyalette başvuru portalları devre dışı kaldı. Ayrı olarak, Japonya'da bir siber saldırı nedeniyle bir süper bilgisayarın çalışmayı durdurduğu, ancak araştırma sonuçlarının sızdırılmadığı bildiriliyor. Avustralya'da ise bir hacker grubu Monash IVF'den pazar gününe kadar fidye talep ederek 18 binden fazla müşterinin verilerini yayımlamakla tehdit etti. Reuters, Avustralya'nın yapay zekâ destekli saldırı dalgasına karşı küresel bir yanıt çağrısı yaptığını, Hong Kong ve Güney Kore'nin ise sistemlerini güçlendirmek için adımlar açıkladığını yazıyor.",
+      "picture": "Resimde, dev bir böcek sürüsü gibi görünen mekanik hatalar bir kalkanı kemiriyor; yanında kod sayfaları dağılmış ve kırık bir kilit duruyor. Bu, dijital savunmayı delen ve geride veri sızıntısı ile sistem arızası bırakan bir saldırının simgesi.",
+      "mentions": 100,
+      "significance": 97,
+      "velocity": 49,
+      "domain_count": 51,
+      "articles": [
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVFdiNXVWUU9NVXk2U2NjRlpmUGJOX3BYSDF4OThlSVN2ZTFxNElTS0JROXpqYXhNWDluZkdWWkg2NFJKazJ0dk5NeDRNNmdfREZNVzNKaGlJYlRqUVpMYmIyNTVDQzFOdE83d0xvTVduOS1MU1JUeEIwSkEyRUhpQnZSbGxRRlNOVHNrb1VHajFGQmFQamxsSmJRXzRqUlgtWDZmQ3JIXy1uNmxFbW9kTG5xWEg4Y0VPc2xCS3BRejk1MXN3QVU4VlcxRmxVSlRyWlhoMVRKTGN3Y2NmY3hCT1BrYkxPMVJiTzBZWENsRQ?oc=5",
+          "published": "2026-12-10T06:45:00+00:00"
+        },
+        {
+          "title": "Nikkei: в Японии перестал работать суперкомпьютер из-за атаки хакеров",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28402159",
+          "published": "2026-12-10T06:17:02+00:00"
+        },
+        {
+          "title": "Hackers demand Monash IVF pay ransom by Sunday or patient data be released",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078",
+          "published": "2026-12-10T06:13:31+00:00"
+        },
+        {
+          "title": "Зарплату Дженсена Хуанга в Nvidia снизили до 1 доллара в год",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/10/zarplatu-dzhensena-huanga-v-nvidia-snizili-do-1-dollara-v-god",
+          "published": "2026-12-10T05:58:06+00:00"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline - TribLIVE.com",
+          "domain": "triblive.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnhmbmpJcjhNMUs4SGh4dnpHcjhuWkJBREtFZEF5RXpIS3Y3eGsxeVo4VVZrNkZ4UU5GU3hoVko1ekpWcEJEV2U4c1NYNFYxdmNfcUZNMWdoVW9WX3dRYXh1endOVG42NUJfelJsQU5HUHZ1dHVxaUhPRTZHeTQzWEpiVUxfQzVhdzh0eGNYaFZsRGhxaG9MZ3hvU09UVHdfS2lhQ1dna2p5aUMtTGhr?oc=5",
+          "published": "2026-12-10T05:48:45+00:00"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNDJjSUIxeWhNVTdPNWhReWdLNmJtZUVzZEs1bWFUME9mRFEwZXdCZGN5eHFWUFVGYkZ1aHJzRWZNc0pneXpDSmFvVHc5UzBJWGQtYmZrUHFKckdTSWtkOXIyQTZwRzI4OW1MdTV5eUNnMHAxVGhKcGRkbUxoaDd0MzhVSzUtZnZDa1RQS0o1MFRGQUM3b3RzRk8zV1RpSUhYNjd0dWFreG5iVTFPSC13WG1RaWt2VG9QRGd4SHh4YXVCOGpvLVpn?oc=5",
+          "published": "2026-12-10T05:42:58+00:00"
+        },
+        {
+          "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+          "published": "2026-12-10T05:38:13+00:00"
+        },
+        {
+          "title": "(LEAD) S. Korea to seek AI-based cybersecurity model, to automate threat detection, response",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261210004751315",
+          "published": "2026-12-10T05:19:59+00:00"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - KTVZ",
+          "domain": "ktvz.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQVlQTmNvMzVZNXdDMm1PWV9FZERBUlM3NEs1cEtHYjVEdlBPNGRlcnZ2c2FaZnYwRWVpTFZ0SFBnVVcwRHYyMDNkcnQ3OVg0cllwb3pRODhaUHF4RGQ5THZXTHU2RWExcjBscGctbzBUbkF2cnl3UjV0T0pBemNFclhhNHJveGJxTmRfV3NGMDJkcTh6ZkNZV2MzUmlUSG5ITkFGNnlzZE9Ba0hHVTZVMkFIQzJlODBIWEx0MWNmNlBic2FzQjZuc05WMTZJRk9qYjd4bUtETHFIdVpoVTdhTS15bVZJUW9DOVdwbDVZMA?oc=5",
+          "published": "2026-12-10T05:06:19+00:00"
+        },
+        {
+          "title": "Meet Magnus: Shark tagged off Atlantic coast is the biggest ever found by research group - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0o3UkhveFR1ejZRdkp2UnBkUTVkQmo3RTNiT1dxNW5zWGRLeXJTSTI0NjlPbzBOekg3WDNJbVM4cUpqTGt5b21rTGduVmNGY20wdVJQeW81bkFoTHRqNTd2THVSeFF6TGlQZC1tTGNJTUFoZ01TTmNxLTVHWGpFUmlDYnRBdWRqTGNMY3FiNVJKRHJKcS13dEs3NEpSRFlQUjRpUXpCU0hIQUdZNW1ZMU53bzVsNl94MktELXBqc0Fadw?oc=5",
+          "published": "2026-12-10T04:56:00+00:00"
+        },
+        {
+          "title": "Australia calls for global response to wave of AI-fuelled hacks - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
+          "published": "2026-12-10T04:31:34+00:00"
+        },
+        {
+          "title": "AI parenting tools spark debate over outsourcing family life - Mashable",
+          "domain": "mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oYUhiUkpKMnhqblQwbldGdDhBaDVOWHlRSm5wVW1RME1RbHluNlNuLTl3aHFwaGQ5XzhScGxLTjR4WU9FQlpjcWNmMk1yVVlPa0tlVWpHY1JBQnhzUjRSRlJNYTA4RzZEWGlObGhJRUV4c2Y0cHI0?oc=5",
+          "published": "2026-12-10T04:10:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.286,
+        "r": 0.26
+      }
+    },
+    "shutdown-and-border-powers": {
+      "kind": "major",
+      "title": "ABD'de yetki, mahkemeler, seçimler ve kurumlar üzerindeki kontrol tartışmaları kızışıyor",
+      "region": "ABD",
+      "summary": "ABD'de yetki, mahkemeler, seçimler ve kurumlar üzerindeki kontrol etrafındaki tartışmalar sürüyor. Derlemedeki haberler arasında geçici hükümet finansmanı ve kapanma tehdidi etrafındaki mücadele, Luigi Mangione davasında eyalet düzeyindeki karar ve Trump yönetiminin Amerikan Barolar Birliği ile hukuk fakültelerinin akreditasyonuna yönelik adımları yer alıyor. Ayrı yayınlar Kongre'nin War Department adının kaldırılmasına ilişkin oylamasını ve yetkililerin hisse ticaretini sınırlayan yasa tasarısını ele alıyor. Ancak derlemenin bir bölümü Almanya, İsrail ve veri merkezi enerji konusu gibi başka ülkelere ve başlıklara da uzanıyor.",
+      "picture": "Resimde, adalet terazisi bir oy sandığını, bir tokmağı ve çatlamış bir köprüyü dengeliyor. Bu, siyasi iktidar, yargı kararları ve kurumların kırılganlığı arasındaki çatışmanın simgesi.",
+      "mentions": 71,
+      "significance": 84,
+      "velocity": 23,
+      "domain_count": 31,
+      "articles": [
+        {
+          "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+          "published": "2026-12-10T06:43:48+00:00"
+        },
+        {
+          "title": "Politico: 2027 год будет \"критичным\" для политической карьеры фон дер Ляйен",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28402053",
+          "published": "2026-12-10T05:38:51+00:00"
+        },
+        {
+          "title": "New federal law aims to protect residents from data center electricity costs, but questions remain - WCPO 9 News",
+          "domain": "wcpo.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaGRXMDhzeUpiUmI5RVppdC1QNWk2TWlZcHJrSmlYSmN2ZDJIZHA5cmVYemktSWpXTXNBaU5MdmhzRjdZSHpfUG9hOV9uLWdTSTdUeE5BeGxQaEY1Z0hXakxOTHVRbG8wTllub09iZjFwQVBwT2g0Nzh2MThreUJkck1ZOU1lbEptNjg4ZTVzb3Q4ZzhBTEdsLWFBbDd1WUpRWHN3QUt0VmNsWGJqUFZsdWwwSEZyNGtCX0x1OXhjTVY4RGhZMGdqbUIzelpRVWc?oc=5",
+          "published": "2026-12-10T05:21:28+00:00"
+        },
+        {
+          "title": "Judge set to decide future of Luigi Mangione’s state murder case amid double jeopardy fight - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnVxZmg3UFdxUWpsa0dLcmNBSjR5LVI1N3BoN201NjJfelAyRG93cGQ5bFFBUnZVWldkdHZnNWE2N0Rabk9RcndNWDFmTXk4OUZLQXJPVUxoTW9oRmJYVmVXMXN6amtlQWx4NFlscWk1enBrUVJKSGhWWVVIX0JUUU44YzRfUDNfaXdMbFloVGJLU20yZElWbjdCVU56YlpGRWt4b0J4YWh6a0ZMRFRQcVZ0NVd4WWdTTy1XZDk5ZWFFUWZVYVE?oc=5",
+          "published": "2026-12-10T05:10:16+00:00"
+        },
+        {
+          "title": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+          "published": "2026-12-10T04:30:01+00:00"
+        },
+        {
+          "title": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+          "published": "2026-12-10T04:29:14+00:00"
+        },
+        {
+          "title": "Diagnosed with cancer at 9, teen invents $13 gaming pad; ships 1,450 and gives 20% profits to charity",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-teen-who-was-diagnosed-with-cancer-at-age-9-invented-a-13-desk-pad-that-stops-gamers-breaking-controllers-when-they-rage-has-shipped-over-1450-of-them-and-gives-20-of-profits-to-st-jude/articleshow/136579166.cms",
+          "published": "2026-12-10T03:31:00+00:00"
+        },
+        {
+          "title": "AOC's Senate campaign launch receives rave reviews from Democratic colleagues - WWMT",
+          "domain": "wwmt.com",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRFNIanB2RVpFOFhlRlFqMTlYTnFiRnZtRTNNWS1zNEZOZl9UMnBwRVRpX1UtSGloZ1Z6SkdqamdFcjhzZXA3bUhlOTFkYWVaNHFrNXRFeThPNHhUdl8zb0FZNXBYbmYzWGpMZFhwb3pVWjdIaTFuMmFzNXdtdWV6ODVicGNRMmw1V0ZMcS15d2pOR0dXN2ZUSlhnV3ZTbFhhRzEtemNrRi1NMl80TC1Xb1RtR2FCOHlNbzl2X3l4dWpybkMxOHNKZXZJZnlmTktfelFacHMzMjZjWjRzNFRvOGZ1ckYzWHNOSTcxUk1DYzdIWFlpS2Rv?oc=5",
+          "published": "2026-12-10T03:28:51+00:00"
+        },
+        {
+          "title": "Trump propone a congresista republicano Mike Lawler como embajador de EU ante la ONU; lo califica de \"gran persona\" e \"inteligente\"",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/trump-propone-a-congresista-republicano-mike-lawler-como-embajador-de-eu-ante-la-onu-lo-califica-de-gran-persona-e-inteligente/",
+          "published": "2026-12-10T03:27:29+00:00"
+        },
+        {
+          "title": "Trump administration strips American Bar Association’s authority to accredit law schools - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5",
+          "published": "2026-12-10T02:41:00+00:00"
+        },
+        {
+          "title": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+          "published": "2026-12-10T02:37:31+00:00"
+        },
+        {
+          "title": "House passes bill to curb stock trading by government officials - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGw2U0I0bW5reWRYWWNRNzFMaGlYQ2NxdVM0UkE5U3dVQ1JobjgzeUh4Sl9CQ0d1RzVTci1IY2JrZ1Zxc2tlTkpzQ1RzWTdTZXVqc0xSbmpjTi1zeUZFOUN5QnhnSlFZR05FY1ZCWUZxWk1vczhIWFN4cExtMmRWNGNoWVNPLXN2MFpMWWlHSmM5anNwc0VfXw?oc=5",
+          "published": "2026-12-10T02:33:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.277,
+        "y": 0.25,
+        "r": 0.223
+      }
+    },
+    "fed-rates-inflation-pressure": {
+      "kind": "major",
+      "title": "Fed yeniden faiz artırdı ve piyasalar sert bir sinirsel yeniden fiyatlamaya tepki veriyor",
+      "region": "Ekonomi",
+      "summary": "Derlemede Fed'in gösterge faizi artırdığına ve düzenleyicinin daha fazla artış olasılığına işaret ettiğine dair haberler yer alıyor. Reuters ve diğer yayınlar, piyasaların daha sıkı görünüme tepki verdiğini yazıyor: ABD vadeli işlemleri gerilerken Asya piyasaları, beklentiler doğrultusunda bazı yerlerde yükseliyor. Ayrı olarak, Japonya Merkez Bankası'nın aralık ayında ve gelecek yıl iki kez daha faiz artırabileceği bildiriliyor. Akışta ayrıca Copernicus'un değerlendirmesine göre 2026'nın rekor sıcaklıkta geçebileceğine dair bir not da bulunuyor.",
+      "picture": "Devasa bir faiz diski bir yığın madeni parayı sıkıştırıyor, piyasa grafiği de yay gibi bükülüyor. Bu, para politikasının sıkılaşmasının hem parayı hem de fiyatlamaları nasıl baskıladığını gösteren bir imge.",
+      "mentions": 57,
+      "significance": 93,
+      "velocity": 93,
+      "domain_count": 23,
+      "articles": [
+        {
+          "title": "Сенат США не поддержал законопроект о финансировании правительства. Шатдаун может начаться с 12 декабря",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/10/senat-ssha-ne-podderzhal-zakonoproekt-o-finansirovanii-pravitelstva-shatdaun-mozhet-nachatsya-s-12-dekabrya",
+          "published": "2026-12-10T06:57:57+00:00"
+        },
+        {
+          "title": "Seoul stocks rise nearly 2 pct higher on eased uncertainties over AI trade, Fed",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261210007900320",
+          "published": "2026-12-10T06:34:52+00:00"
+        },
+        {
+          "title": "Is Fyre Festival really coming back? Yes, in Fiji in November 2027, without Billy McFarland - Nacionale",
+          "domain": "nacionale.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFlUTG5YanBuV2FHSU9mMG5oNzNWSFhhV0M5NHlxcXVCUmlJcmlpTHNBdnIzRUgxaDkxd3QyckZXNnhPeXdwYjVxQjVxbjNGTnpnem5GQ0dnUHQ1cF9hZlFLOXhfMy1TQW5FZUh5MHYzeU1sRFhNeW90V241aXVWZVo2UFJ2TnNhTzZyUjB1ZXJPVHNwWUVITGpsZ0lTTjJrdkE?oc=5",
+          "published": "2026-12-10T06:25:11+00:00"
+        },
+        {
+          "title": "Метеорологи считают, что 2026 год может стать самым теплым в истории",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28402139",
+          "published": "2026-12-10T06:10:25+00:00"
+        },
+        {
+          "title": "US stocks set to fall as forecasts show more rate rises to come",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+          "published": "2026-12-10T05:29:00+00:00"
+        },
+        {
+          "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+          "published": "2026-12-10T05:22:06+00:00"
+        },
+        {
+          "title": "Asian stocks lifted by Fed rate optimism after latest hike - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXpHU3p6VERsOVBtQzdWUnRlYjFEUzF6ZFViZUhWNEJTTUdtaXFHMXJjSjdKM09aUFpnRWZ0U1I3UjZ1NGZLWGkzZmRaTnRrOVRTaVNFcVBNY1MyVDdBOG41Rkl3cXFLSVVTRG4xOXlOT05mc0lKQkEtNVZHV2ZveFhUN0Q?oc=5",
+          "published": "2026-12-10T03:33:04+00:00"
+        },
+        {
+          "title": "US Fed raises interest rates despite Trump pressure",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
+          "published": "2026-12-10T03:00:53+00:00"
+        },
+        {
+          "title": "2027 Hyundai Palisade Limited 7P for Sale $53,525 | 156843 - Cincinnati Enquirer",
+          "domain": "vehiclesforsalenearcincinnati.cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0pjanJVWmU3bGR4angyM00wa3NvajktX3RiOGJrSU9JdnFFZjNVMUNvX1BlMHcxakNVWkM3aGxTXzhDaDFobWthMUJvZU80Rk5yMjZ5SVBfLWRqeElzM2tDVDBfZGVHRWkxT1hoT0JhanBGUFVQRWNtb0FCRHpZbmY2RWxQQ05uSlRLSW9YckZiVmNXWFd5UTF1UkJuVldGZk50U3NPSGJTMXFXSW9ZSllPZktBY1JYdGZ2SW9UaVhHWUE?oc=5",
+          "published": "2026-12-10T02:54:45+00:00"
+        },
+        {
+          "title": "Federal Reserve lifts key interest rate, signals more hikes to come - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRF9hS19xM3RTbnplYjhXalo2TkpHTnpUdXR6ZlhPOXZ6ZHU4dERMYmxKaHQzMVhQS1BtdTBlTF9tMXhHb05zc005OWlRQTBNZzZSM2s4TGN0bkk5WFZVMmE1SmJ1ZVJsd1RyMjJMNVJHRl9VTnIzNWxnUDZ6QlBMVGR2eWk1aXgyQUFVSV9oam5aVmhxTW9sT1NPUEs4ZkZlT2w1T2F1LXNaaW9rckQ4M1RBc2pzMXNX?oc=5",
+          "published": "2026-12-10T02:43:18+00:00"
+        },
+        {
+          "title": "If you thought 2026 has been hot, just wait until 2027, according to new forecast - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83XzBNU1JBRHQzd2drcUU4RGpvZUhrVkM3Nl9fT2QzRmdMSmt4bEZVbHVvTkE4aWQyTUhuRHRlZDJtcTJ2aExTWG9zY2hJQ0lLWncyZkxXRDJBRUpnV1VnaTgzU0RWSlN1dV9RTk1lazBwMXh5TFE?oc=5",
+          "published": "2026-12-10T02:38:00+00:00"
+        },
+        {
+          "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
+          "published": "2026-12-10T02:20:16+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.545,
+        "y": 0.587,
+        "r": 0.256
+      }
+    },
+    "nvidia-scrutiny-and-pay-cut": {
+      "kind": "major",
+      "title": "Nvidia soruşturmalar, ceza riskleri ve Huang'ın sembolik maaş kesintisiyle karşı karşıya",
+      "region": "Dünya / kripto",
+      "summary": "Nvidia, CEO'su Jensen Huang'ın taban maaşını yıllık 1 dolara düşürdü; bu bilgi şirketin üç aylık raporunda yer alıyor. Reuters, Bloomberg, BBC ve diğer yayınlar aynı zamanda Nvidia'nın artan hukuki risklerini açıkladığını yazıyor: yetkililerin incelemeleri, hissedar davaları ve ihracat kontrolü nedeniyle doğabilecek cezalar. Şirket ayrıca gecikmiş 10-Q raporunu sundu. Bir dizi yayında bu durum, Nvidia'nın faaliyetleri etrafındaki soruşturmalar ve ABD ihracat yasalarının olası ihlalleriyle doğrudan ilişkilendiriliyor.",
+      "picture": "Çiplerden yapılmış bir tahtın üzerinde küçücük bir maaş madeni parası duruyor; etrafta hâkim tokmakları, uyarılar ve düşen banknotlar var. Bu, sembolik maaş kesintisi ile şirket için ciddi hukuki risklerin birleşimini gösteriyor.",
+      "mentions": 50,
+      "significance": 89,
+      "velocity": 78,
+      "domain_count": 19,
+      "articles": [
+        {
+          "title": "Зарплату Дженсена Хуанга в Nvidia снизили до 1 доллара в год",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/10/zarplatu-dzhensena-huanga-v-nvidia-snizili-do-1-dollara-v-god",
+          "published": "2026-12-10T05:58:06+00:00"
+        },
+        {
+          "title": "Nvidia Files Delayed 10-Q Report, Cuts Huang’s Salary to $1",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-asia-trade-12-10-2026-video",
+          "published": "2026-12-10T05:20:32+00:00"
+        },
+        {
+          "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2050290/nvidia-slashes-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes",
+          "published": "2026-12-10T04:52:06+00:00"
+        },
+        {
+          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
+          "published": "2026-12-10T04:20:36+00:00"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T03:59:52+00:00"
+        },
+        {
+          "title": "Trump administration withdraws American Bar Association’s authority to accredit law schools - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUXNHanJDck1WQ0xDTEdyWkNTVUJsUk0xc05sMG1pM0M3NFM1R3BsakRZek9fV1Bhc245TlVGVVN6Xy1sV3g5Zlk5WV9OZ2VXUFZBOFdaeFBoQUVDLTlhRzZ5ZzJPUjBEYTJfaFNtcjAzYXN2RW5hS1BDSTZKTkNDVFdZa2ZhaXhqSEdOQjZPNXNSS1NyeGxUbVFPVXp2cXFKN2Z4ZmtEZzFya1VpR3VnU2tva25RTFdMaDFES2pvcEIwZTk5RXlSYUlDQ3RoWU1sY09TNnd4VV8zZ05BbXBnNVljc3ZmTExjYXU2ZmNvMA?oc=5",
+          "published": "2026-12-10T03:15:06+00:00"
+        },
+        {
+          "title": "Nvidia chief Jensen Huang cuts yearly pay to $1",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
+          "published": "2026-12-10T03:04:21+00:00"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+          "published": "2026-12-10T02:21:22+00:00"
+        },
+        {
+          "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaDVnUUVQRG9wQ283OEdxV2x5ZFQwaENFazBCTmJoMFVvdm5HWk84MkhKeGRQZGxTUGQ4WW00SGtnVmVnQjdQRzZIc2ZlZEtuX2RPOXp1RnZoZkRBYlZHcWF4emNTLXQyWmw5SmJqRS1fcnRu0gF6QVVfeXFMUGxhMnVJYWVHazZGNFNRSXJCc01Sa2d5Y1h0aExGVmF1LUxDeTA2WXB1S1kzMVFmNjNPMlVLZ1FacUlic0NvY3RIVEE3dkVreVp5OFV4S1h4REtMMnZ5OWh3U19NSXJzN0Z1QnEzeHUyRHRNZl9KdUxrR1E?oc=5",
+          "published": "2026-12-10T02:09:00+00:00"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+          "domain": "news.sky.com",
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+          "published": "2026-12-10T02:04:00+00:00"
+        },
+        {
+          "title": "Adobe’s stock tumbles on rising concerns it’ll become the first victim of the ‘SaaSpocalypse’ - SiliconANGLE",
+          "domain": "siliconangle.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlFOdlpyLUxmN1JldmhVZHNWN0Q4Y0Y4Nng4MVUtVl9kazBCNnhORUpHcUsxQklOSGtURkVURDlDN01zR05WMUlmSXRTWkpJTmhQQndzRUh1NVdUb3ZCNXpmRnNhdm5TZUFZZmc0dDlZdWkyVE1qc3RPeEtNZFFIVjlwNHFCRkMtS25TNFloRUMxVFJNZE1IclBETUpaRG5xRjdrenZVRWFaa2MzdGxHRW1NaXYzWjRmSGI5S3g1NE5XVm16X3lKOFVtR2FpMmxXZjlYUzhDcl92UHM?oc=5",
+          "published": "2026-12-10T01:38:00+00:00"
+        },
+        {
+          "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFNKc2R4aXJDSWVMcWprbk5PV19oSC1mVXBjWEZHTnl5WEVwdHlrZjktd1F1c0lLbUdhVWw0dmYxS21ldWFaUm1EOXFjR0R0RW8ySWxOUlFWNnBTRE1vTUNHVWFkN01CZUs4a1RxZ2VSM0RYN29uZUlUSUZENV91OE16U25UWUxYZGZfMXdsRGtpbXlnbTJDSHZOTXhOYmE4LURmMEhjRGo?oc=5",
+          "published": "2026-12-10T00:42:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.536,
+        "r": 0.202
+      }
+    },
+    "us-shutdown-budget-fight": {
+      "kind": "major",
+      "title": "ABD'de hükümet için geçici finansman ve kapanma riski üzerine mücadele yeniden kızıştı",
+      "region": "ABD",
+      "summary": "ABD Senatosu, hükümetin kapanmasını önlemesi beklenen finansman tasarısını desteklemedi. The Hill ve diğer yayınlar, usul oylamasının başarısız olması nedeniyle hükümetin faaliyetlerinin durma riskinin sürdüğünü ve kapanmanın 12 Aralık'ta başlayabileceğini yazıyor. Temsilciler Meclisi daha önce geçici finansmanı onaylamış olsa da Senato belgeyi hızla ilerletemedi. Bütçe üzerindeki çekişme yaklaşan son tarih gölgesinde sürüyor.",
+      "picture": "Resimde, gerilmiş bir ipin altında çatlamış bir muhasebe defteri, yanında hükümet kubbesi ve üst üste yığılmış sandalyeler var. Bu, kurumların farklı yönlere çekildiği ve ülkenin devlet işlerinin durması eşiğine geldiği bütçe mücadelesini anlatıyor.",
+      "mentions": 42,
+      "significance": 88,
+      "velocity": 8,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "Сенат США не поддержал законопроект о финансировании правительства. Шатдаун может начаться с 12 декабря",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/10/senat-ssha-ne-podderzhal-zakonoproekt-o-finansirovanii-pravitelstva-shatdaun-mozhet-nachatsya-s-12-dekabrya",
+          "published": "2026-12-10T06:57:57+00:00"
+        },
+        {
+          "title": "Government shutdown looms as funding bill heads to Murkowski, Sullivan’s desks - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmtOQnRhX2hKN0lzdVY1UFotZGwyMmxSMzUyanBfR2dLN3YzWENTLXJ2eFJTMUtSWFdNYjNCc0JlTERsZnBRaEFtRWViQW9UeHk2eHRQRjRzNXk3ZmM2cm5LYmdRVFZBWXJleWtHc2czdFcxeGZHbzVINFFCbFNnYmxXZDRKRkpXamVYeG16NmlQZFdqYUROUG1QR0xtckVfcUdTN1U3bndEZVZLSlZfZGR6YnNJWEFlQWhRQWgxOA?oc=5",
+          "published": "2026-12-10T03:36:00+00:00"
+        },
+        {
+          "title": "Senate at odds over funding deal as shutdown ticks closer - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYVFIRl8wakJKMkw3T0dCRTdrVnM0YVJvOURVem02eURPelpuY0RoYXlRUThac0l0RHd1ei0yTjlKVl9LcGF6Nnh4cTRDeFV4RFA5UWZxM0Y4bDNRVkowVVpZT0hYaU1xTFFjdEI3VzZORUx3SUNuNUhxd3BRanE5akU3ZnVPQXoyYlJianpwVTl2eG1WRDlNcWZNYTgzOFJOYkxnZkRkbmFkUUJyWFk1OVkyY3BSWVRHc2dKRkFwa1B5SHZUM05pZ1pGMDJqekFabWJ1Y2MtZnEyNzVnVnZ1UmdjSFRxekZVZFVYRF9B?oc=5",
+          "published": "2026-12-10T02:13:19+00:00"
+        },
+        {
+          "title": "US House votes to avert govt shutdown",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2050244/us-house-votes-to-avert-govt-shutdown",
+          "published": "2026-12-10T01:46:54+00:00"
+        },
+        {
+          "title": "Senate rejects short-term government funding bill days before looming shutdown - FOX 32 Chicago",
+          "domain": "fox32chicago.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1ZpZlBXMVdrLWk0S2dtQlpDbWxEY2xzV3pDZnRuSVR3ZGg1cmFCaWFfSXFSYVRnaE1IUThXZG96NlpCWFY0VnNUMHhZWndGV25QckNLYS1ZLXpQWjczTnJ4b2tGQUs2S2hUTGtoMThnc2tUVFhKZjA3RzJWUmEwMzlUSDFBSTdzVVU0RVNHV3JHYlZsNXRjYjVLY1FVelVSWl9ONW0wZkdqWDl4WFNzdWNn0gG3AUFVX3lxTFA4bHZ2a0I0UTJkNlY4T0ZYRklJMFlSTjZod180dTFrbTFBZGowQnF0TC1CSnNhZTZVd1JRN3ptTWVoS1A2emxJdE41R1N4TFlDTGV1MnhYcHhLM0hNaDhwelptRjVndzJYRXRCWGdRTERfZVJmbzloUmNpaUtNcHdWVXRDaUVCOTdZWHl5TEZCQTVZZlM5YUh2WVVZSTVSeFdvbmtJUnFUWWI4b2xFejhmOEk3SC1zcw?oc=5",
+          "published": "2026-12-10T00:56:37+00:00"
+        },
+        {
+          "title": "Trump lets Congress flail as shutdown fight nears deadline - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkdEQlYxTV9EeHZtVjQ4aU5VZk82bzJmZFVGQ2huSkdNaW1GNjJ1UUZqX09xVzRzcWdXcmlHRVg0SEFldVF1VHF4bkY0YWtSRWstcjVBOVQ1TXFaYWowRjA0S29TMWVXb0lSQ3hRMUdNWTJrcWhUaE56OHFlX3lBa0tqOUVielNnU1MxV0FoeTlvbDTSAZgBQVVfeXFMTmNlVG5nWVZ2TVlHTUozTHVUdnFWUFA4Z1ZQdjI3aEUxUFpOaVk0aWl2X3hIQWswTllpX0s2emtjZVNfQ1dDRXVuVDNuNUN1czZzdzYyaGNNMGZFRkVfaEVFOU1hS3pUVlMtanhKbkF1c3hJRzYzelNDbnc1UV85MVhSUUplVkVUWVhVS2xRTmNDczViUTZqMks?oc=5",
+          "published": "2026-12-10T00:43:00+00:00"
+        },
+        {
+          "title": "The House passes a short-term government funding bill to avoid a looming shutdown - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWZrVzg1MWNQSGRTMm1mYTdOc0tWbUIyVlFNMjBWNUFaMjdfc1JZaTE5czFMNGVENHhhQXJDS3NrS183LVkzMjJHZHdMNzduTUI1cGZMVkc1V3pGWWU3UEpUXzg0S0wtSG82bmNhQXNsMmVhLUlRbE9NbkhDNm9IVzVQbmNsd09iWVNZOU5wVlJPWU4yQ19tWEE3b1c2NGxoNWF4TlZULTZFejdiWEJYYjJiMGVpZw?oc=5",
+          "published": "2026-12-10T00:22:57+00:00"
+        },
+        {
+          "title": "House passes short-term government funding bill to avoid looming shutdown - wwltv.com",
+          "domain": "wwltv.com",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWVZteGRqRE9JUWNtQzNlbWFTaU9QMllVRHFuRHhLaUt6Q0VGOGU5U21sNjU2YTI4Z3dYWjBqdVBMOGMyN2FSZXdwRnRYTW5qSWhJS296cGhUSXJXSExReVZWMzlzaDczUEVLQnJPck13QkhhY2d3X2NGNXpKb3N5VjJaTzFaUG9Qa1F1MWdWVG1ZazdpUkQyTlNPRXljc1pBb21KaGVzbnFkSUs2R3d1aGg1Y2hYV3p0X0d2bm90TS0yTmxqS2JvSG5EMVJtOWd1YjZHQ0R1NTNuT1U3SlB4eUhpd3RObm42VHVZTw?oc=5",
+          "published": "2026-12-09T23:19:08+00:00"
+        },
+        {
+          "title": "House passes short-term government funding bill to avoid looming shutdown - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUmtpVDFDZ0s4aVhfTjZONE4wVFRFaTc1VWVkQVNpYVB5TzZvN2tfaEhOMm03c1l2anRxMDQ1eWxfQWhNQ3hWZ1FtZlpPVGt3OE5IZG1uZ0NVTjhOaVo0UUVUWFoyaWZSUXFpSzRJdVl4QlNaRE5PbE91WU84c2RxRmtnSTFTMjJRNWR1cThJbkpnaGlZNGNuaFVfelVXaHQ3eXB0dGFPV0V3LWh3RThFSlFnaVdtT1ptTkNYVFhfU1h0bkpaUE5WeTVBNU5Rb0lnaWNFM0dqQk9mUWdXRFp5VDQ4WHlPT2F5d3U3Qk5B?oc=5",
+          "published": "2026-12-09T21:05:05+00:00"
+        },
+        {
+          "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWZUdkR6RkN3MTU0LTR4aTUxcldlcGYtaFNYb1hnWUtOTG82T3g4UXF4Q0FvQTN2cVF0T2dVa1Bzb1M4WnNrVU56dmF0OHVfOW9lQXpLazVpQmlEQXFWV0NWaURSUzctVm5ocnhaNzVnUnRwRkhFalBJN1RoY3lyZEpYVTh4YlVocVRVMzh6dXEyTnRINkViZVQ4TERodk5iZy0tTUl3dXN5WEI0SHlkR1laOUI5eHRsaEhFQWdaRHAzYzZPQjYteFczVzRadw?oc=5",
+          "published": "2026-12-09T19:10:32+00:00"
+        },
+        {
+          "title": "House passes short-term government funding bill to avoid looming shutdown - WHAS11",
+          "domain": "whas11.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdFllVmlKZl9FUThRWFJEVEpoZHBNMVRnWDdRMER1V2lIcWpTY2NCNFhzR042MW9Oc1BRMzA5UHF2bWw2SUE3VEVDZ3JndzJLZlBNU3hrVnY2VkUtZXFfMkV6MmwyVlM3b1IxZVljb3ZlRV9RTVBVSlh1RWFEUFRiMFdUY2VNenRwX2ZqUGM4VEpmekdlQWctbjQ1YXV0dGt1dWc0M2JleEpIWDRNbldPSURmb0FLRnhyc0Z6eVNGZ3B6c3hMd2s0T3FSekFDd3llcFhqWTJHbTBlWWZ0SEZPZnpsNmdDWGVyMnlrVTJ3?oc=5",
+          "published": "2026-12-09T18:48:00+00:00"
+        },
+        {
+          "title": "The House tees up a short-term government funding bill to avoid a looming shutdown - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNN3NocHFXZWMxN1dtSTlGUlowcWlKSUQ2TXhTOFJzdklaS0NyaGhaMkRQcndyVHhGRTQtSUY2bEV0TGo4VE9xZVFXZmsyZUdUMjBlNVM0M21GUFpYcXE0MzNHWktkdmFNcjJSNy0yTjA2NWVfUU1OUWduMTY2b2taamlkU2hpRDJva1JDa1lDZER3UkFkMGhIcExyTUJFQXJRWWhEV3VFUHZJQlJhOEJOeENhY1hSMDNpeGJTdHkxSnRUSFZqM0dJaEtLZF8tb00yYjYwZnhfYjB2cWdMU1N3VERnQW9HU3JkQ1d3S2tKQk92RzdTOXk5MzEtT2JNX2xoNXZOU2RydnpxOTVWcXkxeTRn?oc=5",
+          "published": "2026-12-09T17:29:57+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.845,
+        "r": 0.255
+      }
+    },
+    "israel-government-crisis": {
+      "kind": "major",
+      "title": "İsrail parlamentosu yeni hükümet ve Netanyahu'nun görevden alınması için oylamaya hazırlanıyor",
+      "region": "İsrail",
+      "summary": "İsrail parlamentosu, Binyamin Netanyahu'nun iktidardan ayrılmasına yol açabilecek yeni hükümet oylamasına hazırlanıyor. Reuters ve diğer yayınlar, Netanyahu'nun rakiplerinin belirleyici oylamayı beklediğini, Gadi Eisenkot'un ise kabine kurmaya ve Knesset güvenoyunu almaya yakın olduğunu bildiriyor. TASS, Eisenkot'un genel kurul oturumu öncesinde Ortodoks partilerle bir koalisyon üzerinde anlaştığını yazıyor. Haberlerde, oylamanın yeni hükümetin bileşimini ve meşruiyetini belirleyeceği vurgulanıyor.",
+      "picture": "Resimde, çatlamış bir taç parlamentodaki koltuğun üzerinden kayıyor; rakipler ise bir oylama parşömenini kendi taraflarına çekiyor. Bu, iktidar mücadelesi ve siyasi yön değişiminin simgesi.",
+      "mentions": 27,
+      "significance": 82,
+      "velocity": 39,
+      "domain_count": 8,
+      "articles": [
+        {
+          "title": "Netanyahu’s opponents prepare for crucial vote that will decide his fate - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1RZVV9EdW5NMWNvSDJhWThqd3pieG1wcmVmTVoyeEhyajdCOFJKNmV6U0dmZzJraEpXNHdMMXptOXl6aFNzZ3NhUGl3VDVwd2ZwNFRDcTFveTRoazNTNVdqVWJ6bUVhNjRHTWZGZENsSlRtMGlOMzhYZW5hRHAyakh1Q3YyUm5BSHVFRjFhUUQ2QnBQNWRVVGs1LWpMTHRiMng5bVJ1bFQ0OEs3UnlTUlcwWXMzUWU5WGt0Y0hQWFVfMUFGYXl6bTFB?oc=5",
+          "published": "2026-12-10T06:45:00+00:00"
+        },
+        {
+          "title": "Формирующий кабмин Израиля Айзенкот договорился о коалиции с ортодоксами",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28401439",
+          "published": "2026-12-10T06:41:09+00:00"
+        },
+        {
+          "title": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+          "published": "2026-12-10T05:08:07+00:00"
+        },
+        {
+          "title": "Eisenkot on course to become Israel PM, ousting Netanyahu - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzVKMjg0cVBoZS1LbTZQS3lMU05aYTlBT0VmTk93TG9QUlBndnhQN3hHUV9BTjFzUzRXTEtfak9EQy1aU1BveURsbWZvQjB0WGIyak9aUU1YYWVoTnpBdGtOYXZ3bHBhWlJFeUo3blZ4MEc3ZmZfMUNFSkJkdWltczR1cWVYaVozNmpoZ2Y5TVBKZEtfVVNiaVlTckRMS1FScldR?oc=5",
+          "published": "2026-12-10T05:00:09+00:00"
+        },
+        {
+          "title": "Netanyahu’s opponents prepare for crucial vote that will decide his fate - KVIA",
+          "domain": "kvia.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcG1LUzBFa3VSSEVMWGRWcXZsTlBlVU9SbXNUMGVIejZtWmZKbDJjZXc1NC02LXZXSEU3RzFlQVgweTV5dWZpM25JZmNBOWFpNV91UU85OF9nemotNC1taXhwRjczM3lBTHVYYTRmZDF6Ym9YY241MHRfak1ON0NRNWdNLU9vMzBtXzBlLVZxbk4yZDdnV2tCTWFTdzZnSC11UWpFUVJMNl83dXNWS0IzYWJDa3A0ckhJRFB0RS16VDVwdw?oc=5",
+          "published": "2026-12-10T04:52:30+00:00"
+        },
+        {
+          "title": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+          "published": "2026-12-10T04:29:14+00:00"
+        },
+        {
+          "title": "MAR%C3%ADA VERZA - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nV0hsbmJqbVBxNTFCY0UxM01FMERqWmtWTkFoRURGcDFjTnV5NlZaTFBSb1pGaDJPRzhLLWROOU5zWmpyekNMazFjUmdCWEtsWEVkcG4ydw?oc=5",
+          "published": "2026-12-09T14:46:22+00:00"
+        },
+        {
+          "title": "Israel’s parliament repeals key part of Netanyahu’s judicial overhaul - KVOA",
+          "domain": "kvoa.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUXVfMkF2M2RoS0EycmoxQ2Q4SEFQY2dVZTZMczR5eE1CdXdWX0FmYXktUzVLc0FndHhid3JCTDRhSzFVRWhYOXFocFpNaHBoZFllTl9KYzRiZmdxUU12OGlaUlNnOXVwWXN1OGVCa09yZDJkV3JrTEV2S1BaUHZ4NFJPbGF6RTFOUUR3RnpQOXJQcG13dGllM19qLWx1Yy1SQTNLalc4WUdIRXdTdS1nODhCaG9wSFg4MlRES2VoWUs1azZPR3ZRbWJBa2psVTRyZmN4SHBGaURBUzJxeFYyU28zU0YzbzBqREE?oc=5",
+          "published": "2026-12-09T09:17:55+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.729,
+        "y": 0.69,
+        "r": 0.23
+      }
+    },
+    "gaza-hamas-chief-killed": {
+      "kind": "major",
+      "title": "Gazze yeniden batıyor: kış yağmurları ve insani tükenmişlik yerinden edilmiş kampları vuruyor",
+      "region": "Filistin",
+      "summary": "Gazze ile ilgili haberlerde ağır bir insani kriz anlatılıyor: Al Jazeera'ya göre oradaki çocuklar, kayıplar, yerinden edilme ve travmaların ortasında çok erken yaşta yetişkin sorumluluğu üstlenmek zorunda kalıyor. Arab News, şiddetli yağmurların çadır kamplarını basması sırasında İsrail hava saldırısının Gazze'de iki kişiyi öldürdüğünü bildiriyor. Africanews ise yerinden edilmiş kişilerin kamplarındaki kış taşkınlarını ve 1,4 milyon Filistinli için oluşan riskleri yazıyor. Derleme, askeri saldırılar, kötü hava ve tükenmiş insani sistemin birleşimine odaklanıyor.",
+      "picture": "Resimde, sular altında kalan çadır kampı, devrilmiş bir su kabı, kırılmış gıda kasaları ve kurtarma ekipleri görülüyor. Bu, savaş ve kış yağmurlarının yerinden edilmiş insanların yaşamını aynı anda nasıl yıktığının simgesi.",
+      "mentions": 20,
+      "significance": 91,
+      "velocity": 30,
+      "domain_count": 5,
+      "articles": [
+        {
+          "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+          "published": "2026-12-10T06:39:53+00:00"
+        },
+        {
+          "title": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
+          "published": "2026-12-10T04:30:01+00:00"
+        },
+        {
+          "title": "Daughter Who Planned to Donate Part of Her Liver to Save Mom’s Life Dies Following Surgery Complications - People.com",
+          "domain": "people.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTGVDQUExX2Jxc3dzSE9kenQwQzg4VllXaThJSHFWS0RqZWRoUTZHU2ZwUzA2eU9qVDZ5b2xKT0FmcF9GUE5RaFBWaXpCcy1ldGdGV2wwaXdUZGljUEdHWnZPRnFCWjdJVG1hN2RjTDZ2cFRPUkVKUXBxQmtUYlNHNGxkTGFCWlE3M25GWmp4UGQ5OFFRc1pWajJJRDUwd2RfS1RNNFBpbjN5c3NOY1hHQ0tMOFc4NXJ5MHFpYWN3dS0tTGdraHc3UlNwRQ?oc=5",
+          "published": "2026-12-10T04:06:05+00:00"
+        },
+        {
+          "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelpyMjdxXzlwalkxbGtySkYxWEtmei03bWZMazFScXpxYVd2TTdTTmZNcVBkS2lDM1BWYTRGajlhcTZveEpfVVFuTzNhQ3lzLS1RZUxUQmIxdlI2ZXJ3ejJiQllZTl82VDRZN19TMWgxZWpCSmx4d2J1RzNtSmhEVTBFQmxWcmFUTTJVMHRJLUFudVpibV84UHdQSXFqRUhjLTR0WGZEUjRKdzhwbVJ4WkFFemwwbzRq?oc=5",
+          "published": "2026-12-09T14:28:52+00:00"
+        },
+        {
+          "title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk/",
+          "published": "2026-12-09T07:42:18+00:00"
+        },
+        {
+          "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelpyMjdxXzlwalkxbGtySkYxWEtmei03bWZMazFScXpxYVd2TTdTTmZNcVBkS2lDM1BWYTRGajlhcTZveEpfVVFuTzNhQ3lzLS1RZUxUQmIxdlI2ZXJ3ejJiQllZTl82VDRZN19TMWgxZWpCSmx4d2J1RzNtSmhEVTBFQmxWcmFUTTJVMHRJLUFudVpibV84UHdQSXFqRUhjLTR0WGZEUjRKdzhwbVJ4WkFFemwwbzRq?oc=5",
+          "published": "2026-12-09T14:28:52+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.797,
+        "y": 0.455,
+        "r": 0.241
+      }
+    },
+    "eu-cyberdefense-and-ai-regulation": {
+      "kind": "major",
+      "title": "AB asker sevkiyatını hızlandırıyor ve aynı zamanda dijital avro kurallarını tamamlıyor",
+      "region": "Avrupa",
+      "summary": "AB, birlik toprakları üzerinden asker ve teçhizatın daha hızlı sevk edilmesine ilişkin geçici bir anlaşmaya vardı. TASS, Reuters ve Ukrayna medyası, yeni kuralların AB ülkeleri arasında askeri güçlerin hareketini kolaylaştıracağını yazıyor. Aynı derlemede Reuters, AB kurumlarının dijital avro için hukuki çerçevede uzlaştığını bildiriyor. Yani savunma gündeminin yanında bir de birliğin finansal ve dijital kuralları ilerliyor.",
+      "picture": "Resimde, askeri bir harita bir madeni parayı sarıyor; yanında bir kilit ve adalet terazisi var. Bu, savunma, para ve kuralları bir araya getirerek AB'nin güvenlik ve dijital altyapıyı aynı anda yeniden şekillendirdiğini gösteriyor.",
+      "mentions": 17,
+      "significance": 76,
+      "velocity": 30,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "В ЕС заключили предварительное соглашение о быстрой переброске войск",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28402099",
+          "published": "2026-12-10T05:55:20+00:00"
+        },
+        {
+          "title": "ЄС узгодив спрощення процедур перекидання військ і техніки по всьому блоку",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/12/10/8067025/",
+          "published": "2026-12-10T05:29:00+00:00"
+        },
+        {
+          "title": "EU strikes deal to speed troop movements across bloc - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVdWckRCbUlSUjBkLVd3X1RiNTZZNWI3UmJwM2wtdWZXdWE4WTRSV3pyMGFzRHVVV1NQVG5SUnNmRGhIUkd5NHFLWVE1OTNZSV9lVE9NS1JzV3Fwd1VrMm1qVHZLakJ6dEo0dkdYTjdjYjRPNmh3WVU0RVRiSkZ6dWJDdG9XaTJlWXZkeWxrVllYdldiX2NWY25TWGQ1MUJLNWZHbnEzNWlZM1RHTnJXRkhLSk9UOUhBci1qdzB2dEQtalNIUDRYVkVB?oc=5",
+          "published": "2026-12-10T04:18:02+00:00"
+        },
+        {
+          "title": "EU institutions agree on legal framework for digital euro - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMFFHd25kT1dzWno3MFktR09LZmRGcVNyMDZuNUdIejNGMVZ3ZFFYc3NNNXRZSVNMU0RzV0pERjQ3ajZOT3F2bVVGUUdZWEY1MFlhRlRIZGNEcHpJTzBEdi0zOF93YUk5alB3OXJMdVZwSklMXzg3RjFnZDR4R0hnRGEwN1d0S0dycjBYdVppUExYSHdSUG5rUXNqZzhpZUo5RzdLQXhCVkttVVlFQk1IZkpjMHMxbEV5MzJjS05pNG9PQjlodmJXS0dFdWZXdHFYOUVhLUU0ZkVJQWhsVjRhX3d6Z3RwWEJLd2txbjlB?oc=5",
+          "published": "2026-12-10T03:23:32+00:00"
+        },
+        {
+          "title": "EU institutions agree on legal framework for digital euro - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
+          "published": "2026-12-10T03:23:47+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.292,
+        "y": 0.75,
+        "r": 0.3
+      }
+    },
+    "digital-euro-framework": {
+      "kind": "major",
+      "title": "Avrupa Birliği dijital avro için hukuki çerçevede uzlaştı",
+      "region": "Avrupa",
+      "summary": "Reuters ve diğer yayınlara göre, AB kurumları dijital avro için hukuki çerçevede uzlaştı. Haberde lansmanla ilgili ayrıntılar az olsa da, söz konusu olan yeni dijital ödeme aracının yasal temellerinin belirlenmesi. Bu, dijital paranın Avrupa Birliği'nde olası daha geniş uygulamasına yönelik bir adım olarak görülüyor.",
+      "picture": "Metal bir madeni para hukuki bir halka içine alınmış; kesişen kablolar mühürlenmiş bir devre gibi görünüyor. Bu, artık hukuki ve teknolojik bir kılıf kazanan para biriminin simgesi.",
+      "mentions": 10,
+      "significance": 72,
+      "velocity": 56,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "EU institutions agree on legal framework for digital euro - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
+          "published": "2026-12-10T03:23:47+00:00"
+        },
+        {
+          "title": "EU institutions agree on legal framework for digital euro - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMFFHd25kT1dzWno3MFktR09LZmRGcVNyMDZuNUdIejNGMVZ3ZFFYc3NNNXRZSVNMU0RzV0pERjQ3ajZOT3F2bVVGUUdZWEY1MFlhRlRIZGNEcHpJTzBEdi0zOF93YUk5alB3OXJMdVZwSklMXzg3RjFnZDR4R0hnRGEwN1d0S0dycjBYdVppUExYSHdSUG5rUXNqZzhpZUo5RzdLQXhCVkttVVlFQk1IZkpjMHMxbEV5MzJjS05pNG9PQjlodmJXS0dFdWZXdHFYOUVhLUU0ZkVJQWhsVjRhX3d6Z3RwWEJLd2txbjlB?oc=5",
+          "published": "2026-12-10T03:23:32+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      }
+    },
+    "measles-more-babies-early-vaccination": {
+      "kind": "progress",
+      "title": "Çocuk doktorları, kızamık yayılımı karşısında bebeklerin daha erken aşılanmasını istedi",
+      "region": "Tıp",
+      "summary": "Amerikalı çocuk doktorları, kızamık yayılımı nedeniyle daha fazla bebeğin daha erken aşılanmasını tavsiye ediyor. Birkaç yayın doktorların önerilerini aktarıyor: konu, standart takvimdeki olağan aşı yaşına henüz ulaşmamış çocukların erken korunmasıyla ilgili. Haberler, artan kızamık vakalarına yanıt olarak sunuluyor.",
+      "picture": "Resimde küçük bir çocuk, aşı şişelerinden oluşan bir kalkanla korunuyor. Bu, enfeksiyonun yayılmasına karşı erken aşılamayı anlatıyor.",
+      "mentions": 100,
+      "significance": 78,
+      "velocity": 56,
+      "domain_count": 9,
+      "articles": [
+        {
+          "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTJyaWFHVXJVTi1mMjE5aHR4eFNVQjNEZFViTWZna0NmRmVZZDNaRWN5VU9VU09sTzhuVWJiSWk2VWdNNHE5M0k3S3poU3VQeFotMnVMRDBuMVhYMzZKbXNZWjFmdEtFNGNDNjNQeUxXLThNaFR2Q2dfVnp1SGJkcHFCdEU0azNXXzg2eHgtSHppVTB2TjhHbXdCUE1MTUtlaGhoUmhoZnLSAa4BQVVfeXFMT3U3Rk1SZ1B5c0Nsd253Z3Fqck05ZmNlRlVOaWVVMzU2TFdoeVE0RGdNUGZ2SXd0M1dJeUZnSXZid2dkeGx4RXU4eFBlTXFkREs4SDdaeTk3b2VqcHQ0a3gwa2E1dWVIcFBXQzNySnZEbTl0WnNOY2NxQ2NDb19MdVdPXzhyLXBPX3Y2RDlTUU1NQVNzeDl6REc2b1Jtd1M3ZHkzdzRXWE9wcm1NeXBR?oc=5",
+          "published": "2026-12-10T01:44:35+00:00"
+        },
+        {
+          "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdnNtWmtZMGVya2VnQ1hnZGQycXVIdWlPLXJwZlFucXRIM25OVlNBdENWLVVpb1ZDNzZkTHdfa0ZaNXNIb0JNLXNPRDQyNWsySG5lMzl3RzV1NndVWXM0MTB2cGNhdDlpeDRjZGwwbUxqc2RZeERTZDBpTTRueHd1NFJlMnVVcjByTmR5ZmNhN0hXdXR0dVBRYlF1ekZyRWlhbThWOFo4RHRXcGJ2anBMVEE0NnJlejZOeFFSSmdNYS10WE1IOWhJRkpUS09MQnh4VzFsZVJPRTBuUm5kSVdPNzlVZDUtY3pkUXRDaGhSNHBlZjdLSXJiTUdHRDlvZDc1ZV82Sw?oc=5",
+          "published": "2026-12-09T23:10:00+00:00"
+        },
+        {
+          "title": "Measles is spreading. What do pediatricians say about vaccinating infants? - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXlxbHlUaVZWeGV2WHpaV1pQZDFTYld3MXpvNEc3WmRmRTByTk5PVHJjOUxpM1NOS0tkQ09XWWxLSDYzcy12SER1QlBnSVFOVnJUcHNzOWdYSmtVc2NYbndDM3c1WEdDNFBvTFVYcTBJNi1WSHlpakJJOFgxR3d5LWY3dTk5MUNFd1FUc3JuU2FhLUU5UnctdWtqRFd0ZWcxUURWTXVjNzbSAbwBQVVfeXFMTm5nNFdZeFZ3MkJDcWs0V21oZHRQTXZ6blgwN0tLZGIxbWltSlVVOWdJbnpwTWVsbklKWDc3M200aTNrclJGdG8yd3BhN1dfZXdEdFlMTVRuWmdhM3JlYi1ZQzF1NDltcGp4Y2FrbENZNkVBN092SzlMcGs0WWhCX3hNaUx5VnlvdElxc1dJX05rLW1FdEhtQ1BISTU1UDdJcE04U25yNTVCaDNXWS0wd1RwOFl2U2JwWmZVQjA?oc=5",
+          "published": "2026-12-09T21:48:00+00:00"
+        },
+        {
+          "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdktuR2FFY0txWW03SlpxSXhRazhMejMzWEVUMzdtRjJDcFR2R2dueFVHcmlBcGxvMy1CZ05pOVpwME5VQms3RGgxNE9zUW9UU2J2VWh6VjVUcXhWUG8ycWhleTl0RkIwZHdJanRtdWtJM0o2NjRvUS1OQm9Kdmh5WkYzS3lnMEdCdDBKVThxXzdjbEZKLXV5SjJsSzhlVVNEVV9wQU1JLU9Na3NEa3picGtLTWRVZw?oc=5",
+          "published": "2026-12-09T20:35:01+00:00"
+        },
+        {
+          "title": "With measles spreading, U.S. pediatricians advise vaccinating more babies early - NBC Los Angeles",
+          "domain": "nbclosangeles.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2h4dDZDNkVXV2wtaHJmMTBaZ1ZZT183NjdpcTk0Y1lKeW9ZZjZTeWthUnNhVlAweV9JTHhral9YZ1RJN2dta3Z1RGV0OEVLTWp4c0NWMkswbUp2aEVuUHhRMEpzUWhDZ2xpRGo0aktkeHJmbF95Q25rTDZhdzJzSGRFdXNkZEtfdDAwWVhHNHZNZWJtWFRxMlM4RXVISkc5d1pQWlFDLWs3UjI2S3BmX01HaTFTZXlxM3lWWmw3cmjSAcgBQVVfeXFMTzlrVUl4dmVaYU1NOXRXQlFYdlFUMXZ0UVpyajllbkxaQ0JqOGR5SWZpV2ZtakN2YnpGLV80d0hJWjdKTWN4NUhnaEU1dWdOWnByTGdUdTNOemdFTk53Q2g5d0Q3WTlLbl8wTG5Rd2tjc1pFbkxGa0J3eS0tNS1JQjh2NUMtQmNBQjUySlZyYUFaQTlXN3Zkb28zNDVVQ2c5YkZzdFBIVWdXUUNoMzNmR2dCTzlZdkZza0tLcUZORzR4eU9CMW5DYU4?oc=5",
+          "published": "2026-12-09T17:23:11+00:00"
+        },
+        {
+          "title": "With measles spreading, US pediatricians advise vaccinating more babies early - KVOA",
+          "domain": "kvoa.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZy10MWdqV1hwZTJ2VGFNQXh5Y2pyWmpBRHozeWp6NGl2bXpuNmtFbzZ3OUNxbFRVQ2M5NEZCN3lMY0dzSTFmdTNMMEVnR0haYi14SHQ0YmRxVTJDVUt5V0VFa1RzZk1rQ0FwUnVKMTh2eFVLZFAxWmpORWZoNl95UUgxTndDbHZISkVObkRWczdzNWdBMXA0ZEU2ZTg3SFpSRzZCbEoxOTlYRHJaNW5oTEU3ZW9NQkdwcUJPMUc5TWxUQXdtYVdwd0FiR25nU2xKVWJaTGl3OHBXNnhiZkgwR0huMzhtZDg4T0haLTdBYUR4VEk?oc=5",
+          "published": "2026-12-09T17:04:00+00:00"
+        },
+        {
+          "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQzl2VWxoTUV3SzdwRnBDQVMweER4ck14RV80Mm05ZzFqTHFITzZWa2pYQUZBaG5fNHhyc0lIUFlqX3RWSmRRNWh4Q3RibkFuQ3pEbTViMy12SFFGd0dtZDNxSUk2UjRZQ3A2aEhFRDByRlg1cW9wcGgxUWRDVUpKSVZId3Z6QVl6T2pVVFJ5V19vdFozaEhiZnVac0l4QmRSQ1FwTEVWU3gtRmJ2bnR5NlEwamd1ZmFta0dkR1RUSHdzVERpWktQbGFB?oc=5",
+          "published": "2026-12-09T21:41:51+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      }
+    },
+    "roman-space-telescope-first-images": {
+      "kind": "progress",
+      "title": "Roman uzay teleskobu ilk görüntüleri gönderdi ve Evren gözlemlerinde yeni bir çağ başlattı",
+      "region": "Uzay",
+      "summary": "NASA ve WLOX'un haberine göre Roman uzay teleskobu ilk görüntüleri gönderdi. Yayın, Evren'i gözlemlemek için yeni bir pencerenin açılması ve gözlemevinin çalışma döneminde yeni bir aşamanın başlaması olarak sunuluyor. Derlemede başka ayrıntı yer almıyor.",
+      "picture": "Teleskop, dev bir mercekle galaksilerden oluşan bir perdeyi aralıyor. Bu, ilk görüntülerin Evren'e yeni bir bakış açısı açtığının simgesi.",
+      "mentions": 29,
+      "significance": 96,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "NASA’s Roman Space Telescope reveals first images, opening new window into the universe - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGdzeUI2Sk9ScHlVX0xQNXp5X1AwRl9FbC1HLWtzS1NhOWhZR0gyaGk1eDhVcDhBWTBpbFI2NTc1UGVVQ1djbjhaVzBicEJWaDFfWXN2WWlSbVRvTThrWmpEN1g0MW1QdzZIZmxYa0wybFVlU1g3azRSVHMzbkZMMGZuOEJYLThmVGVPdWZXd2JTOHZkd2pGb1VoZXd3b09SaTlybGlCMWliM2Fja1JpZTczM3lONndCa3ZSTw?oc=5",
+          "published": "2026-12-09T23:30:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.838,
+        "y": 0.079,
+        "r": 0.221
+      }
+    },
+    "robot-submarine-volcanic-discovery": {
+      "kind": "progress",
+      "title": "Sualtı robotu, Dünya'nın derinliklerinde rekor bir volkanik keşfi ilk kez kaydetti",
+      "region": "Bilim",
+      "summary": "Science Daily'nin haberine göre, bir sualtı robotu Dünya'nın en derin okyanus çukurunda rekor bir volkanik keşif yaptı. Bulgunun ayrıntıları derlemede açıklanmıyor, ancak olay derin deniz robot teknolojisi ve jeolojisinde yeni bir başarı olarak sunuluyor. Bu, aşırı derinliklerde yürütülen bilimsel bir çalışma haberi.",
+      "picture": "Robotik denizaltı, derinlikten gelen ışıldayan bir volkanik taşı tutuyor. Bu, teknolojinin daha önce ulaşılamayan okyanus katmanlarından bir bulgu çıkarabildiğini gösteriyor.",
+      "mentions": 29,
+      "significance": 83,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily",
+          "domain": "sciencedaily.com",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mc2Q3SE10eUpFSjZQOTFjR2t4VjVzZG51QnZXRGFudnYwRk1UQXl6d2kxYjBJWnA2dkhGY1RnSklpQTI2QXkwdTNLUDJiY1VEQkdUdk5wckZDU2NkclVkQnVoTl9RTzhJVnNGUnp3?oc=5",
+          "published": "2026-12-10T03:10:33+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.163,
+        "y": 0.136,
+        "r": 0.221
+      }
+    },
+    "diabolo-movements-festival": {
+      "kind": "micro",
+      "title": "Festivalde diabolo ile sıra dışı gösteriler sergilendi",
+      "region": "Dünya",
+      "summary": "",
+      "picture": "Resimde bir kişi diabolo çeviriyor, çubuklar da dinamik bir hareketle yukarı fırlıyor. Bu, çeviklik ve ritmin gösteriyi ana sahne olayına dönüştürdüğü festival numarasının simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Who am I? Plus today's other quizzes",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T06:37:53+00:00"
+        },
+        {
+          "title": "Carolyn Crayton, Cherry Blossom Festival founder, leaves lasting legacy in Macon - 13WMAZ",
+          "domain": "13wmaz.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZzJ1MUVRWmR3SllFbVNpc0E4Y3dIQXh2OVpXY2UyQ21tcGl2QmxCNFRhdE9MdjNlM0RNMmM0RVJ4NlBOWXdMWUlEVnFlVEJ3WVIweUhaTWVBTTZfWVN2eVBCcjVIaVNfaGtEc0hmdk9OMUVZMHpOMjI2TDZDd0oxZERZZjVaWEtMS3I4Y2F4T1ZEOVc4QlEza3VEQVllUjVBRjVZOERrd2cya3llUFBtdXlJcEtBVHVhVzRZVkZaU2tIMUNWMUQyLVJERVgwLTM3WGZrd2RWNkNQTkhSQ3AyNnkwLXoyNFlDNXZKbFR2SQ?oc=5",
+          "published": "2026-12-10T04:33:00+00:00"
+        },
+        {
+          "title": "Fyre Festival is back. Again. - KSLA",
+          "domain": "ksla.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hSTJfRGpRX1B5YUxJT2xCQW1zd3ItNkRCZzhuVVJ1d0s3VFpxYUlfUmRpTmRrNjlUYzlGaEMwdnZVQ0E4T0NvN2hiSjRBTUg3cUtkMjdnRVpZZTRzNDlHSnRXSG1CY0pldkpkREpwdG1jdnI1?oc=5",
+          "published": "2026-12-10T01:38:00+00:00"
+        },
+        {
+          "title": "Festival of Music - Good Morning Wilton",
+          "domain": "goodmorningwilton.com",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kQzc2eDIxZXVrS1Rpb2x6d01TVFcwcHZ2ZDFDNi1BaWJWeU5CY1pVb0gtcXN3OXVKQ2padDk0eTVLaEFUeDJNbGVjamJ5cGFvelp4bEwtRXlxSUhOX1pSeFpDYzQ?oc=5",
+          "published": "2026-12-10T01:32:20+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.188,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "holiday-light-parades": {
+      "kind": "micro",
+      "title": "Şehirlerde bayram ışık geçitleri ve ışık gösterileri sürüyor",
+      "region": "ABD",
+      "summary": "",
+      "picture": "Resimde ışık zincirleri ve süslenmiş bir geçit platformu var. Bu, şehirlerin Aralık ayını kutladığı bayram yürüyüşleri ve sokak ışıklarının mevsimini anlatıyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 15,
+      "articles": [
+        {
+          "title": "Salvation Army raises more than $5,100 at Festival of Lights Red Kettle Match - WIMS AM 1420",
+          "domain": "wimsradio.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUo2NDg3WnZBTXdmZzZMYVlja1RZSmdfOV9OMlhtV1NIREtESFFQQzloMWFoLXpiazBFdkduUFZ4Ym9HTVRpSHA5emVwTlB1SWgxeGViS2FlLVlQaFNmeGlGektReENncDZ2Y3A5WXBnTnFkT1EyVWdnNlRTNmFNc3ppVUh2c1lJVlhJaTNjZk5QV2sxd1dka0JRQkh0N2V1YkE4NE03bE9OeFJ4bHc?oc=5",
+          "published": "2026-12-10T06:35:22+00:00"
+        },
+        {
+          "title": "Tag: Christmas with Delta - Rolling Stone Australia",
+          "domain": "au.rollingstone.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cVRNRlBjSW8zcVhIU0tmcHc2and5WmxaY3ZjTm9MRDNvYTlCbC10T1g1Q3F2TldtWlBlMWRKc1YyOW9peUhJZDFqU3Z1ZVNYN1pqdnU1VndROUxTX1dNbA?oc=5",
+          "published": "2026-12-10T05:03:33+00:00"
+        },
+        {
+          "title": "Merry & Bright holiday lights return to New Zoo - WBAY",
+          "domain": "wbay.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHRINWhNNDJiZVcxMzJlVVpoN090S3hiT3BSX1VJaEd2QzZSdTY0MDVvb0Raekg1N2ttV0ZYN1RwaDAxTVRIU3k2a2RCU21OMk0xMVR0b09ieG5pTnhGUUlaaUlwRGtIVlpxY0JDRTl1Y2lwNUpLeFl6UGF5Ti1fUdIBlAFBVV95cUxOWmk4aUhXamk5ZTJGNkpVbVNkRldORDUzQldEYWEza3JWUENMMDdpd09aeGFHTlJlX1hzZUtWaXFsWFRhOFZVY0FwVk1qcWlMeFo0M0tNZmVQZG9NRldqRmdmbXdlcHkwT01WeVpqTEpIY3NQZHd0ZTI2TUZGZHF4eUgyWDFjNHB5c3NiTEZjcEg1eTVp?oc=5",
+          "published": "2026-12-10T04:22:00+00:00"
+        },
+        {
+          "title": "United Way of the Mid Ohio Valley hosts Festival of Trees auction - WTAP",
+          "domain": "wtap.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWJ6ekRUdGtaN3MxRHRwTnBrdnYtd3V6ZmtjSjJhWjAybEktWU93V0hWYVFNb1BveDRXaTBhbGJYcmVNOEd0RHV4akdETnBNRmNrSkpaOW9OZU9Xc2NIVUdDQ2NzdWthRVFXaVNKRnlHU0ZraXh5QXdRUHRNaTV6eF9rUkRPYVJGR2Y3QkYyM1hNZ9IBpgFBVV95cUxNblIzclR1VFZBeU4tNm9rd3pHTHZ1ZTVEcGg5SDJGeHBkVlhVb3BFTEY5NmtPdUpNdFgwMzFMRy1ySFc4NHpXNUpMa2N1aUhaR2tLNHJiUkFubUtLOGJZRFZBczlrUFZCMzdNNzRBUkxhT0VkMmtNb3ZSVEs1QllIMnVUQ09ZeFFuSDZoRXR5NW5nU09UX1gtcktNbjVUMHpOWnlrRGd3?oc=5",
+          "published": "2026-12-10T03:41:00+00:00"
+        },
+        {
+          "title": "Indio celebrates Hanukkah with public menorah lighting - The Desert Sun",
+          "domain": "desertsun.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTElHaFFNM1dQYzI4NmdSdEhuUzU2NnVxbFVJdmljTGxWZktPNERWMzMwMmYwYkpoc1hpTTI1aHVyUGR3d0VjZ01sRjlMT3R3a05iSTJJMzRaRnBKVkpoc0JkRVp2dmJBR1BSZVI3WHVoRTRGbEhHZlFFTmUwcU9YVlRVa1hNc2d0N2ZvWmJJVFlSNkpBUWszUTNudmNwS1NneHdQT0tyUUJSSENfeUpoemJPSGNnSVlqWEN6R2NqUVFMZllkZFhN?oc=5",
+          "published": "2026-12-10T03:20:23+00:00"
+        },
+        {
+          "title": "Festival of Trees Highlights Local Creativity - Coastal Breeze News",
+          "domain": "coastalbreezenews.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmVllPY1U1OUNFcnNNLUxWVlpmV2JhczNybl9aS0lob1FJUW9QczkyR1ZKTFhYcHF6UXdkVnlkVVdfY0ttYkZUMWhjckE4UXg3a1VRXzN3QU15YUNzTHlTcQ?oc=5",
+          "published": "2026-12-10T03:20:00+00:00"
+        },
+        {
+          "title": "Live music Christmas Light Show - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlM0haaDQtbWFXLW9aY045eW5jcmJ3YURhcjJ1bnVfbjFLWG9iWXdRTVY5cm9sZmpqaXQtSUV5SGdZQU9pUHdKN3NybFBRVng2Y3lObWpLc3l0SjRfUFROS1k0VHM5UVFkdnFOclluQ2FyUTZ1Y2s1TXVB?oc=5",
+          "published": "2026-12-10T02:50:00+00:00"
+        },
+        {
+          "title": "Festival of Trees - The Pagosa Springs Sun",
+          "domain": "pagosasun.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlMUhKcUdXOVNJN1BkQnlDSmdseGcxZGpjRDRGa2swZzF1WXVhNHN3RWFyeUdmUTVwaUg5bjFnaUxnM1FYS2E1djJoZGJzWWlKYTk1NjdBdFZDY21NU2tUZFFJWEpGQ1dz?oc=5",
+          "published": "2026-12-10T02:46:11+00:00"
+        },
+        {
+          "title": "Lights of the Northwoods celebrates 10 years of holiday magic - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGk3VGRvQWR3TWZMNmZBWlJCOWZ4YW01LVQ4TkRGQzNhZ1pfSi1BRDlqUkhWV05QZ3AtM0J5N2ZRSVBfcUJHRWZiRy0wSG4weDM3OEZvZU5NMWZMOWk0MnFGc243STVuekdSLWNGZk1oX2ZoeldTV1Zid1dEY0o3ejFFZmdMRVNJYTVkVtIBoAFBVV95cUxPSDNERW4yek5jQlR2QjVWbXdiby1fNWNrTUtsMmJIa0Zkb0l6NW5vMnJIQ04yU0ZYMVJsWHN4YWdDNUhEUXNvbUs1MUhiRDVlY19YUW9IZUFTQ0pROUpwSVlKZW52S0xCYzJ1WWlMbW5OZUZvSXdUYTA2V2xSNGxrREtsQlFqOXhYTzFOYkpILWR3QnhGdXVheFh1bTZMYTlE?oc=5",
+          "published": "2026-12-10T02:32:00+00:00"
+        },
+        {
+          "title": "Kearney Christmas Lights Festival is underway for 2026 season - KSNB",
+          "domain": "ksnblocal4.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTW8wMHo2NGZfbXdyNmVmay1rRXRWcWpiMUh3SHNwRmJ4WDl3Nm83QlRSd0RXXzhNdG10dTNrU0l3UzFsLUYzcllPY3NmTmx2WFlwbUJvUlphcTlPbzNDdEFnVTVjUWVJend2UWFad056dTE5U2ZlSnlNMlFLR1NBNlNxZENYN18tMVhyb0RWMXBwaDBhOWQ2TktTa1hEMHFkeVIxTw?oc=5",
+          "published": "2026-12-10T02:00:12+00:00"
+        },
+        {
+          "title": "Invivoscribe Introduces MyWGS™ - AML/MDS to Advance Biomarker Discovery and Drug Development - BioSpace",
+          "domain": "biospace.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYlNvNVUzUjZCazFmaDFoUVF0ckFKVmNuYldhSDhYT0FJYlV0UWFOLVUwcmtQdFo1bXpHV3FicS1iY0pyX0JjMXFqbWRnUlhzT1FURmNncmQ4TUhFQzY2ZF9fMlR4bEVMWUd4TmM3N3dwMGJ0Q1Y2ZFo0QXJfRENlVHAwMjRKTDFRR0cyU1dTeVJDelEzVXlBREtVZmVmWkQ4amZ0Y2l0VlNxMXhUWkd4OXhfOXAzQ2RRNzJnVVhQam5EQU5EOHEyYQ?oc=5",
+          "published": "2026-12-10T01:48:33+00:00"
+        },
+        {
+          "title": "Igloos, animals, and festival bevvies: what to know about this year’s ZooLights - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1ZQT3hUcmR3Q2lNWTJUUEd5bjgxVU1hRzFwSmpNQThFZmc5OFpVbVlCOFU2ZXJHbGtqMjRxSjN3ajhMT084ZW9ELWdIcGRWbVRHZHkyYmRobzF4SHB6Ml9jQWE4WGt4ZTdrYndvTjlqV2NOM2lFc05mWHUwXzhDcS1meGd3NDZoemYwWDI4RmhhNWQ5LUZkTnFxMUt4N1RhZDNPYnF2eXpsUm92MGVyYjZ3?oc=5",
+          "published": "2026-12-10T01:27:34+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "dog-rescue-manhole": {
+      "kind": "micro",
+      "title": "İtfaiyeciler, rögar kapağından düşen köpeği kurtardı",
+      "region": "ABD",
+      "summary": "Kurtarma ekipleri, bir rögar kapağından düşerek yaklaşık 8 fit derinlikte sıkışan bir köpeği çıkardı. WTAE, WESH ve WLKY'de yer alan haberlere göre hayvan, kurtarma ekibinin çabalarıyla yüzeye çıkarıldı. Bu, operasyonun güvenli şekilde tamamlandığını anlatan kısa bir haber.",
+      "picture": "Köpek, emniyet koşumuyla bir rögar kapağından yukarı çekiliyor. Bu, hayvanın tehlikeli bir yeraltı tuzağından kurtarılmasının simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Crew rescues dog trapped 8 feet underground after falling through manhole - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXAxMUMwZWt5SURJZmwzUnl5QU5xenlVZElTUWxjUTdMTkRrZlBPYlZrc3MwQzBHNWNCZWpJd1JEcTg2V3k4RG1NYmViczNlWG1uMGlxbzZBMlBxMFB4aDlDY2phWm9jYnd5ZkNoNnhZTUhJQWdvZURaNFJ4ZDVKY0UybnFhc0dQdF8tb0xjUWdSRGVXZmRPemoxSVZYdw?oc=5",
+          "published": "2026-12-10T00:22:00+00:00"
+        },
+        {
+          "title": "Crew rescues dog trapped 8 feet underground after falling through manhole - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmFld0Rsamo3OWp3elE0d0dkb3dmUFVxQWppMkdzZHR2cDRsd1FpRGhzWWlsNy1FWXFsa284QzVIRllrajZiQmFlZmtyQ1VmaDBxbVNTVHQ1bkF0ekh5c1BycUZ0b3NtOGxLd0tHODR0VUxDdGlMdmt1a2dnUjlDZ2tNSkx4VC1KVFdqUkVKMmxUTGJsbVc3ZjN1VG1aUQ?oc=5",
+          "published": "2026-12-10T00:22:00+00:00"
+        },
+        {
+          "title": "Crew rescues dog trapped 8 feet underground after falling through manhole - WLKY",
+          "domain": "wlky.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2FuNVVkc0wtNkJBaHVXeHpIcmtLNlMyVkRCZm1WQTNxSm1ob2ZSSzNDRFFYOVRkMDNub1pJWlFEQ05tM3NQNV9fNDkxRnpsemtYMlJrV3dzUUg2TjAydTNyN1NlcGs1MW81bzM0bnF6Z05Oa3M5RzFqUlZSd0EweDlIRXdaaWtNUXczcGRiQUhteXJWR3JZZF9hODJDUQ?oc=5",
+          "published": "2026-12-10T00:22:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.393,
+        "r": 0.125
+      }
+    },
+    "pet-cat-deer": {
+      "kind": "micro",
+      "title": "Kedi ve yavru geyik beklenmedik bir şekilde duygulandıran bir buluşma yaşadı",
+      "region": "Dünya",
+      "summary": "ABC News, ev kedisiyle genç bir geyik yavrusunun duygulandıran buluşmasını aktarıyor. Notta bu, izleyicilerin ilgisini çeken kısa ve sıcak bir an olarak sunuluyor. Derlemede başka ayrıntı yok.",
+      "picture": "Kedi ve geyik yavrusu burunlarını birbirine değdiriyor. Bu, evcil ve vahşi bir hayvan arasındaki sakin ve beklenmedik dostluğun simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Pet cat shares sweet moment with young deer - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Iay1qdjZIcDhTdjdOTVJxTHpxNjZsVnRZTkluYlNNVDQ3dmxJa1NlTEduR2hscHR2b0VZRi00cHlmT3dTay1QWFlPbHE?oc=5",
+          "published": "2026-12-10T00:39:08+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "pony-wins-hearts": {
+      "kind": "micro",
+      "title": "Bir kız ve ponisi sosyal medyada hit oldu",
+      "region": "Dünya",
+      "summary": "ABC News, ekransız çiftlik yaşamına dair görüntüler sayesinde internette kullanıcıların gönlünü kazanan bir kız ve ponisinden söz ediyor. Haber, onları çevrimiçi ortamda popülerleşen sevimli bir aile hikâyesi olarak yansıtıyor. Bu, büyük bir olaydan çok küçük ve insani bir hikâye.",
+      "picture": "Bir kız küçük ponisine sarılıyor. Bu, çocuğun ve hayvanın yakınlığını gösteren ve sosyal medyanın dikkatini çeken bir görüntü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Girl and her pony win hearts online with screen-free farm life - ABC News - Breaking News, Latest News and Videos",
+          "domain": "abcnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGT3VqZkF2cllBb1Z6SHZqc2dUN3Z5QWpzTDIzTTJPQnU3REhzNmR1SElBd2RnOFU4TTc4Y3FPTkVWbHdTWVBxUFFCeGE?oc=5",
+          "published": "2026-12-10T00:19:24+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "bear-rescue-dogs": {
+      "kind": "micro",
+      "title": "Kurtarma ekipleri, zor vakaların ardından köpekleri ve yavruları toplayıp tedavi ediyor",
+      "region": "ABD",
+      "summary": "",
+      "picture": "Çizimde iki kurtarılmış yavru köpek bir battaniyeye sarılmış. Bu, kurtarma sonrası bakım ve yardıma ihtiyacı olan hayvanların tedavisini simgeliyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 7,
+      "articles": [
+        {
+          "title": "‘We’ve called in reinforcements’: Rescue centers struggle to save brown pelicans - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONE83d0dUd04wTWI4QnRfSnJpZE1WZEdEU0wxUUMtdDIteEFyZmJ4bzgyRVdmVmE0WGs5Z2Y0Zi1qLXZoMEFXNk1fQng3S3NPWjJuUTktRnlGN0hBQkNrdmV0NWlndF8tbGNIX2Jwam9leE9PSjNuQUx3UDN1clVCSTdHMFN5dmdXNTJwcklLMkU5NnFfYW1kMkZmaTMzaG83Smd1R04wUFYyNU91VmNMNlN1TXVxbTlhSHpv?oc=5",
+          "published": "2026-12-10T06:10:00+00:00"
+        },
+        {
+          "title": "Teen fighting cancer wins Stan Lee contest, creates superhero inspired by his story - FOX19 | Cincinnati",
+          "domain": "fox19.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHhoUFA5dGF1UUdNeEZpV3R4NlpGdHBnTjlXYW9HdVNPY0RWbXdpWGkwSmlza05hcE9tSlB3aTRnRVdpNVFUQUJIOXRFOERYTFZFcFByUmtjTWZxUmVqNS1ONDhmaXBiNnZ6Z1VBa2ZHZGg1OVNxVVFaRTNocDlOeTBpLWFpZVBpWlF0cGstZW9ZbFBNQlRoYkY0bl9vWFNhZGFn?oc=5",
+          "published": "2026-12-10T02:28:00+00:00"
+        },
+        {
+          "title": "Pet Haven introduces Merry - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXFHUmVZWV9MNUdjaWs0eXRwVV9UWHlhdm02QXVfZmlpR2JzNm1zdk1nTTdfSVRZRTdhTk9LaXlyczl2cW1rM0ZVX0tyN2dySElGb1pmRk5PRFdNY1RlZ0NTLUxvLUItVHI1UldKN2k0LWpfU3dCUDBNQjI4azVRd25ob3h1X0x1Z0U4dldOaU5JWk9vUUg0ekJKY0ZLckFsdEJZcjBBVGZ0bVJ6?oc=5",
+          "published": "2026-12-10T02:21:49+00:00"
+        },
+        {
+          "title": "29 dogs rescued in Yakima County neglect case will soon to be up for adoption in Vancouver - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMVNKOXFxQ3h5dkNGenFrdUx1clhNQkVmODlNdko4QUU3ZjA0LVRYREQ3LTQ4MEs1RDFCRTQydk1vVXphSEVSNUxfckhIZ0xidFVxdkdsSlZFSUNHYXkwM0VfZXdMRkFDUzk3S1Q5RFN2bXl5YzdfOV9ZVXd4OU8zNy1TRHZNaDRiVHJySU5MeDJsUzlVd2F4WHFRSk03OTRldENGYTFibzk5dUwwMUJXMGFKVFNXeWNRM1UtY1FiSHhwWkxrYzBqSzJEUGp0Wm5OS2ZPVnlYcHdDT0t2Q21rY3dzaHpJSmkwVDV1MjBUaUxHOXlkUUtNWERRcG5iTHM?oc=5",
+          "published": "2026-12-10T01:25:00+00:00"
+        },
+        {
+          "title": "Rescue urges pet owners to prioritize preventive care after two dogs die - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXMzdndQMjJtajlScndjZmpwVE9rQmJVMWl5V2dmVmRuTlhnak1CTUVjVWxmSThMek0zYk4xUlRvaUFEUlp3RFZaTzk1cVhTVTF4QzhMUmxYR0Q2Qm1vVkpVOFNKR1NUX0J1Y193dFoxQU1vSElJb0dTYVVsTmp2OERGb19xNHJBOWFoeF9RM0FEUEFZZmFnSlVob2FPV2VaRC03ZHROeHktT0FtNkhPcGdDQlZLYWgybWFlcmt3?oc=5",
+          "published": "2026-12-09T23:27:00+00:00"
+        },
+        {
+          "title": "'These are amazing dogs': 6 rescued huskies await their forever homes - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ3YySnNxT3pYT0psdFhZRWV1QVlWRzYxbldTUU40MkRkN3BZbWR6MmdRZ1F4eGRuX3gwaFlPNnZSVnlza1VrNUd1VS1ldkx0VDJ4LUNZN0JIZTVOeVZzdUZYSDNKRmxLMUl4d2ZjLUN0LVdYTEt4OVN6ckN1UmtHQnFEQWd6TWlndnZ6S1RScDZacUl3NUVacjZ2X1FJY3k2UldDR1AxY3hfOUhFeUNpOV9SUFMtdVJvaXlsTmdMb0NsWHBPMlhPWGhELWJ0VHZZajlzZV9YNW5GSHhlMVNRc1hGTmM4b2Y1VVFmbXBqRC1qa084QW85eA?oc=5",
+          "published": "2026-12-09T17:30:00+00:00"
+        },
+        {
+          "title": "Puppies abandoned in Cleveland County woods: ‘Left in the bitter cold’ - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMm56TFBFY3pkZ0UtZHpUUmwwZXhRU0doanF0ajRuRnE2Nk9GN2Q2Wm02My1oRmk1ZWRObXFRNzdXSllYV2twQll2bHJsLWF0TzNZR2RVcUxqWDlBRzhSSUZ1S1p2dVdRemlNSjlGVHJOVjhUYk5iTWdaRkJoa29NemIwRUF1Q3ZzWThsLTVxaWp4YlNFYm1aSk5mc3p4Ylg4VWpz?oc=5",
+          "published": "2026-12-09T13:04:00+00:00"
+        },
+        {
+          "title": "Meet the 8-year-old Portlander raising thousands to help shelter dogs - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFFMd1NrLVI0U05NX1d0dnEwNElteS1oUE5aVXc1RGVGZWRqWWs3UzgwM2xSbjAydE1ERzAxSEdqZ0R4dHRJb0NJcnBLdlFaRHZSNUl2V2tIOC14Sm9YWW85M1ItY3l4ZGdOSmx3U2o0M3VtME1ueG5lOUd1VTV5Y3J5QzZqSEZwRkRmZG5scGc2ZDVROVdGQ0h2ZFBudVlTZjlRcVZ2cWjSAa4BQVVfeXFMTmpHRkIyVUtTZmxUYy1pS2htV3o2VmJwVXZtRUlRaGFpdGZiSV9tTnZ1QzNTLVZWVC1ZVTVMTXZrbnV1WWs1MHJzYlVjeTRkU0NFMEF4ZnNQVHBDSGRqdW4xV3VDTmpYUjVXcEFYQ0ZFUkV5YjFQZTQwenRIUVpyRXhncERCRkhJa2lGLWt2dkJfOGxlZnFmT3VudF9fOWlDOTBsV0NOQmpxZy1tSjJ3?oc=5",
+          "published": "2026-12-10T02:10:55+00:00"
+        },
+        {
+          "title": "Why are brown pelicans getting stranded in the PNW? - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1hFZmdhc1Jld1E0T0ZJbGlJNkNhZHpXbTc0UURJUmt1MHg2eW40NnFBQm9QNzN0R1kxT0Mzcm1ncEllRG02RURnZTZPLXFObE1DTDI5NUlxNW5JempEZDZOdWFsZXNmNWNUZGxaZEZlSDBjSlJoTFJ5dWl5MzhYaVJ5M3JsSTNpdllDcg?oc=5",
+          "published": "2026-12-10T00:54:46+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "kit-fox-zoo": {
+      "kind": "micro",
+      "title": "Hayvanat bahçesi, ziyaretçilerin gözdesi olan nadir bir kit tilkisini gösterdi",
+      "region": "ABD",
+      "summary": "Hayvanat bahçesinde Jedi adlı nadir bir kit tilkisi gösterildi ve ziyaretçilerin gözdesi oldu. Palm Springs Life haberi, hayvanın kendisine ve hayvanat bahçesi konukları arasındaki popülerliğine odaklanıyor. Bu, büyük sonuçları olmayan kısa bir hayvan haberi.",
+      "picture": "Çizimde bir tilki yavrusu kütüğün içinden bakıyor. Bu, ziyaretçilerin küçük ve temkinli bir mucize olarak fark ettiği nadir bir hayvanın görüntüsü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Meet Jedi, the Kit Fox at The Living Desert Zoo and Gardens - Palm Springs Life",
+          "domain": "palmspringslife.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJaVnRuaDAybWt4MU1BLUJSSWRKSkx5Z3NUN0pBamRZUmZYQUVSSFBneHhDM210cWkzTWJyX1VoeEVDV05zR0dhd2lEY1psQmtJVWxoTlBBSHNUUVdNcFJEVkRrWEg4TlBZWGwzdU9iNkE2TC11N3RKR1RyV3JNM0wwWWgtNHA5S2pIemh0TlQ2MmlwbDR4MGs2ZnhXWFUxRWF4eXNITFh3ZkVIaTB5QmF3?oc=5",
+          "published": "2026-12-10T01:45:53+00:00"
+        },
+        {
+          "title": "Woma Python at the Birmingham Zoo - WBRC",
+          "domain": "wbrc.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdlA1ZkhuTmJMc3kxRWV3ekpYUF8za3lwQUpUb2N3ejhUaDJzb0VkTml6eXU5bGtiLVZxODZkX1dqSWJYbmdlbUtobk01UDI3RFVOTjVUdFMxSmFoVmN2bkNuU19mQk0yUGxNdmplRnVQajg?oc=5",
+          "published": "2026-12-10T00:17:22+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "tree-climbers-group": {
+      "kind": "micro",
+      "title": "Ağaç meraklıları ve yeşil rotalar tutkunları doğadan nadir kareler paylaşıyor",
+      "region": "Dünya",
+      "summary": "Derlemede, araştırmacıların sisden su toplama yöntemlerini öğrenmesine yardımcı olan toktokkie böceği hakkında The Guardian’ın bir haberi yer alıyor. Ayrıca Facebook’taki Tree Climbers sayfasından söz ediliyor, ancak bu bir haber konusu değil. Ana metin, sıra dışı bir böceği ve onun gece nem elde etme becerisini anlatıyor.",
+      "picture": "Çizimde bir böcek, su damlaları olan bir yaprak üzerinde duruyor. Bu, doğanın havadan su elde etmenin yollarını nasıl gösterebileceğinin simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+          "published": "2026-12-10T06:00:19+00:00"
+        },
+        {
+          "title": "Tree Climbers Facebook Page - Facebook",
+          "domain": "facebook.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2eHprblZtQXZXQXd3RXVMcEhrOExmWDlvVHFZY0doVlZPYXZkOExiNVplWFBHZk9kazlCbXRaMDlwSVZETmE3cjRRbEJLNHFqbE4ySTlybFVjRFpCRDVPRER5YV9EVGs3aTVoZXlOQ2U2dXNmN1lyUGd4MVM?oc=5",
+          "published": "2026-12-09T12:14:11+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "mystery-bugs-doctors": {
+      "kind": "micro",
+      "title": "Doktorlar, insanları korkutan gizemli ‘hastalıkların’ ve virüslerin ne olduğunu açıklıyor",
+      "region": "ABD",
+      "summary": "The Independent ve diğer yayınlar, şu sıralar insanlarda endişe yaratan ‘gizemli’ hastalıkların ve virüslerin ne olduğunu açıklıyor. Yayınlarda doktorlar, ‘mystery bugs’ şikâyetlerinin arkasında ne olduğunu ve yaygın solunum yolu enfeksiyonlarının nasıl ayırt edileceğini inceliyor. Bu, doğrulanmış kapsamı olan yeni bir salgın haberi değil, tıbbi açıklayıcı bir metin.",
+      "picture": "Bir doktor büyüteçle böcek çizimlerini inceliyor. Bu, insanların gizemli bir hastalık sandıkları şeyin ne olduğunu anlamaya çalışma görüntüsü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Everyone’s complaining of ‘mystery’ bugs in US. Doctors explain what’s actually going on - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXpZYTRwMk5EbmVlS19XemIxTXFuanNFXzlxRzF1Rkd6UktlREtGWnY0Z0VITjZBbnBYNkhGYTIycmJXUGFIZnN4Q196em1zems5QklqZGVTeHRGZ1UwbElaWU5vLVp0bEpDZnR6dUY0eXV6bkxWWF84THJRelNySTNob1ZoTHJHd1dLeFdjaWF2RExzaFdj?oc=5",
+          "published": "2026-12-10T04:56:00+00:00"
+        },
+        {
+          "title": "Is there a mystery virus going around? - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FWkVYbkJFZXo3Zy05YzNrNkxEN2xFR0drM1prSXJ1RkhlWVpJZDNsTFNCWXJuejVMNXdHMmFfZTNvVVV0dW5Sdmc1amxmQmpxNkgyamtISmpyNVZPWmc1MFhaOE5VS09ld2tCcGVVQ0FpUdIBd0FVX3lxTE5LbmdibjBxa3BQRl9GTTI2d3c1VTFqVDFoVXliMTRDVXlUT0FOT2dFTlhweG9fYkhaMXZEalV4aDVmTGZnTml0eVh5R0NuaERGc1E5WTJGWHRPdDJwZFFQOFFUdy14ZlV6Q085YS1CR0d0ZjJIa0dN?oc=5",
+          "published": "2026-12-09T15:25:00+00:00"
+        },
+        {
+          "title": "Covid or flu? The differences in symptoms as ‘perijove’ variant spreads - The Independent",
+          "domain": "independent.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFlMX1Zab2ZtY3V3cTJ3WUVDT3RRN0NTbkJpMTRkOFNyeFRaZ0M0Vy15TF9mU0FxTkx1V1VxRnl5c0JIcnhtSGVYNmVUdkhxVF9LNlAzNGJQcl8tMG02WDVaZnluLW41MmVqcDFxUDJsNlJpUm1uNXVDRDdNYmtKSHhXWmw3MmNWRXhoZFFCd2JrSkhDVG9CSlB1X0VFamNvb3FzSUs1ZFc0MDE2?oc=5",
+          "published": "2026-12-09T11:05:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      }
+    },
+    "flu-shortage-health-tips": {
+      "kind": "micro",
+      "title": "İlaç sıkıntısı sürerken doktorlar soğuk algınlığı sezonunu nasıl atlatacağınızı anlatıyor",
+      "region": "Dünya",
+      "summary": "Derlemede östrojen bantlarının kıtlığı ve doktorların hangi alternatifleri önerdiği ele alınıyor. Birkaç yerel yayın ilacın yerine kullanılabilecek seçenekleri aktarıyor, ancak haberin kendisi soğuk algınlığı ya da griple ilgili değil. Bu, ilaç eksikliği durumunda ne yapılacağına dair pratik bir tıbbi içerik.",
+      "picture": "Bir termometre, mendiller ve küçük bir ilaç şişesi yan yana duruyor. Bu, rahatsızlık sezonunu ve ilaçlara alternatif arama gereğini gösteren bir görüntü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHhVVzFlWHhXc1hxNzBtcGh3Y2ZuWldEYks0MGxLQkltd0NGendMXzNDdl90YldQRDk5WXVxTVdTWVhHWmNJek5XVFFpWUZoN2w0WW1PVzV3YVVZU1M2dVRKMHFHTVBMY0NzZy1obkl4SklhNnR0MEJwM01xeGltckh4Z0FjdGNLY2Q4VnlNX1VSSk5URERrX3dvdHNqczIycGRlZUp0cnZwRUpnVEhrQUNVSk8yUnVtVHAwNjB30gHSAUFVX3lxTE9RWEEtSFRScXJmeXRWWHB2WVJBREhMMHJlQVBXc0R6RG0xdUlmOUtaVW81d01ja05XLTUwMURmcTVMaFVjQURGd3F0aGViQ2k1ZC1zbUlkNEtkalMzdHNzZThWUGE3cGd0eFp6UWJiSVB5MkltUl9Pd3JpWmtTUHZxNkZXZkZoQUpCZktoM0lfek9nSGdNWkdVRzEyQzhNcFJIRUE5Y0tneEN2RTNDZjZtNFFBTlFTZTNzVnU0MklZUl83amtMZzhvaWQtMExnRmRyZw?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        },
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - KTTC | Rochester, MN",
+          "domain": "kttc.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDB3R2JZb1E1VThOX0RVZDNZTmtPc2dDcTExRTFxOXQyWHE4WTFYdkdlRzVUTzVMeWF1NE1uNjE3aHk0VVR1Y0t3OV9sM20wZ0pYWUFWY24wV3A1UFJRVW5DQlRjZ29oYUhMdjFxZHYxWEQwTWJCM3hDSjh0T2VYUGpocWxTYlhkNHJrVlhRU3hCUFpzWFpGMDJrZlctMXlHUzBtSWNBUGlucUxqQXljb1BURG1BejDSAcsBQVVfeXFMUGZ4UlJacEc5UWhab0NfcWNfVFh1RWZQWUh5d2NkRHE0UmhuaVd6Uml6aWdIdlBDYk1jQnVJYWd1TldPcEloTHNsZ2pZY3hJVUxNeVdKVml0WEY1Ml9NSGtiTk9RRk1yamlFbnhMNkJMNXNjZ18yTUVMUWFTU3JyUXFRNDFfY2QyazdGU3pkTEY2TkFKeG5tQVJqU3NJV3RTci1ESzZaMGpwNlVTVVdlODZNUnNJU0tTRWNhTFFETE1QWEdOSzRBSFNmSWc?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        },
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHVlR0VmUkVOSDBFVGdIM3U0UDBpZ0VJYU9hWXZub3BLMnJ3bF9vd000UEFYSV9PVDBXSmxUT3VFc1kwRktkZXhNdllLZVNZRjV4MGQ1Zjlkc3Z1Q0ZRZFFROUh2Q21YRmJ0aHBXc2dVTmJsSEgtZ0pxb1FKelMxV0xoaVkwRW5aTk9vZmNyMDh3bzhsd1BlOVRYZmsyb3c5U2FUSnNnWUdlQ0ZnSV83SGNSRW1QQmvSAcsBQVVfeXFMTUQ5MFNEYU14NldRU2pRT1AtcWxxOVNNdmNpazZSd1dIcGI4UkhlMjh5X2kxV0ZDaGl2SERTWmZEcnIxajh0OWF1UzlHM3NldWtCSFVacWdheHMxQzNQUkFweEgxcW14SnAtMGx5T2hWTjZCdkRnNWp0SXR1VWRyTEdwN1NzM2s5X2tteVg1WkxwelQ0d19Eb2ktemdlTnF6cTByay1pU3I4R0VaMmVpdkhZTkNZS1hCT0dmUEdzR1ZybDVaM0NFeUpHNzg?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "estrogen-patch-shortage": {
+      "kind": "micro",
+      "title": "Kadınlar, östrojen bantlarındaki kıtlık nedeniyle alternatif arıyor",
+      "region": "Dünya",
+      "summary": "Östrojen bantlarında yaşanan kıtlığın kadınları alternatif arayışına yönelttiği bildiriliyor. KTTC, WIBW ve Live 5 News, doktorların alternatif seçenekler sunduğunu yazıyor. Bu, ilacın kıtlığı ve olası yerine koyma seçeneklerine dair yerel bir tıbbi haber.",
+      "picture": "Çizimde bir bant kutusu bir ilaç kutusunun yanında duruyor. Bu, ilaç kıtlığını ve farklı bir tedavi planı arayışını simgeliyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - KTTC | Rochester, MN",
+          "domain": "kttc.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDB3R2JZb1E1VThOX0RVZDNZTmtPc2dDcTExRTFxOXQyWHE4WTFYdkdlRzVUTzVMeWF1NE1uNjE3aHk0VVR1Y0t3OV9sM20wZ0pYWUFWY24wV3A1UFJRVW5DQlRjZ29oYUhMdjFxZHYxWEQwTWJCM3hDSjh0T2VYUGpocWxTYlhkNHJrVlhRU3hCUFpzWFpGMDJrZlctMXlHUzBtSWNBUGlucUxqQXljb1BURG1BejDSAcsBQVVfeXFMUGZ4UlJacEc5UWhab0NfcWNfVFh1RWZQWUh5d2NkRHE0UmhuaVd6Uml6aWdIdlBDYk1jQnVJYWd1TldPcEloTHNsZ2pZY3hJVUxNeVdKVml0WEY1Ml9NSGtiTk9RRk1yamlFbnhMNkJMNXNjZ18yTUVMUWFTU3JyUXFRNDFfY2QyazdGU3pkTEY2TkFKeG5tQVJqU3NJV3RTci1ESzZaMGpwNlVTVVdlODZNUnNJU0tTRWNhTFFETE1QWEdOSzRBSFNmSWc?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        },
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHVlR0VmUkVOSDBFVGdIM3U0UDBpZ0VJYU9hWXZub3BLMnJ3bF9vd000UEFYSV9PVDBXSmxUT3VFc1kwRktkZXhNdllLZVNZRjV4MGQ1Zjlkc3Z1Q0ZRZFFROUh2Q21YRmJ0aHBXc2dVTmJsSEgtZ0pxb1FKelMxV0xoaVkwRW5aTk9vZmNyMDh3bzhsd1BlOVRYZmsyb3c5U2FUSnNnWUdlQ0ZnSV83SGNSRW1QQmvSAcsBQVVfeXFMTUQ5MFNEYU14NldRU2pRT1AtcWxxOVNNdmNpazZSd1dIcGI4UkhlMjh5X2kxV0ZDaGl2SERTWmZEcnIxajh0OWF1UzlHM3NldWtCSFVacWdheHMxQzNQUkFweEgxcW14SnAtMGx5T2hWTjZCdkRnNWp0SXR1VWRyTEdwN1NzM2s5X2tteVg1WkxwelQ0d19Eb2ktemdlTnF6cTByay1pU3I4R0VaMmVpdkhZTkNZS1hCT0dmUEdzR1ZybDVaM0NFeUpHNzg?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        },
+        {
+          "title": "There’s an estrogen patch shortage. Here are some alternatives doctors are suggesting - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHhVVzFlWHhXc1hxNzBtcGh3Y2ZuWldEYks0MGxLQkltd0NGendMXzNDdl90YldQRDk5WXVxTVdTWVhHWmNJek5XVFFpWUZoN2w0WW1PVzV3YVVZU1M2dVRKMHFHTVBMY0NzZy1obkl4SklhNnR0MEJwM01xeGltckh4Z0FjdGNLY2Q4VnlNX1VSSk5URERrX3dvdHNqczIycGRlZUp0cnZwRUpnVEhrQUNVSk8yUnVtVHAwNjB30gHSAUFVX3lxTE9RWEEtSFRScXJmeXRWWHB2WVJBREhMMHJlQVBXc0R6RG0xdUlmOUtaVW81d01ja05XLTUwMURmcTVMaFVjQURGd3F0aGViQ2k1ZC1zbUlkNEtkalMzdHNzZThWUGE3cGd0eFp6UWJiSVB5MkltUl9Pd3JpWmtTUHZxNkZXZkZoQUpCZktoM0lfek9nSGdNWkdVRzEyQzhNcFJIRUE5Y0tneEN2RTNDZjZtNFFBTlFTZTNzVnU0MklZUl83amtMZzhvaWQtMExnRmRyZw?oc=5",
+          "published": "2026-12-10T03:49:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "dog-funeral-holiday-costume": {
+      "kind": "micro",
+      "title": "Köpekler ve sahipleri komik bayram kostümleri ve maskeleri deniyor",
+      "region": "Dünya",
+      "summary": "",
+      "picture": "Çizimde, geyik boynuzlu bir köpek var. Bu, bir evcil hayvan için bayram kostümü ve şakalı aralık ayı kıyafetini simgeliyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "More sex abuse survivors sue groups for allegedly covering for César Chavez - WHAS11",
+          "domain": "whas11.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV3BXR0ZCak9BUEY1MjE3clB2QzFDaklBX0oyWGN3M1pHRFJCT19TUU5ZM04yWkxMVFFTY2h6Zk1lQ0JhSi0zeXZ3YkdHU0ZSNWdPeGtHQlRSUE9uRUJ3V2UxRFp2RDIxWUdlVk5YNXNWTTJLUWlCeGotSGppWG1VamFUZkcyNFoxVTJEUUszV1ZkVGV1THE3TGVGV2RtamxzNlprX0JKeWtUX2JReUVTYmlHNmF5Yk1zLVF5TWNNYld2T1dmdkNnM1NuN2JldHoyWmxFbmFCZlNxQQ?oc=5",
+          "published": "2026-12-09T23:27:00+00:00"
+        },
+        {
+          "title": "Lights of the Northwoods celebrates 10 years in Rhinelander - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmZkaWJoWFQxTnhyclR6dWlGOFdjOV9jNGcyaXZ5R3ZhUl9mOVMyU2NveHdzUWVfdlp5bWJwMzJ1OUVxWU0yaE40eURLYldUNWdiWF9KM0E3dnU5MW9FNFVhTFRFVWVlaWpYbExEcWNkMXRhdFpMM3dTTEFlVjRoUXlKbkJFZTNBTDlnbkFlY0tBdw?oc=5",
+          "published": "2026-12-09T23:23:00+00:00"
+        },
+        {
+          "title": "Paws with Claus fun day to support NE Kansas animal welfare groups - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXprcDJPQkRYM3VOclphemFLSUVwbm01RDJ6TDBIRFp6QXZ6Q2xjaWRQdVVsMTIyOXdkTmlZT2RwYUwzUHMtQzNsc0NyRnl1VlRIclI4N25EemRlT2JWeUh5LXV3bGkwNnFpejBUUVh6ZUxja2RMdXBvVFY0SHVmQzV4dGJhQ2ltVWZrakxhYW5OQXo3eGtHT01SNHfSAbABQVVfeXFMUG5hRG5PRmRTQld0czhwQVB2V0loR01fUXR3R3BnYXF3TUNabTNLWExhejRFNmZjWVZ2clpRUHZIM3pUZVV5TjdBNUNuQ1RkUUV0SHZrRXNDbjdSSUZ6enhmRDZ2SFBONU83RnJ4Sm5sVHZibmc3SHdlUWVkVFM1eE0xdzM5SGdVTURsN29IeXNmUFh4Y2x6d2F6cnFvQ2o1eUd6Si0yTURKbURValRicDc?oc=5",
+          "published": "2026-12-09T23:21:00+00:00"
+        },
+        {
+          "title": "Manitowoc schools approve $40M referendum for April ballot - Live 5 News",
+          "domain": "live5news.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWhqXzZUN1lCWlkwMXljVW93LUZkM3JadlJ3SjVFNC1yNmVIR2pFY1I1S3NBeWUtZ29tNUJfVVRsZ1ZTaEhoQ0FlWE50ZHU3UWpSRzc5bWtwSnkxVDdCY2V2N2lXdWNERFduR043MHhpTWpXb1MwRGdpNklEb3ducVBIS2NOcFFkWkRDZ3hqTV9pVkhaOU1Xa1E2VC1pdw?oc=5",
+          "published": "2026-12-09T12:18:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "christmas-market-parade": {
+      "kind": "micro",
+      "title": "Küçük kasabalarda Noel pazarları ve geçit törenleri açılıyor",
+      "region": "Avrupa",
+      "summary": "",
+      "picture": "Çizimde süslemeler ve çam dallarıyla bezeli ahşap bir pazar tezgâhı yer alıyor. Bu, kış kutlamalarının ve şehir eğlencelerinin başladığı Noel pazarının görüntüsü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 14,
+      "articles": [
+        {
+          "title": "Allamakee Ecumenical Choir to present its 50th “Festival of Lessons and Carols” this Sunday - Waukon Standard Newspaper",
+          "domain": "waukonstandard.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYjBKbU9HelJta2xxTGp5dlpmUlFyb0JHaWo4V2FUTlpTTVZySGR6NlF3OFIxTkVlY3VuVmVTYXpxYkRkUTMzUHJ0N1prejVYM1lFQi1xRXhqdncwZ2tER0dQcHk4YTBmbVZfWm9TUXNYUWtSZkZaX0k5dGs2TjYzaFlWRS1CcWYwdlJ2MENtTlhSUDZ6Qjd4bk5Cc1VfNzRfdVAyaHVNWUNEUHNoT1BNM3VldDJVY1czYU1zemFrVmQ4T28zR1ZFVWVoQ3lRak5EVlVvWWJLNHAteERhbDJtZg?oc=5",
+          "published": "2026-12-10T06:58:23+00:00"
+        },
+        {
+          "title": "Yangtze River high-speed railway tunnel completed - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45ejdPb2ItTVQ4YTNQd1FkeW1FVkVuRVBvZTJVZm9TdFlXZW0tbzdDT2tWdVJTeDlnTlBfWlhfZXBwalpRaDVNcGx1UXM5alpnX1dZbDJneXgtVlJNU2UzeHZpSUZ0UGcyZThNai1DNUdHR1Z4RnB6UGFJYTVmQQ?oc=5",
+          "published": "2026-12-10T06:05:52+00:00"
+        },
+        {
+          "title": "Thousands of Christmas lights stolen from local holiday festival by bushy-tailed bandits in heist dubbed 'SquirrelGate' - New York Post",
+          "domain": "nypost.com",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONkdiQ0NaX1A4NE1ER2N4b3l6NmlkZUNtbGYtZy1OakJCdU9Qc3ZZaFRQUkJBWU9TaUxPX0h2SzFPVkg5MzM4cTRyT01CVTJWLUVDTmRybnk5ZXA2UE1JNXFYQkswOWhqRVJlVEdWa2N4Y0QyUEdoMTV5NWhnQkZRVlJueVVoSVcwUlg0cUZ1X3lLLWhES2Vheng3U0JUZDY4dUF3NFhkNnpxZU1henZINDJhUnNzTjE3b1dMMWV3LUFGSDBKem45VzM0UjBmX1YtZ2cydEcyV3FvOG82a2ZGMHVkSFBDWS01eDJNQVI3Sko?oc=5",
+          "published": "2026-12-10T05:50:00+00:00"
+        },
+        {
+          "title": "'Made in California' holiday gift boxes highlight state's appeal and local makers - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOW9CVkxacllkaExCMUdTY2dQdVJkS2pnS0ZLNllxNXE2cjBDZ29ZZDVMTmE0TFQyMWY2OVFMQkVoMlB3ZmlzWjhEb0NVeERrakU2VFU3Y2JySmduTXBKSFJoWmZZRU1GVl84akdUQzB2VUJkUmpiRThjeTBHNzI3dzNnNnNxTXRuUWc?oc=5",
+          "published": "2026-12-10T05:48:00+00:00"
+        },
+        {
+          "title": "Magic of Lights - The Desert Sun",
+          "domain": "desertsun.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJzRlVoN2VOT2FvSmk5VTFLREwtdnJaelhsVjNqcmE2MHZMYnNERW5heEYxS1p0Y2c3TzdtVkt2MElaLTEtZ1czbnBjUTV0SWdMSXQ1TUY0UmNXM2t4RGhXR1N0Q21kS3FjTkZ0cXBGN2ZERVJCRFJETXFiT0xiOUlVanhOcXBBQ0hiMmJIb1hUOGw1TDlPTEJ3ZkM?oc=5",
+          "published": "2026-12-10T05:30:04+00:00"
+        },
+        {
+          "title": "Tag: Christmas with Delta - Rolling Stone Australia",
+          "domain": "au.rollingstone.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cVRNRlBjSW8zcVhIU0tmcHc2and5WmxaY3ZjTm9MRDNvYTlCbC10T1g1Q3F2TldtWlBlMWRKc1YyOW9peUhJZDFqU3Z1ZVNYN1pqdnU1VndROUxTX1dNbA?oc=5",
+          "published": "2026-12-10T05:03:33+00:00"
+        },
+        {
+          "title": "Amish country comes to the Rockwell Museum Festival of Trees and Village - Salisbury Post",
+          "domain": "salisburypost.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWpfTWlhaUMwR1ZReUlsXzZUZEt5RWlKQ0NibWRyTzBiN29JM0lQLW9EUGRBeHM3NjRyNnduX3psVkFhaW10MGJzbFpXa20xTnJwQ0dZNGRKM1hzazNxU213dy1xTFptRUpzRlFaZzdtM2hpMFlob1JDRDRwVnpsOVVHQnNScnlxbGNHakl4VkE3em9zU2pha3U3QUpNSmJ2VlVkMDVBeU5sa1JNSVQ1UW9TbkQ?oc=5",
+          "published": "2026-12-10T03:34:11+00:00"
+        },
+        {
+          "title": "Julbord Swedish Holiday Buffet at IKEA West Chester - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN1lvUDhscnZPWFpGVFotZW4zZWI1U0E0c3VNamc4bVZCS2NaazJsZEJPS3JNOWRjUHRGRE1rYTBrV0tIX0prdmh4RFpBREhmWEpleVNQd3VDUkxQWVp4NHZmT1ltSTFwR3k3NlcwejZYUG9yTFpoMHcyakFVVXVOdmRpeXlwV1FNYUQ1emJMeFZkbTNjNlFaMWotMUJHV3JTWHpyaXlUaTFmNlpvamFEd291YTdCRUNjNHpHUHJfQUZfVGhnNUNKNC03RVB4WXo3TzV2cGtqWm15SG8?oc=5",
+          "published": "2026-12-10T01:45:17+00:00"
+        },
+        {
+          "title": "Festival of Music - Good Morning Wilton",
+          "domain": "goodmorningwilton.com",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kQzc2eDIxZXVrS1Rpb2x6d01TVFcwcHZ2ZDFDNi1BaWJWeU5CY1pVb0gtcXN3OXVKQ2padDk0eTVLaEFUeDJNbGVjamJ5cGFvelp4bEwtRXlxSUhOX1pSeFpDYzQ?oc=5",
+          "published": "2026-12-10T01:32:20+00:00"
+        },
+        {
+          "title": "Igloos, animals, and festival bevvies: what to know about this year’s ZooLights - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1ZQT3hUcmR3Q2lNWTJUUEd5bjgxVU1hRzFwSmpNQThFZmc5OFpVbVlCOFU2ZXJHbGtqMjRxSjN3ajhMT084ZW9ELWdIcGRWbVRHZHkyYmRobzF4SHB6Ml9jQWE4WGt4ZTdrYndvTjlqV2NOM2lFc05mWHUwXzhDcS1meGd3NDZoemYwWDI4RmhhNWQ5LUZkTnFxMUt4N1RhZDNPYnF2eXpsUm92MGVyYjZ3?oc=5",
+          "published": "2026-12-10T01:27:34+00:00"
+        },
+        {
+          "title": "Holiday Window Art Tour is a free one-night event to check-out window art in downtown Anchorage - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR0N4bFptaTgxMGJCaGVKWmhGNmI3eG52SmcydFhMZGdTY2VFTHVVbmlTbDJQS0xRdzcwbXowZkllSVhiZmFGZ1dBYm9sQUl6eW15aVpWUWN4M0Vpd1ZRNjhlcmM4cVZZOTZveW5SSXFuaHVSelBQODNiSkVLcGpCVFV6ZlBQeWRBR1htUVJrY0g1aVc5ZklfczE0TVFxTXI5Rm44Nm1CNUsyaXp4d2pTY1E4Zmp5ZlhCSVpHWWJvU1cxM1U5MC1BUG0xMG5TRndocW0tMFNOMDNSR0JjNjQ0SFdKNUYtWTFhMlE?oc=5",
+          "published": "2026-12-10T00:37:00+00:00"
+        },
+        {
+          "title": "Topeka Zoo celebrates Merry and Bright season with admission discount; Here’s when - WIBW",
+          "domain": "wibw.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeEN1cllkMmNzWGIxQnJfS290N2EzVXRWa0hYbUVJaFplQmpFalJPRmh6cFl3OS1RNjQzMG5UWFlOUW1DbEFzaU5RYTBGWGczNUJHMUJRQng2ZHdyMDNCOXVfNC1pOHpRVUdldlJJWDRJYzM4NTN5Q3dFSngxb0hIQjk0b1loX0lwRXVCcHRHbTc3ZndfVW5RcXFFY3lJcTdSSGp0RWJUVXczTTBRVUpBWUE3TFUzblpkcko3czVlaGtqUdIBwgFBVV95cUxQeEN1cllkMmNzWGIxQnJfS290N2EzVXRWa0hYbUVJaFplQmpFalJPRmh6cFl3OS1RNjQzMG5UWFlOUW1DbEFzaU5RYTBGWGczNUJHMUJRQng2ZHdyMDNCOXVfNC1pOHpRVUdldlJJWDRJYzM4NTN5Q3dFSngxb0hIQjk0b1loX0lwRXVCcHRHbTc3ZndfVW5RcXFFY3lJcTdSSGp0RWJUVXczTTBRVUpBWUE3TFUzblpkcko3czVlaGtqUQ?oc=5",
+          "published": "2026-12-09T23:38:49+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      }
+    },
+    "capitol-menorah": {
+      "kind": "micro",
+      "title": "ABD’de menora yakılıyor ve küçük Hanuka törenleri düzenleniyor",
+      "region": "ABD",
+      "summary": "ABD’de Kongre liderleri Capitol yakınında bir menora yakma töreni düzenledi. Birkaç yerel yayın aynı olayı ek ayrıntı vermeden aktarıyor. Bu, federal düzeyde yapılan bir Hanuka kutlama töreni.",
+      "picture": "Çizimde yanan mumlarıyla bir menora var. Bu, Hanuka’nın ve ışığın törenle yakılmasının simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 5,
+      "articles": [
+        {
+          "title": "Congressional leaders host Capitol Menorah Lighting Ceremony - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVdpVjZWcjUwVTlXc2tIR3JqMUVReUM0M3JNc0dxYTluZHBaRzRpX2FVblpneWF4SXpwQmxJdjhOemNqVk55VHYyMWJWLUxFOEZ2VjhmRE0xeEVjakl2X3NIWVN6aWlpbDJRVTVicGJ4R0dyakZoUk05enNPczJHakpwVjE1RU4zdjBNWnd2NHA3akIyS1BmeFI3cXZvZG8?oc=5",
+          "published": "2026-12-10T02:55:00+00:00"
+        },
+        {
+          "title": "Congressional leaders host Capitol Menorah Lighting Ceremony - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDY2SU5vbnhPTXVaMzlhSjJFeEM3N2gtUERBZE5weXM5RGtReWMxdG0zNDYzdGprZTNramJLNUxaeG9nWlVyTVB5TVBoZ3lhVDVqYkpYM1hhc2Q4bXhuSV8tRzZSSkVKR3VTRnNEd0FvSDZtN3lPWkVBV01tZWFjNHRGRUF4UldmV0d4bEQ0cXhIZ21LM3hhNzJRc1BpX28?oc=5",
+          "published": "2026-12-10T02:55:00+00:00"
+        },
+        {
+          "title": "Congressional leaders host Capitol Menorah Lighting Ceremony - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUctcm9UQU1WVkh6RmIxZkN6ZC1EcTNkTDVfdXZmZ2dRLUlLeHQ5OEkxdjJ0dE00aDJjZGdsNTFBRzZ0SGdvbmNQcTJIbHFRTl9GQ1BPT0dlOWVQbzFHMVhyV21ZTW9ySkNOQ3dlc05DdVV5ZWtNVGhaOFNmcnhObkplYUhhdWNycUo5cUVhajQyT2l5M1N5OGtlRTFfMXM?oc=5",
+          "published": "2026-12-10T02:55:00+00:00"
+        },
+        {
+          "title": "Congressional leaders host Capitol Menorah Lighting Ceremony - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFpRQVFYajRvbHhRdm9JU3hFZmhDeHprbzVSVkdQb3lhd21GVXZfUmIwTzh1T0JPYXlnOFhvTTByUFZTOXdFM0Z5aVdzTnhicTNxS055NU4xcm1QZkJ4cllVYnZsdkVSZldqTnAwSGk2cnVWWXVBZ0RvdEItMks5Wk9QdnRXYVRBdVFHdGZZN3NVNEMzb01fTjRrU3prYmM?oc=5",
+          "published": "2026-12-10T02:55:00+00:00"
+        },
+        {
+          "title": "Congressional leaders host Capitol Menorah Lighting Ceremony - WLKY",
+          "domain": "wlky.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0pJQ04ydmlLSmpLSWJhRGhsOFhCN3ZyX2hJOW40YTlJS2ZLOHJyQWNMbWtiUUlzdFZWUVMwNm1BTm5GbFJ0cXNhM2NuVWFIVVBLYjRJRnRWRXBUZC1QQ2pWREVrMlVpUWoxczVzcVJjNUtaVnhTOUhjMHlyX2s4Q1pCaHE5b2hjbVRsX3BSOFp4amdObzBFVjY2dG1kTW8?oc=5",
+          "published": "2026-12-10T02:55:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "guadalupe-pilgrims": {
+      "kind": "micro",
+      "title": "Hacılar ve topluluklar Guadalupe Meryem Ana Günü’nü kutluyor",
+      "region": "Latin Amerika",
+      "summary": "Hacılar ve Katolik topluluklar Guadalupe Meryem Ana Günü’nü kutluyor. AP, Meksika’daki kutsal mekânından uzakta Guadalupe Meryem Ana’yı onurlandıran Filipinli Katolikleri anlatırken, Meksikalı yayınlar da hacları ve anma ayinlerini aktarıyor. Haberler, Meksika ile Filipinler arasındaki dini ve kültürel bağı vurguluyor.",
+      "picture": "Çizimde bir mum, çiçekler ve Meryem Ana’nın küçük bir heykelciği var. Bu, hac yolculuğunu ve bayram günündeki sessiz saygıyı gösteren bir görüntü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "El camino hacia el santuario guadalupano; peregrinos de Puebla atraviesan a pie el antiguo Paso de Cortés",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/estados/el-camino-hacia-el-santuario-guadalupano-peregrinos-de-puebla-atraviesan-a-pie-el-antiguo-paso-de-cortes/",
+          "published": "2026-12-10T06:36:07+00:00"
+        },
+        {
+          "title": "Far from her shrine in Mexico, Filipino Catholics honor Our Lady of Guadalupe ahead of her feast day - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFRLOTgweWpRS19qWXR1RnhrNXFQNXRtczd6dmlaV01TdXVHelgtV1AyRE5yOHlndHpQaXEtY2Vsbzd1RV9NQm1peEtreGRFSXU5WFNaclRCNFJCbEdSR0ZRaWp4S0FCeEpQdTdMYnlLT2VPUVpnNHRta0c1aU1Ea28wUmtibFdIZVJYZzZrZnQ0RElWZF9TSVBpNmROMnNadzRHM2FLRG1nQWJFb19vdG9ESy1EUkxpdnc?oc=5",
+          "published": "2026-12-10T01:05:00+00:00"
+        },
+        {
+          "title": "De México a Filipinas: así celebran a la Virgen de Guadalupe en su día; \"Es nuestra madre\", expresan fieles",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/de-mexico-a-filipinas-asi-celebran-a-la-virgen-de-guadalupe-en-su-dia-es-nuestra-madre-expresan-fieles/",
+          "published": "2026-12-10T03:46:50+00:00"
+        },
+        {
+          "title": "¿Por qué se celebra a San Juan Diego el 9 de diciembre?; la vida del mensajero del Tepeyac",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/tendencias/por-que-se-celebra-a-san-juan-diego-el-9-de-diciembre-la-vida-del-mensajero-del-tepeyac/",
+          "published": "2026-12-10T01:34:42+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      }
+    },
+    "hockey-skating-comeback": {
+      "kind": "micro",
+      "title": "Sporcular, nadir geri dönüşler ve yerel rekorlarla sevindiriyor",
+      "region": "Dünya",
+      "summary": "Spor derlemesinde, Avustralyalı yüzücü Molly O'Callaghan’ın dört ay havuzdan uzak kaldıktan sonra geri dönüşü de dahil olmak üzere birkaç sonuç ve geri dönüş yer alıyor. Ayrıca maçlar ve hokey ile basketbolda bazı yerel başarılar da anılıyor. Bu, tek bir büyük merkezî olaydan ziyade kısa bir spor haberleri özeti.",
+      "picture": "Çizimde buz patenleri ve bir kronometre var. Bu, zamanın, geri dönüşlerin ve sonucun önemli olduğu sporun simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 8,
+      "articles": [
+        {
+          "title": "Wisehart Leads Palmyra Past Paris and Into Title Game - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenc3R3p0eFZjd3ItZlpWNzdKbmtCekJZRnZKQk5qQXptYVFydDNpNXZyRmZsVUg0WWE0bjdLelZydkR5UjBhQkFvQWp2d21YTlZWWGxocjNoMXA4bzQxQkQ3YWh2OEtYZG9RaXkzSHA3UDdCMWlFUjhIRXdSLXBNRlYxVW8xakNidmZ2ZThzRFlkWnRjRjFRNmJCdVo1ZmxTTE1VOENEYUk5aGZkczF3VFhMeHpzTU0?oc=5",
+          "published": "2026-12-10T04:57:00+00:00"
+        },
+        {
+          "title": "Hannah Hidalgo Gets Revenge Against #6 UCONN... - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOGFVTVlicXBIbnlWRVdwdzE0bnRPdjl3aGlsLUkzc2NZMXg5dWYzeGlNaHRlWDEtWk0wZGNZeWhPWFlTZ1hZcmp5Q2NNVDlZaXV0ME1oZ3F6RjFMRnVOZHJROFhFYWhpSS1tNG5PWVRXZ2JwZWkwblBQUFpBRXk1VllPc2hfMzRYYndzWDBLU2pPMDBrZHdZS2ZpQUJfY2tTNEpYXzd5OUpNTmVWeVlnR0JNeGF6VjRUM2Q4OVpTckREQ2FZZUR5SmtNSHMzeU1YWV9IQUdPal8wRXVxUjhuOWFnM0hlcm5VeWhTZjR3dG9nMUE?oc=5",
+          "published": "2026-12-10T04:31:03+00:00"
+        },
+        {
+          "title": "Longtime FM100.3 Christmas concertgoers share traditions that keep them coming back - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUtiRzNxN2VyRXRUYWdTd3E2dVEweC1veGFCREZWU18yZ05QeHFZMHJZYmJPRjJFeUxjRUNBeFB6Vlo5SWVXWTZhTUNvTlVDWGcxNDlvSVh4YzdsS3dwdk1WaGliZjFhNTBEaTNvWTJORFNOOUNrelpEbzVla2dXV3Q3cnhTaXpkSXl2dV9ZajM3eV9vei1TYW5TOXFZdFl4cmtlZHd4LWRlLVNpNmlKTWxvaWh2Nl91RWxv?oc=5",
+          "published": "2026-12-10T04:24:05+00:00"
+        },
+        {
+          "title": "O'Callaghan set for swimming comeback",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-10/mollie-o-callaghan-set-for-competitive-swimming-comeback/107484696",
+          "published": "2026-12-10T03:49:01+00:00"
+        },
+        {
+          "title": "Stars 3-0 Maple Leafs (Dec 9, 2026) Game Recap - ESPN",
+          "domain": "espn.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaHg1RjlEUm90NU5IcWtGeEw4WW1JakR6SjFZbFRBTl9mM0ZBTWNEd29JcTRxRndZLTlqdGM1dHZTYl9ZOVkzN2o4WjNKbXJscUVadi1oa0U4ems?oc=5",
+          "published": "2026-12-10T03:45:17+00:00"
+        },
+        {
+          "title": "Cyclones v. Wings | Elf Matinee - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUJXRWE2RkhSb0d4YWJ3cTJFRXJOUWZjTnNMR2hOSFhqalNxZldScG9hZlhCVU44d1RCVWtGRk94djVzdzNqM3F2ZXJnV0RqY3VGcHhjdldhYTBrT0IwSElPNC1yZmNUVmNSY2pNNXhrQm0tdUN5cjljeFgtU3poVXlaVTJ3RzMwTTB1Yll5dmRudUdoZ2diZXZVYmZUamREaGprbkxIcWNlTFQtX3FZ?oc=5",
+          "published": "2026-12-10T03:29:06+00:00"
+        },
+        {
+          "title": "Hidalgo and Lewis power No. 9 Notre Dame to a 74-70 win over No. 6 UConn - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaGV2RmpLMzJUZ1RGdTNialA5RHdCV29kanV1YTBoaS1ndk9NYWlHS3h2Q3JQRVZzZlRZRndpRktzZTl2UU56QUxFN3F5Z09aYVhoTnlIMmNjZmNaY0pTSklOTzRON1IwUUlwU2VDRFJ1NG1KbjItcjE5b0RkWUVCT1F5WGpsa0RqRU5FSWtHdUotU2ZlOGprWlZZN05IVUVJNm8xcWZhQUhQRkgtdzg5NVNpVkdJOVBLeXc1NlFXZEFDOWhrYTNFOUNiSTFjWkJqNzFLZXJnRkw0ZkhEb0hwV3pYa2NyNDUzS3VUUkhmT1hqUjhk?oc=5",
+          "published": "2026-12-10T02:26:53+00:00"
+        },
+        {
+          "title": "Packers-Bills Wednesday Injury Report: Long-Awaited Return to Practice - Sports Illustrated",
+          "domain": "si.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUZWX3E1NElVWXY1ZjliSmNkZmk2bGVIVVhPRTlMUGc1b3I0U253MTlmRGJJMXFOeW1kb3BCNHQwLUpKRkxfamFCd3dnSDRYWk55QXhaNUlUcEdObXZlWWliZndQSFRSZ1FKTHVRRUd2eWJ5dVlOMU5tRzNET0V5ejRsdEVLV3JPVzc5X2tjVXplOHJSZTdLUlRsMGlPSmJRRld0RkRtMlk?oc=5",
+          "published": "2026-12-09T23:41:34+00:00"
+        },
+        {
+          "title": "Music and Motion with the Singing Librarian - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejJvNEdvekVJRkpCaWJ1RG9WOWFVdXFUWklSTHRXSWxuMjgxVU5xNGR1TVpyc29lT1B5OVNMRlQzUUdZaG52LU9Oc2R6VEY5WGlXV1RBbThVVGQydmNDdGoxZTNDci11Uk94RFdqZkVTN1ZtVUxzcmQxZzhaaTV3M2t1SDNqZWd6TFJoYkNJRHR1b3Z6ajZmOXQ2YnM1X09ibFNoTF9rVUdpcFJSc040dThDT0NYRmFzSTNsVi1nQUdCTE5BZjZvLWI5a3M2SmdJ?oc=5",
+          "published": "2026-12-10T01:09:19+00:00"
+        },
+        {
+          "title": "907 Sports: Pili shines on Monday Night, Deuce is CFP-bound, Yarrington wins Player of the Year - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWx3R0JuRm56UVkxdjBKWm4wVkhIVUVVdGtIbHFreDZ5ZHcxSmZCOTVuTGY5ZmZyblNwSnN3SGY4M2ZwWFVfcWtWSUN1TUZoT3lmWlc5bmNja2g1cS1ueld2RHk0ZHFtU2VnLTBvZkZ3LXNDazZKMnJuc0VxLUpQRGFjWWx6aU84VmFPNU9ZbXN4SHNlM2hYNGlIbzVsVFhmcWJpVkxKeHJSYmNXVVE2YlVwaFozeVc0bTNBNEJFdzRaLVNfbUl6UUJJeC1nQjNjM1dVZkdB0gHqAUFVX3lxTFBxdVVSQktyaEtPTkx2amFWVENiLV8yM2RXODV6aHVBQzFKRk5qMnljOGU1N0paUTBiem40aXd4YWlLSno4YUhKendPZkdWTFQ4SDdkcVpkUVZIWEZyNWFpNF9CQ3FPb2NwTjJvbzdtaFdNS1hiZkhacWpPaDdWQmZLUjZVYmR3QlIzZHpHN0x0eFRNMHVvaHloLW1CaXdsVVZubVFFano5ZzBhREFjZW5FbDduc20xOHFGZW8xZlFNSG44bFRPU2Jtd3AycjM4anh4SlFIUWhqNFlQcjRPVGJnN2ZjcTJuUkt3QQ?oc=5",
+          "published": "2026-12-09T09:19:34+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      }
+    },
+    "giant-panda-snow": {
+      "kind": "micro",
+      "title": "Panda karda yuvarlanıp kışın tadını çıkarıyor",
+      "region": "Asya",
+      "summary": "China Daily, karın büyük panda için büyük bir sevinç kaynağı olduğunu yazıyor. Bu, hayvanat bahçesinde ya da koruma alanında bir hayvanın kış davranışına dair kısa ve olumlu bir hikâye. Derlemede başka ayrıntı yok.",
+      "picture": "Panda karda yuvarlanıyor ve oynuyor. Bu, kış eğlencesinin ve hayvanın kaygısız ruh hâlinin görüntüsü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "For giant panda, snow is made for fun - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Sd2ZFT1lzU0pOSWw1TERrdjlqbTlJVlBfNWtmS3otSk1XLTFIblFkYmxVUm5zX0pKMlh5RHBhYXB0Z283azFEdGRRWllDZWl3Y2RjTi1JY1RQeEFUZHhRWHFSNERQZnV3TFU2cWZTcDlKSUpWd2M3MW1pX3BGZw?oc=5",
+          "published": "2026-12-10T03:43:30+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "world-war-ii-code-breakers": {
+      "kind": "micro",
+      "title": "Şifre ve istihbaratın sessiz kahramanlarına dair hikâyeler yeniden hatırlanıyor",
+      "region": "Dünya",
+      "summary": "The New York Times, İkinci Dünya Savaşı’nda Alman Enigma sisteminin çözülmesindeki gizli Polonya rolünü anlatıyor. Haber, bu şifre çözme sürecine kimlerin tam olarak katıldığını ve başarının İngilizler ile Polonyalı uzmanlar arasında nasıl paylaştırıldığını yeniden gündeme getiriyor. Bu, istihbarat ve şifre çözücü matematikçiler hakkında tarihî bir yazı.",
+      "picture": "Eski bir daktilonun yanında bir kod kitabı duruyor. Bu, şifre çözücülerin ve askerî istihbaratın gizli çalışmasının görüntüsü.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+          "published": "2026-12-10T05:01:06+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.857,
+        "r": 0.151
+      }
+    },
+    "unusual-beetle-water": {
+      "kind": "micro",
+      "title": "Bilim insanları sisden su toplayan böceği inceliyor",
+      "region": "Dünya",
+      "summary": "The Guardian, sisden su elde eden ve bilim insanlarının nem toplama yolları aramasına yardımcı olan toktokkie böceği hakkında yazıyor. Haberde böcek, kurak bir çevreye uyum sağlamanın sıra dışı bir örneği olarak gösteriliyor. Bu, doğa ve su toplama üzerine bir popüler bilim notudur.",
+      "picture": "Resimde sis seven böcek bir yaprağın üzerinde oturuyor. Bu, böceğin sisi su kaynağına dönüştürmesini simgeliyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+          "published": "2026-12-10T06:00:19+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      }
+    },
+    "shark-tagged-record": {
+      "kind": "micro",
+      "title": "Biyologlar bilinen en büyük köpekbalığını yakalayıp işaretledi",
+      "region": "Dünya",
+      "summary": "Araştırma ekibi Atlantik kıyılarında Magnus adlı bir köpekbalığını işaretledi ve bu, şimdiye kadar buldukları en büyük örnek oldu. Bunu KREM ve FOX43 yazıyor. Bu, boyut rekoru kıran bir köpekbalığı hakkında kısa bir bilim haberi.",
+      "picture": "Resimde büyük köpekbalığının üzerine bir takip işaretleyicisi sabitlenmiş. Bu, bilimsel izlemeyi ve araştırma için yakalanan yırtıcının rekor boyutunu ifade ediyor.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Meet Magnus: Shark tagged off Atlantic coast is the biggest ever found by research group - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmoyY05HcXQ1a0tPQnhKR0lnamo4U24yQjJDdWd5SUpLc3NWaWdWaEV0d3Y3dHBkN1IzTGtqWTlxd0FFWjEwME5yajhLY2k4NDA1cDJhOWlaZDl5dERWYlhFZzJMalgtUktUOHhJSHkxV1UxTjFBOHVrQTZ5aEp2Rl9XZExOaXEyamI5Z2JYNEwwSE51UmJjMWpkMkFhYWR6NHFBbF92eW1oTkNETkFrbDJ2X3plSnU5QlBkcnRXbGZ0RWM?oc=5",
+          "published": "2026-12-10T04:56:00+00:00"
+        },
+        {
+          "title": "Meet Magnus: Shark tagged off Atlantic coast is the biggest ever found by research group - FOX43",
+          "domain": "fox43.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEdtY1Z3ZVlmUklPZFVEQ0pwUk9vZFNGenFPZGJ2SmMza1Y2aExfV21JTDFIWW00LWdGWmNWOE52c1Z1MnREUVpxb0RDWjJLTWN6b2dtNVBpRFI1SWZHcFJhd04zVGdQd2x0WndtdUF1QUNkTlZRVnh0NmRxWG1tMHk4MTVseVRGZXhnZnlULVhCaGIwS3JGVWVGRmQwUFBvaTZxYXN5LWh2b0JSaUpfMGdoblozaXpWZkNkVnYxN2o2c1NQ?oc=5",
+          "published": "2026-12-10T04:56:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "robot-figurine-display": {
+      "kind": "micro",
+      "title": "Havacılık fuarında ve sergilerde tuhaf robotlar gösteriliyor",
+      "region": "Asya",
+      "summary": "Seçkide Zhuhai’deki havacılık fuarı ile askeri dronlar ve Samsung’un yapay zekâ gözlükleriyle bağlantılı teknolojiye ilişkin haberler yer alıyor. Reuters ve Yonhap içerikleri, robot figürlerinden çok teknoloji ve sergilerle ilgili. Bu nedenle bu başlık altında haberler, özellikle dronlar başta olmak üzere havacılık ve robotik teknolojilerin sergilenmesine odaklanıyor.",
+      "picture": "Resimde hareketli kollara sahip insan biçimli bir robot gösteriliyor. Bu, bir teknoloji fuarının ve geleceğin makinelerinin sergilenişinin simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "(Yonhap Interview) Quantum Systems eyes S. Korean drone market with battlefield-proven technology",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261210008100320",
+          "published": "2026-12-10T06:28:29+00:00"
+        },
+        {
+          "title": "Airshow China, in Zhuhai - The Lufkin Daily News",
+          "domain": "lufkindailynews.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWM0ZFlEWXdFcWlXNHBsS3NnX0Z1ZGtKeTBGenFUUzJsZmlZSXdmblZSVlVSNHJuc1RoWmhwVlNycHZKX3VZMFlmWHpJVXpTOXJDeXg4M1Y3dVMwSG1la2RtcHEycTZnQ0F6a3pxR0xpLW5OZWxzVDV0emYwVDMtSUNyLVAyUUVJNUd4VUNLc1dPUUl3bkIxczRlTEp0Z1FreF8xUVVSbGM3V0NyelN4YmxGVzZyWUZwbk04b0NB?oc=5",
+          "published": "2026-12-10T06:01:05+00:00"
+        },
+        {
+          "title": "China aplica técnicas de la industria automovilística para fabricar drones militares en 15 minutos",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-10/china-aplica-tecnicas-de-la-industria-automovilistica-para-fabricar-drones-militares-en-15-minutos.html",
+          "published": "2026-12-10T04:30:01+00:00"
+        },
+        {
+          "title": "Samsung's AI glasses debut in South Korea amid strong demand",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261210005200320",
+          "published": "2026-12-10T02:14:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "spaceballs-trailer": {
+      "kind": "micro",
+      "title": "Hayranlar yeni Spaceballs’ın ilk tanıtım videosunu konuşuyor",
+      "region": "Dünya",
+      "summary": "Amazon MGM Studios, Spaceballs devam filminin ilk fragmanını yayınladı ve haberlerde Rick Moranis’in dönüşü özellikle vurgulanıyor. Yayın organları tanıtım videosunu ve eski karakterlerin geri dönüşüne hayranların verdiği tepkiyi yazıyor. Bu, sinema dünyasındaki yeni bir yapım ve nostaljik geri dönüşe dair eğlence haberi.",
+      "picture": "Resimde bir kask ve retro-fütüristik bir blaster var. Bu, parodi bilimkurgunun ve serinin dönüşünün simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Amazon MGM Studios releases first trailer for 'Spaceballs' sequel - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWc4U1FvZ3JoTVBKSnhCanhlOUtYUHNQbTM4bmU0c0hUTkVHUW9GckRhSDBDWGt2Sm5KQ3hGMzVWNXdWSDBLcXBQSlFmaWo3MnhyT0M1dmRVUjZKNXIyMjhtY2VJOVhBSjVzUnVVcmhaMGY3cm1Ld3Rzb1VZaGlOcHY0YnJGQlY0Nk82NnhsaVpmVk9lZGJsX2t1aTg2TGc1cm9MdTdlNGdqWG0zM1diS1IwRFphSDJPcENZ?oc=5",
+          "published": "2026-12-10T01:54:54+00:00"
+        },
+        {
+          "title": "Amazon MGM Studios releases first trailer for 'Spaceballs' sequel - KGW",
+          "domain": "kgw.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdV9qN0tvR2lqSFcwMTl2OVY4VHExRm5BTE8zc1NNNWZTSlFtY05QbF9KS2tWWHdPcEdEUkdZWjMwcFQzSmNpZTE5YnJJdVJVOGtOQnlDdURRaml2U0pKc2tjeFhwNXpDOC1ZWWdBejFoNVpYd01GOXBaYnNBdExFX0xacHhBVVNQbjd2OHpnd2wzN0pyem5objdzZ0RiTTBCWi1IMXlIb3ZQZ3BFbUVoQXVTLTRGVFU?oc=5",
+          "published": "2026-12-10T01:51:00+00:00"
+        },
+        {
+          "title": "See Rick Moranis’ Hilarious Return to the Screen in ‘Spaceballs: The New One’ Trailer - Rolling Stone Australia",
+          "domain": "au.rollingstone.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGVXWUxJRVEwYjZJMEd0cTN1TFptSG9JOEJydE15ZFRvUnZKU1RIWGZQdHBhSnpUS0VXQWFBQ2psemd6M0R0WGdPTjl6ZFVwN2lzWHE5V2ZjeWNrNWRQc3VBaXBXSy1ydk1hci15RU9qN0VKNzFObnF6RFFQQkNlRV9kRW1UM18ybDNYcHdmcXQ4Q1A2NnRkQmRVQUhqMVM0UWVMNHBLdWprd1Nr?oc=5",
+          "published": "2026-12-09T21:19:38+00:00"
+        },
+        {
+          "title": "'Spaceballs: The New One' teaser trailer drops with Rick Moranis' return as Dark Helmet - WJAR",
+          "domain": "turnto10.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcHVvMHU3UGVkenpXT0lBV1ZHV3NQbXZpMjhrY3RNQ3BNWjhtV0lYNmV6MXFTUV9DQ3lIV0g0czNfYmZpODYyejh4ZmF1bDRGZlhDSUtVaHNBU2tOQXhULW1TQ1JaZE5BVmFHamtjZFNYT0RWWUZ3bFlWT1oxRnU2eS1TQ0xWLVhiVnFmSGNyem9Eak55MlBncmdWbVo1Q2lUTVJPLTVsMW1BWnVHQmo2b3pxdEtJei1WUzVyWkV0Z2NUZmwycWZvdy1ERQ?oc=5",
+          "published": "2026-12-09T18:54:48+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    },
+    "holiday-golf-cart-parade": {
+      "kind": "micro",
+      "title": "Şenlikli golf arabaları ve küçük geçitler aralığı süslüyor",
+      "region": "ABD",
+      "summary": "Bend’deki Widgi Creek bölgesinde düzenlenen şenlikli golf arabası geçidi haber veriliyor. Bu, sakinlerin evlerini ve sokaklarını bayram için süsledikleri yerel bir aralık etkinliği. Seçkide başka ayrıntı pek yok.",
+      "picture": "Resimde bir golf arabası yılbaşı ışıklarıyla sarılmış. Bu, küçük bir kasaba geçidinin ve sokakların şenlikli süslenmesinin simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "Widgi Creek community celebrates with holiday golf cart parade in Bend - KTVZ",
+          "domain": "ktvz.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmd0VzlWTXhPdFJyb2V4SXo3THJMUmpkUjdkbXpKTG4yZVloTWxZZkVacDktV090QkhOVGJnVHlaMUtmYnRBYUp2ZEtkd0FleXR6MER6dUo5MG5ya1JXekZLSG9DTHZpQTdiNUtFQ1VvVVVwMHhxNW1yQWc5QW1iV19lcVpQLWhBd0dONlNwQXZ3QlRJMC15b3FXNVVYdlhCVk5GR19uRQ?oc=5",
+          "published": "2026-12-10T05:16:40+00:00"
+        },
+        {
+          "title": "Jakarta seawall infographic: can a sinking megacity stay above water?",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/infographics/asia/southeast-asia/article/3377164/jakarta-seawall-infographic-can-sinking-megacity-stay-above-water",
+          "published": "2026-12-10T03:00:10+00:00"
+        },
+        {
+          "title": "Holiday Window Art Tour is a free one-night event to check-out window art in downtown Anchorage - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR0N4bFptaTgxMGJCaGVKWmhGNmI3eG52SmcydFhMZGdTY2VFTHVVbmlTbDJQS0xRdzcwbXowZkllSVhiZmFGZ1dBYm9sQUl6eW15aVpWUWN4M0Vpd1ZRNjhlcmM4cVZZOTZveW5SSXFuaHVSelBQODNiSkVLcGpCVFV6ZlBQeWRBR1htUVJrY0g1aVc5ZklfczE0TVFxTXI5Rm44Nm1CNUsyaXp4d2pTY1E4Zmp5ZlhCSVpHWWJvU1cxM1U5MC1BUG0xMG5TRndocW0tMFNOMDNSR0JjNjQ0SFdKNUYtWTFhMlE?oc=5",
+          "published": "2026-12-10T00:37:00+00:00"
+        },
+        {
+          "title": "Sun Link detours, road closures set for Fourth Avenue street fair - KVOA",
+          "domain": "kvoa.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFR3dFFENVNmQzRVRTZ6TVREbVBEMXREZFlZcmYxSWpmeFYtSTEwdkZtT3VFdDVxY3Q1X3dxeENEekRZYndaQ000NG5sRldGVmctQ3I5RzgyT3NpemJ3Q3Z3aVFPa2VZSFNSNFFnQ2p6cFhtU0RPdGUwRkpyZUtrMUZWTXFOUmZRX3U4QTVfb1M5OHhyX0cxZG9KVGNaVDJ2LXozM1VHdy13dENUNWltYlM5eEZNdlJHQ1ctdVpzYnN5aGVuZjdOZHZpQ2U3R0JxVElYYlNNQUVVYzNtOHlr?oc=5",
+          "published": "2026-12-10T00:07:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      }
+    },
+    "holiday-bookseller-stories": {
+      "kind": "micro",
+      "title": "Kitapçılar eğlenceli ve tuhaf yılbaşı hikâyelerini paylaşıyor",
+      "region": "ABD",
+      "summary": "News24, kitapçıların yaşamından beş tuhaf ve eğlenceli yılbaşı hikâyesi derledi. Bu, bayram döneminde kitapçılık dünyasından gelen ilginç olayların bir seçkisi. Metin büyük bir gelişme değil, kısa insan hikâyeleri anlatıyor.",
+      "picture": "Resimde Santa şapkası takılı bir kitap yığını var. Bu, bayram sezonunun kendi hikâyelerini getirdiği bir kitapçının simgesi.",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "5 bizarre Christmas encounters from the frontline of bookselling - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWFtNC1UenZYTklQQ3F1TU5VYkNXUjk1Z1FuRTJHb3ZkcEF0WUFwRDdGOEtOQVJ1T05MY0JDbEo5TXZuME1UaXFBTHdGOWVnb3RkS1FXRkVpQ0RnY2tJeUpYWk9NRXloVXVuOU9pUVNPRk9aVW5JTVpCaV9HbnVMdXQzUUlyNVRYNDYyY1RjQ2sxN05ocVRSOFZ0NmJUTUhjX0QxNFhOUlNPb2hj?oc=5",
+          "published": "2026-12-10T02:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      }
+    }
+  }
+}

@@ -1,5 +1,236 @@
 [
   {
+    "key": "2026-12-10-1",
+    "date": "2026-12-10",
+    "image": "img/2026-12-10-1.jpg",
+    "aspect": 1.7778,
+    "people": 8330960670,
+    "spots": [
+      {
+        "id": "ai-cyber-security-crackdown",
+        "x": 0.75,
+        "y": 0.286,
+        "r": 0.26
+      },
+      {
+        "id": "shutdown-and-border-powers",
+        "x": 0.277,
+        "y": 0.25,
+        "r": 0.223
+      },
+      {
+        "id": "fed-rates-inflation-pressure",
+        "x": 0.545,
+        "y": 0.587,
+        "r": 0.256
+      },
+      {
+        "id": "nvidia-scrutiny-and-pay-cut",
+        "x": 0.25,
+        "y": 0.536,
+        "r": 0.202
+      },
+      {
+        "id": "us-shutdown-budget-fight",
+        "x": 0.5,
+        "y": 0.845,
+        "r": 0.255
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.729,
+        "y": 0.69,
+        "r": 0.23
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.797,
+        "y": 0.455,
+        "r": 0.241
+      },
+      {
+        "id": "eu-cyberdefense-and-ai-regulation",
+        "x": 0.292,
+        "y": 0.75,
+        "r": 0.3
+      },
+      {
+        "id": "digital-euro-framework",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "measles-more-babies-early-vaccination",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "roman-space-telescope-first-images",
+        "x": 0.838,
+        "y": 0.079,
+        "r": 0.221
+      },
+      {
+        "id": "robot-submarine-volcanic-discovery",
+        "x": 0.163,
+        "y": 0.136,
+        "r": 0.221
+      },
+      {
+        "id": "christmas-market-parade",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-light-parades",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "dog-rescue-manhole",
+        "x": 0.125,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "bear-rescue-dogs",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "kit-fox-zoo",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "mystery-bugs-doctors",
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "capitol-menorah",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-golf-cart-parade",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-bookseller-stories",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "guadalupe-pilgrims",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "diabolo-movements-festival",
+        "x": 0.188,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "pet-cat-deer",
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "pony-wins-hearts",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "tree-climbers-group",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "flu-shortage-health-tips",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "estrogen-patch-shortage",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "dog-funeral-holiday-costume",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "hockey-skating-comeback",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "world-war-ii-code-breakers",
+        "x": 0.875,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "unusual-beetle-water",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "shark-tagged-record",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "spaceballs-trailer",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "giant-panda-snow",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "robot-figurine-display",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-10-1.mp4"
+  },
+  {
     "key": "2026-12-09-1",
     "date": "2026-12-09",
     "image": "img/2026-12-09-1.jpg",
@@ -653,8 +884,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-07-1.mp4"
+    }
   },
   {
     "key": "2026-12-06-1",
