@@ -1,5 +1,266 @@
 [
   {
+    "key": "2026-12-11-1",
+    "date": "2026-12-11",
+    "image": "img/2026-12-11-1.jpg",
+    "aspect": 1.7778,
+    "people": 8331149345,
+    "spots": [
+      {
+        "id": "cyberattacks-unemployment-payments",
+        "x": 0.688,
+        "y": 0.268,
+        "r": 0.191
+      },
+      {
+        "id": "luigi-mangione-trial",
+        "x": 0.281,
+        "y": 0.232,
+        "r": 0.222
+      },
+      {
+        "id": "farm-bill-and-hemp-ban",
+        "x": 0.5,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.738,
+        "y": 0.764,
+        "r": 0.221
+      },
+      {
+        "id": "don-mclean-death",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "nvidia-scrutiny-and-pay-cut",
+        "x": 0.229,
+        "y": 0.345,
+        "r": 0.156
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.438,
+        "y": 0.357,
+        "r": 0.202
+      },
+      {
+        "id": "economic-data-center-power-crunch",
+        "x": 0.787,
+        "y": 0.364,
+        "r": 0.221
+      },
+      {
+        "id": "fed-rates-inflation-pressure",
+        "x": 0.5,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "essence-festival-move",
+        "x": 0.25,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "us-shutdown-budget-fight",
+        "x": 0.237,
+        "y": 0.764,
+        "r": 0.221
+      },
+      {
+        "id": "world-chess-sindarov",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "middle-east-war-and-iran-tension",
+        "x": 0.875,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "anthropic-ai-risk-warning",
+        "x": 0.354,
+        "y": 0.726,
+        "r": 0.156
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.875,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "fury-joshua-fight",
+        "x": 0.25,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "north-korea-missile-tests",
+        "x": 0.729,
+        "y": 0.583,
+        "r": 0.156
+      },
+      {
+        "id": "roman-space-telescope-first-images",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "nicky-hilton-lobster-salad-drama",
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "snowman-bites-back",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "friendly-owl-captured",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "kangaroo-in-neighborhood",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "cat-rescued-fire-oxygen",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "girl-rescues-drowning-dog",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "golden-eagle-returns-big-bear",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "winter-village-at-daybreak",
+        "x": 0.125,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "fried-bologna-parade-grand-marshal",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "zoo-panda-cam",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "neon-signs-saved",
+        "x": 0.062,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-tree-lighting-fest",
+        "x": 0.156,
+        "y": 0.946,
+        "r": 0.222
+      },
+      {
+        "id": "christmas-food-drive",
+        "x": 0.438,
+        "y": 0.94,
+        "r": 0.213
+      },
+      {
+        "id": "holiday-rescue-dog",
+        "x": 0.5,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "leggo-my-emu",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "mischievous-bat-incident",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "diana-revenge-dress-auction",
+        "x": 0.812,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "historic-mapmaker-identified",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "two-shakers-left",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "humane-clowns-in-cuban-hospitals",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-market-shopping",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "escaped-tiger-hunt-india",
+        "x": 0.938,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "big-cat-internet-fame-india",
+        "x": 0.938,
+        "y": 0.714,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-11-1.mp4"
+  },
+  {
     "key": "2026-12-10-1",
     "date": "2026-12-10",
     "image": "img/2026-12-10-1.jpg",
@@ -599,8 +860,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-08-1.mp4"
+    }
   },
   {
     "key": "2026-12-07-1",
