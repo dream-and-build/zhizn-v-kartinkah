@@ -1,5 +1,272 @@
 [
   {
+    "key": "2026-12-12-1",
+    "date": "2026-12-12",
+    "image": "img/2026-12-12-1.jpg",
+    "aspect": 1.7778,
+    "people": 8331338019,
+    "spots": [
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.875,
+        "y": 0.429,
+        "r": 0.26
+      },
+      {
+        "id": "us-shutdown-budget-fight",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "cyberattacks-unemployment-payments",
+        "x": 0.562,
+        "y": 0.286,
+        "r": 0.202
+      },
+      {
+        "id": "passport-hack",
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "world-cup-draw-2027",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "punch-monkey-dies",
+        "x": 0.5,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "nvidia-scrutiny-and-pay-cut",
+        "x": 0.25,
+        "y": 0.464,
+        "r": 0.202
+      },
+      {
+        "id": "anthropic-ai-risk-warning",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "farm-bill-and-hemp-ban",
+        "x": 0.5,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.729,
+        "y": 0.798,
+        "r": 0.156
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.75,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "fury-joshua-fight",
+        "x": 0.479,
+        "y": 0.655,
+        "r": 0.156
+      },
+      {
+        "id": "modi-canada-repair",
+        "x": 0.5,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "japan-defense-buildup",
+        "x": 0.812,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "serbia-blast-factory",
+        "x": 0.662,
+        "y": 0.636,
+        "r": 0.221
+      },
+      {
+        "id": "luigi-mangione-trial",
+        "x": 0.287,
+        "y": 0.221,
+        "r": 0.221
+      },
+      {
+        "id": "guggenheim-abu-dhabi-opens",
+        "x": 0.562,
+        "y": 0.071,
+        "r": 0.202
+      },
+      {
+        "id": "gpt-63-aastra",
+        "x": 0.562,
+        "y": 0.214,
+        "r": 0.202
+      },
+      {
+        "id": "world-cup-rights-netflix-2",
+        "x": 0.25,
+        "y": 0.143,
+        "r": 0.151
+      },
+      {
+        "id": "new-archaeology-ethiopia-elephant",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "gta6-trailer-awards",
+        "x": 0.375,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "lilly-foundayo-pill",
+        "x": 0.896,
+        "y": 0.226,
+        "r": 0.156
+      },
+      {
+        "id": "roman-space-telescope-first-images",
+        "x": 0.125,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "owl-attacks-in-massachusetts",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "loose-kangaroo-returns-home",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "goat-rescued-from-well",
+        "x": 0.104,
+        "y": 0.417,
+        "r": 0.156
+      },
+      {
+        "id": "great-white-shark-tagged",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "rescued-dog-in-canal",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "gift-card-tree-effort",
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-parades-and-festivals",
+        "x": 0.104,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "youngest-southern-soccer-or-basketball-fan-fanfare",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "christmas-trees-and-decorations",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "world-oldest-person-dies",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "baby-elephant-snoring",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "worlds-oldest-wild-bird-spotted",
+        "x": 0.812,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "funniest-animal-photos",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "athlete-plays-after-injury",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "loose-newsroom-and-holiday-humor",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "digital-lottery-and-good-omens",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "tiny-wildlife-and-zoo-news",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-celebrations-and-carols",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-ceasefire-and-prisoner-swap",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-12-1.mp4"
+  },
+  {
     "key": "2026-12-11-1",
     "date": "2026-12-11",
     "image": "img/2026-12-11-1.jpg",
@@ -653,8 +920,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-09-1.mp4"
+    }
   },
   {
     "key": "2026-12-08-1",
