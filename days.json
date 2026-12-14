@@ -1,5 +1,218 @@
 [
   {
+    "key": "2026-12-14-1",
+    "date": "2026-12-14",
+    "image": "img/2026-12-14-1.jpg",
+    "aspect": 1.7778,
+    "people": 8331715368,
+    "spots": [
+      {
+        "id": "housing-food-costs",
+        "x": 0.375,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.75,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "china-earthquake-gansu",
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.787,
+        "y": 0.464,
+        "r": 0.223
+      },
+      {
+        "id": "serbia-blast-factory",
+        "x": 0.75,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "cyberattacks-unemployment-payments",
+        "x": 0.5,
+        "y": 0.25,
+        "r": 0.125
+      },
+      {
+        "id": "world-cup-draw-2027",
+        "x": 0.473,
+        "y": 0.464,
+        "r": 0.223
+      },
+      {
+        "id": "hong-kong-global-shipments-ai",
+        "x": 0.271,
+        "y": 0.583,
+        "r": 0.156
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.688,
+        "y": 0.842,
+        "r": 0.223
+      },
+      {
+        "id": "hormuz-tanker-mines",
+        "x": 0.463,
+        "y": 0.65,
+        "r": 0.221
+      },
+      {
+        "id": "new-london-mayor-raman",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "gpt-63-aastra",
+        "x": 0.75,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "roman-space-telescope-first-images",
+        "x": 0.219,
+        "y": 0.089,
+        "r": 0.222
+      },
+      {
+        "id": "electron-motion-in-liquids",
+        "x": 0.875,
+        "y": 0.107,
+        "r": 0.125
+      },
+      {
+        "id": "supermassive-black-hole-pair",
+        "x": 0.125,
+        "y": 0.036,
+        "r": 0.125
+      },
+      {
+        "id": "santa-lucia-observance",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "ikea-marathon-london",
+        "x": 0.125,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "black-santa-event",
+        "x": 0.125,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "kosher-candy-canes-and-eggnog",
+        "x": 0.125,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-bird-count",
+        "x": 0.125,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-market-zoo",
+        "x": 0.104,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "baby-white-rhino-debut",
+        "x": 0.104,
+        "y": 0.702,
+        "r": 0.156
+      },
+      {
+        "id": "goose-returned-home",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-amaryllis-festival",
+        "x": 0.396,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "christmas-light-parade",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.188
+      },
+      {
+        "id": "free-hug-experiment",
+        "x": 0.75,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "holiday-craft-sale",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "santa-invasion-palm-springs",
+        "x": 0.896,
+        "y": 0.917,
+        "r": 0.156
+      },
+      {
+        "id": "toy-drive-giving-trees",
+        "x": 0.875,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "witching-holiday-cheer",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "santa-run",
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "cat-museum",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "rescued-tiger-india",
+        "x": 0.938,
+        "y": 0.429,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-14-1.mp4"
+  },
+  {
     "key": "2026-12-12-1",
     "date": "2026-12-12",
     "image": "img/2026-12-12-1.jpg",
@@ -755,8 +968,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-10-1.mp4"
+    }
   },
   {
     "key": "2026-12-09-1",
