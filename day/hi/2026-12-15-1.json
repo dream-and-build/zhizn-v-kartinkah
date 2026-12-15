@@ -1,0 +1,1958 @@
+{
+  "key": "2026-12-15-1",
+  "date": "2026-12-15",
+  "image": "img/2026-12-15-1.jpg",
+  "aspect": 1.7778,
+  "events": {
+    "housing-food-costs": {
+      "kind": "major",
+      "title": "दुनिया भर के परिवार महंगाई, ब्याज दरों और कमजोर वृद्धि के दबाव में",
+      "region": "अर्थव्यवस्था",
+      "summary": "",
+      "picture": "चित्र में बाज़ार का तराज़ू बैंक के खज़ाने, ईंधन पंप और घरेलू बिल को संतुलित करता दिखाया गया है। यह रूपक बताता है कि लोगों पर एक साथ आवास और भोजन की महंगाई, कर्ज़ और ऊर्जा कीमतों में बढ़ोतरी का दबाव है।",
+      "mentions": 100,
+      "significance": 74,
+      "velocity": 55,
+      "domain_count": 237,
+      "articles": [
+        {
+          "title": "Asif stresses steps to alter administrative, constitutional structure ‘should not be transactional’",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2051386/asif-stresses-steps-to-alter-administrative-constitutional-structure-should-not-be-transactional",
+          "published": "2026-12-15T06:58:11+00:00"
+        },
+        {
+          "title": "Court to rule on property settlement between SK Group chief, ex-wife on Dec. 24",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215007900315",
+          "published": "2026-12-15T06:56:44+00:00"
+        },
+        {
+          "title": "North Korea to adopt 'decisive' steps toward bolstering its nuclear forces at upcoming meeting - WRAL",
+          "domain": "wral.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTFXY1BpYkhzZjZoX2UzbTFWS3pzYWctQ2RIR2NRUm1POGNPLU1SNk9Xa3Bibk5wa194aGtTcXhfRFJERDZEMkd5Y2ZOdGtzZzdFaVMtYmxVTzdZYXpINExzZFRWQmpGc3dlVmpzN1pITWtnRzU0ZHE4bDFjWjRSM0NWSjNFZDVxSFRubnQ5VWpFVlFHNmpTa0RLUHVvTkszTTZUb2d5ZHc3VjRTMERYUkZqSnNmeUxkOTl1TU1BelQ4a2c0ZGc?oc=5",
+          "published": "2026-12-15T06:56:15+00:00"
+        },
+        {
+          "title": "Продажи субсидированных авиабилетов на рейсы внутри ДФО откроют в декабре",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/ekonomika/28417717",
+          "published": "2026-12-15T06:54:51+00:00"
+        },
+        {
+          "title": "Anya Taylor-Joy shows off Ashi Studio look at ‘Dune: Part Three’ photocall - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3pyVWZKcDh1WjhmVjFid2lmY09fRUxqQU5xNG1CQmJCZnVtQ3lFNHZFZzVaOHR2NUFVUjVCWHJ2bG9EVkgxZGowWkpvZGxIeURrVURMUGc5NkEtYVB6LTkzcXh0SlB0cjZjMmZfOGZ0dWhyMHJSYXhSaHI2bnBwQlUtZ1hiejhfV0RhNS1CSGNERTZ5R3lkX0NzVnNXa0dvUUl3TU1Sa1NsYkRENjhqa3hWQU8?oc=5",
+          "published": "2026-12-15T06:54:31+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - WLWT",
+          "domain": "wlwt.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XTlgtc3lVNlRRYkxBTWphNHlWNkc2UDZaZDJmQnZlTTE0RTJGdmdkVUM5aHg3bE9VYlRmdnpwTkpyZ2U2TXRnSHZaVjdRVExHRDNtRm5vOWdVR0ZXZzljQzVpMUpSVXRMSEw3SC00MzNWdDBCaUZLcGN3?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xZXhfQm5lNkpzQUdWQUZFbW5tV0RmZUdha214LU5yLVBidkRXWnJreXcxVlViMDUxNVVFZ0VoOGFFdGNBajE0dzVDU1c1ZGZWOGxiY1ZiR0hZdVJOUmt3Z1ROQmhPcDFFSm9MUXJvWXc2QWFFa2FNbHVR?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HUG5mVmtwMnhKQnVsLWU1a3A1SHdHRG5DaGpKeE92UzRkWHFQdDJDNEgtc3ZmOVdKcExyNlhfVlJ6Y0JVOXV6UE0xYjNjREZNYkhwZnhlQUNPSS1kVGgyMWtGVUxualFJRGNrNFhucWZ3cTd3cUhudFJn?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwNk5UWmUxVlpIMjZYcnB2R193UEZNMXY5NkFWMlN4Tm5vOXVkWENWbS1uZ2tsREhaNHJpeXdJdmpKZERJSG1WeVM0bkpNZ1FJZEpIWjRLUnJlM3BWcS13NVhoXzk3VXJqTnk4RHBMM242VkI2cVp3Mm9B?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - WESH",
+          "domain": "wesh.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jZjhkbDlJWUNjeUtmU0REaEpOY1VMendBbS1PQV9yV2drM2tZQ1dXVm1PdnRUZDJjUnhzcnJ6eVdUM2E5QWc0RmxRdWNDWHY1Tm9FWWVNQV8yd2paVnpXeDVRUkZxYXdKemcwRHJpWERWRDdFSFFoZTRR?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "NFL Week 15 schedule, predictions and more - WDSU",
+          "domain": "wdsu.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JM0Q5dXQxVjVVc0Qwa2tTMWtvX2F5UHp2MGJKa2hTUm9WQ3NIck8wUVlWT080TWN6bkZLYnZLbEtHa1Zmbm0xN2hVTGhSSlRQM2QwVXY3YTcyaWZXUzF4aFJ4ZFV5Q3RYRnB6SUdxYXNrYk9nZ0xqekhR?oc=5",
+          "published": "2026-12-15T06:54:00+00:00"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tM1I5QUk1dG9YenREckVZTy0xQnh5OFNHXzFadE9QLWV4NHRUT1hlWE9xRjJIRXNXTzlmRmJTVEMtRlI4QTZsWkhUTXZET3VFWms3X0dmSVd0LVZ3RUcwNGo4NXpSdw?oc=5",
+          "published": "2026-12-15T06:53:33+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.786,
+        "r": 0.202
+      }
+    },
+    "south-africa-conflict-health-crisis": {
+      "kind": "major",
+      "title": "अफ्रीका में हिंसा बढ़ रही है, जबकि स्वास्थ्य सेवाएँ और भोजन संकट से पीछे हट रहे हैं",
+      "region": "अफ्रीका",
+      "summary": "इस संकलन की सामग्री बताए गए घटनाक्रम पर नहीं है: इनमें अमेरिका में जेल की नर्स की मौत की जांच, हैती को सहायता, G20 पर यूक्रेन पर दबाव को लेकर विवाद और अन्य विषय शामिल हैं। स्वयं घटना पर यहाँ कोई उपयुक्त सामग्री नहीं है।",
+      "picture": "टूटी हुई कटोरी, सूखा पेड़ और सिली हुई चिकित्सा मास्क यह दिखाते हैं कि हिंसा के बीच भोजन और स्वास्थ्य सेवाओं तक पहुँच कैसे बिखर जाती है। यह छवि मानवीय संकट और बुनियादी सहायता की कमी को दर्शाती है।",
+      "mentions": 67,
+      "significance": 79,
+      "velocity": 66,
+      "domain_count": 135,
+      "articles": [
+        {
+          "title": "Prosecutor reveals new details in prison nurse's death as Wayne County leaders demand changes - News Channel 5 Nashville",
+          "domain": "newschannel5.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTVRWRjRzOE9HUVgzSlBSUHYzY25tTDR5Mi1faWNIRU4xWEwwcmczNHFRMzlubnpaM1ZER1hYQVFrd1BnbW1ORzVLemZwTXNrMVVLeXRiSVBoMjhQcTRPYVhzZzZRTkhPTXMyOHk1WFdzMmtKNFR6MmEzdmRqS3l4S3Q3V0ZqUEpvamVJd0lDdFpkVDFrSUxvbjFoQm9TR1lHNktsc1JNa01FdDhndHJTXzh4Rks3TnNMYzdxeFM3eTc4Vmlu?oc=5",
+          "published": "2026-12-15T06:37:59+00:00"
+        },
+        {
+          "title": "Taiwan 'in discussions' on Haiti aid after Rubio's call - Focus Taiwan",
+          "domain": "focustaiwan.tw",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNXFMSDNYd3NQRjAzRnh2Z2J6eUM0Sm4yU0ptdjlBWjBuYVZUWFcyLUpVd2s0SDBfcHdCTHFmcGx6T1B1cVZPM01LYVBPTTFWNE9ObHhEcw?oc=5",
+          "published": "2026-12-15T06:32:00+00:00"
+        },
+        {
+          "title": "Судан обвинил Эфиопию в военной поддержке мятежников",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417709",
+          "published": "2026-12-15T06:31:55+00:00"
+        },
+        {
+          "title": "A powder day for Hilltop Ski Area’s season opener - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU1QcEZVWEthOVBGcWYxdXNPOExWRGFlZzRGTVRadTZ6NDNJWUxoUkJiY1R4OFFYbVE2LUNNLXluRFFoNXc4eWRKQ2d6enhtcXhaNmMzeGNxWFpUVkdBR0dmRUhhQVBGMzdIdlNsc3A4YjQ2Z0RNSmZ3cVVKcWRqQlNFV2RYaFF4bWVPRUJzWm1PZ9IBpgFBVV95cUxPcVRkWDVrOWZ5QW1LRjNNQThVa0pDbG15Y3dzLW9RNjJXX09sZE9wSGFnSk5HSVc1bDE4VldMR1dDMGRrampRRy1hN00zcWtUckNpUHVlcFR4TWN2R29fMjJIcEtxdDhLdTZuRmZ0NzFOaThreVlrN2l0Mkh1aFdrU014dG1TNjNpZUNrX1U1RUR6eE9kbXFMNUl5QmhPOG1oUGpFdndn?oc=5",
+          "published": "2026-12-15T06:31:00+00:00"
+        },
+        {
+          "title": "From Israel’s Sea of Galilee to Mars: The 23,000-year-old discovery inspiring NASA - Ynetnews",
+          "domain": "ynetnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSVXgtSHJLVTQ3N0hUVDJsbUVOWjlDdHpQWHB0UVFoRjE2TGMxLW5oRWs4ZXAwYWdidEExQlF2WXRJSGdBenVpazBlOGZDSF82WmprVE1rM01odjEwVmlVYjVnRlNxZw?oc=5",
+          "published": "2026-12-15T06:23:02+00:00"
+        },
+        {
+          "title": "Sacramento veteran’s birthday wish 82 years in the making comes true - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOclA1R1YzNElRc2VsTmJDeWU3eFo4V3RCNmRyVk1BbHRZUy1WNGQxaDFIMFlScm1DekcwUWFxYUhlWXFicDJXUzMwaU1hc2xZc1pURTBpMnlfS0JiTll6ZTlwYzQ5MDdsVzZFUm9ZNHhydmpWVDlTamwwRy0zWWFhRHRQaG5Za0dVdVBXT1lhWHlyem5zS1lZ?oc=5",
+          "published": "2026-12-15T06:23:00+00:00"
+        },
+        {
+          "title": "U.N. withdraws all remaining military personnel from Western Sahara",
+          "domain": "africanews.com",
+          "url": "http://www.africanews.com/2026/12/15/un-withdraws-all-remaining-military-personnel-from-western-sahara/",
+          "published": "2026-12-15T06:20:06+00:00"
+        },
+        {
+          "title": "Letters: State must enforce vape retail laws - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnZQUDlZeHV6RlpkSXRLd2dJT3dNdVJVdFhNVDgzNDFWQWhSS3EtcGtJNzRvdVd0ck83UElKZF9sMHZhZEpjWTF0TW51dDFIOVBaRUpIbkp3YmpkV1pZSUFoUDBScHFaY3B4Skx2R3Z4UVdrcHQwczRFd19jNWhkamVsZEpibzJteV8xWGczckU2NFJBc082aDNXUXYyZ3RMRm5pWEVQNmllMHdGTm5GQ2NCY3N4c1nSAbwBQVVfeXFMUEM3TUJsY0tyRGJudkhyUjUya3U3RnhjT2FqVHJCVlhqNXN1ZWRaS0lJTmtIUTY1S1htcDdIOGYwTkVPUU83OWY3SlMyWmxBSW5nQkpqZkRSQWFLakZMRUpYOUdCMGV2M0RvR1RLR0ptdkdacmhHVUcteGZPV2RiX3NjX29tS0RCRk1QUXg0M1BGdElvbDFNQTM5ZU5CWDZnY2xGb2JhWTV1SERCaHZyZllSdjd0TGhMUEhfRUY?oc=5",
+          "published": "2026-12-15T06:15:00+00:00"
+        },
+        {
+          "title": "Sonos Beam Ultra Soundbar And Ace Ultra Headphones Go on Sale in India, Starting At Rs. 44,999 - Mashable India",
+          "domain": "in.mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVNVc3lvV09RM3JadVhzQ0oyZTFVb0JVd0c3amZpT2wzRkhJSXV1d3hHQmJTVEF0YnB0STVnZkxFeFUtOWVYSzV2ZGk0Z21pYzdmTEVpYmppVTNJNkQtbFlLcU5SYUY5WUcwTzUwdmUycUlwTnQyS25lQk5NU25vYVQ4OTBXcjRwMFdrSndOdnE2WTZsbW5vRFcyMFFxUjRwNDZtcWNfTFlBZ2R4Nk9HVkNiV05YN2VBM0hYZFFfVHBxZE9FUlE?oc=5",
+          "published": "2026-12-15T06:14:20+00:00"
+        },
+        {
+          "title": "Dustin Johnson leads former LIV players seeking more than $200m in unpaid wages - News24",
+          "domain": "news24.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3FXM2U4OHlSLWtHOF90cWtuaS1ueklIWEEyMXhaVHVHanJ5bi1FZnlMa1ZQamRJQ2E5RnloZjNIU0hRWkNQcVdaemJST1NBdHBYblhuUGVZZEZ3STY4MEprSVVzQmhUVFdaWTNfc2NLN1MtOUZxcEZfcWY3cF9GbzdDMVVyVk9pMFRSeVUwOUphTFJ2Tjd2NTh5YzhoMHVyT0tOOUs1S3pjbnIyWExaQWdxWC1LdnZk?oc=5",
+          "published": "2026-12-15T06:10:43+00:00"
+        },
+        {
+          "title": "Philadelphia firefighter shot and killed - Hawaii News Now",
+          "domain": "hawaiinewsnow.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEVwa05jY0w3TkRoS2Z1TlhQMms1TnpFTGM1V2F0ZGFrVVZVVXBNMlV3NlVpZGpURE9CcmNFeDBDV3kxY2JaMHpTbVM3ZzRjaU9QcjNOeVpzRnZHVXZ2azMyVDB6VDZYRkdPd3pXZF9HanM3QmsyZWtGVW8zRmFNN1ZxTGJ2M2NTWGk1VA?oc=5",
+          "published": "2026-12-15T06:01:00+00:00"
+        },
+        {
+          "title": "Reuters: после взрывов на заводе в Сербии дефицит тротила в Европе оценивается в 10 тысяч тонн в год",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/15/reuters-posle-vzryvov-na-zavode-v-serbii-defitsit-trotila-v-evrope-otsenivaetsya-v-10-tysyach-tonn-v-god",
+          "published": "2026-12-15T05:55:56+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      }
+    },
+    "federal-courts-trump-cook-comey": {
+      "kind": "major",
+      "title": "कोमी, लीज़ा कुक और FEMA अनुदानों के मामलों में अदालतें ट्रंप पर लगाम कस रही हैं",
+      "region": "अमेरिका",
+      "summary": "इस संकलन की सामग्री मुख्य रूप से अमेरिका की अदालतों में कोमी, लीज़ा कुक और FEMA अनुदानों के मामलों पर नहीं है: यहाँ G20, फ़िलाडेल्फ़िया के एक अग्निशामक और अन्य कथाओं से जुड़ी सामग्री है। बताए गए विषय पर कोई उपयुक्त खबर नहीं है।",
+      "picture": "न्यायाधीश का हथौड़ा राष्ट्रपति की मुहर और समन की ढेर को रोकता दिखाया गया है। यह संकेत है कि अदालतें राष्ट्रपति की कार्रवाइयों को सीमित कर रही हैं और उनके राजनीतिक व कानूनी विवादों में हस्तक्षेप कर रही हैं।",
+      "mentions": 61,
+      "significance": 77,
+      "velocity": 64,
+      "domain_count": 116,
+      "articles": [
+        {
+          "title": "Court to rule on property settlement between SK Group chief, ex-wife on Dec. 24",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215007900315",
+          "published": "2026-12-15T06:56:44+00:00"
+        },
+        {
+          "title": "\"Stress Test, from Mother Jones\" Mamdani on Trump, Floods, and the Fight Over Data Centers (Podcast Episode) - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wNDBrQzA1ZlVacl9QQUdXSnQ3R2YzSUdzQWdFQ2lNSnI4ZVIxRHFRVW1mRGd3X2lFeldDOVFTY2NCbkJlcUltNjYxUW9hRkk?oc=5",
+          "published": "2026-12-15T06:41:00+00:00"
+        },
+        {
+          "title": "Врачи рассказали о здоровье раненного при атаке на Белгородскую область ребенка",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28417739",
+          "published": "2026-12-15T06:40:00+00:00"
+        },
+        {
+          "title": "World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/world-leaders-tech-ceos-attend-g20-dinner-at-mar-a-lago-video",
+          "published": "2026-12-15T06:29:19+00:00"
+        },
+        {
+          "title": "Japan’s Sanae Takaichi and China’s Xi Jinping exchange handshake at G20 summit",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit",
+          "published": "2026-12-15T06:27:06+00:00"
+        },
+        {
+          "title": "Veteran firefighter went to wrong house before fatal shooting, investigators say - KY3",
+          "domain": "ky3.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRHhOYVNaUTZ6TTNNM2NuWlNfNU8zVXVLbk1ENDFIalJtOEVVb2M5RUppdVRfRnhGZ1kyU2RDZ0Q5bE9BYlJpNVJmczNab3R4ckRkSjQtUjhfOXdZQ0ZYMGpDT2tuMlAxTnhubUtFMG5ReWItUnVqYTBUdDMzSmNmR1Q5ZEltUFBIdmVLU0U0U1JWT2pobjRzN3VPaC12Nml3T1NGSU1wX1dWTWQ40gHAAUFVX3lxTE9FSzd6X0hhZlZReTVIVk9GNW4wSFJpbXpqa3pSOUdIU280ZkNGOTlrR24yNGgtZGdXc0xqcVNpV2JtRndrVnZidkZFelc5ektHdXRlU21ueURMYlYtYXNBSVduNnBLS1ZSSjZ0ZDgtdmRlNXZHNFIxTnFPYlA3WDN1Z2JEenN2VVJnMk5sR0tPQzhRcWI1U0p3YXpSc21KWHRCR1ZhcmVVOXFIQ0M4czJZOEZpN3VfelN4VS15ZFNuSQ?oc=5",
+          "published": "2026-12-15T06:06:00+00:00"
+        },
+        {
+          "title": "CULTURE WIN: Orlando Magic DOMINATE Sixers without Franz Wagner—momentum BUILDS - kare11.com",
+          "domain": "kare11.com",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTWpUQnJQNm5KZm9LLVp0TmJ5WlJKMjc0UU1tR2RuSUF1cnJ3aXpfdGdBZDgwOUdsWDM2OXZ2b2xPSjQwOTFHRjl4VnJLaE1wMU5nMmVUZTBXaC1qYW1KMzQ2LUFiMEdleW5NUEZHb1RvU3RRV19peGF5QWxPZnEwQmd5TGZWQ0FvaFN6QTlmZEtkZGVqLVVZQzZnTUktQWVYdXo3RzZ0QUZJU01hMU5uQmh4OW5QX3NFZU1RVklTeWhMbW1tbFRNNExpMnYwMGpXUzFjak9LbE5fLU9ZTlJJQm1nWjZPSllXVjU5X2JlRnFxazdXWHJ2TDhMVjJUcFJXU3dfUEtiRlJ4d0YwM0pDM1JCZFk?oc=5",
+          "published": "2026-12-15T05:46:27+00:00"
+        },
+        {
+          "title": "The Washington Post: Трамп сказал европейским лидерам, что требования Зеленского «слишком радикальны». И снова заявил, что «для танго нужны двое»",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/15/the-washington-post-tramp-skazal-evropeyskim-lideram-chto-trebovaniya-zelenskogo-slishkom-radikalny-i-snova-zayavil-chto-dlya-tango-nuzhny-dvoe",
+          "published": "2026-12-15T05:34:36+00:00"
+        },
+        {
+          "title": "Funding for Ohio schools caught in data center ban debates - Cincinnati Enquirer",
+          "domain": "cincinnati.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0tJX0xIOW93emNxekpWeXk5TkRZQXh3RjBkS1Z1TFZKOVFVS1FEdGV5dmVGNzRLV2s5UkVNdlBFZVp2djJMb2pIRjZtZVA5Z3FrVllqZ2VIdXVBNHBCVG9BUGtDdVd6VnhWUXJIS1lWTmNadU41RUNRQnJnNFFkZmxtWlowRUloS0hVWFZ5S2VZWTBJQl9ENjVsMWRFcnNPNlZnY25nWjVPWW8?oc=5",
+          "published": "2026-12-15T05:30:00+00:00"
+        },
+        {
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546",
+          "published": "2026-12-15T05:21:39+00:00"
+        },
+        {
+          "title": "With hundreds of thousands of immigrant detainees, federal officials look to private prison industry - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRjIzdFFRS3E3bE1PTDFmYkktX01Ub3dDeFZ5MkRxcl8wcDRjeDB6Vlc4SFhpZ3NQemlReVY3WV9ZMDRqQXA1el9NX1d1allSOXo1ZFFwbHo5TWFTVTdwZzRJMVZpNnY3SGtnTXBCcjJaYVgyYUVOck5wM1N5NC1UaGZTalNZT0hqb0lBV29uVzAyS2M2RzFNeDBmMG5aU1dsOC1EWWpWWTlkMmxSbTFxZ2NZdzVINjlkNldXVUpTcHVOb0Z2NnZOVExRWDlJYjJ2QTAydTZraEJqa1Q3Y2gzMFhhbzVFXzVTYTQ4Z3p5V3ZIWE42RFBjeUM3TGxJdEtMaE9JSUVCUC13M2g1SV9yRFdBMjRHSDIzNlBnd1pPR0N2ZVE?oc=5",
+          "published": "2026-12-15T05:05:06+00:00"
+        },
+        {
+          "title": "\"Для танго потрібні двоє\": Трамп заперечив, що закінчити війну в Україні може лише Путін",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/12/15/8067787/",
+          "published": "2026-12-15T05:05:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.5,
+        "r": 0.151
+      }
+    },
+    "world-cup-draw-2027": {
+      "kind": "major",
+      "title": "मायामी में G20 शिखर सम्मेलन युद्ध, व्यापार और एआई पर विवाद का अखाड़ा बन गया",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "लेखों का यह संकलन 2027 विश्व कप की ड्रॉ से संबंधित नहीं है: अधिकांश सामग्री मायामी में G20 शिखर सम्मेलन, व्यापार विवादों, यूक्रेन और एआई पर केंद्रित है। स्वयं इस घटना पर यहाँ कोई प्रासंगिक पाठ नहीं है।",
+      "picture": "बिजलियों, शांति के कबूतर और व्यापारिक जहाज़ों से घिरा गोलमेज़ दिखाता है कि शिखर सम्मेलन युद्ध, व्यापार और तकनीक पर विवादों का एक साथ मंच बन गया। यह छवि कूटनीति और हितों के टकराव को रेखांकित करती है।",
+      "mentions": 44,
+      "significance": 95,
+      "velocity": 86,
+      "domain_count": 73,
+      "articles": [
+        {
+          "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnJ5Tl9ib01qODM2amlSUnFCQWZ0WVNHOEZaLWNfUEdoNGtIdmZhU3hsVzZCZ2V2cHVzbDAzS1Rjdy1UVFFQUkNBLVp3TWRQaGFISWVrY2ozUV9WZjhaNFZRQ2R5OFpnaF9fNFc2ck5NUUttNzhUMC1VQXlKQTRhUmxMdTQ0TlJxVkxwc2Eza01HU2I3bU1wZjNZNGtGSUJoSzMyTw?oc=5",
+          "published": "2026-12-15T06:57:26+00:00"
+        },
+        {
+          "title": "Disagreements on Ukraine on display as world leaders meet at Trump resort - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEs2U19jQXlCQmc0RnEyNEE2MGxvaUpieHJkejFhS0VJbFpTbVZlV3J6WW0ySGNzVVhqRC03QTdpaTNETWdmWTE4MnY2elVubjlDT3RCcVJFN2dZUXBNbVRuRDdBMUtiRzZaU1VLanAxY1A2eFA1cW8tclhGaVlWdVBsSXFGNlF1a0ZwVUtrNWV5YXdEVjZTRG1UWGlQNGVqc3RpQkhFSVBQLWZk?oc=5",
+          "published": "2026-12-15T06:53:08+00:00"
+        },
+        {
+          "title": "What Vietnam’s US trade deal leaves unresolved after G20 signing",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
+          "published": "2026-12-15T06:49:01+00:00"
+        },
+        {
+          "title": "World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/world-leaders-tech-ceos-attend-g20-dinner-at-mar-a-lago-video",
+          "published": "2026-12-15T06:29:19+00:00"
+        },
+        {
+          "title": "G20 summit opens with leaders split on trade, conflicts and AI risks",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158",
+          "published": "2026-12-15T06:20:37+00:00"
+        },
+        {
+          "title": "Letters: Let’s give prediction markets a chance - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXlQM1ppbHVoc2x2TktIRzBBNEJ0STVIb280ZEZubWdnTUlYb0JUWnYzQVdrSHBnOFBycFlxb0RXMHhfY1A2bUtTSlZOcDRkUE4tbFhHT1AzRjVOaGU0X2VmT29RZXg2QUxKam5XM0NBQUFsRjhVWHpTa21UUnVXTUh4OURQaklPbGNlVk9xVUtfOTU3VDRBU2lIa3R0MHNTSEhmT01BZHRNTnBDVVZGeHV5VFIzRWVrVkZLeFZjN2ctQdIBxwFBVV95cUxQMXYxWEJpQXkxS2oyNjJyajQ1TWFiTUxWQXJEZm0wOVdTTDU4MlJmZnNSYTl1Tkx1UlNVUURZbnRJVGQ1YUZBaGRwbkVKcDhIR1FLZVpGZUFEWjh3SWJBLUdUcmpoWlMxclVadW9WSFNIcTlKeGt1al9NTUk5eDdFakdNdFAtbVAwam45U0xlZWtPbWhuMVdONDNxQmZCOTRwQm0xWkp5U0ltY2h0cU1JcTVwME5MdmxwWVVfb1hIaUctTzBuSUpZ?oc=5",
+          "published": "2026-12-15T06:15:00+00:00"
+        },
+        {
+          "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+          "published": "2026-12-15T06:07:03+00:00"
+        },
+        {
+          "title": "EN DIRECT, G20 de Miami : l’IA et sa régulation, le sujet du jour autour des leaders mondiaux et de patrons de la tech américaine",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-l-ia-et-sa-regulation-le-sujet-du-jour-en-presence-de-leaders-mondiaux-et-de-patrons-de-la-tech-americaine_6821562_3210.html",
+          "published": "2026-12-15T06:01:43+00:00"
+        },
+        {
+          "title": "BYU locked in ahead of historic playoff opportunity against Indiana - FOX 13 News Utah",
+          "domain": "fox13now.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVltaGF1YkxGU25LQ0x5S2lHNmJubjRRU2NTbVQ2bXVyeGxBSHBOLXJ1bmVkUjdMY011SnRyQk5TbVFjT0FSWEVkdU55R243eDRVVERJNnNJakZVZjZfZXZCZG9wTVBwZ28tSGUwQ24xZEZrZGh4R2NqNC1CQ2ZxVmVuNlJveFA3XzBhRWR4TXpzTnowWkRBTjF3UHVwQ2VZVWxuZFhvYjNyX3RzUFZ5dQ?oc=5",
+          "published": "2026-12-15T06:00:13+00:00"
+        },
+        {
+          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+          "published": "2026-12-15T05:57:44+00:00"
+        },
+        {
+          "title": "Politico: представители ЕС \"разбегались\" от российских СМИ на G20",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417545",
+          "published": "2026-12-15T05:34:08+00:00"
+        },
+        {
+          "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+          "published": "2026-12-15T05:29:03+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.537,
+        "y": 0.364,
+        "r": 0.221
+      }
+    },
+    "hong-kong-global-shipments-ai": {
+      "kind": "major",
+      "title": "Nvidia अमेरिका द्वारा स्वीकृत एआई चिपों की चीन को आपूर्ति निलंबित करती है",
+      "region": "एशिया",
+      "summary": "Reuters और अन्य मीडिया रिपोर्टों के अनुसार, Nvidia चीन को कुछ ऐसे एआई चिपों की आपूर्ति निलंबित कर रही है जिन्हें अमेरिका ने अनुमति दी थी। इसमें L20 और RTX Pro सहित मॉडल शामिल हैं, जिनका इस्तेमाल कमी के बीच एआई प्रणालियों के संचालन के लिए किया जा रहा था। Times of India और Reuters के अनुसार कंपनी ने चीनी ग्राहकों को ठहराव के बारे में सूचित किया, जबकि Bloomberg और संकलन की अन्य सामग्री आपूर्ति पर और सख्त नियंत्रण की बात करती है।",
+      "picture": "एक बंद मंदिर से क्रेनों द्वारा उठाई जा रही सिलिकॉन वेफर चिपों तक सीमित पहुँच का प्रतीक है। यह छवि दिखाती है कि तकनीक नियंत्रण और प्रतिबंधों के तहत एक रणनीतिक संसाधन बन गई है।",
+      "mentions": 40,
+      "significance": 88,
+      "velocity": 79,
+      "domain_count": 64,
+      "articles": [
+        {
+          "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/indian-mine-gold-auctioned-blocks-pahle-foundation-wgc",
+          "published": "2026-12-15T06:35:08+00:00"
+        },
+        {
+          "title": "The rise of the chip-dollar",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
+          "published": "2026-12-15T06:30:07+00:00"
+        },
+        {
+          "title": "Nvidia halts China shipments of AI chips cleared under US export rules: Report",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/nvidia-halts-china-shipments-of-ai-chips-cleared-under-us-export-rules-report/articleshow/136747590.cms",
+          "published": "2026-12-15T05:48:08+00:00"
+        },
+        {
+          "title": "Apple CEO John Ternus Defends AI Strategy, Reveals Siri AI Helps Him With Everyday Tasks - Mashable India",
+          "domain": "in.mashable.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR21XVjB2TDU4dEpmWGo4VGQtR1ZhSE1tUE93NVhOM09ZeXFkbUpIa2kwMXplajlrUWVLYkhnWE5LVnpuNDlpVV82WDBoLVpUS3BBeVM3eDZfZHozRmRKYjVxT0JXU29aUV9NY0EwbV95MEdNaVRmc2dpV251M19PV2pORktnYVRtNkhFcl9IN2VXM3hYQ0xsVW9BVEhQUk0wQUdEUlNCNEI1R0xhR2ItLUZjNTB0cUV6bC1RQTMyNlg?oc=5",
+          "published": "2026-12-15T05:35:48+00:00"
+        },
+        {
+          "title": "Зеленский заявил о готовности соблюдать праздничные перемирия",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417559",
+          "published": "2026-12-15T05:35:45+00:00"
+        },
+        {
+          "title": "EXCLUSIVE: Nvidia halts China shipments of AI chips that comply with US export rules, sources say - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+          "published": "2026-12-15T05:17:46+00:00"
+        },
+        {
+          "title": "How Quantum Computing Could Improve Generative AI: What a New Drug-Discovery Study Reveals | D‑Wave - D-Wave Quantum",
+          "domain": "dwavequantum.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREw4R2otVWtjbmxJLTBET1dpellJdkJhZGRWakdfcENHVlNYMVRJZkloTkVMcjN2ZWw1LWVocVprMk5hZXF6MUxtemlWTmhPSWhJMHk0WEZTamFWcW5qQlBLUFdLQmZhbUpBbzhXZDRIam9qZ3RYMUNzanp1QVR1c1NvNFcxWkRhOWFXQTREUXJHZmZjQXZkTENFenhJeGU4LWpRTlVhQWlRR0ViSzFFNU1qU2p4UmJnTV9Na193M0M?oc=5",
+          "published": "2026-12-15T05:09:17+00:00"
+        },
+        {
+          "title": "TAFE NSW latest cyber security victim with information accessed",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+          "published": "2026-12-15T05:01:35+00:00"
+        },
+        {
+          "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+          "published": "2026-12-15T05:01:00+00:00"
+        },
+        {
+          "title": "Dubai conducts successful test of flying taxi",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2051338/dubai-conducts-successful-test-of-flying-taxi",
+          "published": "2026-12-15T04:46:10+00:00"
+        },
+        {
+          "title": "Nvidia is turning into an AI landlord. Will its customers pay the price?",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-is-turning-into-an-ai-landlord-will-its-customers-pay-the-price/article71816553.ece",
+          "published": "2026-12-15T04:35:59+00:00"
+        },
+        {
+          "title": "▶️ Raised By The Thief Who Stole My Life - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlRnJIT01XYzZoYk1BX0ZnQkNtZWhWcTFtZ3hfOGUtV1dCNnVMQjRPMlY0U1FuR0k5VkJDWTd4S2ROTzFRdEZzamsxSHZVcnFwUXc?oc=5",
+          "published": "2026-12-15T04:19:12+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      }
+    },
+    "ai-boom-and-bubble-fears": {
+      "kind": "major",
+      "title": "एआई को लेकर उत्साह अब बुलबुले और निवेश के अति-तापन की आशंकाओं में बदल रहा है",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "संकलन एआई बाज़ार में बुलबुले की आशंकाओं पर सीधा सामग्री नहीं देता: इसमें वॉइस एआई टूल्स के इस्तेमाल, एआई एजेंटों के नियमन और G20 पर ट्रंप द्वारा एआई मुद्दे को आगे बढ़ाने संबंधी नोट हैं। यहाँ निवेश के अति-तापन पर कोई प्रत्यक्ष पाठ नहीं है।",
+      "picture": "कंपते तराज़ू पर चिपों की मीनार एआई बूम की अस्थिरता दिखाती है। यह रूपक संकेत देता है कि उद्योग के इर्द-गिर्द उम्मीदें बढ़ रही हैं, लेकिन बाज़ार का संतुलन और अधिक नाज़ुक होता जा रहा है।",
+      "mentions": 36,
+      "significance": 86,
+      "velocity": 71,
+      "domain_count": 56,
+      "articles": [
+        {
+          "title": "FIL не стала запрещать саночникам из России общаться со СМИ на своих турнирах",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/sport/28417715",
+          "published": "2026-12-15T06:26:30+00:00"
+        },
+        {
+          "title": "Letters: Let’s give prediction markets a chance - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXlQM1ppbHVoc2x2TktIRzBBNEJ0STVIb280ZEZubWdnTUlYb0JUWnYzQVdrSHBnOFBycFlxb0RXMHhfY1A2bUtTSlZOcDRkUE4tbFhHT1AzRjVOaGU0X2VmT29RZXg2QUxKam5XM0NBQUFsRjhVWHpTa21UUnVXTUh4OURQaklPbGNlVk9xVUtfOTU3VDRBU2lIa3R0MHNTSEhmT01BZHRNTnBDVVZGeHV5VFIzRWVrVkZLeFZjN2ctQdIBxwFBVV95cUxQMXYxWEJpQXkxS2oyNjJyajQ1TWFiTUxWQXJEZm0wOVdTTDU4MlJmZnNSYTl1Tkx1UlNVUURZbnRJVGQ1YUZBaGRwbkVKcDhIR1FLZVpGZUFEWjh3SWJBLUdUcmpoWlMxclVadW9WSFNIcTlKeGt1al9NTUk5eDdFakdNdFAtbVAwam45U0xlZWtPbWhuMVdONDNxQmZCOTRwQm0xWkp5U0ltY2h0cU1JcTVwME5MdmxwWVVfb1hIaUctTzBuSUpZ?oc=5",
+          "published": "2026-12-15T06:15:00+00:00"
+        },
+        {
+          "title": "AI-powered voice tools gain steam among US tech workers - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzI3a1diakIyeEZQVTI4WVFVdWpkZkpTeXcySVBLbGhYbHBpY1cxN0FTVWZxV0MxdWpmZGFTZWx2RjBYbGN2ZThwR25YX283TUdkZFlERFRuaHJiMVFhVmtFdmM3NmFXOUE2SlpDNm5kaXRoMUhyQVBYbnJGT0lmRWtxeDI?oc=5",
+          "published": "2026-12-15T06:14:28+00:00"
+        },
+        {
+          "title": "EN DIRECT, G20 de Miami : l’IA et sa régulation, le sujet du jour autour des leaders mondiaux et de patrons de la tech américaine",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-l-ia-et-sa-regulation-le-sujet-du-jour-en-presence-de-leaders-mondiaux-et-de-patrons-de-la-tech-americaine_6821562_3210.html",
+          "published": "2026-12-15T06:01:43+00:00"
+        },
+        {
+          "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+          "published": "2026-12-15T05:17:43+00:00"
+        },
+        {
+          "title": "Airbnb ramps up anti-party technology in Las Vegas for New Year’s Eve - KTTC | Rochester, MN",
+          "domain": "kttc.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGIxY1h1MVA5MWdocENmdVFOa0tTWnQ3ZUhYZjF3Z0Rzajh2NkFGczlwWEhOQzl5Y0JJRkoyU0Y3MWpBWGtqSzYyeHdFYU91d19iQ3VycXpTVUFnV1pUSVh4Zy10TnZhTlk2aXhZWklkemZOV0FjUDhNREdYMlc1S29wb2drQU9hOS1PX3M2czJkb3YyYksxTEY4eXp3VlZyRHc?oc=5",
+          "published": "2026-12-15T05:14:05+00:00"
+        },
+        {
+          "title": "Spash tops Mosinee, stays unbeaten - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83cTA2ckVaX2puaUUwdzc3Mm41TnRYNHVCZjlBOWxoZ01fd19qcng4bm1MeVV0WDF3TWpEcVJ6LVY3U1NQdVJHZTgxZTFlcUVnekoyWmxTZ250OElZVzBILUNtVGNSTEZBb0F4Wmo0M0t5TnBZ0gGIAUFVX3lxTE9MV2hrSzdOd1paTno2OWpIblBCNlRzanhqRC16aEtuX0t3WWo3dWpVdGt1dFZlZE54Znlqb0hCeUR4YWFIeHVlemdnLU9zWTVFeWswUEJXazZfNWsyWEhqV3dNaEtyajZFQ2l4WUlxbkMyZUtzSnJSZDhKQjNCV2s0NlNiYnZ3VG8?oc=5",
+          "published": "2026-12-15T05:08:00+00:00"
+        },
+        {
+          "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+          "published": "2026-12-15T05:01:00+00:00"
+        },
+        {
+          "title": "Sioux City City Council approves second reading of data center, crypto mining ordinance - Hawaii News Now",
+          "domain": "hawaiinewsnow.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ3Zzb05VY1ZVdUdxRFJZVDZMcjV5dmtDakpkNzRSbk5rNFBVVjdWZ0I3NENwUmVENHB1R01rQnR0bDdGR08wUDQ4YTRyRWdvLTFYTDdLMG9HQ2R4SmZjZGdHVk5Ic1o0Y2g1U2dzRnlRUXQ1NzBTb2FybGdOUVZNWU1RbkJzVDFjaV9falpHWkR3Mk5maWhYc2ZhSFV0bEJvWVhuVFg2VTJfUUFHcDk3OGlJTmYwVWRrWmVmWFB0cG8zd0I4UTh0YUhsMVZORFRQSkdyRkgweDdRYjQ0T1k4?oc=5",
+          "published": "2026-12-15T04:09:00+00:00"
+        },
+        {
+          "title": "Steelers vs. Jaguars Takeaways: Back to Reality - Sports Illustrated",
+          "domain": "si.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjVfazhZa2tkc0VZQ2xkRDVtc19wUlptQUFOLUJyNmJ2Vm50Qy14UXNVNGszV2p3ZUtjVHo4N2t1cEFmZlFIX3hEVTVfTXBSdUsyM3poSkVJRVVUU21FdG52TEJpLTg0MnlXVEFPYW02X0hacGdmelJnSXZMY0t1MW1JX3ByRjBvT1FNUmxTTDM?oc=5",
+          "published": "2026-12-15T04:07:58+00:00"
+        },
+        {
+          "title": "James Marsden on why ‘Avengers: Doomsday’ is different than any other project - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUENSUXZJMWR3dmxzbkM5OXFXbmxlQTVlLTNOeU53NmNVbTBMSVpRa3BpdjJRZ3VuOUNmZDY5blZCaDJaOGZidzZJVXd3WXd0N2hsdnNBVXd4UkNibU5HZDNtLW1QTFVmd3c2T0hKeHpLQngxZnNfaGpsZ0h0SGJ1ZTNNTGJ0VnVWMHcwb09TWmpXeURNc2VNZ2ZOU01Mdw?oc=5",
+          "published": "2026-12-15T04:04:25+00:00"
+        },
+        {
+          "title": "Hawley introducing bill to ban AI technology exports to China - KY3",
+          "domain": "ky3.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1dKUnlYbnJpcnNLZTBKYmx4ZlJIdDRoZzZ2YkZyUW5aYXJsTU4zemV0V1Z0ZDVHTDlTaFRSc1k3OVotNWRoUTZWRHEtOTlRQWlReXVQVWJ3N3VCcmE4c2lRSzdMUUZGOFBncDJmbEpTU2Ixc21wZHhadTdJLVNXeEhsQnhweDk4MWZqR3pXclHSAaQBQVVfeXFMT19TWllCd2NOLUR1T1B4SGxSRzZJclFLNzZfS0FhSVQzUnliZkxEZllrVUN3Z19ER3NJU19welBCMU9CdmRiaERSR0d5ZGpWOXZNQUt1M3hhc1JfZjl2UEY4U3MzSGFJMDA0T0UyT1ZLb1E0d05rQXZwU3h3dERha19TMkplZ1FUbzdCRVVfenU0STJza2lnQ3hRaGFzMnFrUGgzZGw?oc=5",
+          "published": "2026-12-15T03:57:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.5,
+        "r": 0.125
+      }
+    },
+    "gaza-hamas-chief-killed": {
+      "kind": "major",
+      "title": "मिलवॉकी में सशस्त्र हमलावर ने मस्जिद के सुरक्षा कर्मी की हत्या की, और नफ़रत की लहर बढ़ रही है",
+      "region": "अमेरिका",
+      "summary": "इस संकलन के लेख हमास नेता की मौत पर नहीं हैं: इनमें मिलवॉकी हमले, फ़िलाडेल्फ़िया की गोलीबारी, श्वेत राष्ट्रवादी जमावड़े और अन्य विषय शामिल हैं। बताए गए कथानक पर कोई प्रासंगिक खबर नहीं है।",
+      "picture": "मस्जिद का टूटा हुआ फानूस, गिरा हुआ ढाल और बिखरी हुई तस्बीह विनाश और सुरक्षा के नुकसान की छवि बनाते हैं। यह प्रतीक है कि हिंसा और नफ़रत धार्मिक समुदाय पर कैसे प्रहार करते हैं।",
+      "mentions": 35,
+      "significance": 90,
+      "velocity": 60,
+      "domain_count": 52,
+      "articles": [
+        {
+          "title": "New video shows moments leading before deadly beating of NYC chef Jacky Liang - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91QjFDeFo5eUZCM3hhaDVQTVdKS0Yza3RfZEtkOEZBN051Q0JqNmViLW9GZ3ZLWnlrMTNpdm9VeERYTmxhZi00QzRYb2I?oc=5",
+          "published": "2026-12-15T06:27:44+00:00"
+        },
+        {
+          "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - ValleyCentral.com",
+          "domain": "valleycentral.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ4T2NVNVRqWjRBNHBvRWpEOXIyT2MycVVBR3NKbmNZanh5dnYtbEVfTmRRRjRjamdJcXdwYkJkdGxQelN2QjVFUGl1QWFUN0stZU9zdnNWUTFHTmhxT2dwby1DQ1YzNVBlM1lOYXdsTXdhTzZHVEJSY0k2TnNMMVBYZHlfWEhZWUdPVWdFaGdYdGxkQTlaRS1fTjV0Mk9DR2h5Ykc1b2Q4LUxtSktNN1hfd3FfdVhoRjUxd01GMlBBbFJocFNZZ0Q0WnduM0lGTjExUjdQa3d6aVBGa3EzZTBoR2xQa1Vh0gHuAUFVX3lxTFBnQUNkcVhVQmtva0RrT19MSUlaNldTV3R6MW8ycmozaGhyX1dsNGstR1pEd09KeTNkUjhsTTE5Zl9QbVYwTEhJS0diY0xKOGh0ZWlFamFBdFJ2cjNQS1ROUFNQRjdHbGM4dHlyTVVYNFdDVUNqNTRuSThRNHp0LWduQzVqQko1d1NIYkRpVnZjUW91bW93X1dXT1dVN1pBOGRhaXhUcmIxdHBidlZSRlZBb0duRnpWZUMxN0VOWk5VakNFYUVMUmhsYkdYTXBvaXJMenJnbi0wT05GN0hHX25ZbllYLW9rc2NEQW1EeWc?oc=5",
+          "published": "2026-12-15T04:21:24+00:00"
+        },
+        {
+          "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool",
+          "domain": "fool.com",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5",
+          "published": "2026-12-15T04:00:00+00:00"
+        },
+        {
+          "title": "Inside white nationalist gathering, secret recordings reveal despair over MAGA's midterm losses - News Channel 5 Nashville",
+          "domain": "newschannel5.com",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWVNtNjBlWFJWdi0zUHZaMTVkbTdkRkZOTWluTTNhSkNSR1FwMXBwZGY3Uk5LNTNUd1phTUpkbk5BeFZJZUlZT3dpczFwUl9pUG1OUlJNbHpCRjRjaEZvZzV0bGlTOF91dEJqYkhZWXpveHFUMk5xVmhINFlRVzlFdkNqT1NfRHZUbVhLMjRWd3ZUM09VMlRWQlRrZnRtQktnbVVyN3JJQjh5V0hTcWx4MDhIbWotZ3BuZW9yc09Oakx4YUFpd2laTU9NeWR3RTNtXzZhMktLai1Pc0R3TWpBbnZzeDVFOXBoWW1YUFBzZUV2eXdJN1lHWUZaYU1QSE5ZaVE?oc=5",
+          "published": "2026-12-15T03:36:32+00:00"
+        },
+        {
+          "title": "The Neighbor's place puts its mission in motion - WSAW",
+          "domain": "wsaw.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkdBR05LTU91YUJaRmxCTFdjRTkyTUluaEQ3bjM0UEhDcFBQZWdlVXpGMEs5ZENqYmNqMkhfTkx5bllfaUF2MkhuR0FkSWdicmFXZi1tZkxwSWtBWTVrQks4VEc1dVZmMjNHbFA4aXdKMTVlby1ZNVNGeS1qbXRwdE5nVTM?oc=5",
+          "published": "2026-12-15T03:16:00+00:00"
+        },
+        {
+          "title": "Cannibal killer to be resentenced, could be released from prison after 30 years - WWMT",
+          "domain": "wwmt.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTRzY25FR1BYd1RIWnR0NEFvZG52VUQwVVFHQ2lGTzhOTk0xN2tRYkk4cHZOMk5OeVBQVlJtZ2pTd2FsYUVxdWI5YVlId3RlblFoTnZKMUtqMURrbHp4NmszeUgtNmp0UUl2X2NiOGlvT2J1QllxYy10bFhZcGRjS3Z5aDVmb2dfZWpSYlI3V2l0M00yUVN0ai14dGd6eEFWbDlpVEwyMXNoS291S3ZpbWZFQ3JVMnVYSlNjT0o0SDlmM1YxUU9tVHQ3RmdUaFVPR1Z0UkNNMm9wTkE?oc=5",
+          "published": "2026-12-15T03:05:44+00:00"
+        },
+        {
+          "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric - Ideastream",
+          "domain": "ideastream.org",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalhEZWRrbXFjaTFZZzJoUkNXVkJDUko0OFhkOG5CMFQ0R3NKaVd1VDNVSHhTdGp5dDdkcHk1c2R2d3d3QkVzSW9lLWJPUWd1T2VYSTUxUjZBYUVwNXdWQzdIbXFaYVRWeXdrS1FNakdFZjcwZ3hzYXE1ZTMyMDJxZ2VsZnRLYV94R3c?oc=5",
+          "published": "2026-12-15T03:02:30+00:00"
+        },
+        {
+          "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss",
+          "published": "2026-12-15T02:46:39+00:00"
+        },
+        {
+          "title": "Syria arrests ISIS figure linked to killing of US personnel and Jordanian pilot burned alive in a cage - KVIA",
+          "domain": "kvia.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU1BUTG9Pb0VaMmxCemhsWXE4NWJYSzJrSktDYkdHa3hxS0Y2WE9jU3lxQWc5YV8zLTV2QXZIR2VaazBXQWNyWXRWalhyb2JKUWdDSFZ3R2djbXlhTWp1cXprczZPSnk0VjNvWmtlS0tFX01uU012dzdlQ1BkSTJWTm12RDlWdUljMnJPZDI2eVctTHBmZjd2azRWcnQ4QmhRMi1wa1pvdVRCU1R1TkVFNWxnRUQzU3pEeEdpY3ZTdk51UjNSd0dPRGtXVHNrVTlnS0hlQVh3Sk85aHhSajlXMnJIbXczU2Z0Tjdn?oc=5",
+          "published": "2026-12-15T02:37:30+00:00"
+        },
+        {
+          "title": "LEONARDO VILLAS-BOAS - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pSmtaNlBJMDlxZER4cXAzVXdpZ0ZNX1BPLTB6c1N3MHZ3eWsxOVJoVVNUSldfYmdERVFCM0lZcTdyNFpxYTFiU01DRHZZVDNDYzM5Y1g3RlpNTFBn?oc=5",
+          "published": "2026-12-15T02:28:58+00:00"
+        },
+        {
+          "title": "\"American Hostage\" Moon News and Markets (TV Episode 2026) - Company credits - IMDb",
+          "domain": "imdb.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04b3FaRlpjXzdJeVA5blFJSGJjYUNSRVp2cHNlZ3ItdFVndDZCb0FfNmlLbWRNeUZTZ0FIZ2pUcmRKNHpLWEVSRkxEMERXTUp1MDhoM2FQcThpeWVIcmNsT1U2TTZ2WHd2cnozRURBNXhKTjZrTmF2MA?oc=5",
+          "published": "2026-12-15T01:57:13+00:00"
+        },
+        {
+          "title": "More KREM 2 News at 5 - KREM",
+          "domain": "krem.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUVlWnY4bjRHRVZnanBOZjFKSU1MX2hRVUtiNy1uaEJDVC1EMFlpYmtTb2o0TlVDZFhKZkhaeW1SNXVWYVZHT1BKM3VJVDYxVVJRQk9PQVNGUUVfZ1FZSkpDd1dCY1lFTmhIMDlES0YteU94YlJHdzFQVVlNMWlFanE5SGxLcVJHVEI0aWY2a2NSRXhWTUVZeUhKU2lMYzJDYkNBcU1JcU1zQQ?oc=5",
+          "published": "2026-12-15T01:27:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.771,
+        "y": 0.321,
+        "r": 0.213
+      }
+    },
+    "ukraine-war-and-russia-pressure": {
+      "kind": "major",
+      "title": "रूस यूक्रेन के खिलाफ युद्ध जारी रखते हुए नए उत्सवी संघर्षविराम की घोषणा कर रहा है",
+      "region": "यूक्रेन",
+      "summary": "संकलन में कहा गया है कि G20 पर विश्व नेता फिर से यूक्रेन के खिलाफ युद्ध को लेकर सार्वजनिक रूप से बँट गए। Reuters, Bloomberg, The Washington Post और अन्य मीडिया व्लादिमीर पुतिन की आलोचना और यूक्रेन तथा उसके सहयोगियों द्वारा नए उत्सवी संघर्षविरामों पर चर्चा की रिपोर्ट करते हैं। यूक्रेनी सूत्रों के अनुसार, रूसी सेना ने रात में यूक्रेन पर 131 हमलावर ड्रोन से हमला किया, जिनमें से 113 को मार गिराया गया या निष्क्रिय कर दिया गया। साथ ही, बेलारूस में शुरू होने वाले कैदी विनिमय की भी सूचना है।",
+      "picture": "टूटी हुई तलवार, उस पर बँधी उत्सवी रिबन और एक टूटी ढाल दिखाती है कि संघर्षविराम की चर्चाओं के बीच भी युद्ध जारी है। यह छवि त्योहारों के विषय को एक अब तक न भरे घाव वाले संघर्ष से जोड़ती है।",
+      "mentions": 34,
+      "significance": 96,
+      "velocity": 51,
+      "domain_count": 50,
+      "articles": [
+        {
+          "title": "Disagreements on Ukraine on display as world leaders meet at Trump resort - The Washington Post",
+          "domain": "washingtonpost.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEs2U19jQXlCQmc0RnEyNEE2MGxvaUpieHJkejFhS0VJbFpTbVZlV3J6WW0ySGNzVVhqRC03QTdpaTNETWdmWTE4MnY2elVubjlDT3RCcVJFN2dZUXBNbVRuRDdBMUtiRzZaU1VLanAxY1A2eFA1cW8tclhGaVlWdVBsSXFGNlF1a0ZwVUtrNWV5YXdEVjZTRG1UWGlQNGVqc3RpQkhFSVBQLWZk?oc=5",
+          "published": "2026-12-15T06:53:08+00:00"
+        },
+        {
+          "title": "Philadelphia firefighter shot and killed - Alaska's News Source",
+          "domain": "alaskasnewssource.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGlPVDAwUWQ0cFEwUnVhZGxodXlXdnQzMi0wMVBORFVnRW9TRG9vYXY0UE1EalNncGlPR1IwRmZ1c2g3Smw5NE1uOENad0J3dVA1eHA4M214RXJabGo2bnQ3dXhuZXdWQnpVVEtYYms5QXFGQTJZWGhxdmFxWGVrUFBvLTBxZld5UFJkUW1xckc4dw?oc=5",
+          "published": "2026-12-15T06:01:00+00:00"
+        },
+        {
+          "title": "How Europe turned the tables on Putin’s scene-stealing G20 return",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/592e170a-c2da-4a43-b930-d650252471ad?syn-25a6b1a6=1",
+          "published": "2026-12-15T06:00:08+00:00"
+        },
+        {
+          "title": "ППО вночі знешкодила 113 зі 131 російського безпілотника",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/12/15/8067797/",
+          "published": "2026-12-15T06:00:00+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : un important échange de prisonniers commencera en Biélorussie ce mardi, annonce l’agence officielle biélorusse",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
+          "published": "2026-12-15T05:58:52+00:00"
+        },
+        {
+          "title": "Putin Met With European Rebuke at G20 Over Ukraine",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/putin-met-with-european-rebuke-at-g20-over-ukraine-video",
+          "published": "2026-12-15T05:49:22+00:00"
+        },
+        {
+          "title": "Jaren Jackson Jr.’s return to action spoiled by late Rudy Gobert block - KSL Sports",
+          "domain": "sports.ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDJyOGFjd1BRZEI0ZG5XRlJ6VF9PZ2lacHROQ05wb28zSjUyRG5TbTR0Ui1uM21EUXJoLTFmTFlmSmhrRi1MaklVTXZJdXVDaElmNnNxZ0JQOHgycklEdE5lTGpkUzRkOUV0ZFV0Tmd6OUtLUjQwQWJqVzZoYXBGY0puYXNyY3JTX0J3?oc=5",
+          "published": "2026-12-15T05:39:16+00:00"
+        },
+        {
+          "title": "Зеленский заявил о готовности соблюдать праздничные перемирия",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417559",
+          "published": "2026-12-15T05:35:45+00:00"
+        },
+        {
+          "title": "Deal or dud? Get Gephardt investigates the risks of holiday shopping through social media ads - KSL",
+          "domain": "ksl.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjh1T0QzaDJzTW9ZODNQM09YV1FfTTBycmtKUXpMd1lMY3laX0NxNy1HVUdsZXRNc19RV2pGVFQ1dHlScmFzUTZzSnBfQkR6RUtaZXRONXI5QXZ4T01UR1FEYThhb0RrX2Z4QklxTnJGRjNTZW9jSUdpZTVaRTk1SFJqX2NCcDEwODc4MjJQaWdhR1Vscy1fak1YQTFqMUhINmJndGh2QXRBdFNqQnYxRmV1YndVaUFacUhXVUZ2bDg2QXRwbWV2Tg?oc=5",
+          "published": "2026-12-15T05:30:00+00:00"
+        },
+        {
+          "title": "RAMS SQUAD POSTGAME: Offense FAILS to Score TD in an EMBARRASSING Loss to the 49ers, McVay TO BLAME? - WKYC",
+          "domain": "wkyc.com",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOFk0Ui1JTWx6NjQyTWpkUmhxenhhUlZDMFlBdkQ4NHlsWUNBNUx1RHl1amdwSmhvU0Y0eXEwWC0wTzFRMFVyUHlWeXV4a0UtZDJjYUg3QXUyajQwMnBNV1ROMWRTZTU4bUZ0S2M0Uy1EMlhxYmN2by1VQzFZalU4dWdzZHVNeVBxcFJMc3R1WXM5WVVCRGY4Z1BBUTNCNUZGQmh6dm1iaTBaV29uY2hsV2l2blZCUHdZRVZtNHAzcHBfTzBYX2N3OV84WkNzSVZIU1JuNXlvcjZObm9ocmNlOWliOGM0Z2ZqU0tqUkN4dGs3eGQwLVJJX0pDTzJwMnYxRThlaHhibDc4ZmJpWW51aWFBWDFEZ3FpYkk3Q1ZicTQ0WnBj?oc=5",
+          "published": "2026-12-15T04:44:00+00:00"
+        },
+        {
+          "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+          "domain": "cbsnews.com",
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+          "published": "2026-12-15T04:27:50+00:00"
+        },
+        {
+          "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQVB2UmdQQjRJem1CSTk1VlF3RGlEenA2a0hKTHNDN1NpYVF4ZWVJZjg4LXFEYVpZV2xPSjM4enJxeHRfRDVVZHlBUmFITGxUZ0pMandXei1RRW9ub3RJcnNCVXE5RzR4N2xnbERiQW9XVW5DYlpTTmNvUzFBaUl0V2FvT19JRWNRMVhqM3dYWVB5czEzMk1mcXlzUkFvQ01VdXZKaWpFWHNGY0h4aHlOeDVWQXBPNjB3Ti1XWVA4b3h2QzdvVkhjRUpqYzVCWGY5WkJGNdIB2gFBVV95cUxQdjF4RHdldFdSelJqZVVfYm9WNHI4ZTA1elJUeV9WSHM0cW9vNE93QkJzMFQzNzRzMlBTYmFIYWhzOTUzTDZrZkxqTG43R3lDQVYxQzVhUGRkQWFhYlU0cnJIeWlhWlNhVDZfQkNWaTl3NnlsSnk1ZjNqaG9CZ3dVdHAzazcxZm9BYzJZdjZvY0tkbGVwMmNBenNyQjFlcFVlRXZHUDNHQzZaMmNyQWxmSFh1ZEI2UzJVNlAtNDQ2V25TaHZ4ZmJzdjc4bTRxcDlxcUFkSGdsMFBWdw?oc=5",
+          "published": "2026-12-15T04:21:24+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.25,
+        "r": 0.188
+      }
+    },
+    "hormuz-tanker-mines": {
+      "kind": "major",
+      "title": "हॉर्मुज़ जलडमरूमध्य में टैंकरों और गैस के लिए जोखिम फिर बढ़ रहे हैं",
+      "region": "मध्य पूर्व",
+      "summary": "Bloomberg और TASS के अनुसार, हॉर्मुज़ जलडमरूमध्य में क़तर का एक एलएनजी टैंकर फिर से क्षतिग्रस्त हुआ है। Bloomberg के मुताबिक यह इस महीने जलडमरूमध्य में प्रभावित होने वाला दूसरा क़तरी गैसवाहक है, जिससे मध्य पूर्व में जहाज़ों पर हमलों को लेकर चिंता बढ़ गई है। TASS लिखता है कि चालक दल का कोई सदस्य घायल नहीं हुआ।",
+      "picture": "माइनों, शार्क के पंखों और टूटी हुई दिशा-सूचक के बीच फँसा टैंकर जलडमरूमध्य से खतरनाक पारगमन को दिखाता है। यह तेल और गैस ढुलाई के लिए समुद्री खतरे की छवि है।",
+      "mentions": 31,
+      "significance": 84,
+      "velocity": 84,
+      "domain_count": 45,
+      "articles": [
+        {
+          "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnJ5Tl9ib01qODM2amlSUnFCQWZ0WVNHOEZaLWNfUEdoNGtIdmZhU3hsVzZCZ2V2cHVzbDAzS1Rjdy1UVFFQUkNBLVp3TWRQaGFISWVrY2ozUV9WZjhaNFZRQ2R5OFpnaF9fNFc2ck5NUUttNzhUMC1VQXlKQTRhUmxMdTQ0TlJxVkxwc2Eza01HU2I3bU1wZjNZNGtGSUJoSzMyTw?oc=5",
+          "published": "2026-12-15T06:57:26+00:00"
+        },
+        {
+          "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
+          "published": "2026-12-15T06:10:54+00:00"
+        },
+        {
+          "title": "В Ормузском проливе подвергся атаке катарский СПГ-танкер",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/proisshestviya/28417657",
+          "published": "2026-12-15T06:06:50+00:00"
+        },
+        {
+          "title": "Horrific head-on crash on PCH in Ventura County leaves 1 dead - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zMDhwaHN3dm85ZGtVQ2pyVHAwNG5Ba1JTMV9wRzVKSXllX2p1dHFha01NbENmM2VqX0VyZUtpSTVLRXJHdXl4QnJ0UVk?oc=5",
+          "published": "2026-12-15T05:33:24+00:00"
+        },
+        {
+          "title": "S. Korea becomes 2nd largest exporter of cosmetics in 2025",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215006200320",
+          "published": "2026-12-15T05:21:49+00:00"
+        },
+        {
+          "title": "After traumatic birth, Wells family launches app to help expectant mothers advocate for themselves - WAND",
+          "domain": "wandtv.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFlFWjNfdi04VnExV2JYUFUxa2RSOHNUN0dHTGVkUGVqUFYzM0dtWmJWWHYwbVpQS0Q4QzZ5NTZFTWZqOUM3NWZVdW5yaE80dWhSOTVBcFR0QXZiaDZVWkJ0MV9qT25YbVM4Q05XZXlQak9pTW9TeEFVaHg5elpiNTN0NEc4V0hkYXRMLV9XS0ZHck5YeUlzZkJWSWdBcFlDY2x2YUJwWWVhWXltRTdhbVVUTW03M25DWXcyT3JSM0g3aVnSAdcBQVVfeXFMTmtiYUxZY2NrV3p5NHluY0x3NXNtWWZfa2p4RmVPcnFwVXdNNExnUEpLOG1kUXpKUThJZkVXZk1xUmZ2LWw3RkI4YkNGZkVrODRZcXpCVnRTOVllSzV4SW5ReEhRaUg1YVFpa3BEZl9TLTlOMTVJbjlIRjVlNGlTRnFWUm9VbGVXbVNzc2RodEZ6YUdJbWswc3hYNmxvb0ZlWEMzMlJVc1dOc2EzVHZjZlhWdW1IWXZzM1o0ajV6Mk0wd2RjSHNvaWxjbFNwbzZwNnhZUTZjMW8?oc=5",
+          "published": "2026-12-15T04:30:00+00:00"
+        },
+        {
+          "title": "Trump and European leaders address Russia-Ukraine war at Miami G20 Summit - 13WMAZ",
+          "domain": "13wmaz.com",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRS01Q200WHNqcmxzbWVHSW83MlNTN0lMOUF6UnNNWnBxSFczTjFOMTdadUdBLW42ZF9lRzJtWUpYakJoMlEtRXhQbjNQT3d1blhRQkRXbi1XcjlCOVprZUxvZWdNemFnNnNjRUM5dU9McEgwZW1ybVNWcDg2RzlIeHVxOG5acWVGUnoxQUJzWXBUbENYVHQ4OXRGYV9YN21GOVpfOFVOU2FPeXVUcWlPNzZSYUxfc0JrLTYtYXBIYjlwYXFMWV9zbnlOT1dYOFpqZEQydm1tMlpSdF83cG9ISW9hZmJwVWxFNEIxaQ?oc=5",
+          "published": "2026-12-15T03:45:00+00:00"
+        },
+        {
+          "title": "Trump signs trade deal with Vietnam - KY3",
+          "domain": "ky3.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sakRscWluV1NZWXU3UmoyNHNHSG80OGg3a3ptamF0dTRkeU90aXcxR3FOUTZ5U1ZUZ0ZPbmJCemtCaDNXZTFpVUNUUnc5WWRCaktYdEdoMGNQWkEzRW1WY3RBUDIzVWNfS1dwbW1zdXcxSHctN3RWeWRfM0hPQQ?oc=5",
+          "published": "2026-12-15T01:51:00+00:00"
+        },
+        {
+          "title": "Officials provide latest update after 11 overdoses in Warren County - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcENqclo1TWpXRllmRHRMNjZQV0xMMnVmem1OajZ2MzZqdllwbkhOVTJScjRDbmtzWVQ1UnVLY1gwcHd3eHlicHdnd2hRcW41Tmpxal90VC1hVnA5aVR0VDZhOTJBNUZGNmk4VHNILV9qQ1dkSDRXUzFoekJaUkJFTjd6SGZ2a1l1eHg3b3RJY21XMFlvMGc5VGdNa3RUMDI5bWowRUl3?oc=5",
+          "published": "2026-12-15T01:08:35+00:00"
+        },
+        {
+          "title": "St. Edward vs Bishop McNamara - Girls Varsity Basketball 12/14/2026 | Watch Live & On Demand - NFHS Network",
+          "domain": "nfhsnetwork.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUdVOS1ua2Y3a2lqVlR3S3Npdm5uMUZOTXNHTGlhcUs0RmllWldYLXpjSHJrOEFKbjBoaTNjS3MxMFBfWHdpbHJ6TmVJWWhPeUN0emcwcUdDRG1LZDBzNVRlSXZGYXJzRXBKQ180RXJWSTB4dHJyemtsOU9hQnEtTXhYLVEtUQ?oc=5",
+          "published": "2026-12-15T01:00:00+00:00"
+        },
+        {
+          "title": "Huskies Reportedly Lose Edge Rusher to Coming Portal - Sports Illustrated",
+          "domain": "si.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0lVWm9pSGtXZG1NbGttSmNXNDBDamFDN2puNzZfck9YcDdUNUpUOUhZNU55LWw2NVBaWnFuUG9VemNzVEU0M2VCSTBWRXVwQnVGVEpyZ2JlSHlXVThrNk9CT2s0SDVBbFZ6N1JYc3JjWnFjUTZEdE1FZWFpWTduOVBSQlZzM0NPNDM2M1UxSzVLMmtfVlM1c0FJVjNtck92bGZZSW1laFoyeWRNekVfU1NR?oc=5",
+          "published": "2026-12-15T00:43:44+00:00"
+        },
+        {
+          "title": "Deadly crash on Grand Parkway in Sugar Land - KHOU",
+          "domain": "khou.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjNkempKT3lSSGRZMGNOaV92YW1FMGNCY0h6WWRDS19pd1RIWDdKYy1XNnBzcGVROEVkN3FhSEpEQ2FOVmtqd09qNHRhYTZYaENIU0d2czVzVUNYczlVbWkxbHgyRTI3YWFCWmhBUVI5aGRzRG5wT1dheXBWUFlxOWdZUk1LR1BWbWpDT0U2S1NHQjR2cWRMV000N1RNZUJNdEZabg?oc=5",
+          "published": "2026-12-15T00:07:54+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.713,
+        "y": 0.436,
+        "r": 0.221
+      }
+    },
+    "south-asia-mine-and-polio-crisis": {
+      "kind": "major",
+      "title": "भारत में बचावकर्मी खदान में फँसे लोगों तक पहुँचने के लिए जूझ रहे हैं, जबकि अफ़ग़ानिस्तान में पोलियो टीकाकरण बाधित हो रहा है",
+      "region": "एशिया",
+      "summary": "Reuters के अनुसार भारत में बचावकर्मी कोयला खदान में फँसे 50 श्रमिकों तक पहुँचने की कोशिश कर रहे हैं। Arab News लिखता है कि खदान में विस्फोट के बाद दो लोगों की मौत हो गई और कम से कम 53 श्रमिक ज़मीन के नीचे फँस गए। The Hindu के अनुसार अफ़ग़ानिस्तान में तालिबान ने महिला स्वास्थ्यकर्मियों को पोलियो टीकाकरण अभियान में भाग लेने से रोक दिया है, जिससे टीकाकरण कार्य जटिल हो गया है।",
+      "picture": "फँसी हुई खदान गाड़ी, बंद वैक्सीन की शीशी और टूटा हुआ फावड़ा दो संकटों को जोड़ते हैं: खदान दुर्घटना और स्वास्थ्य अभियान में बाधा। यह छवि दिखाती है कि क्षेत्रीय संकट सुरक्षा और सार्वजनिक स्वास्थ्य, दोनों पर असर डालते हैं।",
+      "mentions": 28,
+      "significance": 76,
+      "velocity": 81,
+      "domain_count": 39,
+      "articles": [
+        {
+          "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+          "published": "2026-12-15T06:37:43+00:00"
+        },
+        {
+          "title": "Taiwan 'in discussions' on Haiti aid after Rubio's call - Focus Taiwan",
+          "domain": "focustaiwan.tw",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNXFMSDNYd3NQRjAzRnh2Z2J6eUM0Sm4yU0ptdjlBWjBuYVZUWFcyLUpVd2s0SDBfcHdCTHFmcGx6T1B1cVZPM01LYVBPTTFWNE9ObHhEcw?oc=5",
+          "published": "2026-12-15T06:32:00+00:00"
+        },
+        {
+          "title": "Letters: Stick to facts, not political attacks - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXNjd0RjM1hSMDdwRjNyRldyXzFCckVnSFZGaXItZ3hhOTJqdEc4MjNuVldIanFCaUF4TTJRWUpFanE4ajhMMUxjT2pCR1VUT1hXWXliWjZDN3k4T0MxOEl6cVM1ZzVDZ1hXZFJUSnAtV3ZDaVdEbTMyRTRTcnpZYkdhN1dsU3Z3bl9NTS1uNFNZdW51SDRWZzlmYXR5bWVWTHpiOXZEdDJVaWk2dkZHZzQzMFBVenlydmVxNVowOTd3YXfSAcgBQVVfeXFMUFVGUzlXcnFkTE03b05KSVpxMXNsbHVsUGNXTXE1cndNNkY0cWxjeVV3Y1QzRUhZakpmRjI1eTBqalVZTXFuY18yaFlUdkZCN3l6SENtOXhZRXljT2oxQjQ1eWFXcmNtNDJIUUthRXJvbDhkWjU5REV6NmJRdldEZzVBcHlxek5IeWdzQkI5RWxCa0NGY2J4NlVtUWZHTDhrQXVqQ1BILVhUc0ViUGcwdFMwZFlubURQSldjUTFjRFhTV1Jlc1hLOU0?oc=5",
+          "published": "2026-12-15T06:15:00+00:00"
+        },
+        {
+          "title": "Man who shot, killed South Ogden neighbor during barricaded standoff sentenced - FOX 13 News Utah",
+          "domain": "fox13now.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdDhBY05GQS15U2JMd25pdHVHamNiRmZjYUJyQWhfLU5WS3M5RVRVc3ZXMEJLM3NfT1VEREx4YlBDR3BOcFVEcUx6Slh5MzV5VmJuSzhycGxjYXZQN2haRzRMLVhoVkRRMlNSTTd1d2owWnhUdzk5bHEyVjF6eEk0bGZDUDg2QkhneFB4VWJON2dDWVFQLVFaMDZ0MVRPMGhzV3NIYm1idF91NUktSHBZejNtenlnMVA5UlpjODRVVDRMdw?oc=5",
+          "published": "2026-12-15T06:10:20+00:00"
+        },
+        {
+          "title": "Veteran firefighter went to wrong house before fatal shooting, investigators say - KY3",
+          "domain": "ky3.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRHhOYVNaUTZ6TTNNM2NuWlNfNU8zVXVLbk1ENDFIalJtOEVVb2M5RUppdVRfRnhGZ1kyU2RDZ0Q5bE9BYlJpNVJmczNab3R4ckRkSjQtUjhfOXdZQ0ZYMGpDT2tuMlAxTnhubUtFMG5ReWItUnVqYTBUdDMzSmNmR1Q5ZEltUFBIdmVLU0U0U1JWT2pobjRzN3VPaC12Nml3T1NGSU1wX1dWTWQ40gHAAUFVX3lxTE9FSzd6X0hhZlZReTVIVk9GNW4wSFJpbXpqa3pSOUdIU280ZkNGOTlrR24yNGgtZGdXc0xqcVNpV2JtRndrVnZidkZFelc5ektHdXRlU21ueURMYlYtYXNBSVduNnBLS1ZSSjZ0ZDgtdmRlNXZHNFIxTnFPYlA3WDN1Z2JEenN2VVJnMk5sR0tPQzhRcWI1U0p3YXpSc21KWHRCR1ZhcmVVOXFIQ0M4czJZOEZpN3VfelN4VS15ZFNuSQ?oc=5",
+          "published": "2026-12-15T06:06:00+00:00"
+        },
+        {
+          "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion - WSLS",
+          "domain": "wsls.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXhhZEFtWGdQb1dTTWh5dGJ0aFVLb3Fuai16SXUyTmNVdEhnMUp3OFhOd0twZU1faU9lODNJeGlRc3ROMGF0aFRkNHJseWM1NmMwdDdvdC1RVHZYRi1zYkVqNVRMMHZvTWlZcS1IOURKQkI0empRUTVKVUhldWtXVTR1THpoTTNhY2U0ejFaWEFJZklKVmNPUXJ2VmlRa1lBQzBlSnBPemdSMUh0MXZEZnhBSVEzZFhqQmJIU0dhNWlXV1U2YXZEM1Z1emluRWtuYm00X0d3?oc=5",
+          "published": "2026-12-15T05:36:54+00:00"
+        },
+        {
+          "title": "Ocmulgee Mounds awaits final passage of national park designation - 13WMAZ",
+          "domain": "13wmaz.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYkJRbnI2NWF0Qy0wX25rZDhpbDVQcko1WjFEeG9JQ1U1Wm5NZ2pVZ3BtbTJvSVJpdG9WaWFhZVpxUHBsZVdzUFNyNXVSWlMwS3hsN2xINjVFaURxOHVXS0M2MWd5SzBibmc4aWNrUFlmTktIbFpzd0x1YVlIblhQdUQ4a2F2SU8tbnNiRUthYU84SmxWNUdjZi1NYjBCejYyeURaWTdfU20yNXFWNmVIeDh4OC1IQjlSLS1QVE9DUUsyNkJZbnh5NWR4TkRaNlkzczhHR2VB?oc=5",
+          "published": "2026-12-15T04:50:00+00:00"
+        },
+        {
+          "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlXeGQ5NlpFSnV0a3BydXFrY1BJU1djVGJOOGU2anZuNF80TkJSS2RJRDNIbWhlWkdrUVh1S21SakFRNWU2WkRJS0NOdTVfLWFodGppdVdSaVB6UkxPQ3F3STdNdXp5bVlQcWktLUxpZFI4X2JhZjQ3dU56N09uOWtqZUwyZ2x0Y1dFa3FfV1RDVjRfQ0RCMlB3eUlybGZyS28wdzNiZVczN2FxeUE0MS1USjJTMzJ3Mnc?oc=5",
+          "published": "2026-12-15T04:45:32+00:00"
+        },
+        {
+          "title": "Kudlow - Monday, December 14 - Fox Business",
+          "domain": "foxbusiness.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ya3AzRkpFM0lyeHYzUzRxRm8yRm4wejhCVUJ6VmtRX3pldUVVczBSb3NWdjA5c1ZQOVBCQ3hwUzdVc3c3WFVvVHlmdURsNU9NZzVrQXp6Y0w1UUE?oc=5",
+          "published": "2026-12-15T04:35:46+00:00"
+        },
+        {
+          "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece",
+          "published": "2026-12-15T04:22:59+00:00"
+        },
+        {
+          "title": "Single-member households take up 37 pct of total in 2025: data",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215004800320",
+          "published": "2026-12-15T03:00:06+00:00"
+        },
+        {
+          "title": "Home Spruce Peak Lights Festival The Spruce Peak Lights Festival - Rutland Herald",
+          "domain": "rutlandherald.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOems5U3Fsc0lsQzB6Ri1VV21YdkN6MmpYM3o5Z2lUend0NnZybkJPRGJQSWRRazJhbVU3SU1hbTdzLW9mTmU5UXJsdnRUQVV2QlE5WUpOOGVERlFTYWFnMFZVRXdOTHBpNVNWNVNYZEVTdXBlMlk5c21vVFJPSmVfWkVZSkNCLV9EMHFWNFZuWm81S0xFcUh1cndOSmUtQ2I5SjVXSUdwejZjdmh1OU0zTG1pYUtFNzRBZWpCeTlKX3V2M0s3MVB4UmxVeTEyMzhSY0dRYmltQQ?oc=5",
+          "published": "2026-12-15T02:48:33+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.688,
+        "y": 0.679,
+        "r": 0.188
+      }
+    },
+    "cyberattacks-unemployment-payments": {
+      "kind": "major",
+      "title": "Meta में वैश्विक व्यवधान और हैकर हमलों की नई लहर डिजिटल सेवाओं पर प्रहार कर रही है",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "यह संकलन डिजिटल अवसंरचना पर व्यवधानों और हमलों से जुड़ी कई परस्पर संबंधित कहानियों को मिलाता है। The Hindu अमेरिकी एजेंसियों पर एआई-संचालित हैकर हमलों की नई लहर के बारे में लिखता है, जबकि AP और ABC Australia Woolworths नेटवर्क पर साइबर हमले की रिपोर्ट करते हैं, जिससे अलमारियाँ खाली हो रही हैं और ऑनलाइन खरीदारी बाधित हो रही है। Reuters बताता है कि ब्रिटेन के नियामक ने Meta को WhatsApp में प्रतिस्पर्धी एआई एजेंटों को काम करने देने का आदेश दिया है, और यूक्रेनी तथा रूसी भाषा वाली फीड में हैकर समूह Akira के खिलाफ बड़े अभियान की खबरें भी हैं।",
+      "picture": "टूटी हुई सर्किट बोर्ड, कटी हुई तारें और गिरते डेटा ब्लॉक डिजिटल प्रणालियों के ठप होने का प्रतीक हैं। यह छवि हैकर हमलों और तकनीकी विफलताओं के सामने सेवाओं की भेद्यता को दर्शाती है।",
+      "mentions": 21,
+      "significance": 89,
+      "velocity": 74,
+      "domain_count": 26,
+      "articles": [
+        {
+          "title": "FT: взрыв на заводе в Сербии вызвал рост цен на боеприпасы в ЕС",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417725",
+          "published": "2026-12-15T06:52:04+00:00"
+        },
+        {
+          "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+          "domain": "thehindu.com",
+          "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece",
+          "published": "2026-12-15T06:40:38+00:00"
+        },
+        {
+          "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
+          "domain": "bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
+          "published": "2026-12-15T06:10:54+00:00"
+        },
+        {
+          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+          "domain": "aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+          "published": "2026-12-15T05:57:44+00:00"
+        },
+        {
+          "title": "Правоохоронці 13 країн знешкодили інфраструктуру російського хакерського угруповання Akira",
+          "domain": "pravda.com.ua",
+          "url": "https://www.pravda.com.ua/news/2026/12/15/8067794/",
+          "published": "2026-12-15T05:55:00+00:00"
+        },
+        {
+          "title": "Fence dispute backfires as £375,000 cottage owners ordered to remove patio and pipe",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/uk/owners-of-a-375000-british-cottage-sue-neighbours-over-a-replacement-fence-they-said-obstructed-their-right-of-way-court-instead-orders-them-to-remove-their-patio-and-heating-pipe/articleshow/136728208.cms",
+          "published": "2026-12-15T05:37:48+00:00"
+        },
+        {
+          "title": "(2nd LD) Gov't-backed AI models experience service disruptions on 1st day of launch",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215001352320",
+          "published": "2026-12-15T05:35:48+00:00"
+        },
+        {
+          "title": "Au Royaume-Uni, face à la menace russe, « l’appel aux armes » d’une défense britannique affaiblie",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html",
+          "published": "2026-12-15T05:35:09+00:00"
+        },
+        {
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
+          "published": "2026-12-15T05:31:00+00:00"
+        },
+        {
+          "title": "Stock, shifts and systems still disrupted a week on from Woolworths hack",
+          "domain": "abc.net.au",
+          "url": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698",
+          "published": "2026-12-15T05:21:54+00:00"
+        },
+        {
+          "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+          "published": "2026-12-15T05:17:43+00:00"
+        },
+        {
+          "title": "Australian supermarket giant says supplies disrupted after cyberattack - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVpPLVRneGdkbmJzeFFsRjMyY2pzekNpNEZscmFvMU9rSXhQTEJaTmlsR2JQeU01dGwxdHllNks4cU5VazhQQWE0UExHUEUyc1hhN0R5MnVUekJ5S1ZXRDlUVVdWUWc4Z01rMS1MUTU5TTFGbFhFcF85OGpmTk5SSENuUjFHZjVmeHFibWhIRHhXVTNxUzU2OQ?oc=5",
+          "published": "2026-12-15T05:16:10+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.271,
+        "y": 0.274,
+        "r": 0.156
+      }
+    },
+    "china-earthquake-gansu": {
+      "kind": "major",
+      "title": "उत्तर-पश्चिमी चीन में नए शक्तिशाली भूकंप ने 60 से अधिक लोगों की जान ली",
+      "region": "एशिया",
+      "summary": "उत्तर-पश्चिमी चीन में शक्तिशाली भूकंप के बाद बेघर हुए लोग कड़ाके की ठंड का सामना कर रहे हैं, AP News और Euronews लिखते हैं। फीड की पिछली रिपोर्टों के अनुसार भूकंप में कम से कम 62 लोगों की मौत हुई और लगभग 150 घायल हुए। पहाड़ी क्षेत्र में राहत कार्य जारी हैं, जो नियमित रूप से भूकंपीय झटकों से प्रभावित होता है।",
+      "picture": "विनाशग्रस्त गाँव के ऊपर टूटा हुआ पहाड़ और पत्थर उठाते बचावकर्मियों के हाथ आपदा के पैमाने को दिखाते हैं। यह छवि विनाश और खोज-बचाव सहायता की आशा, दोनों का अर्थ रखती है।",
+      "mentions": 18,
+      "significance": 92,
+      "velocity": 29,
+      "domain_count": 21,
+      "articles": [
+        {
+          "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+          "published": "2026-12-15T06:37:43+00:00"
+        },
+        {
+          "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+          "published": "2026-12-15T06:06:00+00:00"
+        },
+        {
+          "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+          "domain": "euronews.com",
+          "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+          "published": "2026-12-15T05:00:39+00:00"
+        },
+        {
+          "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - ValleyCentral.com",
+          "domain": "valleycentral.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ4T2NVNVRqWjRBNHBvRWpEOXIyT2MycVVBR3NKbmNZanh5dnYtbEVfTmRRRjRjamdJcXdwYkJkdGxQelN2QjVFUGl1QWFUN0stZU9zdnNWUTFHTmhxT2dwby1DQ1YzNVBlM1lOYXdsTXdhTzZHVEJSY0k2TnNMMVBYZHlfWEhZWUdPVWdFaGdYdGxkQTlaRS1fTjV0Mk9DR2h5Ykc1b2Q4LUxtSktNN1hfd3FfdVhoRjUxd01GMlBBbFJocFNZZ0Q0WnduM0lGTjExUjdQa3d6aVBGa3EzZTBoR2xQa1Vh0gHuAUFVX3lxTFBnQUNkcVhVQmtva0RrT19MSUlaNldTV3R6MW8ycmozaGhyX1dsNGstR1pEd09KeTNkUjhsTTE5Zl9QbVYwTEhJS0diY0xKOGh0ZWlFamFBdFJ2cjNQS1ROUFNQRjdHbGM4dHlyTVVYNFdDVUNqNTRuSThRNHp0LWduQzVqQko1d1NIYkRpVnZjUW91bW93X1dXT1dVN1pBOGRhaXhUcmIxdHBidlZSRlZBb0duRnpWZUMxN0VOWk5VakNFYUVMUmhsYkdYTXBvaXJMenJnbi0wT05GN0hHX25ZbllYLW9rc2NEQW1EeWc?oc=5",
+          "published": "2026-12-15T04:21:24+00:00"
+        },
+        {
+          "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - Bozeman Daily Chronicle",
+          "domain": "bozemandailychronicle.com",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTU5ONUNVWXVVd1pDck1haTFweVlLODl0MVdUTmNLWmVwdjd5c3FsM2VkMzlUWnZsbl9iSFc3NWdoUUNjYVpRY29VRF9iaHN1NEdLMDN6WTNQeXFLV2FGcFRnX2JIU1ZHRHladzVJYlJzTnlzckZjaGtqaWlrLVlHYjltR0ZTdkFmdm9reko5MzZ5RkN2djR6ajJzdDBhRHhIeUMzWkxrOXQxZEtFZUhGZUJlQzY2VDFrQkphNzdPeGFFZzdCSlBTdkwwSEFhN2d0VF9neVRGaHJDNkphcl9GVG5od3gzTy1NczNzWmExbjdVOVlRaXBQN3k3dTNDdUhDeDlGb1lNcGJwWDRSdDc0RmNtUXpKemgzRmc?oc=5",
+          "published": "2026-12-15T04:21:24+00:00"
+        },
+        {
+          "title": "Woman, 2 children die after residential fire in Taoyuan - Focus Taiwan",
+          "domain": "focustaiwan.tw",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Bc2JOWVZfYUZKbnFyWTFMdUhRUVRGSnBxSTRUZW5OUHRhV294OXhwOEhpMTMyYThtdnJKeGRvNmFkQWowSEx0TS16NU5HQU1TVlp0Y3lB?oc=5",
+          "published": "2026-12-15T03:38:00+00:00"
+        },
+        {
+          "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says - KVIA",
+          "domain": "kvia.com",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNby1pYW9WTUhISEJYWXpNTW5tanFHRkZEZ3BSc0FnSU1JUlA2TEY1NHhEdVl2UUl1c0lVd0FqM3dGTy1xZnZPSEFlUnQ2U3VXZkVXV3NRNlhOSUoxSjRhTDhwT0JwQ2VNS1NuNnNpOXRJYWJYaW55TXVLSVItQm9yNW4zc1ZoU3hncGVaTHN3eXEwUEtkcHdQQmJLVHQzMnBxdmdyMnl0SUlFVFdBeExfd2RWSkI1czBETjd3VHJDTkV3QXlTOTFnTkwzNzM4al95bno1WDRCQnppV0V6eWhCSzBzVDBSOWpJdTNKX3BOZzNKR1libHc1dmxMa0haZU56cUE?oc=5",
+          "published": "2026-12-15T01:32:40+00:00"
+        },
+        {
+          "title": "Arizona's first Climate Week set for March 2027 - KVOA",
+          "domain": "kvoa.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmhKOUVjNnliM3VrcklubkowaW9NcUF1Q2xyTHJYNjBQSTllX3RmS1BiQXRXcHVGZVlfUFByRmpheXc4NUlmTy1zX1E2VWhvb3VTTXR6aXpES3BsNUJ5cXYtZk5keUIzQzlJM1BPZVhwZWo4NkhzdGVYUmpPRUdFbWVFb1k3SmlhRkZmcjc5YzdfRFFxXzFqRVpjdVBnN2N6N1UtdmpOLWR1dXFPTDdWUVJzSm9kMEpKMTVoaWpB?oc=5",
+          "published": "2026-12-15T01:20:00+00:00"
+        },
+        {
+          "title": "Powerful earthquake in northwest China kills at least 62 people - 13WMAZ",
+          "domain": "13wmaz.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQllFSXI3SURVZDBJU3Y1Nl9QcU5GX1BrWFViQlRUbzhtTW5rOERxTGcwMHpMU1o4VDBDM0J1WXE3WGxiTkNoS1FWXzY5cE1SZXVvck1sT3hjdUdyalVRSEd1UGNuZ1VJcHhsUjRtY2FjNnA4VzRVY0hPdFZWRWNDcGk0ZTllNGcyMHVnWGw0M0g1MGpPbG5vQUZXMFlvcVpldzd6bEpiVEZJbVFVMHphMjBTVm9jQXdqbmtUX1pLbUJsS3l2aDB6VEZ1LUhRNUdyX1Y1LV9wcnJweG4tM05z?oc=5",
+          "published": "2026-12-14T22:48:00+00:00"
+        },
+        {
+          "title": "Earthquake kills 62, injures almost 150 in China's freezing northwest - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FGaVh3ek1EcTZmOVpJNjYtYW9ORmVNMGEzSVh1YVRXZ1pmc3A4WUk1X1NKX0NvOXFSbUk4WGZZdW5iX0FNd1hibVZUMjNxM1YydGxyMlJneWNMMTdHNm9kNXMwWURUZFlFT0NrcXRQLWhBX3VyMVAwV0MtMjZyWmREZDFNSVdRWUxiRDJFR1o?oc=5",
+          "published": "2026-12-14T21:21:45+00:00"
+        },
+        {
+          "title": "Kalamazoo Topic Nypd Patrols | News, Weather, Sports, Breaking News - WWMT",
+          "domain": "wwmt.com",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JSkNPZ2NIMjU3OEtjakZja3lxV2FzcFphXzk5RUYxQ2ZxeVg3cGtkSFpaWWs0TTY1VjlBMU8tSG5DRFhFV1pPOWZmRnlSZw?oc=5",
+          "published": "2026-12-14T21:08:11+00:00"
+        },
+        {
+          "title": "Who was the best girls athlete on the Northshore for the week of Dec. 6-12? Vote now! - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSkdGVXpKMi0xamwzSEVJVzF1UlVKTXBuM1BzN2pJMHZjNEpDTHEzd0JWNDFXUWs2eTZGOF83aEl3N0pqM2VySGUyS0EtbTJEX2s3eTdDbUdFeWxYMzNvazA2aTR6OVRIM1dRNVNHN3EweW1hTGE3S2ptTjN4a0FEYlkzNjJHcWZrN0dTSkdEWFp0UGtfb0JILV9obnROMk1jT2FlamQ0WURyZTNKUzI4TGNxdWhSNkFHSmFuUlMzUDFnX2xBWFVyRERINThoRi1oOGhKRTVVUEXSAd4BQVVfeXFMT2pqeUU5SmszaFNTVEcxUXR1ZVFYRm9kckZ2Wm1WTEZSc05MSkNkanE2VjZWWV9QRHFlVmsyR2lTOENMTTRVX0tpcDFrWWF4SGNWMVhicHJoWWpWUTlSYnpTbVhnY2dmRzNyVEEwYjRCVTdYMWtBX21ENUl5a0FLX3Z6WFRRYUFBNTlrRlJsUTFSS211cjVSSFJTWEljVkxRSEtIMWduZU5jcnotRFZtVXpycjRlQ0cyenJ2cG00S25sN0JyeGZsTEFOQzNEZW1xYnBndDlrcndLNVNwRHhn?oc=5",
+          "published": "2026-12-14T19:00:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.906,
+        "y": 0.304,
+        "r": 0.222
+      }
+    },
+    "serbia-blast-factory": {
+      "kind": "major",
+      "title": "सर्बिया के विस्फोटक कारखाने में धमाके से यूरोप में गोला-बारूद की कमी और गहरी हो गई",
+      "region": "यूरोप",
+      "summary": "FT, Reuters और अन्य मीडिया रिपोर्ट करते हैं कि सर्बिया के एक विस्फोटक कारखाने में धमाके ने यूरोप में गोला-बारूद और टीएनटी की कमी बढ़ा दी है। FT के अनुसार कुछ खरीदारों को आपूर्ति पहले ही बाधित हो रही है, जबकि नई परियोजनाएँ नौकरशाही अड़चनों से जूझ रही हैं। Reuters के हवाले से मीडिया बताता है कि यूरोप में टीएनटी की कमी सालाना 10,000 टन है। सामग्री में यह भी कहा गया है कि बारिच स्थित कारखाना यूरोप में उन गिने-चुने संयंत्रों में था जो गोले, माइनों और हमलावर ड्रोन के लिए रसायन बना सकता था।",
+      "picture": "विस्फोट से क्षतिग्रस्त गोला-बारूद कारखाना, जहाँ से दरकते गोले बिखर रहे हैं, एक श्रृंखलाबद्ध औद्योगिक विफलता के स्रोत जैसा दिखता है। ज़मीन में दरार इस बात को रेखांकित करती है कि दुर्घटना ने पहले से मौजूद कमी को और बढ़ा दिया।",
+      "mentions": 18,
+      "significance": 82,
+      "velocity": 65,
+      "domain_count": 21,
+      "articles": [
+        {
+          "title": "FT: взрыв на заводе в Сербии вызвал рост цен на боеприпасы в ЕС",
+          "domain": "tass.ru",
+          "url": "https://tass.ru/mezhdunarodnaya-panorama/28417725",
+          "published": "2026-12-15T06:52:04+00:00"
+        },
+        {
+          "title": "Reuters: после взрывов на заводе в Сербии дефицит тротила в Европе оценивается в 10 тысяч тонн в год",
+          "domain": "meduza.io",
+          "url": "https://meduza.io/news/2026/12/15/reuters-posle-vzryvov-na-zavode-v-serbii-defitsit-trotila-v-evrope-otsenivaetsya-v-10-tysyach-tonn-v-god",
+          "published": "2026-12-15T05:55:56+00:00"
+        },
+        {
+          "title": "Serbia blast intensifies Europe’s ammunition shortage",
+          "domain": "ft.com",
+          "url": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
+          "published": "2026-12-15T05:00:28+00:00"
+        },
+        {
+          "title": "El director de la fábrica que explotó en Serbia denunció la falta de espacio para almacenar explosivos",
+          "domain": "elpais.com",
+          "url": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html",
+          "published": "2026-12-15T04:30:01+00:00"
+        },
+        {
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:05:57+00:00"
+        },
+        {
+          "title": "ICE officers testify Bay Area detentions were greenlighted with heart emoji not arrest order - WTAE",
+          "domain": "wtae.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREsxSWhCRU5GMl9pV25ZeUpKQ21BR1AwQVk5MVFRWVl4T2ttQnZ5MXduNXFCVHU1cFJvS0pnSzJTLVhGM1JobG1jZnJ2Q1hYVXl4SXBLWDZ5TktvY3hnZFVzT2JXODZROUZLeXRTaUZyTWRwdU5YVWxETVFLU21mcUJYYXo1aDlsZmxmVFZwZVRGM1FWMy1tNVhxRHRqTmF2bVVzNWZpcHQtRGpS?oc=5",
+          "published": "2026-12-15T02:34:00+00:00"
+        },
+        {
+          "title": "Maine man accused of driving stolen police cruiser over 140 mph while intoxicated - WOAI",
+          "domain": "news4sanantonio.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPenpYaHZ2R3czRTlVU1FuMHVqWDE0ZGNiMUhESUU0NzJKRFBsc0Vqb3hMNnVOTGV6eGVOek9qNjdab016NmJpNzNKQ2ZvQjlwUHFnS2xVcTdLd3NvdDBmb3JkT3hyaUFzcTRKUGVvdEwtWWJMamxFellmT05lTEhtdDYzanhsYXRpWHFyN1FEY3V0NEhYbEE0a1lCdkxtVXctVUtZQVhobjQxcGxBdC1pd2ZRR2tXc3Q2dXJtUzZvRU9tMlRvdlItN0huRE5QdmZ0MWwzME00SjJXRzlJSDVMVjhIZUt4OEVBVnJVVmpR?oc=5",
+          "published": "2026-12-14T23:33:22+00:00"
+        },
+        {
+          "title": "Serbian rescuers search for victims as blast site still dangerous - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHRVbnNHNjFIaERmYTJudUdHRC1EZENUOWgwbndib2xlZUMwMEprVGRiVFJVVk84ZnRza3VnUUg1TFl3TVplQ00tRnJkVnlNMlE5NXU0bjhHdUlpOUNnbXhGV3BXRTB0UVRNdUVhWWNzRHBXMzhBMzRFR05LRnJTdnUxZlVKdzR3SjlnQWQwRHhDTnRTTHg5MTVkUk5LN2J5YVlQUzFwUQ?oc=5",
+          "published": "2026-12-14T21:01:24+00:00"
+        },
+        {
+          "title": "Ongoing small detonations hinder access to Serbia explosives factory blast site - ValleyCentral.com",
+          "domain": "valleycentral.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSTBjYkNwSzhoVFg2Ylo0SVFIdy1XSXR2THZLWXlPTnBJSGVVbHBIdDA1Y3VXd3h0RlFIUHJCUWRYbnNMeG9VNWFYSVozSWdKc012Wm5IQUNhcENKN1NtbWtLSUNnajZJVnhKdWVUMGd1bi1nSU1VYnJjNTdkaTNTWFdWQ1NHUWJUSzcyYjFKcW1xUlhsWTlTSnhpdHdLeTZCUDhSVDJtV2VjNml2Y3RYMWFqTHNrbWpJRkNJT3pJOUZ3TE5UeUkxSnVxSlVFQ3Nqam82YTctVmJ1dDQzRnN2QXpSN0RfOGljWndRRXNNNNIB9AFBVV95cUxOcEtfejh2LWxoU19UeW5nT2JjdFF1UU1kZHlnekJZUEJCelBmVXJjWUpDbDdNb3dVc3pPekI5eDhBZmswa2c1MWI4MGVZd3d4bDBYeWRTN3pPUERlM0VLMFUwSWdtRXNaVlZMUUJaa2FlTnVySlJVQjJyVVR2RFl5dzhJSDJTSWtnZ0JnZTBzbnhZeVFiTVdhQ2xWS011NWppdWVsX1ZuUUpweHlETDBVbFZMQUZvT1J4OE9XcTdxdjNsRG9nYTJlUWhlUGZnazdfNW9GZmVxQjJjVjFHdVV5Mzd4akJ6SVREcnp2YXpHSHJSOFJK?oc=5",
+          "published": "2026-12-14T18:48:39+00:00"
+        },
+        {
+          "title": "Residents venture into homes as small detonations hinder access to Serbia factory blast site - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmdIbkNQT3hkRWtPYUNfWkNBdXJQSVY4azJoM2diT0ZScnBxSDFhNHhBUzdlNE5SeVV0WTFlcE1zeEx4NnFtdHR5Q3JYci1PWnlRZ0VvODloVnhNY1JwZVZkVi1kUnhLU0JfeDdQdFBNaWc1c2tNSEhhUzhzc2VyV0ZHVkQxZVg0UUlpeC1sYVBxZkotX0lOM1hTNnkzQ2h3TmIxNm1R?oc=5",
+          "published": "2026-12-14T18:48:00+00:00"
+        },
+        {
+          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+          "domain": "theguardian.com",
+          "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+          "published": "2026-12-14T18:18:03+00:00"
+        },
+        {
+          "title": "Serbian explosives plant blast threatens already tight European TNT supply - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5PVFJfZTd6OWlQcFZrUWg2Z1VvU1Y4WFotLUJHVThaNVBRY3hveTBDR0NkMUFhQTdJajV5bUw5azlvZlpEVlBMeVpUcldDQTVRdDAzTEV2dG9LektJcEprcFZYcEVQNkNuUTdmaTNNYU9PZ3pHT1VpazdlWm1HYjdCN3JOemY0UjFLekVyQnE4alZxZGdiRTlKTEJ3MVhfRzNCVWV1ckVyb1VqN21BUXZOVGowcll1b1lNMGRYMmZJZGxnTGJPcjFYN3ZvczN4U0ln?oc=5",
+          "published": "2026-12-14T17:11:20+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.571,
+        "r": 0.125
+      }
+    },
+    "israel-government-crisis": {
+      "kind": "major",
+      "title": "नया इज़रायली मंत्रिमंडल 7 अक्टूबर की विफलता की जाँच शुरू कर रहा है",
+      "region": "इज़राइल",
+      "summary": "इज़रायल में नए मंत्रिमंडल ने 7 अक्टूबर 2023 की विफलता की जाँच को मंज़ूरी दी है, BBC, AP, PBS और The New York Times रिपोर्ट करते हैं। इन सामग्रियों के अनुसार, आयोग पहली बार न केवल सुरक्षा बलों की कार्रवाइयों की, बल्कि बेंजामिन नेतन्याहू की हमले से पहले की गतिविधियों सहित सरकारी निर्णयों की भी जाँच करेगा। नए सरकार का लेबल इस तथ्य से जुड़ा है कि लंबी विरोध के बाद यह जाँच संभव हुई।",
+      "picture": "टूटी हुई पुरानी ताज के पास रखी नई लालटेन और कटे हुए कोनों वाले नक्शे सत्ता परिवर्तन और अतीत को समझने के प्रयास का प्रतीक हैं। यह आधिकारिक जाँच के माध्यम से राजनीतिक पुनःप्रारंभ की छवि है।",
+      "mentions": 16,
+      "significance": 80,
+      "velocity": 51,
+      "domain_count": 17,
+      "articles": [
+        {
+          "title": "(LEAD) Seoul shares fall over 2 pct. amid AI, rate woes",
+          "domain": "en.yna.co.kr",
+          "url": "https://en.yna.co.kr/view/AEN20261215006451320",
+          "published": "2026-12-15T06:56:15+00:00"
+        },
+        {
+          "title": "Fence dispute backfires as £375,000 cottage owners ordered to remove patio and pipe",
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/uk/owners-of-a-375000-british-cottage-sue-neighbours-over-a-replacement-fence-they-said-obstructed-their-right-of-way-court-instead-orders-them-to-remove-their-patio-and-heating-pipe/articleshow/136728208.cms",
+          "published": "2026-12-15T05:37:48+00:00"
+        },
+        {
+          "title": "Driest November in a century parches parts of Fiji",
+          "domain": "scmp.com",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3378092/driest-november-century-parches-parts-fiji",
+          "published": "2026-12-15T03:31:57+00:00"
+        },
+        {
+          "title": "Agentes de ICE usan emojis para arrestos; revelan prácticas irregulares en San Francisco",
+          "domain": "eluniversal.com.mx",
+          "url": "https://www.eluniversal.com.mx/mundo/agentes-de-ice-usan-emojis-para-arrestos-revelan-practicas-irregulares-en-san-francisco/",
+          "published": "2026-12-15T02:21:01+00:00"
+        },
+        {
+          "title": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon - Arab News",
+          "domain": "arabnews.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVDh0NDFqOGdaN1NGWXluekZPUkRmeV9IcHA2dzBWLTZoNnlDOGFnYl9kYXNpUTlWU3NxSy10N2UtSmFSV05BRXI5WkVFZmMwT1ZzUFZzY1hpSUQzb1VfbUhLY1VNRlVaX3dSNHdTT3pGck1zQ1FOMW5HN0hpUDdxQjI5Q1JFQnBqR0E5OFBCcnZEbnNNR3Joanl5MlFzeHhNVGx0SEt5YnFEQ21DU2JKek5nYUFzS3lQM0Y5Yg?oc=5",
+          "published": "2026-12-14T23:58:25+00:00"
+        },
+        {
+          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance - PBS",
+          "domain": "pbs.org",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5",
+          "published": "2026-12-14T23:45:28+00:00"
+        },
+        {
+          "title": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFkxNjAzdEV4NW1JZVNBdHNrTGVUcWxzMEpYVkJnSGFCb1ZxdWRNaUpCTHp3YTQwWTBYU3pYd3NZVW1ydnFnZ0xJQ1VubHFYTUEwV1hDSm9SeGQ1Z2Nzay1PZWJjT1JuTzJQTFRnSWJZM2Z6dy1JaDBiZk5ESm9QOUpWelgxMnFBSlJDblo2SHo4Sm5RWGROcFMyZ1RVQ3Z4U2UtLXp5S0VuYndTOW1fVVlKcU5mNFctMWViQ1Y4WV8ybWhk?oc=5",
+          "published": "2026-12-14T23:17:31+00:00"
+        },
+        {
+          "title": "What to know about Israel’s newly launched commission of inquiry into the Oct. 7 attack - AP News",
+          "domain": "apnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3BxblZLYmdNWXRwYWY2b284Tm5jY3lOd2hFaThBb212d0JqVEpxRlRGVlNEb2NfMlFJckFiWHIzQUVVcVJyYzFFdlRCVE9ndU1vaEJkUXVXNk54SDVrTUt3eG1SX1lBQVFra3lGTlo1SFZyTHl1RXRyMXF0LThQZl83aXFlMUo2N1BDbGo0WHBnUGQ0N0dGSjZLaW9VQXNYYmNBM3ltSHVMZw?oc=5",
+          "published": "2026-12-14T23:04:00+00:00"
+        },
+        {
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "domain": "nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "published": "2026-12-14T19:07:40+00:00"
+        },
+        {
+          "title": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
+          "domain": "lemonde.fr",
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
+          "published": "2026-12-14T18:30:03+00:00"
+        },
+        {
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T16:03:02+00:00"
+        },
+        {
+          "title": "CDF Munir stresses need for 'synergy' between army and LEAs in fight against terrorism: ISPR",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2051212/cdf-munir-stresses-need-for-synergy-between-army-and-leas-in-fight-against-terrorism-ispr",
+          "published": "2026-12-14T16:01:02+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.75,
+        "y": 0.857,
+        "r": 0.151
+      }
+    },
+    "gaza-humanitarian-children": {
+      "kind": "major",
+      "title": "गाज़ा में सर्दी थके हुए बच्चों और तंबुओं में रहने वाले परिवारों को और तोड़ रही है",
+      "region": "फ़िलिस्तीन",
+      "summary": "AFP और Dawn लिखते हैं कि गाज़ा में युद्ध महिलाओं से माँ बनने का अवसर छीन रहा है, और संकलन की एक पिछली खबर में 11 दिन के शिशु की ठंड से मौत की सूचना थी, जब सर्दियों के तूफ़ान तंबुओं और आश्रयों को जलमग्न कर रहे थे। सामग्रियों में बताया गया है कि ठंड और तबाही अस्थायी आश्रयों में रहने वाले परिवारों और बच्चों की स्थिति को और बिगाड़ रही है।",
+      "picture": "दरकी हुई पालना, जलमग्न तंबू और खाली कटोरा दिखाते हैं कि सर्दी और युद्ध बच्चों से गर्मी और सुरक्षा छीन लेते हैं। यह छवि गाज़ा में परिवारों की थकान और असुरक्षा को दर्शाती है।",
+      "mentions": 6,
+      "significance": 85,
+      "velocity": 86,
+      "domain_count": 4,
+      "articles": [
+        {
+          "title": "For Gaza women, war takes away chance to become mothers",
+          "domain": "dawn.com",
+          "url": "https://www.dawn.com/news/2051382/for-gaza-women-war-takes-away-chance-to-become-mothers",
+          "published": "2026-12-15T05:54:03+00:00"
+        },
+        {
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "domain": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:05:57+00:00"
+        },
+        {
+          "title": "For Gaza women, war takes away chance to become mothers - AFP.com",
+          "domain": "afp.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcjAzcUR1RFNMblNYN3pmN3FKdTFBUkVTRk94UFloZ0MxVGk5SlJ6WHdlb1UxMTVCdjBxN1QyOFYtQ183bTV3VUlfbUpQR0Z0OEl4dElUNnNXUFJNekdhUzc2RFo1RlF3NFNaRnBLU2lzVDRyQ3pFS1JB?oc=5",
+          "published": "2026-12-15T02:02:49+00:00"
+        },
+        {
+          "title": "11-day-old baby dies from cold in Gaza as winter storms flood tents and shelters - KESQ",
+          "domain": "kesq.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdXVsRU1NWHhqSHR1b0NNWGoxOURsNWFQQnJWN0FsczdBM0VTUG5LWnRpM0VqZklwVHNuWlZfRDYxVnpaMmJyZTZoWjA4alFiaVF6aVlNVUZ5bGpOVzVDZkVqZV82RXpyemFVOExFOXRZbUU4X2ZHNWJGX1lzWFU3MnhfNHBoaU5wRmR6RXNuc0VPTkxsOExMZDk4clVLM1I2ckZ0Z0xMWnBrakd6cDJGZ0pibE9uYmNjckhKVjZMNlBPazYtQjZxSnJfdHpLV2hvaVlYb0t3?oc=5",
+          "published": "2026-12-14T08:40:25+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.562,
+        "y": 0.589,
+        "r": 0.191
+      }
+    },
+    "supersonic-airplanes-ban-lift": {
+      "kind": "progress",
+      "title": "अमेरिका में सुपरसोनिक यात्री विमानों पर दशकों पुराना प्रतिबंध हटा",
+      "region": "प्रौद्योगिकी",
+      "summary": "Reuters के अनुसार, अमेरिका की कांग्रेस ने एक कानून को मंजूरी दी है, जिससे सुपरसोनिक यात्री विमानों पर दशकों पुराना प्रतिबंध हट गया है। इससे लंबे समय से लागू पाबंदी के बाद ऐसे विमानों की नागरिक उड्डयन में वापसी का रास्ता खुल गया है।",
+      "picture": "‘ban’ लिखी पट्टी को चीरता एक सुपरसोनिक यात्री विमान पुराने प्रतिबंध के हटने का संकेत देता है। यह चित्र विमानन नियमन में एक बड़ी प्रगति को दर्शाता है।",
+      "mentions": 100,
+      "significance": 78,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Congress approves legislation to lift US ban on supersonic airplanes - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2tneGs0QkVHRkNFekp0MkhmNm1oWi1iakpjRHpFYndwRERJTV9BSzlMQzR2TGFhTnZ1Y3g3djAxUWd5Uno3eXYtVV84b1JUS3FSeWZDblk3MmRyRG9qNzRqLWRWU09qRjBvX1U0SFVzWXlERVVnMDRVd1Q1VmVCSnBPc1J5WjVadWluX3Q4VHVNdWtrYmlfRXNudlpDeUViaEFwTkh0OHdITlEwQXVzTWQ2a2wtLTNUNkZmek5maURRZXc?oc=5",
+          "published": "2026-12-14T23:07:34+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.312,
+        "y": 0.071,
+        "r": 0.3
+      }
+    },
+    "topological-vortices-piezoelectric-crystals": {
+      "kind": "progress",
+      "title": "भौतिकविदों ने पहली बार ठोस पीजोइलेक्ट्रिक क्रिस्टलों में टोपोलॉजिकल भंवर बनाए",
+      "region": "विज्ञान",
+      "summary": "Phys.org के अनुसार, हांगकांग पॉलिटेक्निक विश्वविद्यालय की टीम ने पहली बार ठोस पीजोइलेक्ट्रिक क्रिस्टलों के भीतर टोपोलॉजिकल भंवरों की पहचान की और उन्हें निर्मित भी किया। यह अध्ययन क्रिस्टलों में नई सूक्ष्म संरचनाओं और सामग्री विज्ञान में उनके संभावित उपयोगों का वर्णन करता है।",
+      "picture": "क्रिस्टल जाल के भीतर सर्पिल भंवर अदृश्य संरचना को दिखाते हैं, जिसे वैज्ञानिकों ने खोजा। यह चित्र सूक्ष्म जगत में हुई वैज्ञानिक खोज को रेखांकित करता है।",
+      "mentions": 100,
+      "significance": 76,
+      "velocity": 56,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
+          "domain": "phys.org",
+          "url": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
+          "published": "2026-12-14T20:20:02+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.812,
+        "y": 0.071,
+        "r": 0.202
+      }
+    },
+    "holiday-cheer-santa-photo-op": {
+      "kind": "micro",
+      "title": "वरिष्ठ नागरिकों ने सांता क्लॉस के साथ भावुक छुट्टी की फोटोशूट की",
+      "region": "अमेरिका",
+      "summary": "ABC7 Los Angeles एक गर्मजोशी भरी छुट्टी की फोटोशूट के बारे में बताता है, जिसमें वरिष्ठ नागरिकों ने सांता क्लॉस के साथ पोज़ दिए। सामग्री इसे इस बात की याद दिलाती है कि त्योहारों का उत्साह उम्र पर निर्भर नहीं करता।",
+      "picture": "सांता क्लॉस के साथ तस्वीर खिंचवाते वरिष्ठ नागरिक साझा उत्सव और सद्भावना का चित्र रचते हैं। यह छवि क्रिसमस की सरल और आत्मीय खुशी का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "This heartwarming Santa photo-op proves that you're never too old to embrace holiday cheer! - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjVNcnlSa2k1WlFwQjZSVktvMXF6Ni01RTA4MXdhWkpXeDBIeWFyNFB5SDlGdC1yLXE3aTlMRUN3ZUQzY245ZHhhVy1yX3BFUDFKOWkySFhyV1ltVTJUYjhwc3lqakFiVGI5TThUY0ZFNEJYeHVuYXdyTkNEMExweVV3?oc=5",
+          "published": "2026-12-14T16:41:13+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      }
+    },
+    "giant-snowman-harbin": {
+      "kind": "micro",
+      "title": "हार्बिन के त्योहार वाले पार्क में विशाल हिममानव लगाया गया",
+      "region": "एशिया",
+      "summary": "China Daily के अनुसार, हार्बिन के Qunli Music Park में आगंतुकों का स्वागत 19.5 मीटर ऊँचे रिकॉर्ड-धारी हिममानव से होता है। यह खबर एक उत्सवपूर्ण शहरी स्थापना पर केंद्रित है, जो सर्दियों का आकर्षण बन गई है।",
+      "picture": "छोटे आगंतुकों के बगल में खड़ा विशाल हिममानव स्थापना के पैमाने को उजागर करता है। यह चित्र त्योहारों के माहौल और पार्क की पर्यटन-आकर्षकता को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Record 19.5-meter snowman welcomes visitors at Harbin's Qunli Music Park - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZTVfektweVRrdUFjOFJXYVVGZkFad3JIT1k5RkFnRkxSajZhSG1UQjlrM2RfRnZuV2ZJWUJ1d1FyWVVlZEdhOFFMZXp5UkhWTk1mQnZGM09pcnZUQnEzTjJDa1IwSXk4OGRLNE9MbTU2Uk9ZcFNqR2JxUEowQQ?oc=5",
+          "published": "2026-12-14T09:05:57+00:00"
+        },
+        {
+          "title": "Record 19.5-meter snowman welcomes visitors at Harbin's Qunli Music Park - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmdBbWxrY2x1VXgxSDZIRkwzLTZRRFBoaVZ0N3E5RVRoeUh6SDBvYXhsRFR1SWotbUtoMk5qRURkdmpyTE5seGpNQjFRUndESGVZRUJILUhWakc3S0hrUWg5V1pKekhNR0Nia1gwb0NjUFFONm5EU1I5Mzd6eWpTdkx3?oc=5",
+          "published": "2026-12-14T09:05:57+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      }
+    },
+    "first-rime-on-mountain": {
+      "kind": "micro",
+      "title": "पहाड़ी पर मौसम की पहली बर्फ़ीली परत दिखी",
+      "region": "एशिया",
+      "summary": "China Daily लिखता है कि हुनान प्रांत की हेंगशान पहाड़ी पर मौसम की पहली बर्फ़ीली परत दिखाई दी है। सामग्री एक सर्दी के दृश्य का वर्णन करती है, जिसने शिखर को चाँदी-सा ढक दिया और आगंतुकों को आकर्षित किया।",
+      "picture": "बर्फ़ से ढका पहाड़ी शिखर नए सर्द मौसम का पहला संकेत लगता है। यह चित्र मौसम के बदलने और ऋतु की ठंडी सुंदरता को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "First rime of the season coats Hunan's Hengshan Mountain in silver - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNEFfbWE1Z3luLUdBbUkwbTFSd1lLQ1lWRTgxNkkxMV9fTWlyc1ViWGpQdmZ2SXM5VlEtVTVmVmxqZUV4TTVVWVRsUXJjakl4U19YY3NYU2ExQVlrRGhabGdIR0w0MXZqU21kRUUycUcyeVBidk1LSks1RDdjbFk4Z1l3?oc=5",
+          "published": "2026-12-14T10:17:37+00:00"
+        },
+        {
+          "title": "First rime of the season coats Hunan's Hengshan Mountain in silver - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySFRFVVB4VjgyX0RmWFU3NEFpdi1vcUJ1aThIV2ZTUUY3eWt4cUZrRHNlMXdBcmdMTXlkYXBvSFVkWmVxak1JcHU1VTR2QmNVQ05ZSjdJQ25PTTZqdlpDNHA5MTdKVEFCV1NDRkVQWnJNNmQwMEtmdEY1TEctUQ?oc=5",
+          "published": "2026-12-14T10:17:37+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "christmas-meal-delivery-volunteers": {
+      "kind": "micro",
+      "title": "स्वयंसेवक बड़ी क्रिसमस गर्म भोजन वितरण तैयारी में जुटे",
+      "region": "अमेरिका",
+      "summary": "KOIN के अनुसार, Sunshine Division संगठन अपनी नई मुख्यालय इमारत से 104वीं छुट्टी-विशेष गर्म भोजन वितरण की तैयारी कर रहा है। यह एक स्वयंसेवी अभियान है, जिसे पहले की तुलना में अधिक बड़े और सुव्यवस्थित रूप में बताया जा रहा है।",
+      "picture": "भोजन के डिब्बे पैक करते स्वयंसेवक उन लोगों की मदद का प्रतीक हैं जिन्हें गर्म भोजन की ज़रूरत है। यह चित्र समुदाय के सहयोग और त्योहारों के मौसम में समर्थन को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "‘Bigger and better’: Sunshine Division prepares 104th holiday meal delivery in new headquarters - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPanhYU0pIeV9iMnlZdkVhZjdYREJhUU5aaHAzelhnb3dyZkNXSGNZOVAxeHk0VnhwY3N0QnJRR2JncmFOcFpxbzR6di1XRVVUMWF2OVp6YWpJM080OFJ2YUJzcERvX1N6dENBLTBHTGxlMXIwdEFhQ0Z0TGQ4c1hQSlM5al8wM2FMU3dWdGN4Zk43a2VRUU01YnZHcmhMc2xfaDllRXJwN2hTZ0ZoWEk0cC04TzdUcWZTNktLYnhYU0lTRHNYVFHSAcsBQVVfeXFMT1M4WGNmam5jejFaODhKLWUwQ3pWYi1aUE8tNVFDZE5MTXBCbWM3dVN1VGRhcmJ6S3dpUkRvSkxxazZaS2VvYW9zNXltNnRRMWlIa0hBLXpaamRGby1yRm1CaTZFZVhWOFhxWUlHOGI1R2p4aUJwNnoxN19NeEZYZHl6Qjg1LURpNlhZdEZLck00NXkzUE9NaDhvU2FxUDJWa3pJMWlnUWw3QWxwRldCcUZxbENvNlBscDRFU0VYN1JvbG1OVzlYamRBQkk?oc=5",
+          "published": "2026-12-15T04:20:24+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      }
+    },
+    "holiday-clothing-drive-for-kids": {
+      "kind": "micro",
+      "title": "पालक परिवारों के बच्चों के लिए गर्म कपड़ों का संग्रह",
+      "region": "अमेरिका",
+      "summary": "KOIN ओरेगन में पालक परिवारों के बच्चों के लिए सर्दियों के कपड़ों के संग्रह की खबर देता है। इसमें Closet Factory और Project Lemonade के संयुक्त अभियान का भी उल्लेख है, जो बच्चों को सर्दियों के लिए गर्म कपड़े उपलब्ध कराने में मदद करता है।",
+      "picture": "सर्दियों के कोटों से भरा दान-डिब्बा उन बच्चों के लिए कपड़ों के संग्रह का संकेत देता है जिन्हें गर्म कपड़ों की कमी है। यह चित्र लक्षित परोपकारी सहायता का भाव प्रस्तुत करता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Help Keep Oregon Foster Youth Warm with Season of Giving Donation Drive - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnVGYjdKQUtDQ0Z4bGI0MDR0VzdHZll5SkthZmhPWXY3ZW9pcGNRY29uWHNIa3dXeE9wYk90VFBGVzM0RFZJcU9ITjJsT2FCNjJ3V3gwM3BuVjAyaGtiVDBraFpZalozeEJPMVhCeGJjcF9lZWszQ01CR3JCVEZvZXhDNHBZTUFGMnVkSTktM1NaM25KQU1rakFfRXE2b2hSNGVhVlRCVWc1UzhCQjFPZ3hQcU41TGpjWkIxMmdqNkZ1Y3lo0gHKAUFVX3lxTE1mSm5IU0xrUnVjZjVhcXhVczgzclZYSTBqNEFGLXVZa0s0aVZOcFBVQ0JxazFmS0FWYTdqaWw2dkVxaG5OQTZMVlhHaFQ0MTBWWnlNZDZaMDlNcTFVd2RDT1IzMjdXNmdMOUtGMUJsd0hwc19yV2xiTFk5X1dXWm9lRnFaQndZZElSZzU4T3VnLU5mVnZJNzhHZzI5bzlOZUF4NTYxN1A4b0psdUI1N1UwMlJfbFdrYm5NcElwWmxtdUctUHZ0WDBnY3c?oc=5",
+          "published": "2026-12-14T22:45:43+00:00"
+        },
+        {
+          "title": "Closet Factory, Project Lemonade team up for winter clothing drive for foster children - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGx5ZXBIWHJOMnZHeHd5ekpjV0pRMG55a2s5b0l6QUFjVl9CNWpwNlZvZVdTMEZEeWNvQ0YzRk1keDktSWtJalFHYkN4X3c4V2UtcW5JbURUeFFTUW5uMFFsbGhFamkwdXVINlQ0enNMcjVnZkhJY0hSSlZINWVvX0UwWGxKTzlwVGcxZjFvTFRESVZ0aDllNFRuUlpUWHNYbEFyM2Q5R1huVllRMUV1X2xuTzVlMlZXc2k3VEVn0gHDAUFVX3lxTFBsTktIV2VENVJhWnRGdE9BMUJtMFl1T2hyQjJrNG5sd2hfUGJHcnJ5MjFseHlDOV9SZlN6Q3FqVEhVWnZfUldjMUt4Tm9SdXFzbV9DMzNCZzM5eVNVb2ZaSWxVVVVUYm1iU050OWhVMkp0U09sRjgtaHFneHd4V2I2cmNDTlR0VVUzQ1UtUDZqUHhleHF0bjJiVTd2YkVWalppUF9VUVBoZkJFU2p1cERWRklYa2hoWm82Yk5INy1EUE5XMA?oc=5",
+          "published": "2026-12-14T22:07:06+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.188
+      }
+    },
+    "special-olympics-penguin-plunge": {
+      "kind": "micro",
+      "title": "सर्दी के चैरिटी तैराकी आयोजन के प्रतिभागी बर्फ़ और पानी में उतरे",
+      "region": "अमेरिका",
+      "summary": "WPRI 51वें वार्षिक Penguin Plunge Special Olympics Rhode Island की खबर देता है। पारंपरिक सर्दी के चैरिटी तैराकी आयोजन के प्रतिभागी धन जुटाने के लिए बर्फ़ और पानी में उतरते हैं।",
+      "picture": "सर्दियों की पोशाकों और पेंगुइन जैसी टोपियों में तैराक चैरिटी ठंडे पानी में उतरने की भावना को दर्शाते हैं। यह चित्र किसी अच्छे काम के लिए की गई हँसमुख पहल का प्रतीक है।",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Special Olympics Rhode Island’s 51st Annual Penguin Plunge - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcVItNXdZNFRIN0JoTkl6R2ltYXpHSDdSd2pvWnhkSTFXVVc5STlCZ1VnSkVubElMT3FBbzBMazdxVUMza01LZEJtOGNuVnNVV3ViSjNwQ0RhQmhYQUpIMVlkR1RnNEJENFRDTXA2MkJZbGVfUG4zeEk0TnBxUGhqcXRVcGdyVmNWZi1zbkZaWWVocFlJ0gGaAUFVX3lxTFBMQkRydWhwQmVVN3FuVjVXRlhQbjlJWDF4RlZWNjlHXzJyejNyeS1pLUVSanU2TmJBMGxOcnk5bHZINU41VEZUcDI5alZYZmZ1Q1ozem1ReFBZaXZ3QnQ1TnRkbktLLXVGVEhSUXBHdnY5Vkk4OVNiUmQxd1VTNFpRU18xcmtHbWNCUjNaeml2NXBCbHg2eGtGU1E?oc=5",
+          "published": "2026-12-14T12:25:44+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "ugly-christmas-sweaters": {
+      "kind": "micro",
+      "title": "मौसम के सबसे अटपटे क्रिसमस स्वेटरों का चयन पेश किया गया",
+      "region": "अमेरिका",
+      "summary": "WPRI मौसम के सबसे अटपटे क्रिसमस स्वेटरों का चयन प्रस्तुत करता है। यह सामग्री चमकीले और मज़ेदार परिधानों के उदाहरणों के साथ एक हल्की-फुल्की त्योहार प्रदर्शनी की तरह तैयार की गई है।",
+      "picture": "टंगे हुए क्रिसमस स्वेटर एक मज़ाकिया सर्दी-उत्सव के लिए परिधानों के संग्रह जैसे दिखते हैं। यह चित्र मौसमी फ़ैशन के खेलपूर्ण पक्ष को रेखांकित करता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Here are the best ugly Christmas sweaters this season - WPRI.com",
+          "domain": "wpri.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2xaaWVwZzJ2YjhjaEdSMVJGbUtTMHdhRzlSTHFBcXdZN3ZfN2RBdVRPdUgzT01Gc2pLcjFaVENXcUNhRVFhUV93X2ZmM0JBZ3c1eHRWTHdRR1R5Z2dMY04wc1BHNy1TUUFoMF93ZTFXSENhdTU5dTE3REZ3a2Y2bDBfdW5rSXFGR1NJRFpacGNFdW0tSnEw0gGcAUFVX3lxTFBNYTFxbV9zcW9Jd2t6Qk5nUFFjQjNYZFZSa01sRzAxRlViRFVsS3BuRy14bTl6WEdVdlE2N2xtSDE0RjJweWxnRUlHSy04VEI0TEJROUpQMlNSeWVoVHJSVnBpSEV5TWg3WFY3Slp4T2hqWmUzdnEwa0JMSmNGTUdOUWdTZmRUQUhzOFR3dWowSDNjUDRuZ1g3MFZjdA?oc=5",
+          "published": "2026-12-14T15:36:48+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "carnival-ready-outfits": {
+      "kind": "micro",
+      "title": "बिना ज़्यादा खर्च किए कार्निवल के लिए रंगीन लुक तैयार करने के सुझाव",
+      "region": "लैटिन अमेरिका",
+      "summary": "WWLTV यह सुझाव देता है कि बिना बड़े खर्च के कार्निवल के लिए एक रंगीन लुक कैसे तैयार किया जाए। यह सामग्री बजट में उत्सवपूर्ण पोशाक बनाने के तरीकों पर केंद्रित है।",
+      "picture": "रंगीन मुखौटा और मोती कार्निवल शैली और उत्सवपूर्ण रचनात्मकता का प्रतीक हैं। यह चित्र बताता है कि प्रभावशाली लुक कम खर्च में भी तैयार किया जा सकता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Budget-friendly ways to get carnival-ready - WWLTV.com",
+          "domain": "wwltv.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFpma1N2bmRxbG5vdUFMME9kVnVaR0lCWmw4amtITnF2X2JhZTlna3BsemJ2ZWZmRWtvcWpFRDZRZzJvcjJGTklDZzVibi1scTFKYXBadzNIbUs5NWgxTVlHdllTMHo2dTh5b1E4SHNjVXR4QkZ2UVZSNFo4UkY2MkxmT0YtTHNydjhOTkVRRHVoYzhOb25qT05pa2hBQkZhVFR1azZrQWIwQXd6c0tjQ2hrUTNIT3dtXzJma1VPQ0ZOTVJ4ejdkcVlxWF9pTWtjVDMxZUhFZjRSU2c?oc=5",
+          "published": "2026-12-14T14:58:09+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.75,
+        "r": 0.125
+      }
+    },
+    "beaver-tree-worry": {
+      "kind": "micro",
+      "title": "निवासियों को चिंता है कि ऊदबिलाव पेड़ गिराकर बेडरूम पर न गिरा दे",
+      "region": "अमेरिका",
+      "summary": "KOIN पोर्टलैंड के एक अपार्टमेंट निवासी के बारे में लिखता है, जिसे डर है कि एक ऊदबिलाव पेड़ को सीधे बेडरूम पर गिरा सकता है। सामग्री के अनुसार, इससे किराएदार में गहरी झुंझलाहट और चिंता पैदा हुई है।",
+      "picture": "खिड़की के पास पेड़ कुतरता ऊदबिलाव घर के पास की एक ऐसी चुनौती दिखाता है जो एक साथ हास्यास्पद और खतरनाक लगती है। यह चित्र घर के पास प्रकृति से उपजी चिंता को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "‘Very frustrating’: Apartment tenant worries beaver activity may cause tree to crash into Portland bedroom - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ05uZFRlcXBNVkx1am91MmFJaFFFTktwTGljUkQyZmRFMXB3enNUWlc3YXc4MEVxR3U0bjZaN1ItSTkyLVJyR2Jrc25RdGJabENWdHNWbjhqdzZLMWFHX1gyWXpxRG5jU3RJRFZUbkRRLXpGOEdhdDlaQWg4d3QtMlRrbi1PWWUwbUdmWTZERDZXeDcwcDdGdGl2LVRzNlhYblFRTEdPTUNNcnZzYzRyeG95SldpU3NpRTVxdThWOFRzNUNzbDFV0gHMAUFVX3lxTE80bFFtMjFEcE9ROXIweVd5M3pxMFhjY0RIb0o3Rm9hU2Q1NzZTSTAwLTg3cDRRNUxMS1ZLTkxkNFFNdTRLTjZ3bi14NHc4bWt2UXhlRU93eDVyd1hMNHExSmNRemstdGc5NU1WS1FTRFJ1WU1GOGhsRG9FS1BZX1ppU01TWXk0WUkzbVBuQ2drZ0o1Q3dWOXhodUpIMkxaQUZEVHpKWjMxblUwWHZjOWJWWjJrc3Z5Y05NSkt6ZE5DR3ZnUEI5Q3VYQkJ4aA?oc=5",
+          "published": "2026-12-15T01:36:36+00:00"
+        },
+        {
+          "title": "'Very frustrating': Apartment tenant worries beaver activity may cause tree to crash into bedroom - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVBSLWVabHBEOV9tSHBPSU1mcVFFTmRRMWNtT0NfXzlQdW9lVUo3Z1U3aWlkS2sxRnhObEhwNHFxOTh1Wl9BdmdKa0JPV0wxNFNZaXhfTXk0Yy1FVnNIdmRLdEgxbHhvQXBWTTV6V3FSRWpxSEJRRmlGUXFqb2ktTjVFOFJoRWVhaXpFYzc1VnZEbVpFQlgwME5TV3lYcGtJeHNnN0xfSmo2aEdSR1JLWDRhMFF3WDdTel8tOXJpSWFBSWdObEk3YmQyaw?oc=5",
+          "published": "2026-12-15T01:26:27+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.679,
+        "r": 0.125
+      }
+    },
+    "elusive-tiger-captured": {
+      "kind": "micro",
+      "title": "रेस्क्यू दल ने लंबे प्रयासों के बाद दुर्लभ बाघ को आखिरकार पकड़ लिया",
+      "region": "एशिया",
+      "summary": "WLOX के अनुसार, बचावकर्मियों ने दक्षिण भारत में आठ दिन तक चले खोज अभियान के बाद एक दुर्लभ और पकड़ में न आने वाले बाघ को पकड़ लिया। यह खबर रेखांकित करती है कि अभियान लंबा और कठिन था।",
+      "picture": "परिवहन पिंजरे में बंद बाघ खोज अभियान के समाप्त होने और पशु के सुरक्षित पकड़ लिए जाने का संकेत है। यह चित्र वन्यता और बचावकर्मियों के नियंत्रण, दोनों को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1cxSWw3NVZCa3ZSUEUyMVQtcVZHS2J2Xzd4eTZUVkl5WUl5dElfT3d6S2ozZ0FkdHJPZnI2MnFYMWtDU2Q1UnZ0N1V6OVRua0xnVWRqVzZGVUxUTlJkQ3V1cGlWek44cENQM0lXN1cxLUtlcGxkTU11OWFRRWdtV21JNkl3Yy0ybnk1M1JhUlBJeEFMNFZDdndnM09EOTVZMmFadl9iT3pDTDJubl9pSm9RUlR1RmhJdFE?oc=5",
+          "published": "2026-12-14T14:10:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      }
+    },
+    "roadshow-favorite-gift-market": {
+      "kind": "micro",
+      "title": "त्योहारों के बाजार में अनोखे हस्तनिर्मित उपहारों की तलाश",
+      "region": "अमेरिका",
+      "summary": "KOIN एक त्योहारों के बाजार की खबर देता है, जहाँ अनोखे हस्तनिर्मित उपहार मिल सकते हैं। इसमें गिफ्ट गाइड और Artifact PDX मेला आखिरी खरीदारी के स्थानों के रूप में बताए गए हैं।",
+      "picture": "हस्तनिर्मित वस्तुओं से सजी मेज अनोखे उपहारों की खोज का प्रतीक है। यह चित्र त्योहारों के बाजार और कारीगरी-आधारित चयन के माहौल को दर्शाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Ready for a Last-Minute Gift Guide That Makes You Look Like You Have Everything Planned? - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXU4WTd3TmtyNTBsNzhyLU83aEhucU9XQ3U5eEE4Rkl3dkp4anp3N3ZzcWY4U0xLUDNZMmxLT040RWI0T3ZXMF9VNmFXYURGRkM2SUN2TXBEWDVqNmhHX0kwdDJMUkRnMFh6NFNQaXllbl8zWEctNXJkQ2ZqblhzNS1RQkxEazZCM0pHTFR2M01LX3U5TlhCUW55MHM5bUJRZHRUR2FkWGdibG5LUTMyMXRVSG43WWhZRG1malFMNF9Ka0piRUxSUHVUWVJBOFp4TUhRTV9MODZQd9IB3wFBVV95cUxNT3hleGJHU0doVGN1MDhIbnBsLW1yLUdCczBQaUpFV2JsejZxaDdwM1EtYkVpczd4Yi1nLUNtZTdSTFZVRlhlekJVWFFIdFBIUzlYclBNT3FKTHEtOG1sX0Rkb2cwZ2l3aDFIZHhBWHk0TU5XcEhSaVF1M216MXZuVHplNDVwVEllc0ZLajlmTnh1eFZXVUo5cjFDVmJUNFp0a3ltQ1NDbHdTamFPYzF2OG1UdUFBVWVsUGN1Nm53VHczcnEwWW02SzM3Vk9tT0ZwTkI5WXZXcWF5WDhJaG1B?oc=5",
+          "published": "2026-12-14T22:32:04+00:00"
+        },
+        {
+          "title": "Find One-of-a-Kind Gifts at Artifact PDX’s Holiday Market - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3lrenVzdkp6eXVUdVJoZGdNZ1hzRnZGa1ZKalVoVkxHVlVnQkpTWWR5Vl9HLTJLdVlNcjk5eVczTHpiOUlLbS11WU9yc2l2QkhacVI0ZG9neGJiX3N2dlRDalhlNFR6Y3p2M2p2X1UzQjk1UGFpYVZpajhURXZlVldjRm5FcFBibkhRSEhYQkk1UGtCRy0zMw?oc=5",
+          "published": "2026-12-14T19:10:09+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.125,
+        "y": 0.75,
+        "r": 0.125
+      }
+    },
+    "christmas-carol-choir": {
+      "kind": "micro",
+      "title": "गायन मंडली ने मंच पर पारंपरिक क्रिसमस गीत को नई ऊर्जा दी",
+      "region": "अमेरिका",
+      "summary": "KOIN के अनुसार, In Medio गायन मंडली ने मंच पर एक पुरानी क्रिसमस गीत को नई ऊर्जा दी। यह सामग्री संगीत प्रस्तुति और त्योहारों के मंचन पर केंद्रित है।",
+      "picture": "नोटबुक लिए मंच पर खड़ी गायन मंडली सामूहिक क्रिसमस गायन का दृश्य रचती है। यह शास्त्रीय त्योहार संगीत की जीवंत प्रस्तुति का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "A Christmas Carol comes to life with In Medio choir - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDh6VnlJMHpsdmhaRU9sTnB1azM3b2pWeUxRS3R1VTdsaC1ycUN3ZS0zSTJJV3gwN3gxbGl6LWJ6cFZrYkduVHNVanJkRi04ZTN6bTMxVVVIbUFKYU9faGlraHg3NkRJaVB1dFFSaUgtOHc3a0o5NUFPOVlTcDFoTWhYWmpvU3poazMyWTN30gGTAUFVX3lxTFA4Wmw0OGxZYnZlRmg4eThjNkZ4bmVIci1sLXl0bDdYNzBkV1M4Z0k5WVJzb2tNeFVIeVNscklBSmxXX09kemtjLVo5WmR0SHI3X2RDa29aVFBObkpwc0Q0R0Vhc2JnOXhzUEpiemlBNnhtc1k0YjJ5SnZueHlTc0g1MXlacWFURnhrU1FMUzU5WFdxRQ?oc=5",
+          "published": "2026-12-14T22:01:06+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.163,
+        "y": 0.921,
+        "r": 0.221
+      }
+    },
+    "santa-land-hotel": {
+      "kind": "micro",
+      "title": "होटल में मेहमानों के लिए परीकथा जैसी क्रिसमस स्थापना खोली गई",
+      "region": "अमेरिका",
+      "summary": "KOIN The Nines होटल में क्रिसमस स्थापना Santa Land की खबर देता है। यह सामग्री दिखाती है कि होटल ने मेहमानों के लिए अपना त्योहार-सज्जित स्थान कैसे तैयार किया।",
+      "picture": "सांता का लघु गाँव होटल में बनी परीकथात्मक त्योहार सजावट का प्रतीक है। यह चित्र बताता है कि आगंतुकों के लिए जगह को शीतकालीन परीकथा में बदल दिया गया है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Kohr Explores: Santa Land at the Nines Hotel - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSEpsaTl2RVk5OUFpdmFhTjBCZHl1VzM0TU5mNnJGckdacFdiN1VTU2FVaXhrUzBBOUlQMWFPRGdUMk53UERxOEw2RlczbzVMSGhBZFMyVWlyYU1oMUpPYXVPSWJGZld3RWhodFQxem9EeV9KSVpVZW90OUxydGRYbDBWTdIBiAFBVV95cUxOQW5ORXNaRDBZU1doUmJCT0RpVVFaQS1naUhWZVA5RHNDSnNaV1Vsa0hNZV9TT21MVVNEXzRXekx6ejhFdzJ1dVhhZHJrY3BlUHpiSUlzTHBzYjdyYUctMGV4a3p0am1feGdidjVjY0E0U1JFNm53UElibjJ3Z1UtdGxGZ0xlTmZZ?oc=5",
+          "published": "2026-12-14T22:01:03+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.438,
+        "y": 0.893,
+        "r": 0.188
+      }
+    },
+    "holiday-trash-reminders": {
+      "kind": "micro",
+      "title": "निवासियों को याद दिलाया गया कि त्योहारों के कचरे को सही तरह कैसे छांटना है",
+      "region": "अमेरिका",
+      "summary": "KOIN रीसायकलऑन ओरेगन कार्यक्रम के माध्यम से निवासियों को याद दिलाता है कि त्योहारों के कचरे को सही तरीके से कैसे संभालना है। यह सामग्री पैकेजिंग, गिफ्ट रैप और अन्य मौसमी कचरे की छंटाई पर केंद्रित है।",
+      "picture": "रीसाइक्लिंग कंटेनरों के पास लपेटने वाले कागज़ के साथ दिखाए गए डिब्बे बताते हैं कि त्योहारों के बाद कचरे को सही तरह छांटना कितना महत्वपूर्ण है। यह दृश्य रीसाइक्लिंग के लिए एक व्यावहारिक याद दिलाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Handle holiday trash with RecycleOn Oregon - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zT1R2QldDdmlmQ1VfNk0ycGE0YS1FelI0UnJENEM5aXo0RjJMLXQ3TEYwX0N0U2lOZ3d5X044X2RKOTlpUzN5VEZ1NFVLLTZEWFNZVEhFOFAyNmkxMTlFSXVMYWNuRWVuZDh2N0xIYUsxOW9LTzc5R3ZnYzDSAYIBQVVfeXFMTjFfU1lRNTM1UHVaU2QtQ3N1b01pUEFsYWw0UUtyeWprREpWTngxUk0xS1lmVkJRdF9NckRkTGowenB0SDB0cjNSSkhnVU4xTUxaa1BDRmx1MV9ROGpYYzlLXzVtYVNCOURIeTFiazdpZ2k1NEhOSW15emI0RkstOVVRQQ?oc=5",
+          "published": "2026-12-14T22:01:01+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "gift-tree-at-care-home": {
+      "kind": "micro",
+      "title": "कर्मचारियों ने सेवानिवृत्ति गृह में उपहार पहुँचाए",
+      "region": "अमेरिका",
+      "summary": "WLOX के अनुसार, मेमोरियल के कर्मचारियों ने गिविंग ट्री से उपहार ड्रिफ्टवुड नर्सिंग सेंटर के निवासियों तक पहुँचाए। यह बुज़ुर्गों के लिए क्रिसमस की एक परोपकारी पहल है।",
+      "picture": "लिपटे हुए उपहार और मुस्कुराते कर्मचारी सेवानिवृत्ति गृह के निवासियों के लिए त्योहारों की सहायता का प्रतीक हैं। यह छवि बुज़ुर्ग लोगों के प्रति देखभाल और ध्यान का अर्थ देती है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Memorial employees deliver Giving Tree gifts to Driftwood Nursing Center residents - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkJ1UVpJdHBTa2ZEOEFfbzZvY1lrOVA3SGU0QndtRFNMcG5UakNxQUkxMW9yS0pFMGM1Y1JVQm9NWThyNDdxcHZtSjZibjZIYVd3WHhKb054RjQxZVNWTHlTMS1JWXlvZzFoRVZsQTJwcXR0SFFzdGFQR0gxdXU1RlRPUjdBNUg4Zk00dDV6OExySGt1Z0FkMVpTeXRYeWY2dlMzZ3g2TTktYjE3ejBTMXQySjlVN2c4SGc?oc=5",
+          "published": "2026-12-15T00:18:31+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "christmas-help-for-families": {
+      "kind": "micro",
+      "title": "हज़ारों परिवार बच्चों के लिए क्रिसमस सहायता के लिए दर्ज हुए",
+      "region": "अमेरिका",
+      "summary": "KETV बताता है कि ओमाहा में 6,600 परिवार बच्चों के लिए क्रिसमस सहायता के लिए दर्ज हुए। यह सामग्री त्योहारों के दौरान मिलने वाली सहायता की भारी माँग को दर्शाती है।",
+      "picture": "खिलौनों और उपहार बैगों का ढेर क्रिसमस सहायता के लिए बड़ी कतार का संकेत देता है। यह दृश्य ज़रूरत के पैमाने और बच्चों के लिए उपहारों के संग्रह को दिखाता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "6,600 families and kids signed up for Christmas help in Omaha - KETV",
+          "domain": "ketv.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3FjdlhES3RXQkJFSUQ4OFN5b2V2d1pkXzBtQnNDeFhqVUxVUzM1ZmxSRGl1Z0gwZUpqSW9RV2FDaVczYV9FR0huWHVqODdyRzVZYUxaYklSbWgwZFpibnNTLXVuaE9MUjczOHNXanFrUzZ4OEpfX0tBVnZiclpZLUY5ZldCTnVWMWdJUGFjV1dlV0k?oc=5",
+          "published": "2026-12-15T05:03:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.771,
+        "y": 0.94,
+        "r": 0.156
+      }
+    },
+    "word-of-the-year-agency": {
+      "kind": "micro",
+      "title": "वर्ष का शब्द ‘agency’ चुना गया",
+      "region": "दुनिया / क्रिप्टो",
+      "summary": "The Hill के अनुसार Merriam-Webster ने ‘agency’ को वर्ष का शब्द घोषित किया। यह सामग्री शब्दकोश के चुनाव को वर्ष की प्रमुख भाषाई खबर के रूप में दर्ज करती है।",
+      "picture": "हाइलाइट किए गए शब्द वाला शब्दकोश का पन्ना वर्ष के शब्द के आधिकारिक चयन को दिखाता है। यह भाषा और उसके सामाजिक उपयोग में बदलाव पर ध्यान का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 1,
+      "articles": [
+        {
+          "title": "Merriam-Webster declares ‘agency’ word of the year - The Hill",
+          "domain": "thehill.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmlXVFlFVmtuTjF3VWZVZnB2bWhTdFhRNUhRTjh5LVZlTTBHSmV0RDlZd0lIdlRYSXpxWW5aV2E0ZjdGNmdMRThpaVJvcExPYlF0dHV5T0lqMjBfZVB1aU5YUGFGWWRqTVg3SDFSQU9VRDE3ODJqaVlhamg5dHkwc1JIek5kb2stdzdmMDhiTU_SAZYBQVVfeXFMTjZSdm9aS3RyVTYyZnpmbXEzWWs5aUFnQ25YWnFQX1dpUkg3RWxDajNFM0tzOEFKejdWbm5jODkxdU5mYVkxbDBOVFJjTlR1bnJfc0ttSWpGXzlVYTN3cjFqaGtBcmxCb0d6aVkxSE1CRzRnRHUtRzB3VVlqVmpiRWlMYVFNcXBocTNFQlpzY1RrTzAxc3N3?oc=5",
+          "published": "2026-12-14T13:23:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      }
+    },
+    "new-euro-banknotes-design": {
+      "kind": "micro",
+      "title": "नई यूरो बैंकनोट्स पर पक्षी और नदियाँ दिखाई देंगी",
+      "region": "यूरोप",
+      "summary": "Reuters के अनुसार नई यूरो बैंकनोट्स पर पक्षी और नदियाँ दिखाई देंगी। यह पुनर्निर्मित डिज़ाइन के बाद नोटों के रूप-रंग को बदलने की प्रक्रिया का हिस्सा है।",
+      "picture": "पक्षियों और नदियों वाली यूरो बैंकनोट्स मुद्रा की नई दृश्य भाषा का प्रतीक हैं। यह दृश्य प्राकृतिक रूपांकनों के ज़रिए परिचित पैसों के नवीनीकरण को दर्शाता है।",
+      "mentions": 0,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Birds, rivers to feature on new euro banknotes after makeover - Reuters",
+          "domain": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5",
+          "published": "2026-12-14T23:32:05+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.062,
+        "y": 0.286,
+        "r": 0.125
+      }
+    },
+    "holiday-album-release": {
+      "kind": "micro",
+      "title": "संगीतकार ने नया त्योहारों वाला एल्बम जारी किया",
+      "region": "अमेरिका",
+      "summary": "संकलन में शामिल लेख त्योहारों वाले एल्बम की रिलीज़ के बारे में नहीं हैं: एक लेख Parke स्वेटशर्ट्स पर है और दूसरा LSU बास्केटबॉल पर। यहाँ संगीतकार और एल्बम से जुड़ी उपयुक्त खबर नहीं है।",
+      "picture": "संगीत नोट्स वाला एल्बम कवर एक मौसमी संगीत रिलीज़ की छवि बनाता है। यह त्योहारों के मूड और नए संगीत प्रकाशन का संकेत देता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "There’s Still Time to Get Parke’s Viral Sweatshirts by Christmas (and Score a Discount) - Rolling Stone",
+          "domain": "rollingstone.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN05JM2h0VkFLQlpUS0FPNFVnUkFiRUJGbU1RbHM1ay0xbm9SV1Q0TDZreDFDMVN0ZjV3RTNNZTJEbXR2aVdiT21tblUtbEN1VVVuNWhxM09TNVZEX3ZFcTZLbFlaLXZBNkRxMVRGbjZNWm9DUWZDX1JrMk9sLU9lQnl5WXl4cEtrYVdsMGNhMDlMM1dVQko3TElmVi13WG01WldnUlN4aUVKOEVILWVvcG8tOWY?oc=5",
+          "published": "2026-12-14T21:43:31+00:00"
+        },
+        {
+          "title": "LSU’s MiLaysia Fulwiley keeps looking more and more comfortable in her 1st year as a starter - NOLA.com",
+          "domain": "nola.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBjTnpEbXZSa1E4enZueHhHYmZ0UkROTnNIZE1HM1Q4NnZZSnJYZ1V5ZHZVQm9nNk54WWtUaFVZU0FHSVZHOTE5VVNUTGwxVGJJV0RVT2pBb3hET2FzeXNXOERkYXhZdDM0NnZINW9nUVlydUxpRlk0Z01HU2U1Snk5MDMwN3c1NzkxY09SYjUwX3RVNWRtZUxlT3FXOFk2N2xIOU1KSmI0TGFaQ2RXYWgtNzZwUl9ndVZSUVczN2RWYWtObVVITWtmQkhYWGFFNjc5SndvekpERldYVDVlZ0pwM3M5UDZHNGxuQnpfVdIB9AFBVV95cUxOT25yNG5XS1llVWRVSmRSWl9wVVZ1bmRtT1hidVphVFY3OC1NWmRySGxPbVFBTk5zc3lzTk4ycUtZU1B3Nm00TWg3T0JCQ3RMRHkxTWpBQnV1eWV4Y1VSSHVfNXZXaUwxS2kxelNwMG5oWE9ZZTFra2p4T0R1VjB4MlRxdFcydmxVQ2tERVZuOE44eHllaTVodlJxWUFmU24waXQ3dGVIQzFLOVZDcVBjcU5RWTJBREFuNVFmZ0RGNWFINHc1U3NGODdpbnFMX3FsVkZsdTdfa3hwTkJ5YzQ4cEoyaVpPc3dEWW0xQUU0MW1YZUpH?oc=5",
+          "published": "2026-12-14T18:28:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      }
+    },
+    "snowman-and-rime": {
+      "kind": "micro",
+      "title": "सर्दियों के नज़ारों ने पार्कों और पहाड़ों में आगंतुकों को आकर्षित किया",
+      "region": "एशिया",
+      "summary": "China Daily दो शीतकालीन आकर्षणों के बारे में लिखता है: हेंगशान पर्वत पर पहली ओस की परत और हार्बिन पार्क में रिकॉर्ड 19.5 मीटर ऊँचा हिममानव। ये सामग्री दिखाती हैं कि सर्दियों के नज़ारे कैसे लोगों को पार्कों और पहाड़ों की ओर आकर्षित करते हैं।",
+      "picture": "बर्फ से ढके पेड़ों के पास खड़ा हिममानव एक ही फ्रेम में दो शीतकालीन रूपों को जोड़ता है। यह ठंडे मौसम की सुंदरता और सर्दियों की जगहों में लोगों की रुचि का प्रतीक है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "First rime of the season coats Hunan's Hengshan Mountain in silver - China Daily Global Edition",
+          "domain": "global.chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNEFfbWE1Z3luLUdBbUkwbTFSd1lLQ1lWRTgxNkkxMV9fTWlyc1ViWGpQdmZ2SXM5VlEtVTVmVmxqZUV4TTVVWVRsUXJjakl4U19YY3NYU2ExQVlrRGhabGdIR0w0MXZqU21kRUUycUcyeVBidk1LSks1RDdjbFk4Z1l3?oc=5",
+          "published": "2026-12-14T10:17:37+00:00"
+        },
+        {
+          "title": "First rime of the season coats Hunan's Hengshan Mountain in silver - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySFRFVVB4VjgyX0RmWFU3NEFpdi1vcUJ1aThIV2ZTUUY3eWt4cUZrRHNlMXdBcmdMTXlkYXBvSFVkWmVxak1JcHU1VTR2QmNVQ05ZSjdJQ25PTTZqdlpDNHA5MTdKVEFCV1NDRkVQWnJNNmQwMEtmdEY1TEctUQ?oc=5",
+          "published": "2026-12-14T10:17:37+00:00"
+        },
+        {
+          "title": "Record 19.5-meter snowman welcomes visitors at Harbin's Qunli Music Park - China Daily",
+          "domain": "chinadaily.com.cn",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZTVfektweVRrdUFjOFJXYVVGZkFad3JIT1k5RkFnRkxSajZhSG1UQjlrM2RfRnZuV2ZJWUJ1d1FyWVVlZEdhOFFMZXp5UkhWTk1mQnZGM09pcnZUQnEzTjJDa1IwSXk4OGRLNE9MbTU2Uk9ZcFNqR2JxUEowQQ?oc=5",
+          "published": "2026-12-14T09:05:57+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    },
+    "tiny-good-news-weather-break": {
+      "kind": "micro",
+      "title": "ठंड से पहले मौसम में थोड़ी राहत का वादा",
+      "region": "अमेरिका",
+      "summary": "संकलन में शामिल स्थानीय चैनल दक्षिणी अमेरिका और कैलिफ़ोर्निया में नई ठंड से पहले मौसम में थोड़ी राहत की रिपोर्ट करते हैं। बात धीरे-धीरे गर्माहट या ठंडे मोर्चे के आने से पहले एक हल्के दिन की है।",
+      "picture": "मौसम के चिह्न और एक गर्म स्वेटर ठंड से पहले हल्के मौसम की छोटी-सी खिड़की को दिखाते हैं। यह दृश्य सर्दियों की असुविधा से अस्थायी राहत का अर्थ देता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 3,
+      "articles": [
+        {
+          "title": "Breezy conditions continue as gradual warmup begins across SoCal - ABC7 Los Angeles",
+          "domain": "abc7.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81S3VZOWRZSllpQmktZlVYQnZQY1lsQ0d2VEpINlI5WlhhOUYzVnphbUx5Y2taYnFoeU9oY3ZDc0VqeVFGaWtzR1YycjQ?oc=5",
+          "published": "2026-12-14T16:08:33+00:00"
+        },
+        {
+          "title": "Waking Up with Wesley: One more mild Monday before cold front arrives (12/14/26) - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2daMDVXSHJONnYzeUtIT2Uya1dkTGxrYTZ2bUoyQm84QUZvUDZpdzRYYWpfT3UzbkVCTkJ3aHJ6UzQyTm93YklXdnI5bk13OHM2eVVGM2VnQm9MUUpNVExPSDdYSWhnaVQ5X2Q3WEh6ZnFIVVctOS1oT2s1dV9Hc1NGTF9SeGU1ZG1FSUx0Y0NyR0N6VWdRdUlEcDZUSlhJR0loUzA3OWRSYVRFR2dJX0tEU0IwLUYwTVN2b0FUcjh1a0Y2Zm15Ug?oc=5",
+          "published": "2026-12-14T14:52:55+00:00"
+        },
+        {
+          "title": "NorCal forecast: Chilly mornings, cool afternoon sunshine - KCRA",
+          "domain": "kcra.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3NjV3dnb2o5b05uOG82dDVCa1BxbjJNUU5DZnFZVEU3LW5pQnRrcnloNGI1UjJLYlVHWlV6bGFVaHhuTnBFMTBZbm5qb1RVVUFKTG1qZmRRUDE0U0VnVVRDWmxDUnllVG4wVGpLbGprWjFhNTRBeWQxMS1KYVg2Q19qR1puWG9Zb3c2TFhSQQ?oc=5",
+          "published": "2026-12-14T08:49:00+00:00"
+        },
+        {
+          "title": "A warm Monday break before the chill: South Mississippi faces a midweek freeze - WLOX",
+          "domain": "wlox.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVW9CNXBtTHN4SldIdHJRX2VLRGNvdGt3Sl9RbzJweTNRdTlEQ3FuRWs5SEJ2aVA0b21XWHJUSlRRRWh6RFJHeG9waGcwbjIyT0lMY3g1MXNaX1J6aTVCRm05VEtRUDJxTVJMUUdJSTE3bG5VZ0Z2MHBGOVpLV21RbExITWpDTk9ObFRsMzQzTVFEZVM2dzBJZmtKWk5CTGF0M3RCYdIBuAFBVV95cUxQdi1QbVF6UjdMQ0xmTDZPd2UzOGlhMFB4anU2djlULUVhRWdKUHNlQXVtYzlqSUNOUFNxdExEOHpBR1NrM2dZdlFwRm4yY0JLSHA0cU04cl93YVEzemdvRGRhTVZZV0kxMjd6V2tYazM4dFdOcENsUG5qd0ZjQlJTa0dROXMyRm8tTlpZalFrakY5MTRzMm9Fdjc5MjZPVk53cmlNNEduV1ZReXVQVlpTaWRmUW5ZbHVN?oc=5",
+          "published": "2026-12-14T11:36:00+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      }
+    },
+    "holiday-chef-specials": {
+      "kind": "micro",
+      "title": "त्योहारी मौसम के लिए नए रेस्टोरेंट विचार और मेनू पेश किए गए",
+      "region": "अमेरिका",
+      "summary": "KOIN त्योहारी रेस्टोरेंट विचार और मेनू दिखाता है, जिसमें The Ritz-Carlton, Portland का नए साल का मेनू भी शामिल है। संकलन में Wayfair पर क्रिसमस सजावट की छूट का भी उल्लेख है, लेकिन मुख्य कहानी मौसमी व्यंजन और नए पकवानों से जुड़ी है।",
+      "picture": "त्योहारों की थाली और मेनू कार्ड मौसमी रेस्टोरेंट पेशकशों का प्रतीक हैं। यह दृश्य त्योहारों के लिए विशेष रात्रिभोज का विचार प्रस्तुत करता है।",
+      "mentions": null,
+      "significance": null,
+      "velocity": null,
+      "domain_count": 2,
+      "articles": [
+        {
+          "title": "Get A Sneak Peek at the New Year’s Eve Menu for The Ritz-Carlton, Portland — Great Food and Rock ‘N’ Roll Royalty - KOIN.com",
+          "domain": "koin.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTUs4bzZwUjhGTXBWcmZZUkdtSHd1NXNfXy1xYVdXWVhQMXczNTAtVno5dDhpY0FzVEJFVDhqNG9LR2ZWM3QxUGxzVVQ2b3FSWHNraTFCeGtONjZFVlVwRTVBbG9iQldZckFTOXVqVFhCaEdsaU1yeWZHdkxJMHpFYlQ2bHhteFZTUnZpRVFaOVFSZWs5RU16eWh2T25UOElSSkJDR0FQdzNkaTNtLWRGN0JzeDIxYnR6Q2FtM21sZXl5dkdyY3ZlMmw0Q2l1YnZ3SHlrUGhzbjNVZ2RRenRBeWJBV29IUkdWUWZTR1pzUXNQRVo40gH6AUFVX3lxTE9wS2FWaGREU3pQczVoNWJkbC1OSzgzcWY1MXVfbkV4cVZ6WEJPZ2NSeFVxdEJmQ1FKSjZQdS0zMlZqc1BmX0dBVkpJdHpfMmx0UXI5VWs1Q3puM1Qzazk1OVZqX1JrYmM1cTJFZnVUR1JuaVlueG5nanpDODduWmZuR2YzOUgzUkRseE1ZNHlFVWhJcEJVLXpwU2pFMTg1Qzg3Rm12a2xBNGM0dmVKa3k5blhtSkJhUXVUcU5mbU9va1dpTFJ0QWdjRHJBb2VNZW81OGJZRkEzN1g3SUs1X21MLVVtcEFtT3lLMktTMkg2TGhuX2I2SDN6SXc?oc=5",
+          "published": "2026-12-14T22:31:02+00:00"
+        },
+        {
+          "title": "Wayfair has up to 70% off Christmas decor right now - KTLA",
+          "domain": "ktla.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3l1SXlSRktBTWpNb2FtOURKNDd5Z0piYzRMT2dfMWtzbUFHLWVWY3h2cWdta1RPYzZURVhXOXdWcVk3bkYwdklRYmk0c0NjWHJodnJXTUFvMVIyOWt4cDhVOW1URDVXRmU1NGFBNm1oanREdVVmSUM1Q3llbDVKR2wxM0JRMnhUVkdRblhMREjSAZYBQVVfeXFMUGJFY0VicURkelNrd3RBOFluaWUySVJ1c2FNWUhPMXNsSXRNSGtMa2p5SnFRY0MwaGI3S28wMnl2eVhCVk1yUmJpNC1aRkYzXzE2dHRIMjNCNm5XQVdZZFlOYjJtMjU5Tnh3WTFSMmpRdXVTZ2hTTUxLMVZOdHVGZkVVTUw3eTdjRlNUU0dfaTRSNndkZmpn?oc=5",
+          "published": "2026-12-14T18:46:39+00:00"
+        }
+      ],
+      "spot": {
+        "x": 0.938,
+        "y": 0.786,
+        "r": 0.125
+      }
+    }
+  }
+}
