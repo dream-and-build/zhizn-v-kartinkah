@@ -1,5 +1,272 @@
 [
   {
+    "key": "2026-12-16-1",
+    "date": "2026-12-16",
+    "image": "img/2026-12-16-1.jpg",
+    "aspect": 1.7778,
+    "people": 8332092717,
+    "spots": [
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.787,
+        "y": 0.35,
+        "r": 0.221
+      },
+      {
+        "id": "federal-courts-trump-cook-comey",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "housing-food-costs",
+        "x": 0.5,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "subway-safety-and-fare-gates",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "minneapolis-border-agent-charged",
+        "x": 0.438,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "cyberattacks-unemployment-payments",
+        "x": 0.625,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "south-asia-mine-and-polio-crisis",
+        "x": 0.75,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.625,
+        "y": 0.214,
+        "r": 0.151
+      },
+      {
+        "id": "ai-boom-and-bubble-fears",
+        "x": 0.479,
+        "y": 0.655,
+        "r": 0.156
+      },
+      {
+        "id": "nvidia-chip-shipment-china",
+        "x": 0.312,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.75,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.729,
+        "y": 0.512,
+        "r": 0.156
+      },
+      {
+        "id": "israel-oct7-inquiry-settler-violence",
+        "x": 0.75,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "world-cup-draw-2027",
+        "x": 0.5,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "trump-xi-trade-ai-deal",
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "dune-part-three-advance-reviews",
+        "x": 0.438,
+        "y": 0.089,
+        "r": 0.191
+      },
+      {
+        "id": "multicancer-blood-test-fda-approval",
+        "x": 0.75,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "europe-astronaut-program-without-nasa-spacex",
+        "x": 0.163,
+        "y": 0.064,
+        "r": 0.221
+      },
+      {
+        "id": "gaganyaan-main-parachute-test",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "holidays-giant-nativity",
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "pushup-record-98",
+        "x": 0.125,
+        "y": 0.25,
+        "r": 0.125
+      },
+      {
+        "id": "marine-worms-reef",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "books-gift-season",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "raccoon-daycare-attack",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "messi-third-mvp",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "brunson-year-award",
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "philanthropy-billion-donation",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "jfk-tail-clips",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "laguardia-controller-firing",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "freeophone-carols-line",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "miss-rapunzel-pageant",
+        "x": 0.062,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "fox-visit-nyc",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "dog-rescues-opossum",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "dog-ice-pond-rescue",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "scrabble-grandma",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-festival-snow",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "christmas-toy-drive",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.188
+      },
+      {
+        "id": "holiday-market-baking",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "animal-shelter-fosters",
+        "x": 0.875,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "cubapilot-flyers-arrest",
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "ballet-nairobi-slum",
+        "x": 0.896,
+        "y": 0.56,
+        "r": 0.156
+      },
+      {
+        "id": "holiday-robot-countdown",
+        "x": 0.875,
+        "y": 0.464,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-16-1.mp4"
+  },
+  {
     "key": "2026-12-15-1",
     "date": "2026-12-15",
     "image": "img/2026-12-15-1.jpg",
@@ -725,8 +992,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-12-1.mp4"
+    }
   },
   {
     "key": "2026-12-11-1",
