@@ -1,5 +1,314 @@
 [
   {
+    "key": "2026-12-17-1",
+    "date": "2026-12-17",
+    "image": "img/2026-12-17-1.jpg",
+    "aspect": 1.7778,
+    "people": 8332281392,
+    "spots": [
+      {
+        "id": "minneapolis-border-agent-charged",
+        "x": 0.463,
+        "y": 0.85,
+        "r": 0.221
+      },
+      {
+        "id": "nvidia-chip-shipment-china",
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "federal-courts-trump-cook-comey",
+        "x": 0.287,
+        "y": 0.707,
+        "r": 0.221
+      },
+      {
+        "id": "ai-boom-and-bubble-fears",
+        "x": 0.396,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.875,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.875,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "israel-oct7-inquiry-settler-violence",
+        "x": 0.854,
+        "y": 0.56,
+        "r": 0.156
+      },
+      {
+        "id": "world-cup-draw-2027",
+        "x": 0.271,
+        "y": 0.274,
+        "r": 0.156
+      },
+      {
+        "id": "housing-food-costs",
+        "x": 0.537,
+        "y": 0.721,
+        "r": 0.221
+      },
+      {
+        "id": "trump-xi-trade-ai-deal",
+        "x": 0.562,
+        "y": 0.393,
+        "r": 0.188
+      },
+      {
+        "id": "subway-safety-and-fare-gates",
+        "x": 0.229,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "nuclear-missile-program-cost",
+        "x": 0.562,
+        "y": 0.643,
+        "r": 0.202
+      },
+      {
+        "id": "sports-business-and-expansion",
+        "x": 0.287,
+        "y": 0.564,
+        "r": 0.221
+      },
+      {
+        "id": "south-asia-mine-and-polio-crisis",
+        "x": 0.75,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "un-deadlock-successor",
+        "x": 0.625,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "south-africa-conflict-health-crisis",
+        "x": 0.25,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "israel-government-crisis",
+        "x": 0.75,
+        "y": 0.821,
+        "r": 0.202
+      },
+      {
+        "id": "multicancer-blood-test-fda-approval",
+        "x": 0.625,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "new-newzealand-mammal-discovery",
+        "x": 0.5,
+        "y": 0.107,
+        "r": 0.125
+      },
+      {
+        "id": "apple-micron-memory-deal",
+        "x": 0.375,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "dune-part-three-advance-reviews",
+        "x": 0.875,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "nasa-roman-space-telescope-first-images",
+        "x": 0.125,
+        "y": 0.036,
+        "r": 0.125
+      },
+      {
+        "id": "makoto-shinkai-window-between-us",
+        "x": 0.875,
+        "y": 0.179,
+        "r": 0.125
+      },
+      {
+        "id": "tsmc-new-texas-factory",
+        "x": 0.188,
+        "y": 0.107,
+        "r": 0.188
+      },
+      {
+        "id": "sex-pistols-cancel-shows-after-health-scare",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "uk-bbc-funding-overhaul",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "free-carols-hotline-for-holidays",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-boat-parade-in-newport-beach",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "nutcracker-lights-up-local-stages",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "indie-bookstores-get-holiday-boost",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-giving-bikes-and-toys",
+        "x": 0.125,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "santa-brews-at-hospital-and-parade",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "airport-reunites-child-with-stuffed-otter",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "bear-wanders-into-neighborhood",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-lights-chase-for-charity",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "gift-wrapping-deadline-rush",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "lucy-turns-75-with-chocolate",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "kimmel-extends-late-night-run",
+        "x": 0.5,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "new-license-free-park-days",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "national-parks-now-allow-guns",
+        "x": 0.125,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "a-jolly-airport-batman-rescue",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-hanukkah-menorahs-and-lightings",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "food-banks-get-major-donations",
+        "x": 0.5,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "pet-raccoon-attack-survives-headlines",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "ballet-dancers-get-engaged-onstage",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "funny-holiday-gift-confessions",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "music-and-tv-holiday-specials",
+        "x": 0.938,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "indie-film-and-tv-premiere-buzz",
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-17-1.mp4"
+  },
+  {
     "key": "2026-12-16-1",
     "date": "2026-12-16",
     "image": "img/2026-12-16-1.jpg",
@@ -725,8 +1034,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-14-1.mp4"
+    }
   },
   {
     "key": "2026-12-12-1",
