@@ -1,5 +1,302 @@
 [
   {
+    "key": "2026-12-19-1",
+    "date": "2026-12-19",
+    "image": "img/2026-12-19-1.jpg",
+    "aspect": 1.7778,
+    "people": 8332658741,
+    "spots": [
+      {
+        "id": "china-africa-trade-diplomacy",
+        "x": 0.438,
+        "y": 0.286,
+        "r": 0.202
+      },
+      {
+        "id": "minneapolis-border-agent-charged",
+        "x": 0.438,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "housing-food-costs",
+        "x": 0.688,
+        "y": 0.821,
+        "r": 0.188
+      },
+      {
+        "id": "trump-xi-trade-ai-deal",
+        "x": 0.5,
+        "y": 0.393,
+        "r": 0.25
+      },
+      {
+        "id": "ai-boom-and-bubble-fears",
+        "x": 0.188,
+        "y": 0.77,
+        "r": 0.223
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.854,
+        "y": 0.417,
+        "r": 0.156
+      },
+      {
+        "id": "humane-tea-ai-toys",
+        "x": 0.271,
+        "y": 0.631,
+        "r": 0.156
+      },
+      {
+        "id": "japan-security-build-up",
+        "x": 0.625,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "somali-refugee-deportations",
+        "x": 0.312,
+        "y": 0.536,
+        "r": 0.188
+      },
+      {
+        "id": "washington-peacekeeping-lebanon",
+        "x": 0.604,
+        "y": 0.583,
+        "r": 0.156
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.812,
+        "y": 0.293,
+        "r": 0.208
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.75,
+        "y": 0.214,
+        "r": 0.151
+      },
+      {
+        "id": "delphi-convictions-overturned",
+        "x": 0.5,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "lampedusa-migrant-shipwreck",
+        "x": 0.354,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "anthropic-ai-safety",
+        "x": 0.875,
+        "y": 0.679,
+        "r": 0.202
+      },
+      {
+        "id": "un-deadlock-successor",
+        "x": 0.396,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "lax-radar-outage",
+        "x": 0.688,
+        "y": 0.5,
+        "r": 0.202
+      },
+      {
+        "id": "dune-part-three-advance-reviews",
+        "x": 0.812,
+        "y": 0.071,
+        "r": 0.125
+      },
+      {
+        "id": "first-chimpanzee-pacemaker",
+        "x": 0.625,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "multicancer-blood-test-fda-approval",
+        "x": 0.438,
+        "y": 0.071,
+        "r": 0.125
+      },
+      {
+        "id": "new-newzealand-mammal-discovery",
+        "x": 0.562,
+        "y": 0.107,
+        "r": 0.062
+      },
+      {
+        "id": "nasa-roman-space-telescope-first-images",
+        "x": 0.229,
+        "y": 0.06,
+        "r": 0.156
+      },
+      {
+        "id": "ai-chatgpt-live-video",
+        "x": 0.938,
+        "y": 0.071,
+        "r": 0.125
+      },
+      {
+        "id": "living-wood-glows-in-dark",
+        "x": 0.125,
+        "y": 0.107,
+        "r": 0.125
+      },
+      {
+        "id": "prague-imperfect-christmas-trees",
+        "x": 0.062,
+        "y": 0.214,
+        "r": 0.125
+      },
+      {
+        "id": "sea-lion-on-couch",
+        "x": 0.188,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "moose-christmas-fight",
+        "x": 0.125,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "abandoned-baby-bird-puppet",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "puppies-from-trash",
+        "x": 0.125,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "newborn-zebra-naming",
+        "x": 0.125,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-lights-road-trip",
+        "x": 0.125,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "christmas-display-honoring-fiona",
+        "x": 0.125,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "hot-chocolate-lights-parade",
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-toy-drive-for-kids",
+        "x": 0.062,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "gingerbread-houses-record",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "fiona-statue-store",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-santa-cops",
+        "x": 0.312,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "mom-heartbeat-wedding",
+        "x": 0.438,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "newlyweds-find-well",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "rescue-inmates-burning-home",
+        "x": 0.588,
+        "y": 0.936,
+        "r": 0.221
+      },
+      {
+        "id": "holiday-cheer-at-childrens-hospital",
+        "x": 0.75,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "free-books-for-schoolkids",
+        "x": 0.875,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "holiday-cookie-bakeoff",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "pride-night-jerseys-banned",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "teacher-returns-after-stroke",
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "winter-festivals-and-markets",
+        "x": 0.104,
+        "y": 0.202,
+        "r": 0.156
+      },
+      {
+        "id": "kyoto-dual-bus-fares",
+        "x": 0.938,
+        "y": 0.464,
+        "r": 0.188
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-19-1.mp4"
+  },
+  {
     "key": "2026-12-17-1",
     "date": "2026-12-17",
     "image": "img/2026-12-17-1.jpg",
@@ -821,8 +1118,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-15-1.mp4"
+    }
   },
   {
     "key": "2026-12-14-1",
