@@ -1,5 +1,224 @@
 [
   {
+    "key": "2026-12-20-1",
+    "date": "2026-12-20",
+    "image": "img/2026-12-20-1.jpg",
+    "aspect": 1.7778,
+    "people": 8332847415,
+    "spots": [
+      {
+        "id": "college-football-playoff-chaos",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.812,
+        "y": 0.429,
+        "r": 0.202
+      },
+      {
+        "id": "nvidia-chip-shipment-china",
+        "x": 0.25,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.5,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "lampedusa-migrant-shipwreck",
+        "x": 0.188,
+        "y": 0.411,
+        "r": 0.191
+      },
+      {
+        "id": "ai-boom-and-bubble-fears",
+        "x": 0.25,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "epstein-files-political-battle",
+        "x": 0.125,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.812,
+        "y": 0.286,
+        "r": 0.202
+      },
+      {
+        "id": "housing-food-costs",
+        "x": 0.625,
+        "y": 0.762,
+        "r": 0.3
+      },
+      {
+        "id": "trump-xi-trade-ai-deal",
+        "x": 0.438,
+        "y": 0.536,
+        "r": 0.188
+      },
+      {
+        "id": "somali-refugee-deportations",
+        "x": 0.163,
+        "y": 0.636,
+        "r": 0.221
+      },
+      {
+        "id": "bangladesh-clashes-hasina-supporters",
+        "x": 0.812,
+        "y": 0.643,
+        "r": 0.202
+      },
+      {
+        "id": "australia-cyberattacks-government-services",
+        "x": 0.75,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "us-senate-farm-bill-snap-support",
+        "x": 0.375,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "india-coal-mine-rescue-collapse",
+        "x": 0.512,
+        "y": 0.664,
+        "r": 0.221
+      },
+      {
+        "id": "jordan-church-attack-executions",
+        "x": 0.896,
+        "y": 0.774,
+        "r": 0.156
+      },
+      {
+        "id": "dune-part-three-advance-reviews",
+        "x": 0.613,
+        "y": 0.121,
+        "r": 0.221
+      },
+      {
+        "id": "nasa-roman-space-telescope-first-images",
+        "x": 0.396,
+        "y": 0.083,
+        "r": 0.156
+      },
+      {
+        "id": "massive-black-hole-discovery",
+        "x": 0.312,
+        "y": 0.071,
+        "r": 0.125
+      },
+      {
+        "id": "ai-flu-test-airborne-signal",
+        "x": 0.812,
+        "y": 0.06,
+        "r": 0.213
+      },
+      {
+        "id": "new-chemistry-chiral-molecules",
+        "x": 0.125,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "new-shrew-rockies-discovery",
+        "x": 0.875,
+        "y": 0.143,
+        "r": 0.151
+      },
+      {
+        "id": "quirky-holiday-food",
+        "x": 0.062,
+        "y": 0.286,
+        "r": 0.125
+      },
+      {
+        "id": "new-year-word-of-the-year",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "wreaths-across-america-honors-veterans",
+        "x": 0.125,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-toy-drives-spread-cheer",
+        "x": 0.125,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "holiday-markets-and-parades",
+        "x": 0.125,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "white-house-ornament-factory",
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "cute-animal-rescues-and-tails",
+        "x": 0.625,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "holiday-travel-chaos-forecast",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "foxes-and-animals-in-the-city",
+        "x": 0.688,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-light-and-snow-events",
+        "x": 0.875,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "unexpected-care-and-kindness",
+        "x": 0.875,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "sports-fun-streaks-and-upsets",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-20-1.mp4"
+  },
+  {
     "key": "2026-12-19-1",
     "date": "2026-12-19",
     "image": "img/2026-12-19-1.jpg",
@@ -869,8 +1088,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-16-1.mp4"
+    }
   },
   {
     "key": "2026-12-15-1",
