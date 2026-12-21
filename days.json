@@ -1,5 +1,266 @@
 [
   {
+    "key": "2026-12-21-1",
+    "date": "2026-12-21",
+    "image": "img/2026-12-21-1.jpg",
+    "aspect": 1.7778,
+    "people": 8333036090,
+    "spots": [
+      {
+        "id": "college-football-playoff-chaos",
+        "x": 0.25,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.795,
+        "y": 0.413,
+        "r": 0.256
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "ukraine-war-and-russia-pressure",
+        "x": 0.5,
+        "y": 0.321,
+        "r": 0.202
+      },
+      {
+        "id": "epstein-files-political-battle",
+        "x": 0.25,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "nvidia-chip-shipment-china",
+        "x": 0.25,
+        "y": 0.214,
+        "r": 0.151
+      },
+      {
+        "id": "ai-boom-and-bubble-fears",
+        "x": 0.787,
+        "y": 0.636,
+        "r": 0.3
+      },
+      {
+        "id": "china-mers-cases",
+        "x": 0.762,
+        "y": 0.593,
+        "r": 0.221
+      },
+      {
+        "id": "gaza-hamas-chief-killed",
+        "x": 0.83,
+        "y": 0.342,
+        "r": 0.3
+      },
+      {
+        "id": "philippines-vice-president-shift",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "congo-ebola-and-fighting",
+        "x": 0.738,
+        "y": 0.736,
+        "r": 0.221
+      },
+      {
+        "id": "malaysia-govt-fracture",
+        "x": 0.396,
+        "y": 0.583,
+        "r": 0.156
+      },
+      {
+        "id": "gaza-humanitarian-crisis",
+        "x": 0.362,
+        "y": 0.793,
+        "r": 0.269
+      },
+      {
+        "id": "hormuz-ship-attacks",
+        "x": 0.5,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "beirut-border-regional-tensions",
+        "x": 0.562,
+        "y": 0.696,
+        "r": 0.3
+      },
+      {
+        "id": "nasa-roman-space-telescope-first-images",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "forever-chemicals-uv-breakdown",
+        "x": 0.838,
+        "y": 0.079,
+        "r": 0.221
+      },
+      {
+        "id": "santas-and-holiday-parades",
+        "x": 0.125,
+        "y": 0.179,
+        "r": 0.125
+      },
+      {
+        "id": "baby-name-service-for-nearby-parents",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "emergency-blood-by-drones-and-cars",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "newborn-in-stairwell",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "sea-lion-rescue",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "dog-rescued-from-frozen-lake",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "opossum-at-fraternity",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-toy-drive",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "free-bike-giveaway",
+        "x": 0.125,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "hospital-staff-student-loans-gift",
+        "x": 0.125,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "unexpected-adoption-at-gas-station",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "lost-teddy-bears-return",
+        "x": 0.125,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "reindeer-farm-christmas-weekend",
+        "x": 0.229,
+        "y": 0.917,
+        "r": 0.156
+      },
+      {
+        "id": "christmas-light-displays",
+        "x": 0.375,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-market-crowds",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.188
+      },
+      {
+        "id": "holiday-tree-cookies",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "solstice-aligns-with-ancient-mounds",
+        "x": 0.688,
+        "y": 0.893,
+        "r": 0.188
+      },
+      {
+        "id": "winter-solstice-hikes-and-events",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.188
+      },
+      {
+        "id": "local-christmas-concerts",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "winter-festival-runs-and-markets",
+        "x": 0.375,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "chimpanzee-safe-after-escape",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "winter-travel-chaos",
+        "x": 0.875,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "cute-local-traditions",
+        "x": 0.938,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "interfaith-holiday-in-city",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-21-1.mp4"
+  },
+  {
     "key": "2026-12-20-1",
     "date": "2026-12-20",
     "image": "img/2026-12-20-1.jpg",
@@ -821,8 +1082,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-17-1.mp4"
+    }
   },
   {
     "key": "2026-12-16-1",
