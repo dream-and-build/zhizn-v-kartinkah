@@ -1,5 +1,248 @@
 [
   {
+    "key": "2026-12-22-1",
+    "date": "2026-12-22",
+    "image": "img/2026-12-22-1.jpg",
+    "aspect": 1.7778,
+    "people": 8333224765,
+    "spots": [
+      {
+        "id": "buffalo-supermarket-verdict",
+        "x": 0.188,
+        "y": 0.446,
+        "r": 0.191
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.537,
+        "y": 0.293,
+        "r": 0.3
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.713,
+        "y": 0.364,
+        "r": 0.221
+      },
+      {
+        "id": "western-europe-cyberattacks",
+        "x": 0.75,
+        "y": 0.536,
+        "r": 0.202
+      },
+      {
+        "id": "south-korea-north-korea-nuclear-build-up",
+        "x": 0.838,
+        "y": 0.65,
+        "r": 0.221
+      },
+      {
+        "id": "epstein-files-political-battle",
+        "x": 0.25,
+        "y": 0.321,
+        "r": 0.202
+      },
+      {
+        "id": "cuba-confrontation",
+        "x": 0.463,
+        "y": 0.721,
+        "r": 0.221
+      },
+      {
+        "id": "frankie-valli-death",
+        "x": 0.312,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "married-parents-subsidy",
+        "x": 0.229,
+        "y": 0.774,
+        "r": 0.156
+      },
+      {
+        "id": "trump-accounts-children-shares",
+        "x": 0.479,
+        "y": 0.44,
+        "r": 0.156
+      },
+      {
+        "id": "kevin-durant-nike-split",
+        "x": 0.229,
+        "y": 0.655,
+        "r": 0.156
+      },
+      {
+        "id": "beirut-border-regional-tensions",
+        "x": 0.719,
+        "y": 0.821,
+        "r": 0.191
+      },
+      {
+        "id": "serbia-blast-investigation",
+        "x": 0.5,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "saudi-missile-sale",
+        "x": 0.375,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "nasa-roman-space-telescope-first-images",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "ai-chip-export-controls-tightened",
+        "x": 0.688,
+        "y": 0.143,
+        "r": 0.125
+      },
+      {
+        "id": "ai-model-self-selected-goals-shut-down",
+        "x": 0.188,
+        "y": 0.089,
+        "r": 0.191
+      },
+      {
+        "id": "hubble-egg-shaped-dwarf-planet-interior",
+        "x": 0.854,
+        "y": 0.06,
+        "r": 0.156
+      },
+      {
+        "id": "first-pacemaker-in-chimpanzee",
+        "x": 0.125,
+        "y": 0.179,
+        "r": 0.125
+      },
+      {
+        "id": "mars-odyssey-final-images",
+        "x": 0.875,
+        "y": 0.179,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-light-displays",
+        "x": 0.125,
+        "y": 0.25,
+        "r": 0.125
+      },
+      {
+        "id": "giant-christmas-inflatables",
+        "x": 0.125,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-caroling-traditions",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "shop-with-a-cop-toys",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-blood-drives",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "ventriloquism-family-act",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-goose-hunt",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-donations-in-stores",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "museum-and-library-christmas-events",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-cookie-contest",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-parade-and-market",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "first-day-winter-hikes",
+        "x": 0.75,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "record-hungry-holiday-travel",
+        "x": 0.938,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "cats-and-dogs-finding-homes",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "winter-solstice-lanterns",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "deaf-cat-donut",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "polar-bear-encounter",
+        "x": 0.938,
+        "y": 0.286,
+        "r": 0.125
+      },
+      {
+        "id": "zoo-penguin-and-baby-animals",
+        "x": 0.938,
+        "y": 0.429,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-22-1.mp4"
+  },
+  {
     "key": "2026-12-21-1",
     "date": "2026-12-21",
     "image": "img/2026-12-21-1.jpg",
@@ -773,8 +1016,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-19-1.mp4"
+    }
   },
   {
     "key": "2026-12-17-1",
