@@ -1,5 +1,152 @@
 [
   {
+    "key": "2026-12-24-1",
+    "date": "2026-12-24",
+    "image": "img/2026-12-24-1.jpg",
+    "aspect": 1.7778,
+    "people": 8333602114,
+    "spots": [
+      {
+        "id": "crime-justice-accountability",
+        "x": 0.438,
+        "y": 0.446,
+        "r": 0.3
+      },
+      {
+        "id": "global-sports-business",
+        "x": 0.188,
+        "y": 0.571,
+        "r": 0.202
+      },
+      {
+        "id": "sports-markets-and-celebrity-news",
+        "x": 0.438,
+        "y": 0.446,
+        "r": 0.3
+      },
+      {
+        "id": "latin-america-elections-and-disasters",
+        "x": 0.5,
+        "y": 0.821,
+        "r": 0.202
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.812,
+        "y": 0.286,
+        "r": 0.202
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "us-chip-controls-trade-war",
+        "x": 0.75,
+        "y": 0.536,
+        "r": 0.202
+      },
+      {
+        "id": "ai-chip-war-and-regulation",
+        "x": 0.75,
+        "y": 0.75,
+        "r": 0.202
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.5,
+        "y": 0.214,
+        "r": 0.151
+      },
+      {
+        "id": "soummary-latest-un-mess",
+        "x": 0.5,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "first-psychedelic-medicine-depression",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "kenya-ebola-free",
+        "x": 0.838,
+        "y": 0.079,
+        "r": 0.221
+      },
+      {
+        "id": "evidence-voyager-1-science-data",
+        "x": 0.188,
+        "y": 0.071,
+        "r": 0.202
+      },
+      {
+        "id": "inclusive-saint-nicholas-debate",
+        "x": 0.062,
+        "y": 0.286,
+        "r": 0.125
+      },
+      {
+        "id": "iowa-cafe-opens-in-snowstorm",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "retirement-walkthrough-surprises-staff-member",
+        "x": 0.125,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "mail-carrier-saves-man-on-route",
+        "x": 0.125,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "dreamcatcher-roots-highlighted",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "clint-eastwood-golf-love-story",
+        "x": 0.896,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "festival-music-local-sisters",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.188
+      },
+      {
+        "id": "santa-pops-up-unexpectedly",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "snow-dusts-australian-alps",
+        "x": 0.938,
+        "y": 0.5,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-24-1.mp4"
+  },
+  {
     "key": "2026-12-23-1",
     "date": "2026-12-23",
     "image": "img/2026-12-23-1.jpg",
@@ -785,8 +932,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-21-1.mp4"
+    }
   },
   {
     "key": "2026-12-20-1",
