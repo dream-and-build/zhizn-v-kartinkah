@@ -1,5 +1,326 @@
 [
   {
+    "key": "2026-12-25-1",
+    "date": "2026-12-25",
+    "image": "img/2026-12-25-1.jpg",
+    "aspect": 1.7778,
+    "people": 8333790788,
+    "spots": [
+      {
+        "id": "congo-floods-and-epidemics",
+        "x": 0.25,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "global-sports-business",
+        "x": 0.125,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "ai-chip-war-and-regulation",
+        "x": 0.875,
+        "y": 0.464,
+        "r": 0.125
+      },
+      {
+        "id": "us-immigration-data-ruling",
+        "x": 0.354,
+        "y": 0.298,
+        "r": 0.156
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.562,
+        "y": 0.25,
+        "r": 0.188
+      },
+      {
+        "id": "us-jobs-offshoring-chips-ai-controls",
+        "x": 0.562,
+        "y": 0.357,
+        "r": 0.202
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.875,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "bethlehem-christmas-hope",
+        "x": 0.562,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "cuba-tensions-with-us",
+        "x": 0.25,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "south-africa-lightning-tragedy",
+        "x": 0.25,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "pakistan-funeral-bombing",
+        "x": 0.875,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.396,
+        "y": 0.702,
+        "r": 0.156
+      },
+      {
+        "id": "pope-christmas-unity-message",
+        "x": 0.104,
+        "y": 0.512,
+        "r": 0.156
+      },
+      {
+        "id": "japan-us-troop-payment-and-fiscal-pressure",
+        "x": 0.438,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "israel-us-democrat-reset",
+        "x": 0.75,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "libya-airport-and-haftar-succession",
+        "x": 0.375,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "south-korea-oil-spill",
+        "x": 0.75,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "south-sudan-or-sudan-crisis",
+        "x": 0.521,
+        "y": 0.702,
+        "r": 0.156
+      },
+      {
+        "id": "us-chip-controls-trade-war",
+        "x": 0.875,
+        "y": 0.393,
+        "r": 0.125
+      },
+      {
+        "id": "japan-budget-and-inflation",
+        "x": 0.562,
+        "y": 0.607,
+        "r": 0.188
+      },
+      {
+        "id": "turkey-indonesia-s400-transfer",
+        "x": 0.771,
+        "y": 0.917,
+        "r": 0.156
+      },
+      {
+        "id": "amazon-deforestation-drought",
+        "x": 0.375,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "west-bank-settler-violence",
+        "x": 0.688,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "openai-warns-ai-turning-point",
+        "x": 0.625,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "evidence-voyager-1-science-data",
+        "x": 0.125,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "new-moon-missions-china-2027",
+        "x": 0.375,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "dinosaur-discoveries-2026",
+        "x": 0.875,
+        "y": 0.107,
+        "r": 0.202
+      },
+      {
+        "id": "norad-tracks-santa",
+        "x": 0.125,
+        "y": 0.179,
+        "r": 0.125
+      },
+      {
+        "id": "coca-cola-and-santa-image",
+        "x": 0.062,
+        "y": 0.286,
+        "r": 0.125
+      },
+      {
+        "id": "music-and-book-charts-at-year-end",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-photo-galleries",
+        "x": 0.125,
+        "y": 0.321,
+        "r": 0.125
+      },
+      {
+        "id": "capybara-adoption-at-santa-barbara-zoo",
+        "x": 0.062,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "baby-pygmy-hippo-before-christmas",
+        "x": 0.062,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "christmas-bonfires-in-louisiana",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "santa-surfing-in-southern-california",
+        "x": 0.188,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "firefighters-and-santa-deliver-gifts",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "community-toys-replaced-after-theft",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "viral-baby-on-plane",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "rare-snowy-christmas-town",
+        "x": 0.188,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-rush-at-zoo-and-mall",
+        "x": 0.375,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-lit-tree-festivals",
+        "x": 0.438,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "strangers-help-travelers",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-meals-for-neighbors",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "newborn-and-kids-holiday-gifts",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "rescued-animals-on-holiday",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "weird-holiday-oddities",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-train-and-bus-rush",
+        "x": 0.125,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-weather-and-frost",
+        "x": 0.062,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "detty-december-in-lagos",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "rare-all-white-panda-in-china",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "north-korea-people-seeking-south",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-25-1.mp4"
+  },
+  {
     "key": "2026-12-24-1",
     "date": "2026-12-24",
     "image": "img/2026-12-24-1.jpg",
@@ -671,8 +992,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-22-1.mp4"
+    }
   },
   {
     "key": "2026-12-21-1",
