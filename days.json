@@ -1,5 +1,266 @@
 [
   {
+    "key": "2026-12-26-1",
+    "date": "2026-12-26",
+    "image": "img/2026-12-26-1.jpg",
+    "aspect": 1.7778,
+    "people": 8333979463,
+    "spots": [
+      {
+        "id": "japan-budget-and-inflation",
+        "x": 0.713,
+        "y": 0.35,
+        "r": 0.221
+      },
+      {
+        "id": "nigeria-stampede-food-aid",
+        "x": 0.938,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "global-sports-business",
+        "x": 0.25,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "ai-chip-war-and-regulation",
+        "x": 0.75,
+        "y": 0.679,
+        "r": 0.202
+      },
+      {
+        "id": "serbia-blast-inquiry",
+        "x": 0.229,
+        "y": 0.44,
+        "r": 0.156
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.5,
+        "y": 0.214,
+        "r": 0.151
+      },
+      {
+        "id": "finland-russian-airspace-violation",
+        "x": 0.438,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.875,
+        "y": 0.25,
+        "r": 0.125
+      },
+      {
+        "id": "south-sudan-or-sudan-crisis",
+        "x": 0.562,
+        "y": 0.857,
+        "r": 0.202
+      },
+      {
+        "id": "bangladesh-hasina-return",
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "cuba-tensions-with-us",
+        "x": 0.271,
+        "y": 0.345,
+        "r": 0.156
+      },
+      {
+        "id": "ecuador-landslides",
+        "x": 0.479,
+        "y": 0.488,
+        "r": 0.156
+      },
+      {
+        "id": "peru-mudslide",
+        "x": 0.463,
+        "y": 0.65,
+        "r": 0.221
+      },
+      {
+        "id": "south-africa-munyai-death",
+        "x": 0.521,
+        "y": 0.726,
+        "r": 0.156
+      },
+      {
+        "id": "south-korea-defence-submarine",
+        "x": 0.646,
+        "y": 0.512,
+        "r": 0.156
+      },
+      {
+        "id": "openai-warns-ai-turning-point",
+        "x": 0.5,
+        "y": 0.107,
+        "r": 0.202
+      },
+      {
+        "id": "solar-system-discovery-ai-hidden-world",
+        "x": 0.812,
+        "y": 0.107,
+        "r": 0.239
+      },
+      {
+        "id": "new-heart-child-christmas",
+        "x": 0.25,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "santa-carp-stalls",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "christmas-carp-dinners",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "royals-christmas-service",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "wham-last-christmas-chart",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "gen-z-buys-cds",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "sydney-hobart-starts",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "frozen-sculptures-ice-art",
+        "x": 0.062,
+        "y": 0.5,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-light-festivals",
+        "x": 0.062,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "zoo-baby-pygmy-hippo",
+        "x": 0.062,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "zoo-reindeer-names",
+        "x": 0.062,
+        "y": 0.786,
+        "r": 0.125
+      },
+      {
+        "id": "fifa-jewelry-loss",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "charity-meals-christmas",
+        "x": 0.75,
+        "y": 0.929,
+        "r": 0.3
+      },
+      {
+        "id": "boxing-day-shopping",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "openai-agents-wedding",
+        "x": 0.625,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "white-christmas-buffalo",
+        "x": 0.75,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "free-christmas-meal-portland",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-help-shop",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "grandma-christmas-gives-back",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "lucky-scratch-off-home",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-tree-recycling",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "lab-grown-diamonds-flood-market",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "kim-ski-resort",
+        "x": 0.938,
+        "y": 0.5,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-26-1.mp4"
+  },
+  {
     "key": "2026-12-25-1",
     "date": "2026-12-25",
     "image": "img/2026-12-25-1.jpg",
@@ -749,8 +1010,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-23-1.mp4"
+    }
   },
   {
     "key": "2026-12-22-1",
