@@ -1,5 +1,284 @@
 [
   {
+    "key": "2026-12-27-1",
+    "date": "2026-12-27",
+    "image": "img/2026-12-27-1.jpg",
+    "aspect": 1.7778,
+    "people": 8334168137,
+    "spots": [
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.5,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.25,
+        "y": 0.25,
+        "r": 0.202
+      },
+      {
+        "id": "congo-ebola-outbreak",
+        "x": 0.562,
+        "y": 0.411,
+        "r": 0.263
+      },
+      {
+        "id": "white-house-culture-wars",
+        "x": 0.875,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "cuba-tensions-with-us",
+        "x": 0.263,
+        "y": 0.393,
+        "r": 0.3
+      },
+      {
+        "id": "nigeria-stampede-food-aid",
+        "x": 0.25,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "boko-haram-chad-raid",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "hezbollah-israel-lebanon-strike",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "israel-anti-government-protests",
+        "x": 0.875,
+        "y": 0.5,
+        "r": 0.151
+      },
+      {
+        "id": "dominican-cuba-fuel-seizure",
+        "x": 0.5,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "europe-security-russia-alert",
+        "x": 0.25,
+        "y": 0.536,
+        "r": 0.125
+      },
+      {
+        "id": "south-korea-defence-submarine",
+        "x": 0.5,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "south-sudan-or-sudan-crisis",
+        "x": 0.562,
+        "y": 0.821,
+        "r": 0.188
+      },
+      {
+        "id": "bangladesh-hasina-return",
+        "x": 0.662,
+        "y": 0.707,
+        "r": 0.221
+      },
+      {
+        "id": "ground-robot-evacuates-civilians",
+        "x": 0.521,
+        "y": 0.083,
+        "r": 0.156
+      },
+      {
+        "id": "openai-warns-ai-turning-point",
+        "x": 0.729,
+        "y": 0.131,
+        "r": 0.156
+      },
+      {
+        "id": "solar-system-discovery-ai-hidden-world",
+        "x": 0.25,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "doja-cat-surprise-mixtape",
+        "x": 0.875,
+        "y": 0.036,
+        "r": 0.125
+      },
+      {
+        "id": "new-heart-child-christmas",
+        "x": 0.062,
+        "y": 0.071,
+        "r": 0.125
+      },
+      {
+        "id": "new-stool-test-detects-colorectal-cancer",
+        "x": 0.938,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "post-christmas-fox-hunts-spark-debate",
+        "x": 0.104,
+        "y": 0.226,
+        "r": 0.156
+      },
+      {
+        "id": "brighton-thrash-fulham-with-four-goals",
+        "x": 0.104,
+        "y": 0.298,
+        "r": 0.156
+      },
+      {
+        "id": "aston-villa-wins-on-comical-own-goal",
+        "x": 0.125,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "man-city-edges-newcastle-after-donnarumma-blunder",
+        "x": 0.125,
+        "y": 0.357,
+        "r": 0.151
+      },
+      {
+        "id": "kwanzaa-60-years-in-us-cities",
+        "x": 0.188,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "first-day-after-christmas-run-honors-dakota-38",
+        "x": 0.125,
+        "y": 0.679,
+        "r": 0.3
+      },
+      {
+        "id": "bengals-run-game-powers-big-win-over-colts",
+        "x": 0.125,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "bills-beat-broncos-in-christmas-thriller",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "commanders-stun-vikings-late",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "seahawks-beat-rams-on-christmas-day",
+        "x": 0.062,
+        "y": 0.643,
+        "r": 0.125
+      },
+      {
+        "id": "wembanyama-shines-on-christmas",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "cooper-flagg-has-huge-night",
+        "x": 0.188,
+        "y": 0.857,
+        "r": 0.288
+      },
+      {
+        "id": "lebron-and-bronny-make-history",
+        "x": 0.312,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "mavericks-rally-behind-cooper-flagg",
+        "x": 0.375,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "hockey-hat-tricks-flood-ice-scores",
+        "x": 0.438,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "adoption-ceremony-brings-families-together",
+        "x": 0.604,
+        "y": 0.917,
+        "r": 0.156
+      },
+      {
+        "id": "holiday-tree-recycling-across-cities",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "real-christmas-tree-removal-guides-spread",
+        "x": 0.854,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "tiny-babies-celebrate-christmas-in-nicu",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "off-duty-pilot-helps-exhausted-mother",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "couple-rescued-on-christmas-first-date",
+        "x": 0.875,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "fox-delivers-christmas-cheer-and-rescue-stories",
+        "x": 0.875,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "sober-boxing-day-hot-drinks-and-cooking",
+        "x": 0.875,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "stores-may-charge-for-gift-returns",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-27-1.mp4"
+  },
+  {
     "key": "2026-12-26-1",
     "date": "2026-12-26",
     "image": "img/2026-12-26-1.jpg",
@@ -725,8 +1004,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-24-1.mp4"
+    }
   },
   {
     "key": "2026-12-23-1",
