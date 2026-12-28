@@ -1,5 +1,218 @@
 [
   {
+    "key": "2026-12-28-1",
+    "date": "2026-12-28",
+    "image": "img/2026-12-28-1.jpg",
+    "aspect": 1.7778,
+    "people": 8334356812,
+    "spots": [
+      {
+        "id": "cuba-tensions-with-us",
+        "x": 0.25,
+        "y": 0.464,
+        "r": 0.202
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.25,
+        "y": 0.286,
+        "r": 0.26
+      },
+      {
+        "id": "cameroon-stampede-concert",
+        "x": 0.375,
+        "y": 0.786,
+        "r": 0.151
+      },
+      {
+        "id": "hezbollah-israel-lebanon-strike",
+        "x": 0.787,
+        "y": 0.364,
+        "r": 0.221
+      },
+      {
+        "id": "bangladesh-hasina-return",
+        "x": 0.812,
+        "y": 0.679,
+        "r": 0.188
+      },
+      {
+        "id": "serbia-election-saicic",
+        "x": 0.25,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "asia-chip-ai-controls",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "congo-ebola-outbreak",
+        "x": 0.604,
+        "y": 0.714,
+        "r": 0.3
+      },
+      {
+        "id": "taiwan-china-post",
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.202
+      },
+      {
+        "id": "japan-cabinet-scandal",
+        "x": 0.438,
+        "y": 0.679,
+        "r": 0.188
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.5,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "israel-anti-government-protests",
+        "x": 0.75,
+        "y": 0.607,
+        "r": 0.125
+      },
+      {
+        "id": "cyberattacks-global",
+        "x": 0.479,
+        "y": 0.56,
+        "r": 0.156
+      },
+      {
+        "id": "openai-warns-ai-turning-point",
+        "x": 0.438,
+        "y": 0.071,
+        "r": 0.202
+      },
+      {
+        "id": "groundbreaking-domestic-missile-strike",
+        "x": 0.75,
+        "y": 0.143,
+        "r": 0.151
+      },
+      {
+        "id": "bing-crosby-ultimate-christmas-number-one",
+        "x": 0.138,
+        "y": 0.093,
+        "r": 0.221
+      },
+      {
+        "id": "fda-approves-first-multi-cancer-blood-test",
+        "x": 0.938,
+        "y": 0.107,
+        "r": 0.188
+      },
+      {
+        "id": "beau-greaves-makes-darts-history",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "ai-model-writes-poems-and-plans-wedding",
+        "x": 0.062,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "christmas-market-holiday-lights-seattle",
+        "x": 0.104,
+        "y": 0.655,
+        "r": 0.156
+      },
+      {
+        "id": "zoo-holiday-animals",
+        "x": 0.104,
+        "y": 0.726,
+        "r": 0.156
+      },
+      {
+        "id": "deer-runs-into-police-officers",
+        "x": 0.104,
+        "y": 0.845,
+        "r": 0.156
+      },
+      {
+        "id": "firefighter-saves-child-from-burning-home",
+        "x": 0.375,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "holiday-tradition-community-shows-up",
+        "x": 0.562,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "mahjong-boom-in-the-us",
+        "x": 0.688,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "capybara-exhibit-fundraiser",
+        "x": 0.812,
+        "y": 0.929,
+        "r": 0.125
+      },
+      {
+        "id": "vintage-donuts-closes",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "small-gift-saves-boy-in-atv-crash",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-food-and-cooking-ideas",
+        "x": 0.875,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "good-news-volunteers-and-community-aid",
+        "x": 0.875,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-pet-rescues",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "malls-and-stores-limp-through-holiday-shops",
+        "x": 0.875,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "bees-virus-words-in-japan",
+        "x": 0.938,
+        "y": 0.571,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-28-1.mp4"
+  },
+  {
     "key": "2026-12-27-1",
     "date": "2026-12-27",
     "image": "img/2026-12-27-1.jpg",
@@ -857,8 +1070,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-25-1.mp4"
+    }
   },
   {
     "key": "2026-12-24-1",
