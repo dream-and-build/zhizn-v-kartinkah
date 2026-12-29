@@ -1,5 +1,236 @@
 [
   {
+    "key": "2026-12-29-1",
+    "date": "2026-12-29",
+    "image": "img/2026-12-29-1.jpg",
+    "aspect": 1.7778,
+    "people": 8334545486,
+    "spots": [
+      {
+        "id": "cuba-tensions-with-us",
+        "x": 0.312,
+        "y": 0.493,
+        "r": 0.298
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.297,
+        "y": 0.259,
+        "r": 0.241
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.688,
+        "y": 0.286,
+        "r": 0.202
+      },
+      {
+        "id": "asia-chip-ai-controls",
+        "x": 0.562,
+        "y": 0.643,
+        "r": 0.202
+      },
+      {
+        "id": "hezbollah-israel-lebanon-strike",
+        "x": 0.812,
+        "y": 0.5,
+        "r": 0.202
+      },
+      {
+        "id": "finland-russian-missile",
+        "x": 0.562,
+        "y": 0.479,
+        "r": 0.223
+      },
+      {
+        "id": "serbia-election-saicic",
+        "x": 0.438,
+        "y": 0.714,
+        "r": 0.202
+      },
+      {
+        "id": "bangladesh-hasina-return",
+        "x": 0.75,
+        "y": 0.714,
+        "r": 0.151
+      },
+      {
+        "id": "cameroon-stampede-concert",
+        "x": 0.5,
+        "y": 0.857,
+        "r": 0.26
+      },
+      {
+        "id": "glp1-longevity-slow-aging",
+        "x": 0.5,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "autonomous-fighter-jet-milestone",
+        "x": 0.838,
+        "y": 0.079,
+        "r": 0.221
+      },
+      {
+        "id": "japan-military-threat-detection-satellite",
+        "x": 0.146,
+        "y": 0.06,
+        "r": 0.156
+      },
+      {
+        "id": "romania-dancing-bears-festival",
+        "x": 0.062,
+        "y": 0.179,
+        "r": 0.062
+      },
+      {
+        "id": "marzipan-pigs-luck",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "festival-of-bears-and-voices",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "zoo-penguin-chicks",
+        "x": 0.062,
+        "y": 0.393,
+        "r": 0.062
+      },
+      {
+        "id": "newborn-hippo-at-zoo",
+        "x": 0.062,
+        "y": 0.429,
+        "r": 0.125
+      },
+      {
+        "id": "capybara-rescue",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "zoo-christmas-trees-for-enrichment",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "panda-cam-back",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "animal-rescue-dog-cat",
+        "x": 0.125,
+        "y": 0.679,
+        "r": 0.125
+      },
+      {
+        "id": "holiday-proposal-police",
+        "x": 0.125,
+        "y": 0.75,
+        "r": 0.125
+      },
+      {
+        "id": "christmas-cards-surprise",
+        "x": 0.125,
+        "y": 0.821,
+        "r": 0.125
+      },
+      {
+        "id": "kindness-in-traffic-stop",
+        "x": 0.125,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "free-haircut-kids",
+        "x": 0.312,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "new-year-party-security",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "new-year-fireworks-pets",
+        "x": 0.562,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-lights-zoo",
+        "x": 0.688,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "marathon-holiday-fitness",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "hot-chocolate-and-eggnog",
+        "x": 0.938,
+        "y": 0.964,
+        "r": 0.062
+      },
+      {
+        "id": "school-reading-challenge",
+        "x": 0.938,
+        "y": 0.893,
+        "r": 0.062
+      },
+      {
+        "id": "holiday-charity-food",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "santa-visit-animals",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "odd-holiday-gadgets",
+        "x": 0.938,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "new-year-light-drinks",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "gifted-children-newyear",
+        "x": 0.938,
+        "y": 0.643,
+        "r": 0.125
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-29-1.mp4"
+  },
+  {
     "key": "2026-12-28-1",
     "date": "2026-12-28",
     "image": "img/2026-12-28-1.jpg",
@@ -749,8 +980,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-26-1.mp4"
+    }
   },
   {
     "key": "2026-12-25-1",
