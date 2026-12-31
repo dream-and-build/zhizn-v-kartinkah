@@ -1,5 +1,194 @@
 [
   {
+    "key": "2026-12-31-1",
+    "date": "2026-12-31",
+    "image": "img/2026-12-31-1.jpg",
+    "aspect": 1.7778,
+    "people": 8334922835,
+    "spots": [
+      {
+        "id": "cyber-ai-attack-wave",
+        "x": 0.479,
+        "y": 0.385,
+        "r": 0.271
+      },
+      {
+        "id": "south-sudan-ethiopia-border-fears",
+        "x": 0.5,
+        "y": 0.714,
+        "r": 0.26
+      },
+      {
+        "id": "middle-east-tanker-strikes",
+        "x": 0.797,
+        "y": 0.67,
+        "r": 0.241
+      },
+      {
+        "id": "typhoon-free-market-shock",
+        "x": 0.713,
+        "y": 0.793,
+        "r": 0.221
+      },
+      {
+        "id": "cuba-global-condemnation",
+        "x": 0.838,
+        "y": 0.357,
+        "r": 0.3
+      },
+      {
+        "id": "ai-politics-congress-hearing",
+        "x": 0.287,
+        "y": 0.793,
+        "r": 0.221
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.229,
+        "y": 0.242,
+        "r": 0.271
+      },
+      {
+        "id": "epstein-zorro-ranch-failures",
+        "x": 0.25,
+        "y": 0.643,
+        "r": 0.151
+      },
+      {
+        "id": "snap-child-safety-settlement",
+        "x": 0.25,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.812,
+        "y": 0.214,
+        "r": 0.202
+      },
+      {
+        "id": "us-trade-cars-copper-tariffs",
+        "x": 0.613,
+        "y": 0.55,
+        "r": 0.221
+      },
+      {
+        "id": "turkey-bus-tragedy",
+        "x": 0.375,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "spacex-starship-double-catch",
+        "x": 0.5,
+        "y": 0.107,
+        "r": 0.202
+      },
+      {
+        "id": "gucci-boss-apologizes-for-cows-remark",
+        "x": 0.062,
+        "y": 0.321,
+        "r": 0.062
+      },
+      {
+        "id": "birds-and-wildlife-raids-spotlight-nature",
+        "x": 0.104,
+        "y": 0.369,
+        "r": 0.156
+      },
+      {
+        "id": "cute-new-year-glasses",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "vatican-puppy-becomes-an-internet-favorite",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "baby-hippo-needs-a-name-before-new-year",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "one-cent-burger-for-a-day",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "winter-lights-at-the-zoo",
+        "x": 0.062,
+        "y": 0.714,
+        "r": 0.125
+      },
+      {
+        "id": "new-year-baby-box-rescue",
+        "x": 0.062,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "route-66-becomes-a-national-trail",
+        "x": 0.354,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "tulsa-race-massacre-site-monument-2",
+        "x": 0.479,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "rose-parade-postponed-by-storm",
+        "x": 0.625,
+        "y": 0.929,
+        "r": 0.151
+      },
+      {
+        "id": "seasonal-resolutions-and-fresh-starts",
+        "x": 0.875,
+        "y": 0.964,
+        "r": 0.125
+      },
+      {
+        "id": "festival-lights-and-fireworks-for-families",
+        "x": 0.875,
+        "y": 0.893,
+        "r": 0.125
+      },
+      {
+        "id": "new-year-morning-joggers-and-dogs",
+        "x": 0.938,
+        "y": 0.821,
+        "r": 0.062
+      },
+      {
+        "id": "pet-safety-for-fireworks",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "first-day-hikes-and-fresh-starts",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2026-12-31-1.mp4"
+  },
+  {
     "key": "2026-12-30-1",
     "date": "2026-12-30",
     "image": "img/2026-12-30-1.jpg",
@@ -623,8 +812,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-28-1.mp4"
+    }
   },
   {
     "key": "2026-12-27-1",
