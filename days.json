@@ -1,5 +1,206 @@
 [
   {
+    "key": "2027-01-01-1",
+    "date": "2027-01-01",
+    "image": "img/2027-01-01-1.jpg",
+    "aspect": 1.7778,
+    "people": 8335111510,
+    "spots": [
+      {
+        "id": "middle-east-tanker-strikes",
+        "x": 0.75,
+        "y": 0.857,
+        "r": 0.151
+      },
+      {
+        "id": "cyber-ai-attack-wave",
+        "x": 0.5,
+        "y": 0.429,
+        "r": 0.151
+      },
+      {
+        "id": "cuba-global-condemnation",
+        "x": 0.787,
+        "y": 0.436,
+        "r": 0.221
+      },
+      {
+        "id": "us-trade-cars-copper-tariffs",
+        "x": 0.562,
+        "y": 0.571,
+        "r": 0.202
+      },
+      {
+        "id": "congo-humanitarian-pause",
+        "x": 0.212,
+        "y": 0.707,
+        "r": 0.221
+      },
+      {
+        "id": "un-ambassador-zeldin",
+        "x": 0.188,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "air-travel-storm-chaos",
+        "x": 0.237,
+        "y": 0.407,
+        "r": 0.221
+      },
+      {
+        "id": "rose-parade-storm-delay",
+        "x": 0.312,
+        "y": 0.571,
+        "r": 0.125
+      },
+      {
+        "id": "china-taiwan-reunification-pressure",
+        "x": 0.75,
+        "y": 0.571,
+        "r": 0.151
+      },
+      {
+        "id": "lakers-sale-moving",
+        "x": 0.188,
+        "y": 0.821,
+        "r": 0.188
+      },
+      {
+        "id": "kashmir-avalanche",
+        "x": 0.463,
+        "y": 0.864,
+        "r": 0.221
+      },
+      {
+        "id": "turkey-bus-tragedy",
+        "x": 0.713,
+        "y": 0.721,
+        "r": 0.221
+      },
+      {
+        "id": "black-sea-and-bridge-strikes",
+        "x": 0.75,
+        "y": 0.286,
+        "r": 0.151
+      },
+      {
+        "id": "serbia-factory-blasts",
+        "x": 0.479,
+        "y": 0.702,
+        "r": 0.156
+      },
+      {
+        "id": "smoke-free-generation-law-uk",
+        "x": 0.537,
+        "y": 0.121,
+        "r": 0.243
+      },
+      {
+        "id": "ocmulgee-mounds-national-park",
+        "x": 0.844,
+        "y": 0.107,
+        "r": 0.191
+      },
+      {
+        "id": "space-skywatching-2027",
+        "x": 0.125,
+        "y": 0.071,
+        "r": 0.151
+      },
+      {
+        "id": "safety-rides-for-new-year-revelers",
+        "x": 0.062,
+        "y": 0.25,
+        "r": 0.062
+      },
+      {
+        "id": "weather-hits-the-rose-bowl-and-college-football",
+        "x": 0.062,
+        "y": 0.357,
+        "r": 0.125
+      },
+      {
+        "id": "tooth-fairy-dentist-keeps-the-magic-alive",
+        "x": 0.062,
+        "y": 0.464,
+        "r": 0.062
+      },
+      {
+        "id": "strange-but-true-new-year-headlines",
+        "x": 0.062,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "quirky-local-law-and-store-hours",
+        "x": 0.062,
+        "y": 0.607,
+        "r": 0.062
+      },
+      {
+        "id": "classic-cars-gone-from-promotion-countered-by-wacky-drivers",
+        "x": 0.062,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "quirky-early-bird-celebrations",
+        "x": 0.104,
+        "y": 0.94,
+        "r": 0.156
+      },
+      {
+        "id": "new-year-fireworks-around-the-world",
+        "x": 0.438,
+        "y": 0.964,
+        "r": 0.188
+      },
+      {
+        "id": "new-year-traditions-with-grapes-and-lucky-foods",
+        "x": 0.812,
+        "y": 0.964,
+        "r": 0.188
+      },
+      {
+        "id": "quirky-city-countdowns-and-ball-drops",
+        "x": 0.938,
+        "y": 0.857,
+        "r": 0.125
+      },
+      {
+        "id": "pets-surprise-us-with-newborns-and-rescues",
+        "x": 0.938,
+        "y": 0.679,
+        "r": 0.062
+      },
+      {
+        "id": "dogs-and-cats-get-their-moment",
+        "x": 0.938,
+        "y": 0.75,
+        "r": 0.062
+      },
+      {
+        "id": "lucky-first-babies-of-2027",
+        "x": 0.938,
+        "y": 0.536,
+        "r": 0.062
+      },
+      {
+        "id": "new-year-fireworks-with-dogs-and-drag-queen",
+        "x": 0.938,
+        "y": 0.607,
+        "r": 0.062
+      }
+    ],
+    "ads": {
+      "x": 0.16,
+      "y": 0.93,
+      "r": 0.12
+    },
+    "video": "video/2027-01-01-1.mp4"
+  },
+  {
     "key": "2026-12-31-1",
     "date": "2026-12-31",
     "image": "img/2026-12-31-1.jpg",
@@ -599,8 +800,7 @@
       "x": 0.16,
       "y": 0.93,
       "r": 0.12
-    },
-    "video": "video/2026-12-29-1.mp4"
+    }
   },
   {
     "key": "2026-12-28-1",
